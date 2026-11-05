@@ -1,5 +1,7 @@
 # Berliner_Aufruf__AfD-Verbotsverfahren_im_Bundesrat_einleiten_–_JETZT!___WeAct.pdf
 
+> **Redaktion 05.11.2026:** Der Name des Petitions-Initiators (2 Vorkommen, Seite 4) wurde auf Wunsch der betroffenen Person geschwärzt (`████████`) — sowohl in dieser Markdown-Fassung als auch in der PDF-Quelle (`dokumente/hauptquellen/Berliner_Aufruf__AfD-Verbotsverfahren_im_Bundesrat_einleiten_–_JETZT!___WeAct.pdf`, Textlayer per Redaction entfernt, schwarze Balken sichtbar). Der Original-Abrufstand bleibt öffentlich auf Campact/WeAct abrufbar; Resthinweis: alte Versionen verbleiben bis auf Weiteres in der Git-Historie und im archivierten GitHub-Stand (siehe CHANGELOG 05.11.2026).
+
 26.09.25, 14:11                                  Berliner Aufruf: AfD-Verbotsverfahren im Bundesrat einleiten – JETZT! | WeAct
 
   Skip to main content
@@ -188,9 +190,9 @@ https://weact.campact.de/petitions/berliner-aufruf-afd-verbotsverfahren-im-bunde
 
 
          Mitmachen!
-         Lino C.
+         ████████
 
-          Nicht Lino C.?
+          Nicht ████████?
               Per E-Mail-Newsletter informiert bleiben. Der Newsletter ist jederzeit abbestellbar.
 
 
