@@ -25,6 +25,10 @@ Anfragehäufigkeit oder ein sensibles Thema belegen für sich weder Missbrauch
 noch Spionageabsicht. Kritik, Gegenposition, Originalfrage, Antwort,
 Schutzbelang und Pinpoint werden deshalb getrennt geführt.
 
+## Aktueller Originalbeleg: BfV-Klageerwiderung 2026
+
+- 📑 **Ergänzende Klageerwiderung vom 04.12.2026, VG Köln 13 K 3895/25:** [Original-PDF, 682 Seiten](./dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf) | [Dokumentation und Einordnung](./dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.md) | [WELT-Originalquelle](https://www.welt.de/ig/54b47e69-6143-4c29-9ed5-32a4cf5be6e6/desktop/desktop) – am 20.12.2026 lokal gesichert, SHA-256 `ee643ca1e3710bbcb090e050e1b36fd7cdca1a3ae507dd24db8104c9f8360b7a`. Schriftsatz im laufenden Verfahren, keine gerichtliche Feststellung oder Rechtskraft; die AfD-Stellungnahme/Gegenrede ist nicht Bestandteil des PDFs.
+
 ## Grundgesetz
 
 - [Grundgesetz für die Bundesrepublik Deutschland – amtliches Original-PDF von BMJ/BfJ](./dokumente/verfassungsgrundlagen/Grundgesetz_aktuelle_Fassung_BMJ_BfJ.pdf)

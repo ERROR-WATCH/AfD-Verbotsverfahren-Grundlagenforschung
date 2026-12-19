@@ -19,10 +19,10 @@
 | Einstufung in diesem Dokument | Prüffall seit 01/2019 → Prüfung der Höherstufung zum Verdachtsfall | **Verdachtsfall** (Kap. 5, S. 130) | **Gesichert rechtsextremistische Bestrebung** (Beweisführung) |
 | Verfahrensstatus | Grundlage für Einstufung als Verdachtsfall | Berichtsstand nach OVG-Bejahung (13.05.2024, rechtskräftig durch BVerwG 20.05.2025) | Hauptsacheverfahren zur Hochstufung; Eilverfahren Feb. 2026 stoppte sie vorläufig |
 | Rechtlicher Status | Internes „VS – Nur für den Dienstgebrauch“ | Öffentlich veröffentlichter amtlicher Bericht | Nicht rechtskräftig |
-| Veröffentlichung | Nicht amtlich (Netzpolitik-Transkription) | **Amtlich, verifiziert** (verfassungsschutz.de) | **Keine amtliche Veröffentlichung** (Suche 17.12.2026, s.u.) |
-| Lokale Ablage | `geheimgutachten/BfV-AfD-Folgegutachten_2021_*.md` (13 Teile) | `dokumente/vfs_berichte_bundeslaender/2026-06-30-verfassungsschutzbericht-2025.pdf` | `dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.md` |
+| Veröffentlichung | Nicht amtlich (Netzpolitik-Transkription) | **Amtlich, verifiziert** (verfassungsschutz.de) | Original-PDF über WELT seit 20.12.2026 lokal gesichert; **keine amtliche Veröffentlichung durch Gericht/BfV nachgewiesen** |
+| Lokale Ablage | `geheimgutachten/BfV-AfD-Folgegutachten_2021_*.md` (13 Teile) | `dokumente/vfs_berichte_bundeslaender/2026-06-30-verfassungsschutzbericht-2025.pdf` | `dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf` (Original, Nachtrag 20.12.2026) und `…682_Seiten.md` (Dokumentation) |
 | Provenienz-Register | GUT-PROV-001 ff. | `SRC-BFV-VERFASSUNGSSCHUTZBERICHT-2025-2026-06-30` | GUT-PROV-012 |
-| Quellenqualität | Amtliche Primärquelle (OCR-/Split-Fassung) | **A – amtlich, byte-identisch verifiziert** | B- (lokale Dokumentation; Originalwortlaut nicht verifiziert) |
+| Quellenqualität | Amtliche Primärquelle (OCR-/Split-Fassung) | **A – amtlich, byte-identisch verifiziert** | B (Original-PDF seit 20.12.2026 lokal und gehasht; Parteivortrag, keine amtliche Publikation/Gerichtsfeststellung) |
 
 ---
 
@@ -156,9 +156,10 @@ gerade das Ziel, diese Hochstufung im Hauptsacheverfahren 13 K 3895/25 nachzuwei
 - Register-Eintrag: `SRC-BFV-VERFASSUNGSSCHUTZBERICHT-2025-2026-06-30`,
   `validation_status: OFFICIAL_URL_BYTE_IDENTICAL`.
 
-### 6.3 682-Seiten-Schriftsatz — **keine amtliche Volltextquelle gefunden**
-Am 17.12.2026 systematisch geprüft (Details: `daten/gutachten_provenienz_register_2026.jsonl`,
-Feld `original_document_search`):
+### 6.3 682-Seiten-Schriftsatz — **Original-PDF seit 20.12.2026 lokal gesichert**
+**Nachtrag 20.12.2026:** Der weiter unten dokumentierte Suchstand vom 17.12.2026 ist durch den genannten WELT-Direktlink überholt. Das Original-PDF wurde am 20.12.2026 mit HTTP 200 als `application/pdf` abgerufen und lokal unter `dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf` gesichert: 682 Seiten, 7.658.342 Bytes, SHA-256 `ee643ca1e3710bbcb090e050e1b36fd7cdca1a3ae507dd24db8104c9f8360b7a`; Download- und Lokalhash stimmen überein. Quelle: `https://www.welt.de/ig/54b47e69-6143-4c29-9ed5-32a4cf5be6e6/desktop/desktop`. Deckblatt und Textlayer bestätigen Datum, Kanzlei und Aktenzeichen. Das ist eine Bereitstellung über WELT, keine nachgewiesene amtliche Veröffentlichung durch Gericht oder BfV; der Schriftsatz bleibt Parteivortrag im laufenden Verfahren.
+
+**Historischer Suchstand 17.12.2026:** Am 17.12.2026 systematisch geprüft (Details: `daten/gutachten_provenienz_register_2026.jsonl`, Feld `original_document_search`):
 
 | geprüft | Ergebnis |
 |---|---|
@@ -169,9 +170,7 @@ Feld `original_document_search`):
 | archive.org | 0 Treffer („verfassungsschutz afd 682“, „Klageerwiderung AfD“) |
 | Startpage/Ecosia/Mojeek/DDG (mehrere Suchläufe) | nur Berichterstattung, keine PDF-Veröffentlichung |
 
-**Ergebnis:** Der Schriftsatz ist ein Parteischriftsatz in einem laufenden Verfahren; Gericht und
-Behörde veröffentlichen ihn nicht. `original_url` bleibt daher **null** — mit dokumentierter
-Begründung im Register (nicht als Lücke, sondern als belegter Befund).
+**Ergebnis des historischen Suchstands:** Am 17.12.2026 wurde keine amtliche oder sonstige öffentliche Volltextquelle gefunden; `original_url` war daher zunächst **null**. Durch den WELT-Direktlink ist das Original-PDF nun unter der oben genannten URL registriert und lokal gesichert. Gericht und BfV haben damit nicht selbst als Herausgeber des PDFs nachgewiesen.
 
 Von der Volltext-Fundstelle **NIUS wurde ausdrücklich abgesehen** (Auftragsvorgabe).
 Als „das Dokument vollständig vorliegend“ meldende Stellen wurden notiert (CORRECTIV; zuvor

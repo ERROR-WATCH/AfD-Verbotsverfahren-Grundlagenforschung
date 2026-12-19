@@ -1,5 +1,14 @@
 # Changelog
 
+## 20.12.2026 – Original-PDF der BfV-Klageerwiderung (682 Seiten) gesichert und auf Pages an zweiter Stelle oben vermerkt
+
+- Aus dem genannten WELT-Direktlink `https://www.welt.de/ig/54b47e69-6143-4c29-9ed5-32a4cf5be6e6/desktop/desktop` das Original-PDF der ergänzenden Klageerwiderung vom 04.12.2026 abgerufen: HTTP 200, `application/pdf`, 682 Seiten, 7.658.342 Bytes, SHA-256 `ee643ca1e3710bbcb090e050e1b36fd7cdca1a3ae507dd24db8104c9f8360b7a`.
+- Lokal abgelegt als `dokumente/hauptquellen/BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf`; Download- und Lokalhash stimmen überein. Deckblatt und Textlayer bestätigen Redeker Sellner Dahs, Bonn, 04.12.2026, VG Köln, 13 K 3895/25.
+- Pages (`index.html`): neuer Hinweis `#bfv-klageerwiderung-original` als zweiter Bereich im Hauptinhalt, direkt unter dem bestehenden Autoren-Kommentar und vor dem E-Mail-Leak; verlinkt auf lokales PDF, WELT-Original und Dokumentation.
+- Bestehende Vermerke aktualisiert: `BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.md`, `VERGLEICH_GUTACHTEN_2021_VS_2026.md`, `daten/source_master.jsonl` (+1 PDF-Zeile; Gesamtstand 11.188) und `daten/gutachten_provenienz_register_2026.jsonl` (GUT-PROV-012). Der frühere Suchbefund vom 17.12.2026 bleibt als historischer Stand dokumentiert; der WELT-Direktlink ist der Nachtrag vom 20.12.2026.
+- Einordnung: Original-Schriftsatz im laufenden Hauptsacheverfahren, keine amtliche Veröffentlichung durch Gericht/BfV und keine gerichtliche Feststellung oder Rechtskraft. Die im PDF vertretene BfV-Position wird nicht als Gerichtsergebnis ausgegeben; AfD-Stellungnahme/Gegenrede ist nicht Bestandteil des PDFs. Gerichtsfallzahlen unverändert.
+- Bewusst nicht ergänzt: die im Verfahren weiteren genannten Materialsammlungen, Videos und sonstigen Belegkonvolute; gesichert wurde ausschließlich das verlinkte 682-seitige PDF.
+
 ## 05.11.2026 – AfD-Leak: Fall Rüdiger Imgart (gescheiterter Parteiausschluss 2016 → Verfassungsrichter; BR24/BR Recherche, 02.11.2026)
 
 - Neue lokale Quelle in `sources/web/afd-leak-imgart-verfassungsrichter-20261105/`: Vollseiten-Snapshot des BR24-Artikels „AfD-Leaks: Vom Problemfall zum Verfassungsrichter“ (Sammy Khamis/Josef Streule, 02.11.2026, datePublished 06:18 UTC), Ordner-README (Provenienz, Echtheitsstatus, Leseregel) und SHA256SUMS mit Read-back.

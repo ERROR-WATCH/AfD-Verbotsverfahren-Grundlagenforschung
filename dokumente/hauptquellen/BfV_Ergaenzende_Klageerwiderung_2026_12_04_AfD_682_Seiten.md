@@ -7,7 +7,7 @@
 | Dokument | Ergänzende Klageerwiderung und Belegsammlung |
 | Dokumentart | Gerichts-Schriftsatz (Klageerwiderung im Parteibeobachtungs-/Einstufungsverfahren) |
 | Auftraggeber | Bundesamt für Verfassungsschutz (BfV), gemeinsam mit Landesämtern für Verfassungsschutz |
-| Rechtsanwaltskanzlei | Über eine Anwaltskanzlei eingereicht (Nennung abweichend in Quellen: Höcker/Christian Conrad laut Tagesschau; Redeker Sellner Dahs laut anderer Berichterstattung – nicht abschließend verifiziert) |
+| Rechtsanwaltskanzlei | Redeker Sellner Dahs; Deckblatt des jetzt lokal gesicherten Original-PDF, Bonn, 04.12.2026 |
 | Gericht | Verwaltungsgericht Köln |
 | Aktenzeichen | 13 K 3895/25 |
 | Erstellungsdatum | 04.12.2026 |
@@ -46,6 +46,18 @@ Der aktuelle Verfahrensstand (laut CORRECTIV und Tagesschau, beide 15.12.2026):
 - Björn Höcke wird als häufigster Name genannt.
 - Post des AfD-Kreisverbands Friesland/Wittmund über „Passdeutsche“ (5.730 neue „Passdeutsche“ allein im ersten Halbjahr 2025).
 
+## Original-PDF (Nachtrag 20.12.2026)
+
+Das Original-PDF ist jetzt lokal gesichert:
+
+- **Lokale Datei:** [`BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf`](./BfV_Ergaenzende_Klageerwiderung_2026_12_04_AfD_682_Seiten.pdf)
+- **Abrufquelle:** [WELT-Direktlink](https://www.welt.de/ig/54b47e69-6143-4c29-9ed5-32a4cf5be6e6/desktop/desktop), abgerufen am 20.12.2026
+- **Umfang:** 682 PDF-Seiten, 7.658.342 Bytes
+- **SHA-256:** `ee643ca1e3710bbcb090e050e1b36fd7cdca1a3ae507dd24db8104c9f8360b7a`
+- **Identifikation:** Deckblatt nennt Redeker Sellner Dahs, Bonn, 04.12.2026, VG Köln, 13 K 3895/25; die Begründung beginnt auf PDF-Seite 7, das Gesamtergebnis auf PDF-Seite 676.
+
+Der abgerufene Download und die lokale Repo-Datei wurden per SHA-256 abgeglichen; ein unabhängiger Gegenabruf am 20.12.2026 ist byte-identisch. Damit ist die zuvor fehlende Originalfassung ergänzt. Die WELT-Bereitstellung belegt **keine amtliche Veröffentlichung durch das Gericht oder das BfV**. Maßgeblich für Zitate bleibt das PDF mit Seitenangabe; die folgenden älteren Inhaltsangaben stammen aus der Presseberichterstattung und sind nicht mit einer vollständigen Einzelprüfung aller 682 Seiten gleichzusetzen.
+
 ## Quellen
 
 | Quelle | Autor | Datum | URL | Rolle |
@@ -61,4 +73,4 @@ Das vorhandene Repository enthält das BfV-AfD-Folgegutachten von 2021 (Teile A�
 
 ## Hinweis zur Quellenqualität
 
-Das Originaldokument (682 Seiten PDF) lag zum Zeitpunkt der Einpflege nicht als öffentlich zugänglicher Direktlink vor. NIUS veröffentlichte am 14.12.2026 einen Volltext-Link, der nicht verifiziert werden konnte. KLARTEXT bietet das PDF an, erfordert aber eine Newsletter-Anmeldung. Die Einpfung stützt sich daher auf die journalistische Berichterstattung von CORRECTIV (Dokument vollständig vorliegend), Tagesschau und taz. Keine journalistische Wiedergabe wird als vollständiges Originalgutachten ausgegeben.
+Das Originaldokument (682 Seiten PDF) lag zum Zeitpunkt der ersten Einpflege am 17.12.2026 nicht als öffentlich zugänglicher Direktlink vor. Dieser historische Suchstand ist durch den Nachtrag vom 20.12.2026 überholt: Das PDF wurde über den genannten WELT-Direktlink abgerufen, lokal gesichert und gehasht (siehe Abschnitt „Original-PDF“). NIUS wurde nicht verwendet. Die ursprünglichen inhaltlichen Stichpunkte beruhen auf CORRECTIV, Tagesschau und taz; sie werden nicht als vollständige Einzelprüfung des jetzt vorliegenden Originals ausgegeben.
