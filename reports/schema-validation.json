@@ -1,0 +1,23 @@
+{
+  "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+  "files": [
+    {
+      "path": "daten/findings_art21.jsonl",
+      "schema": "schema/findings_art21.schema.json",
+      "lines": 3868,
+      "errors": 0,
+      "unresolved": {
+        "afd_zurechnung_detail": 2709
+      },
+      "error_details": []
+    },
+    {
+      "path": "daten/source_inventory.jsonl",
+      "schema": "schema/source_inventory.schema.json",
+      "lines": 10863,
+      "errors": 0,
+      "unresolved": {},
+      "error_details": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "manifest_version": "1.0",
+  "release": {
+    "id": "source-master-2026.12.20",
+    "version": "2026.12.20",
+    "date": "2026-12-20",
+    "version_scheme": "CalVer YYYY.MM.DD; erste Version dieser Datensatzserie, nicht aus einer vorhandenen Tag-Serie abgeleitet",
+    "tag": "source-master-2026.12.20",
+    "release_url": "https://github.com/ERROR-WATCH/AfD-Verbotsverfahren-Grundlagenforschung/releases/tag/source-master-2026.12.20",
+    "status": "lokal paketiert; Veröffentlichung erst nach erfolgreicher Gesamtpruefung und gesondertem Push"
+  },
+  "dataset": {
+    "name": "AfD-Verbotsverfahren-Grundlagenforschung – source_master",
+    "path": "daten/source_master.jsonl",
+    "media_type": "application/x-ndjson",
+    "encoding": "UTF-8",
+    "line_format": "Ein JSON-Objekt pro Zeile",
+    "records": 11188,
+    "bytes": 6721100,
+    "sha256": "d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c",
+    "git_blob_sha1": "71d623e1688d48a28dc42b8881dcdd8f163c9e7f",
+    "source_commit": "546f7ca3c220101d9a0934fe115a1262e1b10386",
+    "changed_by_codebook_migration": false
+  },
+  "codebooks": {
+    "version": "2026.12.20",
+    "source": "methodik/codebooks.json",
+    "generated_schema": "schema/codebooks.generated.json",
+    "dimensions": {
+      "beweistufe": "A–F-Quellenstaerke",
+      "beweisklasse": "Separate A–E-Beweisklasse fuer die Anlagenpruefung; keine automatische Umrechnung"
+    }
+  },
+  "validation": {
+    "report": "reports/schema-validation.json",
+    "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+    "findings": {
+      "path": "daten/findings_art21.jsonl",
+      "records": 3868,
+      "schema_errors": 0,
+      "unresolved_afd_zurechnung": 2709,
+      "verified_direct_manual": 6,
+      "unresolved_source_conflict": 2
+    },
+    "source_inventory": {
+      "path": "daten/source_inventory.jsonl",
+      "records": 10863,
+      "schema_errors": 0,
+      "unresolved": 0
+    },
+    "regression_tests": {
+      "command": "npm test",
+      "tests": 35,
+      "failures": 0
+    },
+    "roundtrip": {
+      "baseline": "546f7ca3c220101d9a0934fe115a1262e1b10386:daten/findings_art21.jsonl",
+      "baseline_sha256": "ac92c3666a94e83d29dac558ddd4fb7c7a43b1c1d819eed7f62363bb59307b51",
+      "negative_mutation_tests": 7,
+      "wrong_baseline_hash_test": true,
+      "rows": 3868,
+      "exact_restored_rows": 3868,
+      "mismatched_rows": 0,
+      "report": "daten/attribution_review_2026-12-20/roundtrip-report.json"
+    },
+    "legacy_validator_comparison": {
+      "command": "node scripts/validate-statistics.mjs",
+      "environment": "vollstaendiger temporärer Worktree, nicht Sparse-Checkout",
+      "baseline": {
+        "fatal": 1,
+        "warnings": 1
+      },
+      "changed": {
+        "fatal": 0,
+        "warnings": 0
+      },
+      "baseline_fatal": "index.html enthaelt verbotenen UI-Begriff: unbewiesen/unbelegt",
+      "baseline_warning": "Lokaler repo_path existiert nicht: dokumente/vfs_berichte_bundeslaender/LfV_Saarland_Verfassungsschutzbericht_2024_full.pdf",
+      "pages_link_check": {
+        "missing_links": 0
+      },
+      "secret_scan": {
+        "unapproved_findings": 0,
+        "reviewed_archive_exceptions": 1,
+        "negative_tests": 5
+      },
+      "context_limit": "afd_zurechnung_grenze=keine_automatische_afd_tatzurechnung bleibt maschinenlesbar erhalten"
+    },
+    "scope_note": "0 Schemafehler bezieht sich auf die beiden genannten JSONL-Dateien und die aktivierten Constraints. 2709 Zurechnungsfälle bleiben technisch unresolved; sechs Einzelfälle sind mit Ereignisdatum/Rolle und Gegenkontext als direkt verifiziert, zwei weitere bisherige Direktcodierungen wurden wegen Quellenkonflikten auf unklar zurückgestuft. Keine Fehlerfreiheit des gesamten Repos oder gerichtliche Bewertung."
+  },
+  "rights": {
+    "code_and_structure": "Anti-Capitalist Software License v1.4 gemäss LICENSE.md Abschnitt 1",
+    "third_party_sources": "Drittquellen unterliegen ihren jeweiligen Rechten gemäss LICENSE.md Abschnitt 2; keine Gesamtlizenz fuer das Korpus behauptet",
+    "citation_file": "CITATION.cff",
+    "doi": null
+  }
+}

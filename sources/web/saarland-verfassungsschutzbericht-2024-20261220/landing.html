@@ -1,0 +1,3151 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="chrome=1, IE=edge" />
+    <link rel="stylesheet" href="/static/css/lib/bootstrap.min.css" />
+    <link rel="stylesheet" href="/static/css/lib/Chart.min.css" />
+    <link rel="stylesheet" href="/static/css/styles.css" />
+    <script defer src="/static/js/lib/jquery.min.js"></script>
+    <script defer src="/static/js/lib/popper.min.js"></script>
+    <script defer src="/static/js/lib/bootstrap.min.js"></script>
+    <script defer src="/static/js/lib/lazysizes.min.js"></script>
+    <script defer src="/static/js/lib/Chart.min.js"></script>
+    <script defer src="/static/js/lib/unfetch.js"></script>
+    <script defer src="/static/js/lib/es6-promise.auto.min.js"></script>
+    <script defer src="/static/js/lib/FileSaver.min.js"></script>
+    <script defer src="/static/js/scripts.js"></script>
+    <title>2024 Saarland Verfassungsschutzbericht</title>
+    <meta
+      property="og:url"
+      content="https://verfassungsschutzberichte.de/saarland/2024?"
+    />
+    <!-- favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/static/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/static/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/static/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/static/site.webmanifest" />
+    <link rel="shortcut icon" href="/static/favicon.ico" />
+    <meta name="msapplication-TileColor" content="#da532c" />
+    <meta name="msapplication-config" content="/static/browserconfig.xml" />
+    <meta name="theme-color" content="#ffffff" />
+<meta name="robots" content="noindex, nofollow" />
+<meta
+  property="og:title"
+  content="2024 Saarland Verfassungsschutzbericht"
+/>
+<meta
+  name="description"
+  content="Online-Archiv für Verfassungsschutzberichte. Über was informiert der Verfassungs­schutz? Die Berichte des Geheimdienstes: gesammelt, durchsuchbar und analysiert."
+/>
+<meta
+  property="og:image"
+  content="https://verfassungsschutzberichte.de/images/vsbericht-sl-2024_0.jpg"
+/>
+  </head>
+
+  <body>
+<nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="/"
+      ><span class="d-none d-sm-inline">Verfassungsschutz&shy;berichte.de</span
+      ><span class="d-block d-sm-none very-small-mobile"
+        >Verfassungsschutzberichte.de</span
+      ></a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/berichte">Berichte</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/suche">Suche</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            id="navbarDropdown"
+            role="button"
+            data-toggle="dropdown"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            Analyse
+          </a>
+          <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <a class="dropdown-item" href="/trends">Trends</a>
+            <a class="dropdown-item" href="/regional">Regional</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/#ueber">Über</a>
+        </li>
+      </ul>
+
+      <form class="form-inline mr-2" method="GET">
+        <div class="input-group">
+          <div class="input-group-prepend">
+            <span class="input-group-text" id="inputGroup-sizing-default"
+              >zu Seite</span
+            >
+          </div>
+          <input
+            style="width: 5rem"
+            type="number"
+            value="1"
+            min="1"
+            max="147"
+            class="form-control"
+            aria-label="Default"
+            aria-describedby="inputGroup-sizing-default"
+            onchange="document.getElementById(this.value).nextElementSibling.click();"
+          />
+        </div>
+
+        <div hidden class="form-group">
+          <select
+            class="form-control"
+            id="exampleFormControlSelect2"
+            onchange="document.getElementById(this.value).nextElementSibling.click();"
+          >
+             <option>1</option>
+                              <option>10</option>
+                                <option>20</option>
+                                <option>30</option>
+                                <option>40</option>
+                                <option>50</option>
+                                <option>60</option>
+                                <option>70</option>
+                                <option>80</option>
+                                <option>90</option>
+                                <option>100</option>
+                                <option>110</option>
+                                <option>120</option>
+                                <option>130</option>
+                                <option>140</option>
+                          <option>147</option>
+           </select>
+        </div>
+      </form>
+      <form class="form-inline my-2 my-lg-0" method="GET" action="/suche">
+        <input type="hidden" name="min_year" value="2024" />
+        <input type="hidden" name="max_year" value="2024" />
+        <input
+          type="hidden"
+          name="jurisdiction"
+          value="saarland"
+        />
+        <input
+          class="form-control mr-sm-2"
+          type="search"
+          placeholder="Im Bericht suchen"
+          aria-label="Search"
+          name="q"
+        />
+        <button class="btn my-2 my-sm-0 btn-primary" type="submit">
+          Suchen
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+
+<div style="padding-top: 54px"></div>
+
+<h1 class="mt-1 mt-lg-5">Verfassungs&shy;schutz&shy;bericht 2024</h1>
+
+<h2 class="mb-1 mb-lg-5">Verfassungsschutz Saarland</h2>
+
+<p>
+  Der Bericht umfasst 147 Seiten mit insgesamt ungefähr
+  32057 Wörtern.<a href="/pdfs/vsbericht-sl-2024.pdf"> PDF downloaden</a>,
+  <a href="/saarland-2024.txt">Text</a>,
+  <a href="/api/saarland/2024">JSON</a>.
+</p>
+
+  
+<div class="jump" id="1"></div>
+<a href="#1">
+  <h3>1</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_0.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_0.jpg"
+      class="lazyload"
+      alt="Seite 1"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="2"></div>
+<a href="#2">
+  <h3>2</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_1.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_1.jpg"
+      class="lazyload"
+      alt="Seite 2"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="3"></div>
+<a href="#3">
+  <h3>3</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_2.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_2.jpg"
+      class="lazyload"
+      alt="Seite 3"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="4"></div>
+<a href="#4">
+  <h3>4</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_3.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_3.jpg"
+      class="lazyload"
+      alt="Seite 4"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="5"></div>
+<a href="#5">
+  <h3>5</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_4.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_4.jpg"
+      class="lazyload"
+      alt="Seite 5"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="6"></div>
+<a href="#6">
+  <h3>6</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_5.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_5.jpg"
+      class="lazyload"
+      alt="Seite 6"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="7"></div>
+<a href="#7">
+  <h3>7</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_6.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_6.jpg"
+      class="lazyload"
+      alt="Seite 7"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="8"></div>
+<a href="#8">
+  <h3>8</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_7.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_7.jpg"
+      class="lazyload"
+      alt="Seite 8"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="9"></div>
+<a href="#9">
+  <h3>9</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_8.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_8.jpg"
+      class="lazyload"
+      alt="Seite 9"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="10"></div>
+<a href="#10">
+  <h3>10</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_9.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_9.jpg"
+      class="lazyload"
+      alt="Seite 10"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="11"></div>
+<a href="#11">
+  <h3>11</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_10.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_10.jpg"
+      class="lazyload"
+      alt="Seite 11"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="12"></div>
+<a href="#12">
+  <h3>12</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_11.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_11.jpg"
+      class="lazyload"
+      alt="Seite 12"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="13"></div>
+<a href="#13">
+  <h3>13</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_12.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_12.jpg"
+      class="lazyload"
+      alt="Seite 13"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="14"></div>
+<a href="#14">
+  <h3>14</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_13.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_13.jpg"
+      class="lazyload"
+      alt="Seite 14"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="15"></div>
+<a href="#15">
+  <h3>15</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_14.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_14.jpg"
+      class="lazyload"
+      alt="Seite 15"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="16"></div>
+<a href="#16">
+  <h3>16</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_15.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_15.jpg"
+      class="lazyload"
+      alt="Seite 16"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="17"></div>
+<a href="#17">
+  <h3>17</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_16.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_16.jpg"
+      class="lazyload"
+      alt="Seite 17"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="18"></div>
+<a href="#18">
+  <h3>18</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_17.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_17.jpg"
+      class="lazyload"
+      alt="Seite 18"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="19"></div>
+<a href="#19">
+  <h3>19</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_18.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_18.jpg"
+      class="lazyload"
+      alt="Seite 19"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="20"></div>
+<a href="#20">
+  <h3>20</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_19.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_19.jpg"
+      class="lazyload"
+      alt="Seite 20"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="21"></div>
+<a href="#21">
+  <h3>21</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_20.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_20.jpg"
+      class="lazyload"
+      alt="Seite 21"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="22"></div>
+<a href="#22">
+  <h3>22</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_21.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_21.jpg"
+      class="lazyload"
+      alt="Seite 22"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="23"></div>
+<a href="#23">
+  <h3>23</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_22.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_22.jpg"
+      class="lazyload"
+      alt="Seite 23"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="24"></div>
+<a href="#24">
+  <h3>24</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_23.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_23.jpg"
+      class="lazyload"
+      alt="Seite 24"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="25"></div>
+<a href="#25">
+  <h3>25</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_24.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_24.jpg"
+      class="lazyload"
+      alt="Seite 25"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="26"></div>
+<a href="#26">
+  <h3>26</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_25.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_25.jpg"
+      class="lazyload"
+      alt="Seite 26"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="27"></div>
+<a href="#27">
+  <h3>27</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_26.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_26.jpg"
+      class="lazyload"
+      alt="Seite 27"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="28"></div>
+<a href="#28">
+  <h3>28</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_27.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_27.jpg"
+      class="lazyload"
+      alt="Seite 28"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="29"></div>
+<a href="#29">
+  <h3>29</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_28.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_28.jpg"
+      class="lazyload"
+      alt="Seite 29"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="30"></div>
+<a href="#30">
+  <h3>30</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_29.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_29.jpg"
+      class="lazyload"
+      alt="Seite 30"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="31"></div>
+<a href="#31">
+  <h3>31</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_30.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_30.jpg"
+      class="lazyload"
+      alt="Seite 31"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="32"></div>
+<a href="#32">
+  <h3>32</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_31.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_31.jpg"
+      class="lazyload"
+      alt="Seite 32"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="33"></div>
+<a href="#33">
+  <h3>33</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_32.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_32.jpg"
+      class="lazyload"
+      alt="Seite 33"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="34"></div>
+<a href="#34">
+  <h3>34</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_33.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_33.jpg"
+      class="lazyload"
+      alt="Seite 34"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="35"></div>
+<a href="#35">
+  <h3>35</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_34.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_34.jpg"
+      class="lazyload"
+      alt="Seite 35"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="36"></div>
+<a href="#36">
+  <h3>36</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_35.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_35.jpg"
+      class="lazyload"
+      alt="Seite 36"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="37"></div>
+<a href="#37">
+  <h3>37</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_36.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_36.jpg"
+      class="lazyload"
+      alt="Seite 37"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="38"></div>
+<a href="#38">
+  <h3>38</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_37.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_37.jpg"
+      class="lazyload"
+      alt="Seite 38"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="39"></div>
+<a href="#39">
+  <h3>39</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_38.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_38.jpg"
+      class="lazyload"
+      alt="Seite 39"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="40"></div>
+<a href="#40">
+  <h3>40</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_39.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_39.jpg"
+      class="lazyload"
+      alt="Seite 40"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="41"></div>
+<a href="#41">
+  <h3>41</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_40.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_40.jpg"
+      class="lazyload"
+      alt="Seite 41"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="42"></div>
+<a href="#42">
+  <h3>42</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_41.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_41.jpg"
+      class="lazyload"
+      alt="Seite 42"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="43"></div>
+<a href="#43">
+  <h3>43</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_42.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_42.jpg"
+      class="lazyload"
+      alt="Seite 43"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="44"></div>
+<a href="#44">
+  <h3>44</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_43.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_43.jpg"
+      class="lazyload"
+      alt="Seite 44"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="45"></div>
+<a href="#45">
+  <h3>45</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_44.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_44.jpg"
+      class="lazyload"
+      alt="Seite 45"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="46"></div>
+<a href="#46">
+  <h3>46</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_45.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_45.jpg"
+      class="lazyload"
+      alt="Seite 46"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="47"></div>
+<a href="#47">
+  <h3>47</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_46.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_46.jpg"
+      class="lazyload"
+      alt="Seite 47"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="48"></div>
+<a href="#48">
+  <h3>48</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_47.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_47.jpg"
+      class="lazyload"
+      alt="Seite 48"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="49"></div>
+<a href="#49">
+  <h3>49</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_48.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_48.jpg"
+      class="lazyload"
+      alt="Seite 49"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="50"></div>
+<a href="#50">
+  <h3>50</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_49.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_49.jpg"
+      class="lazyload"
+      alt="Seite 50"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="51"></div>
+<a href="#51">
+  <h3>51</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_50.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_50.jpg"
+      class="lazyload"
+      alt="Seite 51"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="52"></div>
+<a href="#52">
+  <h3>52</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_51.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_51.jpg"
+      class="lazyload"
+      alt="Seite 52"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="53"></div>
+<a href="#53">
+  <h3>53</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_52.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_52.jpg"
+      class="lazyload"
+      alt="Seite 53"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="54"></div>
+<a href="#54">
+  <h3>54</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_53.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_53.jpg"
+      class="lazyload"
+      alt="Seite 54"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="55"></div>
+<a href="#55">
+  <h3>55</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_54.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_54.jpg"
+      class="lazyload"
+      alt="Seite 55"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="56"></div>
+<a href="#56">
+  <h3>56</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_55.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_55.jpg"
+      class="lazyload"
+      alt="Seite 56"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="57"></div>
+<a href="#57">
+  <h3>57</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_56.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_56.jpg"
+      class="lazyload"
+      alt="Seite 57"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="58"></div>
+<a href="#58">
+  <h3>58</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_57.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_57.jpg"
+      class="lazyload"
+      alt="Seite 58"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="59"></div>
+<a href="#59">
+  <h3>59</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_58.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_58.jpg"
+      class="lazyload"
+      alt="Seite 59"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="60"></div>
+<a href="#60">
+  <h3>60</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_59.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_59.jpg"
+      class="lazyload"
+      alt="Seite 60"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="61"></div>
+<a href="#61">
+  <h3>61</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_60.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_60.jpg"
+      class="lazyload"
+      alt="Seite 61"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="62"></div>
+<a href="#62">
+  <h3>62</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_61.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_61.jpg"
+      class="lazyload"
+      alt="Seite 62"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="63"></div>
+<a href="#63">
+  <h3>63</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_62.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_62.jpg"
+      class="lazyload"
+      alt="Seite 63"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="64"></div>
+<a href="#64">
+  <h3>64</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_63.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_63.jpg"
+      class="lazyload"
+      alt="Seite 64"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="65"></div>
+<a href="#65">
+  <h3>65</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_64.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_64.jpg"
+      class="lazyload"
+      alt="Seite 65"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="66"></div>
+<a href="#66">
+  <h3>66</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_65.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_65.jpg"
+      class="lazyload"
+      alt="Seite 66"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="67"></div>
+<a href="#67">
+  <h3>67</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_66.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_66.jpg"
+      class="lazyload"
+      alt="Seite 67"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="68"></div>
+<a href="#68">
+  <h3>68</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_67.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_67.jpg"
+      class="lazyload"
+      alt="Seite 68"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="69"></div>
+<a href="#69">
+  <h3>69</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_68.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_68.jpg"
+      class="lazyload"
+      alt="Seite 69"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="70"></div>
+<a href="#70">
+  <h3>70</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_69.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_69.jpg"
+      class="lazyload"
+      alt="Seite 70"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="71"></div>
+<a href="#71">
+  <h3>71</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_70.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_70.jpg"
+      class="lazyload"
+      alt="Seite 71"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="72"></div>
+<a href="#72">
+  <h3>72</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_71.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_71.jpg"
+      class="lazyload"
+      alt="Seite 72"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="73"></div>
+<a href="#73">
+  <h3>73</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_72.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_72.jpg"
+      class="lazyload"
+      alt="Seite 73"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="74"></div>
+<a href="#74">
+  <h3>74</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_73.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_73.jpg"
+      class="lazyload"
+      alt="Seite 74"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="75"></div>
+<a href="#75">
+  <h3>75</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_74.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_74.jpg"
+      class="lazyload"
+      alt="Seite 75"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="76"></div>
+<a href="#76">
+  <h3>76</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_75.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_75.jpg"
+      class="lazyload"
+      alt="Seite 76"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="77"></div>
+<a href="#77">
+  <h3>77</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_76.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_76.jpg"
+      class="lazyload"
+      alt="Seite 77"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="78"></div>
+<a href="#78">
+  <h3>78</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_77.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_77.jpg"
+      class="lazyload"
+      alt="Seite 78"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="79"></div>
+<a href="#79">
+  <h3>79</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_78.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_78.jpg"
+      class="lazyload"
+      alt="Seite 79"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="80"></div>
+<a href="#80">
+  <h3>80</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_79.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_79.jpg"
+      class="lazyload"
+      alt="Seite 80"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="81"></div>
+<a href="#81">
+  <h3>81</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_80.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_80.jpg"
+      class="lazyload"
+      alt="Seite 81"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="82"></div>
+<a href="#82">
+  <h3>82</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_81.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_81.jpg"
+      class="lazyload"
+      alt="Seite 82"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="83"></div>
+<a href="#83">
+  <h3>83</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_82.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_82.jpg"
+      class="lazyload"
+      alt="Seite 83"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="84"></div>
+<a href="#84">
+  <h3>84</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_83.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_83.jpg"
+      class="lazyload"
+      alt="Seite 84"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="85"></div>
+<a href="#85">
+  <h3>85</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_84.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_84.jpg"
+      class="lazyload"
+      alt="Seite 85"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="86"></div>
+<a href="#86">
+  <h3>86</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_85.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_85.jpg"
+      class="lazyload"
+      alt="Seite 86"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="87"></div>
+<a href="#87">
+  <h3>87</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_86.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_86.jpg"
+      class="lazyload"
+      alt="Seite 87"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="88"></div>
+<a href="#88">
+  <h3>88</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_87.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_87.jpg"
+      class="lazyload"
+      alt="Seite 88"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="89"></div>
+<a href="#89">
+  <h3>89</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_88.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_88.jpg"
+      class="lazyload"
+      alt="Seite 89"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="90"></div>
+<a href="#90">
+  <h3>90</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_89.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_89.jpg"
+      class="lazyload"
+      alt="Seite 90"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="91"></div>
+<a href="#91">
+  <h3>91</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_90.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_90.jpg"
+      class="lazyload"
+      alt="Seite 91"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="92"></div>
+<a href="#92">
+  <h3>92</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_91.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_91.jpg"
+      class="lazyload"
+      alt="Seite 92"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="93"></div>
+<a href="#93">
+  <h3>93</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_92.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_92.jpg"
+      class="lazyload"
+      alt="Seite 93"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="94"></div>
+<a href="#94">
+  <h3>94</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_93.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_93.jpg"
+      class="lazyload"
+      alt="Seite 94"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="95"></div>
+<a href="#95">
+  <h3>95</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_94.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_94.jpg"
+      class="lazyload"
+      alt="Seite 95"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="96"></div>
+<a href="#96">
+  <h3>96</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_95.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_95.jpg"
+      class="lazyload"
+      alt="Seite 96"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="97"></div>
+<a href="#97">
+  <h3>97</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_96.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_96.jpg"
+      class="lazyload"
+      alt="Seite 97"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="98"></div>
+<a href="#98">
+  <h3>98</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_97.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_97.jpg"
+      class="lazyload"
+      alt="Seite 98"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="99"></div>
+<a href="#99">
+  <h3>99</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_98.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_98.jpg"
+      class="lazyload"
+      alt="Seite 99"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="100"></div>
+<a href="#100">
+  <h3>100</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_99.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_99.jpg"
+      class="lazyload"
+      alt="Seite 100"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="101"></div>
+<a href="#101">
+  <h3>101</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_100.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_100.jpg"
+      class="lazyload"
+      alt="Seite 101"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="102"></div>
+<a href="#102">
+  <h3>102</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_101.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_101.jpg"
+      class="lazyload"
+      alt="Seite 102"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="103"></div>
+<a href="#103">
+  <h3>103</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_102.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_102.jpg"
+      class="lazyload"
+      alt="Seite 103"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="104"></div>
+<a href="#104">
+  <h3>104</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_103.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_103.jpg"
+      class="lazyload"
+      alt="Seite 104"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="105"></div>
+<a href="#105">
+  <h3>105</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_104.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_104.jpg"
+      class="lazyload"
+      alt="Seite 105"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="106"></div>
+<a href="#106">
+  <h3>106</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_105.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_105.jpg"
+      class="lazyload"
+      alt="Seite 106"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="107"></div>
+<a href="#107">
+  <h3>107</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_106.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_106.jpg"
+      class="lazyload"
+      alt="Seite 107"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="108"></div>
+<a href="#108">
+  <h3>108</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_107.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_107.jpg"
+      class="lazyload"
+      alt="Seite 108"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="109"></div>
+<a href="#109">
+  <h3>109</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_108.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_108.jpg"
+      class="lazyload"
+      alt="Seite 109"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="110"></div>
+<a href="#110">
+  <h3>110</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_109.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_109.jpg"
+      class="lazyload"
+      alt="Seite 110"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="111"></div>
+<a href="#111">
+  <h3>111</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_110.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_110.jpg"
+      class="lazyload"
+      alt="Seite 111"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="112"></div>
+<a href="#112">
+  <h3>112</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_111.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_111.jpg"
+      class="lazyload"
+      alt="Seite 112"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="113"></div>
+<a href="#113">
+  <h3>113</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_112.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_112.jpg"
+      class="lazyload"
+      alt="Seite 113"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="114"></div>
+<a href="#114">
+  <h3>114</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_113.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_113.jpg"
+      class="lazyload"
+      alt="Seite 114"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="115"></div>
+<a href="#115">
+  <h3>115</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_114.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_114.jpg"
+      class="lazyload"
+      alt="Seite 115"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="116"></div>
+<a href="#116">
+  <h3>116</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_115.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_115.jpg"
+      class="lazyload"
+      alt="Seite 116"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="117"></div>
+<a href="#117">
+  <h3>117</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_116.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_116.jpg"
+      class="lazyload"
+      alt="Seite 117"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="118"></div>
+<a href="#118">
+  <h3>118</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_117.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_117.jpg"
+      class="lazyload"
+      alt="Seite 118"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="119"></div>
+<a href="#119">
+  <h3>119</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_118.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_118.jpg"
+      class="lazyload"
+      alt="Seite 119"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="120"></div>
+<a href="#120">
+  <h3>120</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_119.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_119.jpg"
+      class="lazyload"
+      alt="Seite 120"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="121"></div>
+<a href="#121">
+  <h3>121</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_120.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_120.jpg"
+      class="lazyload"
+      alt="Seite 121"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="122"></div>
+<a href="#122">
+  <h3>122</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_121.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_121.jpg"
+      class="lazyload"
+      alt="Seite 122"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="123"></div>
+<a href="#123">
+  <h3>123</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_122.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_122.jpg"
+      class="lazyload"
+      alt="Seite 123"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="124"></div>
+<a href="#124">
+  <h3>124</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_123.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_123.jpg"
+      class="lazyload"
+      alt="Seite 124"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="125"></div>
+<a href="#125">
+  <h3>125</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_124.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_124.jpg"
+      class="lazyload"
+      alt="Seite 125"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="126"></div>
+<a href="#126">
+  <h3>126</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_125.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_125.jpg"
+      class="lazyload"
+      alt="Seite 126"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="127"></div>
+<a href="#127">
+  <h3>127</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_126.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_126.jpg"
+      class="lazyload"
+      alt="Seite 127"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="128"></div>
+<a href="#128">
+  <h3>128</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_127.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_127.jpg"
+      class="lazyload"
+      alt="Seite 128"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="129"></div>
+<a href="#129">
+  <h3>129</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_128.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_128.jpg"
+      class="lazyload"
+      alt="Seite 129"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="130"></div>
+<a href="#130">
+  <h3>130</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_129.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_129.jpg"
+      class="lazyload"
+      alt="Seite 130"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="131"></div>
+<a href="#131">
+  <h3>131</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_130.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_130.jpg"
+      class="lazyload"
+      alt="Seite 131"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="132"></div>
+<a href="#132">
+  <h3>132</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_131.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_131.jpg"
+      class="lazyload"
+      alt="Seite 132"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="133"></div>
+<a href="#133">
+  <h3>133</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_132.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_132.jpg"
+      class="lazyload"
+      alt="Seite 133"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="134"></div>
+<a href="#134">
+  <h3>134</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_133.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_133.jpg"
+      class="lazyload"
+      alt="Seite 134"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="135"></div>
+<a href="#135">
+  <h3>135</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_134.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_134.jpg"
+      class="lazyload"
+      alt="Seite 135"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="136"></div>
+<a href="#136">
+  <h3>136</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_135.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_135.jpg"
+      class="lazyload"
+      alt="Seite 136"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="137"></div>
+<a href="#137">
+  <h3>137</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_136.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_136.jpg"
+      class="lazyload"
+      alt="Seite 137"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="138"></div>
+<a href="#138">
+  <h3>138</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_137.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_137.jpg"
+      class="lazyload"
+      alt="Seite 138"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="139"></div>
+<a href="#139">
+  <h3>139</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_138.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_138.jpg"
+      class="lazyload"
+      alt="Seite 139"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="140"></div>
+<a href="#140">
+  <h3>140</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_139.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_139.jpg"
+      class="lazyload"
+      alt="Seite 140"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="141"></div>
+<a href="#141">
+  <h3>141</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_140.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_140.jpg"
+      class="lazyload"
+      alt="Seite 141"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="142"></div>
+<a href="#142">
+  <h3>142</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_141.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_141.jpg"
+      class="lazyload"
+      alt="Seite 142"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="143"></div>
+<a href="#143">
+  <h3>143</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_142.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_142.jpg"
+      class="lazyload"
+      alt="Seite 143"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="144"></div>
+<a href="#144">
+  <h3>144</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_143.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_143.jpg"
+      class="lazyload"
+      alt="Seite 144"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="145"></div>
+<a href="#145">
+  <h3>145</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_144.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_144.jpg"
+      class="lazyload"
+      alt="Seite 145"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="146"></div>
+<a href="#146">
+  <h3>146</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_145.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_145.jpg"
+      class="lazyload"
+      alt="Seite 146"
+    />
+  </picture>
+</div>
+
+<div class="jump" id="147"></div>
+<a href="#147">
+  <h3>147</h3>
+</a>
+<div>
+  <picture>
+    <source
+      type="image/avif"
+      data-srcset="/images/vsbericht-sl-2024_146.avif"
+    />
+    <img
+      style="width: 100%"
+      data-src="/images/vsbericht-sl-2024_146.jpg"
+      class="lazyload"
+      alt="Seite 147"
+    />
+  </picture>
+</div>
+       <div class="push"></div>
+    </div>
+
+    <div class="container" style="min-height: auto">
+      <div style="margin: 3rem auto 2rem; max-width: 600px">
+        <div
+          style="
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+          "
+        >
+          <div style="text-align: center">
+            <h4
+              id="newsletter"
+              style="
+                color: white;
+                margin-bottom: 0.75rem;
+                font-weight: 600;
+                font-size: 1.5rem;
+              "
+            >
+              📬 Newsletter abonnieren
+            </h4>
+            <p style="color: rgba(255, 255, 255, 0.95); margin-bottom: 1.5rem">
+              Maximal einmal pro Monat informieren wir über Neuigkeiten bei
+              Verfassungsschutzberichte.de, wie neue Analysen oder neue
+              Berichte.
+            </p>
+          </div>
+
+          <form
+            method="post"
+            action="https://vsberichte.de"
+            class="listmonk-form"
+          >
+            <input type="hidden" name="nonce" />
+            <input
+              hidden
+              id="4539a"
+              type="checkbox"
+              name="l"
+              checked
+              value="4539a1e9-ea50-4a91-bd6e-6730ea3eedd0"
+            />
+
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: stretch">
+              <input
+                type="email"
+                name="email"
+                required
+                placeholder="Deine E-Mail-Adresse"
+                style="
+                  flex: 1 1 200px;
+                  padding: 0.75rem 1rem;
+                  border: 2px solid rgba(255, 255, 255, 0.3);
+                  border-radius: 8px;
+                  font-size: 1rem;
+                  background: rgba(255, 255, 255, 0.95);
+                  transition: all 0.3s ease;
+                "
+                onfocus="this.style.background='white'; this.style.borderColor='white';"
+                onblur="this.style.background='rgba(255, 255, 255, 0.95)'; this.style.borderColor='rgba(255, 255, 255, 0.3)';"
+              />
+              <button
+                type="submit"
+                class="btn btn-light"
+                style="
+                  flex: 0 0 auto;
+                  padding: 0.75rem 2rem;
+                  font-weight: 600;
+                  border-radius: 8px;
+                  border: none;
+                  font-size: 1rem;
+                  transition: all 0.3s ease;
+                  white-space: nowrap;
+                "
+                onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)';"
+                onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';"
+              >
+                Jetzt anmelden
+              </button>
+            </div>
+
+            <p
+              style="
+                color: rgba(255, 255, 255, 0.8);
+                font-size: 0.85rem;
+                margin-top: 1rem;
+                margin-bottom: 0;
+                text-align: center;
+              "
+            >
+              Kein Spam. Jederzeit abbestellbar.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <hr style="margin-top: 0; margin-bottom: 2rem" />
+    <footer style="margin-top: 0; margin-bottom: 3rem">
+      <ul class="nav justify-content-center">
+        <li class="nav-item">
+          <a class="nav-link" href="/#faq">FAQ</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/#daten">Daten</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/#kontakt">Kontakt</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/impressum">Impressum</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            href="https://okfn.de/impressum/#datenschutzerkl%C3%A4rung"
+            >Datenschutz</a
+          >
+        </li>
+      </ul>
+    </footer>
+
+    <script>
+      document.querySelector(".listmonk-form").action =
+        "https://listen.daten.cool/subscription/form";
+    </script>
+
+    <!-- Matomo -->
+    <script>
+      var _paq = (window._paq = window._paq || []);
+      /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+      _paq.push(["trackPageView"]);
+      _paq.push(["enableLinkTracking"]);
+      (function () {
+        var u = "https://matomo.daten.cool/";
+        _paq.push(["setTrackerUrl", u + "matomo.php"]);
+        _paq.push(["setSiteId", "3"]);
+        var d = document,
+          g = d.createElement("script"),
+          s = d.getElementsByTagName("script")[0];
+        g.async = true;
+        g.src = u + "matomo.js";
+        s.parentNode.insertBefore(g, s);
+      })();
+    </script>
+    <noscript
+      ><p>
+        <img
+          src="https://matomo.daten.cool/matomo.php?idsite=3&amp;rec=1"
+          style="border: 0"
+          alt=""
+        /></p
+    ></noscript>
+    <!-- End Matomo Code -->
+  </body>
+</html>

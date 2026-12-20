@@ -1,5 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://error-watch.github.io/AfD-Verbotsverfahren-Grundlagenforschung/schema/findings_art21.schema.json",
+  "title": "Art.-21-Finding",
   "type": "object",
   "required": [
     "finding_id",
@@ -7,46 +9,141 @@
   ],
   "properties": {
     "finding_id": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "source_id": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "exact_fundstelle": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "pinpoint": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "afd_zurechnung": {
-      "type": [
-        "string",
-        "null"
+      "description": "Kanonischer Zurechnungscode. Null ist nur mit afd_zurechnung_detail.mapping_status=unresolved zulaessig.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/zurechnung"},
+        {"type": "null"}
       ]
+    },
+    "afd_zurechnung_detail": {
+      "$ref": "#/$defs/mappingDetail"
+    },
+    "afd_zurechnung_grenze": {
+      "description": "Maschinenlesbare Zurechnungsgrenze unabhaengig vom noch offenen fachlichen Zurechnungscode.",
+      "enum": ["keine_automatische_afd_tatzurechnung"]
     },
     "akteursebene": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "beweistufe": {
-      "type": [
-        "string",
-        "null"
+      "description": "A–F-Quellenstaerke, nicht die separate A–E-Beweisklasse.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweistufe"},
+        {"type": "null"}
+      ]
+    },
+    "beweistufe_detail": {
+      "$ref": "#/$defs/mappingDetail"
+    },
+    "beweisklasse": {
+      "description": "Optionale, separat zu pruefende A–E-Beweisklasse fuer die Anlagenpruefung; keine Umrechnung aus beweistufe.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweisklasse"},
+        {"type": "null"}
       ]
     },
     "evidence_grade": {
-      "type": [
-        "string",
-        "null"
+      "description": "Alias fuer dieselbe A–F-Quellenstaerke wie beweistufe.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweistufe"},
+        {"type": "null"}
       ]
+    },
+    "evidence_grade_detail": {
+      "$ref": "#/$defs/mappingDetail"
     }
-  }
+  },
+  "$defs": {
+    "mappingDetail": {
+      "type": "object",
+      "required": ["original", "source_field", "mapping_status", "reason"],
+      "properties": {
+        "original": {
+          "description": "Unveraenderter Ausgangswert; bei fehlendem Feld null.",
+          "type": ["string", "null"]
+        },
+        "source_field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mapping_status": {
+          "enum": ["exact", "exact_label", "reviewed_alias", "unresolved"]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "added": {
+          "type": "boolean"
+        },
+        "derived_from": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"afd_zurechnung": {"type": "null"}},
+        "required": ["afd_zurechnung"]
+      },
+      "then": {
+        "properties": {
+          "afd_zurechnung_detail": {
+            "type": "object",
+            "properties": {"mapping_status": {"const": "unresolved"}},
+            "required": ["mapping_status"]
+          }
+        },
+        "required": ["afd_zurechnung_detail"]
+      }
+    },
+    {
+      "if": {
+        "properties": {"beweistufe": {"type": "null"}},
+        "required": ["beweistufe"]
+      },
+      "then": {
+        "properties": {
+          "beweistufe_detail": {
+            "type": "object",
+            "properties": {"mapping_status": {"const": "unresolved"}},
+            "required": ["mapping_status"]
+          }
+        },
+        "required": ["beweistufe_detail"]
+      }
+    },
+    {
+      "if": {
+        "properties": {"evidence_grade": {"type": "null"}},
+        "required": ["evidence_grade"]
+      },
+      "then": {
+        "properties": {
+          "evidence_grade_detail": {
+            "type": "object",
+            "properties": {"mapping_status": {"const": "unresolved"}},
+            "required": ["mapping_status"]
+          }
+        },
+        "required": ["evidence_grade_detail"]
+      }
+    }
+  ]
 }

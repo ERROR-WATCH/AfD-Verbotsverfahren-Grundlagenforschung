@@ -1,0 +1,40 @@
+{
+  "stand": "2026-12-20; laufender sequenzieller Abruf, nicht abschliessend",
+  "public_catalog": {
+    "pages": 563,
+    "status": "complete",
+    "versioned_path": "daten/attribution_review_2026-12-20/catalog-2026-12-20/",
+    "table_rows": 5629,
+    "unique_handakte_ids": 5624,
+    "identical_duplicate_rows": 5
+  },
+  "manifest_counts": {
+    "grid": 45,
+    "profile": 537,
+    "search": 363,
+    "catalog": 563,
+    "numeric_proof": 841
+  },
+  "numeric_handakten": {
+    "required_unique": 2692,
+    "manifest_entries": 841,
+    "covered_required": 841,
+    "remaining_required": 1851,
+    "http_status_counts": {
+      "200": 840,
+      "404": 1
+    },
+    "rate_limited_responses": 0,
+    "invalid_titles_other_than_404": 0
+  },
+  "http_404": [
+    {
+      "handakte": "25162",
+      "url": "https://afd-verbot.de/beweise/25162",
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "note": "Aktuell nicht online; lokaler Proof und Ersatzbelege bleiben gesondert zu pruefen."
+    }
+  ],
+  "method": "sequenziell, resumierbar, zwei Sekunden Abstand, Retry-After und exponentielle Wartezeit; keine parallelen Requests",
+  "caution": "Manifestabdeckung ist keine fachliche Zurechnung. Namens-, Zitat- und Kategorieübereinstimmungen ersetzen keine ereignisspezifische Urheber-/Rollen-/Datums-/Organisationskette."
+}

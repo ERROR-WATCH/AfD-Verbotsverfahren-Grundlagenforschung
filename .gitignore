@@ -7,6 +7,9 @@ __pycache__/
 *.pem
 private.pem
 gittoken.env
-releases/
+releases/*
+!releases/source-master-2026.12.20/
+!releases/source-master-2026.12.20/**
 archives/
 *.before-*
+node_modules/

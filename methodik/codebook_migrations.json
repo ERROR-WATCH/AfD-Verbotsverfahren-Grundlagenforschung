@@ -1,0 +1,69 @@
+{
+  "version": "2026.12.20",
+  "description": "Reviewbare Migration auf kanonische Codebook-Codes. Originalwerte bleiben in Detailobjekten erhalten. Nicht eindeutige Werte werden nicht geraten.",
+  "fields": {
+    "afd_zurechnung": {
+      "dimension": "zurechnung",
+      "detail_field": "afd_zurechnung_detail",
+      "rules": [
+        {"original": "direkt", "code": "direkt", "status": "exact", "reason": "Exakter kanonischer Fachwert."},
+        {"original": "indirekt", "code": "indirekt", "status": "exact", "reason": "Exakter kanonischer Fachwert."},
+        {"original": "unklar", "code": "unklar", "status": "exact", "reason": "Exakter kanonischer Fachwert; kein technischer Migrationsfehler."},
+        {"original": "Umfeld / Vorfeld", "code": "umfeld_vorfeld", "status": "exact_label", "reason": "Bestehendes Codebook-Label auf maschinenlesbaren Code abgebildet."},
+        {"original": "allgemeiner Rechtsextremismusbezug", "code": "allgemeiner_rechtsextremismusbezug", "status": "exact_label", "reason": "Bestehendes Codebook-Label auf maschinenlesbaren Code abgebildet."},
+        {"original": "direkt_personenbezug", "code": "direkt", "status": "reviewed_alias", "reason": "Token benennt ausdruecklich einen direkten Personenbezug; Originaltoken und Aktenkontext bleiben erhalten."},
+        {"original": "direkt_personell", "code": "direkt", "status": "reviewed_alias", "reason": "Token benennt ausdruecklich eine direkte personelle Zuordnung."},
+        {"original": "direkt_funktional_nach_recherchebeleg", "code": "direkt", "status": "reviewed_alias", "reason": "Funktionale Direktezuordnung bleibt durch Originaltoken und Recherchevorbehalt dokumentiert."},
+        {"original": "direkt_organisationsnah", "code": "direkt", "status": "reviewed_alias", "reason": "Token benennt eine directe Organisationszuordnung; der Grad der Naehe bleibt im Original erhalten."},
+        {"original": "direkt_mandatstraeger", "code": "direkt", "status": "reviewed_alias", "reason": "Mandatstraeger ist eine ausdruecklich directe Parteifunktion."},
+        {"original": "direkt_mandatstraeger_mit_distanzierungspruefung", "code": "direkt", "status": "reviewed_alias", "reason": "Direkte Mandatsfunktion; Distanzierungspruefung bleibt als Begrenzung im Original erhalten."},
+        {"original": "direkt_mandatstraeger_landesvorstand", "code": "direkt", "status": "reviewed_alias", "reason": "Mandat und Landesvorstand sind directe Parteifunktionen."},
+        {"original": "direkt_funktionaerin_recherchebeleg", "code": "direkt", "status": "reviewed_alias", "reason": "Funktionszuordnung mit Recherchevorbehalt; Original bleibt erhalten."},
+        {"original": "direkt_parteiprogramm", "code": "direkt", "status": "reviewed_alias", "reason": "Parteiprogramm ist eine parteieigene Originalquelle mit direkter Organisationszuordnung."},
+        {"original": "indirekt_personal_kante", "code": "indirekt", "status": "reviewed_alias", "reason": "Token benennt eine indirekte personelle Kante."},
+        {"original": "indirekt_verdichtet", "code": "indirekt", "status": "reviewed_alias", "reason": "Token benennt eine verdichtete indirekte Zuordnung; Verdichtungsgrund bleibt im Original und Kontext erhalten."},
+        {"original": "belegtes_akteurs_quellen_finding", "code": null, "status": "unresolved", "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten."},
+        {"original": "kontextzahl_keine_afd_tat", "code": null, "status": "unresolved", "preserve_flag": "keine_automatische_afd_tatzurechnung", "reason": "Fachliche Kontextgrenze bleibt zusaetzlich als afd_zurechnung_grenze erhalten; die fachliche Zurechnungskategorie wird nicht geraten."},
+        {"original": "kontext_mit_schnittstellen_pruefen", "code": null, "status": "unresolved", "reason": "Offene Schnittstellenpruefung; weder Umfeld/Vorfeld noch allgemeine Zurechnung automatisch annehmen."},
+        {"original": "direkt_und_indirekt_getrennt_zu_codieren", "code": null, "status": "unresolved", "reason": "Mehrere Zurechnungsdimensionen muessen getrennt statt in einem Skalarfeld codiert werden."}
+      ]
+    },
+    "beweistufe": {
+      "dimension": "beweistufe",
+      "detail_field": "beweistufe_detail",
+      "fallback_field": "evidence_grade",
+      "rules": [
+        {"original": "A", "code": "A", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke."},
+        {"original": "B", "code": "B", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke."},
+        {"original": "C", "code": "C", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke."},
+        {"original": "D", "code": "D", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke."},
+        {"original": "E", "code": "E", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke; nicht mit Beweisklasse E verwechseln."},
+        {"original": "F", "code": "F", "status": "exact", "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke."}
+      ]
+    },
+    "evidence_grade": {
+      "dimension": "beweistufe",
+      "detail_field": "evidence_grade_detail",
+      "rules": [
+        {"original": "A", "code": "A", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "B", "code": "B", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "C", "code": "C", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "D", "code": "D", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "E", "code": "E", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "F", "code": "F", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."}
+      ]
+    },
+    "beweisstärke": {
+      "dimension": "beweistufe",
+      "detail_field": "beweisstaerke_detail",
+      "rules": [
+        {"original": "A", "code": "A", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "B", "code": "B", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "C", "code": "C", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "D", "code": "D", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "E", "code": "E", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."},
+        {"original": "F", "code": "F", "status": "exact", "reason": "Aliasfeld fuer dieselbe A–F-Quellenstaerke."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "target_findings": 2693,
+  "actor_labels_recovered": 2692,
+  "null_actor_labels_recovered": 135,
+  "raw_dates_recovered": 2212,
+  "without_raw_date": 481,
+  "quote_hashes": 2544,
+  "proof_block_hashes": 2669,
+  "overlay_status_counts": {
+    "unresolved_pending_event_specific_chain": 2685,
+    "verified_direct": 6,
+    "unresolved_identity_conflict": 2,
+    "unresolved_source_conflict": 2
+  },
+  "productive_unresolved_afd_zurechnung": 2709,
+  "productive_verified_direct": 6,
+  "productive_unresolved_source_conflict": 2,
+  "productive_unklar": 84,
+  "four_recovered_handakten": [
+    "FIND-c78e26daeb",
+    "FIND-70b5a187e2",
+    "FIND-7f6f21fa06",
+    "FIND-227755f27f"
+  ],
+  "new_verified_direct_ids": [
+    "FIND-70b5a187e2",
+    "FIND-7f6f21fa06",
+    "FIND-040d6fc32b",
+    "FIND-d80b336a64"
+  ],
+  "new_source_conflict_ids": [
+    "FIND-c78e26daeb",
+    "FIND-227755f27f"
+  ],
+  "identity_conflicts": 2,
+  "identity_conflict_ids": [
+    "FIND-2a884c6040",
+    "FIND-4791ae9aff"
+  ],
+  "roundtrip": {
+    "baseline": "546f7ca3c220101d9a0934fe115a1262e1b10386:daten/findings_art21.jsonl",
+    "baseline_commit": "546f7ca3c220101d9a0934fe115a1262e1b10386",
+    "baseline_sha256": "ac92c3666a94e83d29dac558ddd4fb7c7a43b1c1d819eed7f62363bb59307b51",
+    "rows": 3868,
+    "exact_restored_rows": 3868,
+    "mismatched_rows": 0,
+    "mismatched_ids": [],
+    "manual_review_ids": [
+      "FIND-4105a92e37",
+      "FIND-8d7fb3b52e",
+      "FIND-c78e26daeb",
+      "FIND-70b5a187e2",
+      "FIND-7f6f21fa06",
+      "FIND-227755f27f",
+      "FIND-040d6fc32b",
+      "FIND-d80b336a64"
+    ],
+    "note": "Feste Baseline 546f7ca mit SHA-256-Prüfung. Dokumentierte Migrations-/Review-Felder werden nur nach Abgleich mit ihren Originalnachweisen zurückgesetzt; Manipulations-Negativtests stehen in tests/attribution-review.test.mjs."
+  },
+  "note": "Sechs Fälle sind mit Ereignisdatum/Rolle und Gegenkontext als direkt verifiziert; zwei bisherige Direktcodierungen wurden wegen Quellenkonflikten auf unklar zurückgestuft. Alle 403 Kategorieplatzhalter sind quellenbasiert repariert. Alle 3868 Ausgangszeilen sind roundtrip-restaurierbar. Handakte 25162 ist aktuell HTTP 404; der Inhalt ist durch Handakte 86632 und BfV S. 114–115 belegt.",
+  "productive_source_inventory_records": 10863,
+  "new_web_archive_files": [
+    "afd_verbot_beweis_18426_melvin_schwede_20261220.html",
+    "afd_verbot_beweis_84665_siegbert_droese_20261220.html",
+    "afd_verbot_beweis_86632_christina_baum_20261220.html",
+    "queer-de-arppe-verlaesst-afd-20170831-20261220.html",
+    "queer-de-arppe-verurteilung-20180515-20261220.html"
+  ],
+  "relevance_placeholders_remaining": 0,
+  "relevance_placeholders_repaired_total": 403,
+  "christina_baum_verified_ids": [
+    "FIND-040d6fc32b",
+    "FIND-d80b336a64"
+  ],
+  "http_404_handakten": {
+    "25162": {
+      "finding_id": "FIND-040d6fc32b",
+      "replacement_evidence": "FIND-d80b336a64 und BfV S. 114–115",
+      "evidence_path": "daten/attribution_review_2026-12-20/evidence/afd-verbot-25162-http-404-20261220.html"
+    }
+  },
+  "overlay_entries": 2695,
+  "overlay_scope_note": "2693 ursprüngliche Token-Fälle plus FIND-c78e26daeb und FIND-227755f27f, die während der gezielten Nachprüfung als eigene Review-Fälle mit Quellenkonflikt ergänzt wurden."
+}

@@ -9,7 +9,14 @@
     "perfect:antragsreife": "node scripts/perfect-antragsreife-evidence.mjs",
     "export:schriftsatz": "node scripts/export-schriftsatz-top-beweise.mjs",
     "export:antragsspitze": "node scripts/export-antragsspitze-top40.mjs",
-    "validate:pages": "node scripts/validate-pages-links.mjs"
+    "validate:pages": "node scripts/validate-pages-links.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "validate:schemas": "node scripts/validate-schemas.mjs",
+    "codebooks:check": "node scripts/build-codebooks.mjs --check",
+    "codebooks:migrate": "node scripts/migrate-codebooks.mjs",
+    "release:source-master": "node scripts/build-source-master-release.mjs"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
 }

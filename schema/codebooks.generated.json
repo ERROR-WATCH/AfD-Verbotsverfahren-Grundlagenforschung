@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://error-watch.github.io/AfD-Verbotsverfahren-Grundlagenforschung/schema/codebooks.generated.json",
+  "title": "Generierte kanonische Codebook-Definitionen",
+  "description": "Erzeugt aus methodik/codebooks.json Version 2026.12.20; nicht manuell bearbeiten.",
+  "type": "object",
+  "$defs": {
+    "zurechnung": {
+      "description": "Ordnet einen Befund einer Partei, Gliederung, Teilorganisation, einem Funktionstraeger oder nur einem Kontextfeld zu. Die Kategorie beantwortet nicht die Beweisstaerke und keinen Verfahrensstatus.",
+      "enum": [
+        "direkt",
+        "indirekt",
+        "umfeld_vorfeld",
+        "allgemeiner_rechtsextremismusbezug",
+        "unklar"
+      ]
+    },
+    "zurechnung_label": {
+      "description": "Anzeige-Label fuer AfD-Zurechnung; nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "direkt",
+        "indirekt",
+        "Umfeld / Vorfeld",
+        "allgemeiner Rechtsextremismusbezug",
+        "unklar"
+      ]
+    },
+    "beweistufe": {
+      "description": "Bewertet Herkunft und methodische Belastbarkeit der Quelle. Sie ist keine Beweisklasse fuer Anlagenreife und keine Aussage ueber Wahrheit oder gerichtliche Anerkennung.",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "beweistufe_label": {
+      "description": "Anzeige-Label fuer Beweisstufe der Quelle (A–F); nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "A: primär und amtlich",
+        "B: wissenschaftlich oder methodisch belastbar",
+        "C: journalistisch mit Primärbelegen",
+        "D: NGO-/Monitoring-Bericht",
+        "E: Social Media / Einzelhinweis",
+        "F: ungeprueft oder veraltet"
+      ]
+    },
+    "beweisklasse": {
+      "description": "Bewertet die Vorbereitung eines Befunds fuer eine professionelle Anlagenpruefung. Diese Dimension wird nicht aus der A–F-Quellenstaerke umgerechnet.",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "beweisklasse_label": {
+      "description": "Anzeige-Label fuer Beweisklasse fuer die Anlagenpruefung (A–E); nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "A: anlagenreif",
+        "B: antragsnah",
+        "C: stuetzender Kontext",
+        "D: Recherchehinweis",
+        "E: Gegen- oder Begrenzungsbeleg"
+      ]
+    },
+    "art21": {
+      "description": "Fachliche Prüffelder nach Art. 21 GG; die Anzeige labels und die separaten kanonischen Statistik-Tokens werden nicht vermischt.",
+      "enum": [
+        "menschenwuerde",
+        "verfassungsfeindliche_zielrichtung",
+        "demokratieprinzip",
+        "rechtsstaatsprinzip",
+        "zurechnung",
+        "planmaessigkeit",
+        "aktiv_kaempferisch",
+        "potentialitaet",
+        "gesellschaftliche_wirkmacht",
+        "verhalten_der_anhaenger"
+      ]
+    },
+    "art21_label": {
+      "description": "Anzeige-Label fuer Art.-21-Prueffelder; nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "Menschenwuerde",
+        "Verfassungsfeindliche Zielrichtung",
+        "Demokratieprinzip",
+        "Rechtsstaatsprinzip",
+        "Zurechnung zur Partei",
+        "Planmaessigkeit",
+        "aktiv-kaempferisches Vorgehen",
+        "Potentialitaet",
+        "gesellschaftliche Wirkmacht",
+        "Verhalten von Anhaengern"
+      ]
+    },
+    "quellentypen": {
+      "description": "Klassifiziert die Art der Quelle, nicht ihre Beweisstufe oder ihren Verfahrensstatus.",
+      "enum": [
+        "amtlich",
+        "gerichtlich",
+        "parlamentarisch",
+        "wissenschaftlich",
+        "journalistisch",
+        "NGO / Monitoring",
+        "Social Media",
+        "Partei / Original-Parteidokument",
+        "internes Archiv / OCR",
+        "generierte Kopie / Navigation"
+      ]
+    },
+    "quellentypen_label": {
+      "description": "Anzeige-Label fuer Quellentypen; nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "amtlich",
+        "gerichtlich",
+        "parlamentarisch",
+        "wissenschaftlich",
+        "journalistisch",
+        "NGO / Monitoring",
+        "Social Media",
+        "Partei / Original-Parteidokument",
+        "internes Archiv / OCR",
+        "generierte Kopie / Navigation"
+      ]
+    },
+    "rechtsstatus": {
+      "description": "Beschreibt Verfahrens- oder Aeusserungsstatus getrennt von Zurechnung und Beweisstufe. Die Labels bleiben vorerst Dokumentationswerte, da Bestandsdaten freiere Statusangaben verwenden.",
+      "enum": [
+        "rechtskraeftiges_urteil",
+        "nicht_rechtskraeftiges_urteil",
+        "strafbefehl",
+        "laufendes_ermittlungsverfahren",
+        "laufendes_gerichtsverfahren",
+        "eingestelltes_verfahren",
+        "verwaltungsgerichtliche_entscheidung",
+        "verfassungsgerichtliche_entscheidung",
+        "zivilrechtliche_entscheidung",
+        "parlamentarischer_vorgang",
+        "behoerdliche_einstufung",
+        "wissenschaftliche_bewertung",
+        "journalistische_recherche",
+        "social_media_beleg",
+        "politische_meinungsaeusserung"
+      ]
+    },
+    "rechtsstatus_label": {
+      "description": "Anzeige-Label fuer Rechtsstatus; nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "rechtskraeftiges Urteil",
+        "nicht rechtskraeftiges Urteil",
+        "Strafbefehl",
+        "laufendes Ermittlungsverfahren",
+        "laufendes Gerichtsverfahren",
+        "eingestelltes Verfahren",
+        "verwaltungsgerichtliche Entscheidung",
+        "verfassungsgerichtliche Entscheidung",
+        "zivilrechtliche Entscheidung",
+        "parlamentarischer Vorgang",
+        "behördliche Einstufung",
+        "wissenschaftliche Bewertung",
+        "journalistische Recherche",
+        "Social-Media-Beleg",
+        "politische Meinungsaeusserung"
+      ]
+    },
+    "verbotsgruende": {
+      "description": "Die 18 Verbotsgründe bündeln Prüffelder. Sie sind keine gerichtlich anerkannten Verbotsgründe; Beleglage, Zurechnung und Verfahrensstatus bleiben getrennt.",
+      "enum": [
+        "VG-01",
+        "VG-02",
+        "VG-03",
+        "VG-04",
+        "VG-05",
+        "VG-06",
+        "VG-07",
+        "VG-08",
+        "VG-09",
+        "VG-10",
+        "VG-11",
+        "VG-12",
+        "VG-13",
+        "VG-14",
+        "VG-15",
+        "VG-16",
+        "VG-17",
+        "VG-18"
+      ]
+    },
+    "verbotsgruende_label": {
+      "description": "Anzeige-Label fuer 18 Verbotsgründe; nicht mit dem maschinenlesbaren Code verwechseln.",
+      "enum": [
+        "Verfassungswidrige voelkische Zielsetzung",
+        "Systematische Hetze und Menschenfeindlichkeit",
+        "Antisemitische Codes und Verschwoerungsnarrative",
+        "Verletzung universaler Menschenrechtsprinzipien",
+        "Personelle Beteiligung an Terror-, Umsturz- und Reichsbuergerkomplexen",
+        "Beziehungen zu rechtsextremen Vorfeld- und Netzwerkstrukturen",
+        "Gewaltbereite und kampfsportorientierte Vorfeldmilieus",
+        "Waffenrecht, Bewaffnung und Sicherheitsrisiko",
+        "Spionage-, Einflussnahme- und Fremdfinanzierungsrisiken im AfD-Umfeld",
+        "Sabotage parlamentarischer Gewaltenteilung und Verfahren",
+        "Untergrabung demokratischer Wahlen, Parteienrecht und Verfahren",
+        "Delegitimierung und Einschuechterung von Justiz, Verfassungsschutz und Presse",
+        "Minderheitenrechte, Remigration und Entrechtungslogik",
+        "Diffamierung zivilgesellschaftlicher Akteure",
+        "Zugaenge von Verfassungsfeinden zu Parlament, Behoerden und Sicherheitsbereichen",
+        "Unwille oder Unfaehigkeit zur innerparteilichen Abgrenzung",
+        "Gerichtlich bestaetigte Beobachtungs- und Einstufungsachsen",
+        "Durchsetzungskraft: keine marginale Gruppierung"
+      ]
+    }
+  }
+}

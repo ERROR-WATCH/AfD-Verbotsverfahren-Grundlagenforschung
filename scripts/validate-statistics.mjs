@@ -96,7 +96,9 @@ for (const finding of findings) {
   if ((ev === 'A' || ev === 'B') && !hasSourceAnchor(finding)) push('warn', `A/B-Finding ohne Quellenanker: ${finding.finding_id}`);
   const joined = [finding.thema, finding.unterthema, finding.kommentar, finding.juristische_relevanz, finding.relevanzbegruendung].filter(Boolean).join(' ');
   if (finding.finding_level === 'aggregate' && textIncludesAny(joined, contextTerms) && !textIncludesAny(joined, afdSpecificTerms)) {
-    if (finding.afd_zurechnung !== 'kontextzahl_keine_afd_tat') push('warn', `Lagebild-/Kontext-Finding sollte nicht direkt als AfD-Tat laufen: ${finding.finding_id}`);
+    const hasContextLimit = finding.afd_zurechnung === 'kontextzahl_keine_afd_tat'
+      || finding.afd_zurechnung_grenze === 'keine_automatische_afd_tatzurechnung';
+    if (!hasContextLimit) push('warn', `Lagebild-/Kontext-Finding sollte nicht direkt als AfD-Tat laufen: ${finding.finding_id}`);
   }
   for (const vg of finding.verbotsgrund_ids || []) if (!vgIds.has(vg)) push('fatal', `Finding ${finding.finding_id} referenziert unbekannten Verbotsgrund ${vg}`);
 }

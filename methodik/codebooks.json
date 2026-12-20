@@ -1,0 +1,793 @@
+{
+  "version": "2026.12.20",
+  "description": "Kanonische Quelle fuer maschinenlesbare Schemas und lesbare Codebooks. Schematische Beispiele sind keine neuen Fallbelege.",
+  "codebooks": [
+    {
+      "id": "zurechnung",
+      "title": "AfD-Zurechnung",
+      "output": "CODEBOOK_ZURECHNUNG.md",
+      "definition": "Ordnet einen Befund einer Partei, Gliederung, Teilorganisation, einem Funktionstraeger oder nur einem Kontextfeld zu. Die Kategorie beantwortet nicht die Beweisstaerke und keinen Verfahrensstatus.",
+      "values": [
+        {
+          "code": "direkt",
+          "label": "direkt",
+          "definition": "Der Befund ist ueber eine dokumentierte Partei-, Mandats-, Funktions-, Mitarbeiter- oder Organisationskante unmittelbar der AfD oder einer ihrer Gliederungen zugeordnet.",
+          "include": "Amtliches Parteiorgan, Mandatstraeger, Funktionstraeger, Mitarbeiter, Gliederung oder parteieigener Kanal mit belegtem zeitlichem Bezug.",
+          "exclude": "Nur aehnliche Positionen, ungeklaerte Namen oder Kontaktaufnahme ohne dokumentierte Funktion oder Organisationsbruecke.",
+          "counterexample": "Eine Äusserung einer Person ohne belegten AfD-Bezug wird nicht allein wegen inhaltlicher Naehe als direkt codiert.",
+          "example": "Schematisch: Ein dokumentierter Beschluss eines AfD-Landesverbands wird mit Gremium, Datum und Protokollfundstelle als direkt codiert."
+        },
+        {
+          "code": "indirekt",
+          "label": "indirekt",
+          "definition": "Die Zuordnung erfolgt ueber eine konkret belegte Vermittlungs- oder Wirkungskante, nicht ueber eine unmittelbare Parteifunktion.",
+          "include": "Dokumentierte Beauftragung, organisatorische Anbindung, nachweisbare Steuerung oder eine ausdruecklich belegte Vermittlungsrolle.",
+          "exclude": "Blosses Umfeld, gemeinsame Themen oder eine nicht belegte Kette aus mehreren Kontaktpersonen.",
+          "counterexample": "Ein gemeinsamer Veranstaltungsort begruendet ohne weitere Kante keine indirekte Parteizurechnung.",
+          "example": "Schematisch: Ein externer Dienstleister wird nur indirekt zugeordnet, wenn Auftrag, Zeitraum und verbindende Stelle quellenbelegt sind."
+        },
+        {
+          "code": "umfeld_vorfeld",
+          "label": "Umfeld / Vorfeld",
+          "definition": "Der Befund betrifft ein Umfeld oder Vorfeld mit einer gesondert zu belegenden Schnittstelle zur AfD.",
+          "include": "Organisationen, Milieus oder Akteursgruppen, deren Verbindung zur Partei als eigene Kante dokumentiert wird.",
+          "exclude": "Automatische Zurechnung jeder rechtsextremen Umfelderscheinung zur Gesamtpartei.",
+          "counterexample": "Die Mitgliedschaft in einem rechtsextremen Milieu allein beweist keine AfD-Funktion oder Parteiansweisung.",
+          "example": "Schematisch: Ein Vorfeldtreffen wird als Umfeld / Vorfeld gefuehrt; eine AfD-Kante wird nur mit separatem Beleg ergaenzt."
+        },
+        {
+          "code": "allgemeiner_rechtsextremismusbezug",
+          "label": "allgemeiner Rechtsextremismusbezug",
+          "definition": "Der Befund ordnet ein Phänomen in den allgemeinen Rechtsextremismus ein, ohne eine AfD-Zurechnung zu behaupten.",
+          "include": "Lagebilder, allgemeine Szenekenntnisse oder Vergleichsmaterial mit ausdruecklicher Zurechnungsgrenze.",
+          "exclude": "Verwendung als Ersatz fuer eine fehlende Partei-, Organisations- oder Akteurskante.",
+          "counterexample": "Eine allgemeine PMK-Zahl wird nicht als Zahl von AfD-Taten ausgegeben.",
+          "example": "Schematisch: Eine bundesweite Lagezahl wird als allgemeiner Rechtsextremismusbezug mit dem Vermerk keine automatische AfD-Zurechnung gespeichert."
+        },
+        {
+          "code": "unklar",
+          "label": "unklar",
+          "definition": "Die vorhandene Dokumentation reicht fuer eine fachlich begruendbare Zuordnung nicht aus.",
+          "include": "Widerspruechliche oder fehlende Angaben zu Funktion, Organisation, Zeitraum oder verbindender Kante.",
+          "exclude": "Verwendung als technischer Sammelstatus fuer einen nicht durchgefuehrten Migrations-Mapping-Schritt.",
+          "counterexample": "Ein unbearbeiteter Importfehler wird nicht fachlich als unklar codiert, sondern technisch als unresolved gefuehrt.",
+          "example": "Schematisch: Bei zwei widerspruechlichen Funktionsangaben bleibt die Zurechnung unklar und der Pruefgrund wird dokumentiert."
+        }
+      ]
+    },
+    {
+      "id": "beweistufe",
+      "title": "Beweisstufe der Quelle (A–F)",
+      "output": "CODEBOOK_BEWEISSTAERKE.md",
+      "definition": "Bewertet Herkunft und methodische Belastbarkeit der Quelle. Sie ist keine Beweisklasse fuer Anlagenreife und keine Aussage ueber Wahrheit oder gerichtliche Anerkennung.",
+      "values": [
+        {
+          "code": "A",
+          "label": "A: primär und amtlich",
+          "definition": "Primaere amtliche, gerichtliche, parlamentarische oder parteieigene Originalquelle.",
+          "include": "Urteil, Beschluss, amtlicher Bericht, Parlamentsdrucksache oder Original-Parteidokument mit nachvollziehbarer Fundstelle.",
+          "exclude": "Sekundaere Zusammenfassung, unpruefte Kopie oder alleinige Presseberichterstattung ueber ein Dokument.",
+          "counterexample": "Ein amtliches Dokument beweist nicht automatisch die Richtigkeit jeder darin enthaltenen Bewertung.",
+          "example": "Schematisch: Ein gerichtlicher Volltext mit Aktenzeichen und Seitenangabe erhaelt A; sein Verfahrensstatus wird separat gefuehrt."
+        },
+        {
+          "code": "B",
+          "label": "B: wissenschaftlich oder methodisch belastbar",
+          "definition": "Wissenschaftliche oder methodisch nachvollziehbar belastbare Auswertung.",
+          "include": "Fachgutachten, Studie oder Fachbericht mit erkennbarer Methodik und Belegapparat.",
+          "exclude": "Unbelegte Meinungsäusserung oder ein Aggregat ohne nachvollziehbare Ableitung.",
+          "counterexample": "Eine wissenschaftliche Bewertung ersetzt nicht die Pruefung der zugrunde liegenden Primärquelle.",
+          "example": "Schematisch: Ein Gutachten mit Methodik und Literaturbelegen wird als B und zugleich als wissenschaftliche Bewertung im Rechtsstatus gefuehrt."
+        },
+        {
+          "code": "C",
+          "label": "C: journalistisch mit Primärbelegen",
+          "definition": "Journalistische Recherche mit nachvollziehbarem Tatsachenkern und Primärbelegen.",
+          "include": "Redaktionelle Recherche mit Dokumenten, Originalaeusserungen oder sonstiger belegter Gegenpruefung.",
+          "exclude": "Reine Meinung, unbelegte Behauptung oder Recherche ohne erkennbare Primärbasis.",
+          "counterexample": "Ein Presseartikel ueber ein Urteil ist nicht selbst der gerichtliche Volltext.",
+          "example": "Schematisch: Eine Recherche mit eingebettetem Originaldokument erhaelt C; das Dokument wird zusaetzlich als eigene Primärquelle registriert."
+        },
+        {
+          "code": "D",
+          "label": "D: NGO-/Monitoring-Bericht",
+          "definition": "Bericht einer zivilgesellschaftlichen oder Monitoring-Organisation mit dokumentierter Methodik.",
+          "include": "Nachvollziehbare Dokumentation von Rechercheweg, Zeitraum und Beleggrundlagen.",
+          "exclude": "Ungepruefte Kampagnenbehauptung oder undokumentierte Sammlung.",
+          "counterexample": "Die Einstufung als Monitoring-Bericht sagt nichts ueber die staatsrechtliche Verbindlichkeit ihrer Bewertung aus.",
+          "example": "Schematisch: Ein Monitoring-Bericht mit Methodikabschnitt und Einzelfundstellen wird als D codiert."
+        },
+        {
+          "code": "E",
+          "label": "E: Social Media / Einzelhinweis",
+          "definition": "Social-Media-Beleg, Screenshot, Video oder Einzelhinweis mit begrenzter Kettensicherung.",
+          "include": "Originalkanal mit Archivstand, Zeitmarke oder sonstigem nachvollziehbarem Kontext.",
+          "exclude": "Unkontextualisierter Screenshot, nicht zugeordnete Weiterverbreitung oder anonymer Einzelhinweis ohne Pruefweg.",
+          "counterexample": "Ein viraler Beitrag wird durch hohe Reichweite nicht zu einer Primaerquelle fuer eine andere Tatsachenbehauptung.",
+          "example": "Schematisch: Ein archivierter Originalpost mit URL und Abrufdatum erhaelt E und bleibt auf seinen Aussagegehalt begrenzt."
+        },
+        {
+          "code": "F",
+          "label": "F: ungeprueft oder veraltet",
+          "definition": "Ungepruefter, widerspruechlicher, veralteter oder nur navigierender Beleg.",
+          "include": "Offener Pruefstatus, erklaerte Widersprueche oder Ausschliessliche Verwendung als Suchroute.",
+          "exclude": "Verwendung als belastbarer Tatsachenbeweis ohne anschliessende Verifikation.",
+          "counterexample": "F bedeutet nicht, dass das Gegenteil bewiesen ist; es bezeichnet den derzeitigen Pruefstand.",
+          "example": "Schematisch: Ein toter Link ohne Archiv wird zunaechst als F und Suchroute statt als belegter Sachverhalt gefuehrt."
+        }
+      ]
+    },
+    {
+      "id": "beweisklasse",
+      "title": "Beweisklasse fuer die Anlagenpruefung (A–E)",
+      "output": "CODEBOOK_BEWEISKLASSEN.md",
+      "definition": "Bewertet die Vorbereitung eines Befunds fuer eine professionelle Anlagenpruefung. Diese Dimension wird nicht aus der A–F-Quellenstaerke umgerechnet.",
+      "values": [
+        {
+          "code": "A",
+          "label": "A: anlagenreif",
+          "definition": "Primaerquelle oder amtliche/gerichtliche Quelle, praeziser Pinpoint, Akteur, Funktion, Status und Zurechnung sind dokumentiert.",
+          "include": "Vollstaendige formale und inhaltliche Prüfkette fuer die Uebergabe an eine professionelle Anlagenpruefung.",
+          "exclude": "Aussage, der Beleg sei bereits gerichtlich als Verbotsgrund anerkannt.",
+          "counterexample": "Auch anlagenreif codiert bedeutet nicht gerichtsfest oder rechtskraeftig entschieden.",
+          "example": "Schematisch: Ein Urteil mit Aktenzeichen, Seite, Parteirolle und Status kann als A fuer die Anlagenpruefung vorbereitet sein."
+        },
+        {
+          "code": "B",
+          "label": "B: antragsnah",
+          "definition": "Quelle und Pinpoint sind vorhanden; Zurechnung und Kontext sind weitgehend geklaert, einzelne Formalien oder Gegenlese fehlen noch.",
+          "include": "Befund, der fuer eine Antragsschrift weitgehend vorbereitend geprueft werden kann.",
+          "exclude": "Darstellung als ohne weitere Pruefung gerichtsfest.",
+          "counterexample": "Ein fehlender Gegenbeleg wird nicht durch eine hohe Quellenstaerke ersetzt.",
+          "example": "Schematisch: Ein belegter Funktionstraegerbefund mit offenem Gegenlese-Vermerk wird als antragsnah statt anlagenreif gefuehrt."
+        },
+        {
+          "code": "C",
+          "label": "C: stuetzender Kontext",
+          "definition": "Der Beleg ist plausibel und relevant, aber nicht vollstaendig primaerquellen- oder zurechnungsfest.",
+          "include": "Unterstuetzung von Mustern, Umfeld oder Recherchewegen.",
+          "exclude": "Alleintraegende Art.-21-Subsumtion.",
+          "counterexample": "Mehrere Kontextbelege addieren sich nicht automatisch zu einem organisationsweiten Beweis.",
+          "example": "Schematisch: Ein thematisch passender Bericht ohne vollstaendige Organisationskette bleibt stuetzender Kontext."
+        },
+        {
+          "code": "D",
+          "label": "D: Recherchehinweis",
+          "definition": "Der Fund ist noch nicht ausreichend verifiziert oder nur als Suchroute nutzbar.",
+          "include": "Hinweis auf zu pruefende Originalquellen und dokumentierte naechste Pruefschritte.",
+          "exclude": "Verwendung als Tatsachenbeweis.",
+          "counterexample": "Ein Suchtreffer beweist nicht den Inhalt der noch nicht geprüften Zielquelle.",
+          "example": "Schematisch: Ein Hinweis auf ein moegliches Amtsdokument wird als Recherchehinweis mit offener Originalpruefung gefuehrt."
+        },
+        {
+          "code": "E",
+          "label": "E: Gegen- oder Begrenzungsbeleg",
+          "definition": "Entlastende, relativierende oder statusbegrenzende Information.",
+          "include": "Freispruch, Distanzierung, Sanktion, Verfahrensgrenze oder andere begruendete Einschraenkung.",
+          "exclude": "Automatische Erledigung der Gesamtpruefung oder Einstufung als minderwertige Quelle.",
+          "counterexample": "Ein Gegenbeleg ist nicht F der Quellenstaerke und loescht belastende Befunde nicht automatisch aus.",
+          "example": "Schematisch: Eine dokumentierte parteiinterne Sanktion wird als Begrenzungsbeleg neben dem Ausgangsbefund gefuehrt."
+        }
+      ]
+    },
+    {
+      "id": "art21",
+      "title": "Art.-21-Prueffelder",
+      "output": "CODEBOOK_ART21.md",
+      "definition": "Fachliche Prüffelder nach Art. 21 GG; die Anzeige labels und die separaten kanonischen Statistik-Tokens werden nicht vermischt.",
+      "values": [
+        {
+          "code": "menschenwuerde",
+          "label": "Menschenwuerde",
+          "definition": "Angriffe auf gleiche Wuerde und staatsbuergerliche Gleichheit.",
+          "include": "Abwertung oder Ausschluss aufgrund Zuschreibungen.",
+          "exclude": "Blosse politische Kritik ohne Entwertungslogik.",
+          "counterexample": "Nicht jede migrationspolitische Position ist eine Menschenwuerdeverletzung.",
+          "example": "Schematisch: Eine ausdruecklich abwertende Gruppenzuweisung wird mit Originalkontext als menschenwuerde geprueft."
+        },
+        {
+          "code": "verfassungsfeindliche_zielrichtung",
+          "label": "Verfassungsfeindliche Zielrichtung",
+          "definition": "Gerichtetheit gegen die freiheitliche demokratische Grundordnung als eigene Pruefachse.",
+          "include": "Belegte Ziele und deren organisationsbezogene Verdichtung.",
+          "exclude": "Ableitung allein aus einem isolierten Zitat.",
+          "counterexample": "Kritik an einer Regierung ist nicht automatisch eine verfassungsfeindliche Zielrichtung.",
+          "example": "Schematisch: Wiederholte Belege werden erst mit Zurechnung und Planmaessigkeit zu einer Zielrichtungspruefung verbunden."
+        },
+        {
+          "code": "demokratieprinzip",
+          "label": "Demokratieprinzip",
+          "definition": "Angriffe auf freie Willensbildung, Wahlen, Opposition und demokratische Institutionen.",
+          "include": "Systemdelegitimierung oder Behinderung demokratischer Verfahren.",
+          "exclude": "Verfassungskonforme Regierungs- und Institutionskritik.",
+          "counterexample": "Scharfe Kritik allein beweist keine demokratiefeindliche Gerichtetheit.",
+          "example": "Schematisch: Eine dokumentierte Blockade parlamentarischer Funktionen wird mit Verfahren und Beteiligten als demokratieprinzip geprueft."
+        },
+        {
+          "code": "rechtsstaatsprinzip",
+          "label": "Rechtsstaatsprinzip",
+          "definition": "Angriffe auf Gerichte, Verfahren, Gewaltenteilung und bindende Rechtsregeln.",
+          "include": "Delegitimierung oder Missachtung rechtsstaatlicher Institutionen.",
+          "exclude": "Fachliche Justizkritik und Wahrnehmung prozessualer Rechte.",
+          "counterexample": "Ein Rechtsmittel ist keine rechtsstaatsfeindliche Handlung.",
+          "example": "Schematisch: Die Inanspruchnahme eines Rechtsmittels wird nicht als Angriff auf das Rechtsstaatsprinzip codiert."
+        },
+        {
+          "code": "zurechnung",
+          "label": "Zurechnung zur Partei",
+          "definition": "Zuordnung zu Partei, Gliederung, Funktionstraegern oder Vorfeld mit dokumentierter Kante.",
+          "include": "Organ, Mandat, Funktion oder belegte Vermittlungsrolle.",
+          "exclude": "Unverbundene Umfeldbehauptung.",
+          "counterexample": "Namensaehnlichkeit allein traegt keine Zurechnung.",
+          "example": "Schematisch: Ein Landesvorstandsbeschluss wird ueber Gremium und Datum der Partei zugerechnet."
+        },
+        {
+          "code": "planmaessigkeit",
+          "label": "Planmaessigkeit",
+          "definition": "Planvolles, wiederholtes oder organisiertes Vorgehen statt eines isolierten Ausreissers.",
+          "include": "Kampagnen, Wiederholung und organisatorische Steuerung.",
+          "exclude": "Automatische Planmaessigkeit aus einer einzelnen Aeusserung.",
+          "counterexample": "Einzelfall und Strategie duerfen nicht ohne Zusatzbelege gleichgesetzt werden.",
+          "example": "Schematisch: Mehrere datierte Schritte desselben Gremiums koennen mit Strategiepapier als planmaessig geprueft werden."
+        },
+        {
+          "code": "aktiv_kaempferisch",
+          "label": "aktiv-kaempferisches Vorgehen",
+          "definition": "Aktive, aggressiv-kaempferische Verdichtung des Vorgehens.",
+          "include": "Koordinierte Agitation und organisationsnahe Eskalation.",
+          "exclude": "Bloessere Rhetorik ohne aktive Verdichtung.",
+          "counterexample": "Ein scharf formulierter Einzelbeitrag belegt nicht automatisch aktiv-kaempferisches Vorgehen.",
+          "example": "Schematisch: Eine dokumentierte Kampagnensteuerung wird getrennt von ihrem Wortlaut als aktiv-kaempferisch geprueft."
+        },
+        {
+          "code": "potentialitaet",
+          "label": "Potentialitaet",
+          "definition": "Reale Durchsetzungskraft und Ressourcen.",
+          "include": "Mandate, Mitglieder, Finanzen, Reichweite und Infrastruktur mit Quelle.",
+          "exclude": "Allgemeine Kontextzahlen ohne AfD-Bezug.",
+          "counterexample": "Hohe Reichweite allein beweist keine Verfassungsfeindlichkeit.",
+          "example": "Schematisch: Ein amtlich belegter Mandatsstand wird als Potentialitaet mit Stichtag gefuehrt."
+        },
+        {
+          "code": "gesellschaftliche_wirkmacht",
+          "label": "gesellschaftliche Wirkmacht",
+          "definition": "Tatsaechliche gesellschaftliche Wirkung über die blosse Moeglichkeit hinaus.",
+          "include": "Belegte Umsetzung, Mobilisierung oder institutionelle Wirkung.",
+          "exclude": "Gleichsetzung von Potential und eingetretener Wirkung.",
+          "counterexample": "Eine Umfrage allein belegt keine konkrete politische Umsetzung.",
+          "example": "Schematisch: Ein nachweisbar gefasster Beschluss wird mit Verfahren als Wirkung und nicht nur als Potential gefuehrt."
+        },
+        {
+          "code": "verhalten_der_anhaenger",
+          "label": "Verhalten von Anhaengern",
+          "definition": "Verhalten von Anhaengern als eigene, von der Parteizurechnung zu trennende Achse.",
+          "include": "Dokumentierte Handlungen mit klar benannter Akteursrolle.",
+          "exclude": "Automatische Zurechnung jedes Anhaengerverhaltens zur Partei.",
+          "counterexample": "Ein Anhaengerkommentar ist nicht ohne Weiteres ein Parteiorganhandeln.",
+          "example": "Schematisch: Ein Kommentar wird als Anhaengerverhalten gefuehrt und nicht ohne Organisationskante der Partei zugerechnet."
+        }
+      ]
+    },
+    {
+      "id": "quellentypen",
+      "title": "Quellentypen",
+      "output": "CODEBOOK_QUELLENTYPEN.md",
+      "definition": "Klassifiziert die Art der Quelle, nicht ihre Beweisstufe oder ihren Verfahrensstatus.",
+      "values": [
+        {
+          "code": "amtlich",
+          "label": "amtlich",
+          "definition": "Dokument einer staatlichen Stelle.",
+          "include": "Behoerde, Gericht oder Parlament als Herausgeber.",
+          "exclude": "Pressebericht ueber eine Amtliche Quelle.",
+          "counterexample": "Ein Artikel ueber einen Bericht macht den Artikel nicht amtlich.",
+          "example": "Schematisch: Eine Behoerden-PDF auf dem amtlichen Server wird als amtlich registriert."
+        },
+        {
+          "code": "gerichtlich",
+          "label": "gerichtlich",
+          "definition": "Gerichtliche Entscheidung oder sonstiger gerichtlicher Volltext.",
+          "include": "Urteil, Beschluss oder Verfahrensakte mit Gericht und Aktenzeichen.",
+          "exclude": "Journalistische Wiedergabe ohne Volltext.",
+          "counterexample": "Nicht jede behördliche Einstufung ist eine gerichtliche Entscheidung.",
+          "example": "Schematisch: Ein Beschluss mit Gericht, Datum und Aktenzeichen wird als gerichtlich gefuehrt."
+        },
+        {
+          "code": "parlamentarisch",
+          "label": "parlamentarisch",
+          "definition": "Dokument oder Vorgang eines Parlaments.",
+          "include": "Drucksache, Protokoll, Antrag oder Beschluss.",
+          "exclude": "Pressemitteilung eines einzelnen Politikers ohne Parlamentsdokument.",
+          "counterexample": "Eine Parteipresseerklaerung ist nicht automatisch ein Parlamentsdokument.",
+          "example": "Schematisch: Eine Bundestagsdrucksache mit Drucksachennummer wird als parlamentarisch registriert."
+        },
+        {
+          "code": "wissenschaftlich",
+          "label": "wissenschaftlich",
+          "definition": "Wissenschaftliche Ausarbeitung mit nachvollziehbarer Methodik.",
+          "include": "Studie, Gutachten oder Fachaufsatz mit Belegapparat.",
+          "exclude": "Unbelegte Meinungsäusserung.",
+          "counterexample": "Ein akademischer Titel allein ersetzt keine transparente Methodik.",
+          "example": "Schematisch: Ein Fachgutachten mit Methodik und Fundstellen wird als wissenschaftlich klassifiziert."
+        },
+        {
+          "code": "journalistisch",
+          "label": "journalistisch",
+          "definition": "Redaktioneller Beitrag mit erkennbare Rechercheleistung.",
+          "include": "Bericht, Interview oder Recherche mit Quellenlage.",
+          "exclude": "Verwechslung mit der darin zitierten Primärquelle.",
+          "counterexample": "Der Artikel und das von ihm zitierte Urteil bleiben getrennte Quellen.",
+          "example": "Schematisch: Eine Recherche mit Originaldokument wird als journalistisch und das Dokument separat registriert."
+        },
+        {
+          "code": "NGO / Monitoring",
+          "label": "NGO / Monitoring",
+          "definition": "Dokumentation einer zivilgesellschaftlichen oder Monitoring-Organisation.",
+          "include": "Bericht mit Herkunft, Methodik und Dokumentationszeitraum.",
+          "exclude": "Staatliche oder gerichtliche Verbindlichkeit der Bewertung.",
+          "counterexample": "Eine Monitoring-Einstufung ist keine behördliche Feststellung.",
+          "example": "Schematisch: Ein Vereinsbericht mit Methodikabschnitt wird als NGO / Monitoring gefuehrt."
+        },
+        {
+          "code": "Social Media",
+          "label": "Social Media",
+          "definition": "Beitrag oder Kontoinhalt einer Social-Media-Plattform.",
+          "include": "Originalpost mit URL, Archivstand und Kontext.",
+          "exclude": "Unkontextualisierte Weiterverbreitung.",
+          "counterexample": "Reichweite erhoeht nicht automatisch die Quellenqualitaet.",
+          "example": "Schematisch: Ein archivierter Originalpost mit Abrufdatum wird als Social Media registriert."
+        },
+        {
+          "code": "Partei / Original-Parteidokument",
+          "label": "Partei / Original-Parteidokument",
+          "definition": "Originaldokument oder offizieller Kanal einer Partei.",
+          "include": "Programm, Satzung, Beschluss oder offizieller Parteienkanal.",
+          "exclude": "Sekundaere Darstellung durch Dritte.",
+          "counterexample": "Ein Parteidokument beweist seinen Inhalt, nicht automatisch dessen Verfassungskonformitaet.",
+          "example": "Schematisch: Ein Beschluss mit Parteigremium und Datum wird als Original-Parteidokument gefuehrt."
+        },
+        {
+          "code": "internes Archiv / OCR",
+          "label": "internes Archiv / OCR",
+          "definition": "Interne Arbeitskopie, OCR oder Transkription.",
+          "include": "Lokaler Snapshot, Split oder maschinenlesbare Arbeitsfassung.",
+          "exclude": "Ausschliessliche Zitiergrundlage ohne Gegenlesen der Originalvorlage.",
+          "counterexample": "Ein OCR-Text ist nicht fehlerfrei nur weil er maschinenlesbar ist.",
+          "example": "Schematisch: Ein OCR-Split wird als Arbeitskopie gefuehrt und Zitate werden gegen das PDF geprueft."
+        },
+        {
+          "code": "generierte Kopie / Navigation",
+          "label": "generierte Kopie / Navigation",
+          "definition": "Automatisch erzeugte Kopie oder blosser Navigationsanker.",
+          "include": "Markdown-Spiegel, Index oder Suchroute.",
+          "exclude": "Verwendung als eigenstaendiger Tatsachenbeweis.",
+          "counterexample": "Eine generierte Zusammenfassung ersetzt nicht die Quelle.",
+          "example": "Schematisch: Ein KI-Markdown-Spiegel verweist auf das Original und wird nicht als unabhaengiger Beleg gezaehlt."
+        }
+      ]
+    },
+    {
+      "id": "rechtsstatus",
+      "title": "Rechtsstatus",
+      "output": "CODEBOOK_RECHTSSTATUS.md",
+      "definition": "Beschreibt Verfahrens- oder Aeusserungsstatus getrennt von Zurechnung und Beweisstufe. Die Labels bleiben vorerst Dokumentationswerte, da Bestandsdaten freiere Statusangaben verwenden.",
+      "values": [
+        {
+          "code": "rechtskraeftiges_urteil",
+          "label": "rechtskraeftiges Urteil",
+          "definition": "Rechtskraeftig abgeschlossene gerichtliche Entscheidung.",
+          "include": "Ausdruecklich dokumentierte Rechtskraft.",
+          "exclude": "Blosses Urteil ohne Rechtskraftangabe.",
+          "counterexample": "Ein erstinstanzliches Urteil ist nicht automatisch rechtskraeftig.",
+          "example": "Schematisch: Rechtskraft wird nur mit ausdruecklicher Quelle oder Rechtsmittelerschöpfung vermerkt."
+        },
+        {
+          "code": "nicht_rechtskraeftiges_urteil",
+          "label": "nicht rechtskraeftiges Urteil",
+          "definition": "Gerichtliche Entscheidung ohne abgeschlossene Rechtskraft.",
+          "include": "Anhaengige Rechtsmittel oder fehlende Rechtskraft.",
+          "exclude": "Darstellung als endgueltige Entscheidung.",
+          "counterexample": "Ein Urteil mit offener Berufung bleibt nicht rechtskraeftig.",
+          "example": "Schematisch: Ein Urteil mit angekuendigter Berufung wird als nicht rechtskraeftig gefuehrt."
+        },
+        {
+          "code": "strafbefehl",
+          "label": "Strafbefehl",
+          "definition": "Strafbefehl mit gesondert zu pruefendem Rechtsstatus.",
+          "include": "Erlass, Zustellung und etwaiger Einspruch.",
+          "exclude": "Gleichsetzung mit rechtskraeftiger Verurteilung ohne Statuspruefung.",
+          "counterexample": "Ein Einspruch veraendert den Verfahrensstatus.",
+          "example": "Schematisch: Ein Strafbefehl wird mit Zustelldatum und Einspruchsstand registriert."
+        },
+        {
+          "code": "laufendes_ermittlungsverfahren",
+          "label": "laufendes Ermittlungsverfahren",
+          "definition": "Anhaengiges Ermittlungsverfahren ohne abschliessende Entscheidung.",
+          "include": "Ermittlungsstand mit Datum und Quelle.",
+          "exclude": "Behandlung einer Ermittlungsbehauptung als verurteilte Tat.",
+          "counterexample": "Ein Ermittlungsvermerk beweist keine Schuld.",
+          "example": "Schematisch: Ein laufendes Verfahren wird mit Stand und ohne Schuldzuweisung gefuehrt."
+        },
+        {
+          "code": "laufendes_gerichtsverfahren",
+          "label": "laufendes Gerichtsverfahren",
+          "definition": "Anhaengiges Gerichtsverfahren.",
+          "include": "Gericht, Aktenzeichen und Verfahrensstand.",
+          "exclude": "Vorwegnahme des Ausgangs.",
+          "counterexample": "Eine Klage oder Klageerwiderung ist keine Entscheidung.",
+          "example": "Schematisch: Ein Schriftsatz im Hauptsacheverfahren wird als Parteivortrag und laufendes Verfahren gefuehrt."
+        },
+        {
+          "code": "eingestelltes_verfahren",
+          "label": "eingestelltes Verfahren",
+          "definition": "Eingestelltes Ermittlungs- oder Gerichtsverfahren.",
+          "include": "Einstellungsgrund und Zeitpunkt.",
+          "exclude": "Automatische Aussage ueber Schuld oder Unschuld.",
+          "counterexample": "Eine Einstellung ist nicht in jedem Fall ein Freispruch.",
+          "example": "Schematisch: Die Einstellung wird mit ihrem ausdruecklichen Grund und ohne weitergehende Wertung dokumentiert."
+        },
+        {
+          "code": "verwaltungsgerichtliche_entscheidung",
+          "label": "verwaltungsgerichtliche Entscheidung",
+          "definition": "Entscheidung der Verwaltungsgerichtsbarkeit.",
+          "include": "Gericht, Aktenzeichen, Instanz und Rechtskraft.",
+          "exclude": "Vermischung mit strafrechtlichem Schuldspruch.",
+          "counterexample": "Ein verwaltungsgerichtlicher Eilbeschluss entscheidet nicht die Hauptsache endgueltig.",
+          "example": "Schematisch: Ein Eilbeschluss wird als verwaltungsgerichtliche Entscheidung mit eingeschränktem Verfahrensgegenstand gefuehrt."
+        },
+        {
+          "code": "verfassungsgerichtliche_entscheidung",
+          "label": "verfassungsgerichtliche Entscheidung",
+          "definition": "Entscheidung eines Verfassungsgerichts.",
+          "include": "Gericht, Aktenzeichen und Entscheidungsumfang.",
+          "exclude": "Übertragung auf nicht entschiedene Fragen.",
+          "counterexample": "Ein Nichtannahmebeschluss ist nicht mit einer positiven Verfassungsfeststellung gleichzusetzen.",
+          "example": "Schematisch: Der Tenor und die Begrenzung einer Verfassungsgerichtsentscheidung werden getrennt wiedergegeben."
+        },
+        {
+          "code": "zivilrechtliche_entscheidung",
+          "label": "zivilrechtliche Entscheidung",
+          "definition": "Entscheidung in einem zivilrechtlichen Verfahren.",
+          "include": "Parteien, Gericht, Aktenzeichen und Rechtskraft.",
+          "exclude": "Automatische straf- oder verfassungsrechtliche Aussage.",
+          "counterexample": "Ein zivilrechtlicher Unterlassungsanspruch beweist nicht automatisch eine Straftat.",
+          "example": "Schematisch: Ein zivilrechtliches Urteil wird auf seinen konkreten Antragsgegenstand begrenzt."
+        },
+        {
+          "code": "parlamentarischer_vorgang",
+          "label": "parlamentarischer Vorgang",
+          "definition": "Parlamentarisches Verfahren oder Dokumentation.",
+          "include": "Antrag, Abstimmung, Anfrage oder Beschluss.",
+          "exclude": "Gerichtliche oder behördliche Feststellung.",
+          "counterexample": "Ein Parlamentsbeschluss ist nicht allein wegen seines Gegenstands ein Urteil.",
+          "example": "Schematisch: Eine namentliche Abstimmung wird mit Protokoll und Ergebnis als parlamentarischer Vorgang gefuehrt."
+        },
+        {
+          "code": "behoerdliche_einstufung",
+          "label": "behördliche Einstufung",
+          "definition": "Einstufung oder Bewertung durch eine Behoerde.",
+          "include": "Stelle, Datum, Einstufung und gerichtlicher Überprüfungsstand.",
+          "exclude": "Gleichsetzung mit gerichtlicher Bestaetigung.",
+          "counterexample": "Eine Behoerdenbewertung kann Gegenstand eines laufenden Gerichtsverfahrens sein.",
+          "example": "Schematisch: Eine Behördeneinstufung wird zusammen mit einem etwaigen Eilbeschluss und Hauptsacheverfahren gefuehrt."
+        },
+        {
+          "code": "wissenschaftliche_bewertung",
+          "label": "wissenschaftliche Bewertung",
+          "definition": "Fachliche Bewertung ohne eigene Entscheidungsgewalt.",
+          "include": "Gutachten oder Studie mit Urheberschaft und Methodik.",
+          "exclude": "Darstellung als gerichtliche Feststellung.",
+          "counterexample": "Ein Rechtsgutachten entscheidet keinen Rechtsstreit.",
+          "example": "Schematisch: Eine wissenschaftliche Einschätzung wird als Bewertung und nicht als Urteil bezeichnet."
+        },
+        {
+          "code": "journalistische_recherche",
+          "label": "journalistische Recherche",
+          "definition": "Redaktionell recherchierter Sachverhalt.",
+          "include": "Bericht mit Quellen und Gegenpruefung.",
+          "exclude": "Behoerdliche oder gerichtliche Verbindlichkeit.",
+          "counterexample": "Eine Rechercheueberschrift ist kein Verfahrensstatus.",
+          "example": "Schematisch: Ein Recherchebefund bleibt als journalistische Recherche mit Primärankern gefuehrt."
+        },
+        {
+          "code": "social_media_beleg",
+          "label": "Social-Media-Beleg",
+          "definition": "Beleg aus einem Social-Media-Kanal.",
+          "include": "Originalpost und Archivkontext.",
+          "exclude": "Hoehere Beweiskraft allein durch Verbreitung.",
+          "counterexample": "Ein Post beweist nicht automatisch die Wahrheitsgehalt seiner Behauptung.",
+          "example": "Schematisch: Ein Originalpost wird mit URL und Archivstand als Social-Media-Beleg gefuehrt."
+        },
+        {
+          "code": "politische_meinungsaeusserung",
+          "label": "politische Meinungsaeusserung",
+          "definition": "Politische Aeusserung ohne eigenen Verfahrensstatus.",
+          "include": "Rede, Interview oder Stellungnahme mit Kontext.",
+          "exclude": "Darstellung als Tatsachenfeststellung oder Gerichtsentscheidung.",
+          "counterexample": "Eine politische Wertung ist nicht mit einer behördlichen Einstufung gleichzusetzen.",
+          "example": "Schematisch: Ein Interview wird mit Wortlaut und Kontext als politische Meinungsaeusserung dokumentiert."
+        }
+      ]
+    },
+    {
+      "id": "verbotsgruende",
+      "title": "18 Verbotsgründe",
+      "output": "CODEBOOK_VERBOTSGRUENDE_18.md",
+      "definition": "Die 18 Verbotsgründe bündeln Prüffelder. Sie sind keine gerichtlich anerkannten Verbotsgründe; Beleglage, Zurechnung und Verfahrensstatus bleiben getrennt.",
+      "values": [
+        {
+          "code": "VG-01",
+          "label": "Verfassungswidrige voelkische Zielsetzung",
+          "definition": "Bund/Land/JA/Vorfeld getrennt ausweisen; Bundesstatus nicht mit Landesstatus vermischen.",
+          "include": "Zuordnung zu Verfassungswidrige voelkische Zielsetzung nur mit den im Codebook genannten Art.-21-Feldern: menschenwuerde, demokratieprinzip, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Bund/Land/JA/Vorfeld getrennt ausweisen; Bundesstatus nicht mit Landesstatus vermischen.",
+          "example": "Schematisch: Ein Beleg zu VG-01 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "menschenwuerde",
+            "demokratieprinzip",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-02",
+          "label": "Systematische Hetze und Menschenfeindlichkeit",
+          "definition": "Zitatmenge nicht mit Rechtskraft verwechseln; Originalkontext und Akteursrolle je Finding zeigen.",
+          "include": "Zuordnung zu Systematische Hetze und Menschenfeindlichkeit nur mit den im Codebook genannten Art.-21-Feldern: menschenwuerde, darauf_ausgehen, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Zitatmenge nicht mit Rechtskraft verwechseln; Originalkontext und Akteursrolle je Finding zeigen.",
+          "example": "Schematisch: Ein Beleg zu VG-02 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "menschenwuerde",
+            "darauf_ausgehen",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-03",
+          "label": "Antisemitische Codes und Verschwoerungsnarrative",
+          "definition": "Chiffren wie Globalisten nur kontextsensibel codieren; nicht jede Verwendung automatisch antisemitisch.",
+          "include": "Zuordnung zu Antisemitische Codes und Verschwoerungsnarrative nur mit den im Codebook genannten Art.-21-Feldern: menschenwuerde, demokratieprinzip, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Chiffren wie Globalisten nur kontextsensibel codieren; nicht jede Verwendung automatisch antisemitisch.",
+          "example": "Schematisch: Ein Beleg zu VG-03 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "menschenwuerde",
+            "demokratieprinzip",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-04",
+          "label": "Verletzung universaler Menschenrechtsprinzipien",
+          "definition": "Rechtsargument und Tatsachenfinding trennen; Programme mit Seitenanker versehen.",
+          "include": "Zuordnung zu Verletzung universaler Menschenrechtsprinzipien nur mit den im Codebook genannten Art.-21-Feldern: menschenwuerde, rechtsstaatsprinzip, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Rechtsargument und Tatsachenfinding trennen; Programme mit Seitenanker versehen.",
+          "example": "Schematisch: Ein Beleg zu VG-04 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "menschenwuerde",
+            "rechtsstaatsprinzip",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-05",
+          "label": "Personelle Beteiligung an Terror-, Umsturz- und Reichsbuergerkomplexen",
+          "definition": "Individualtat ist nicht automatisch Parteihandeln; Funktion, Zeitraum, Parteireaktion und Organisationsbruecke codieren.",
+          "include": "Zuordnung zu Personelle Beteiligung an Terror-, Umsturz- und Reichsbuergerkomplexen nur mit den im Codebook genannten Art.-21-Feldern: rechtsstaatsprinzip, darauf_ausgehen, potentialitaet, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Individualtat ist nicht automatisch Parteihandeln; Funktion, Zeitraum, Parteireaktion und Organisationsbruecke codieren.",
+          "example": "Schematisch: Ein Beleg zu VG-05 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "rechtsstaatsprinzip",
+            "darauf_ausgehen",
+            "potentialitaet",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-06",
+          "label": "Beziehungen zu rechtsextremen Vorfeld- und Netzwerkstrukturen",
+          "definition": "Netzwerkgraph braucht Kantenbeleg: Person, Datum, Ereignis, Quelle, Kantenart.",
+          "include": "Zuordnung zu Beziehungen zu rechtsextremen Vorfeld- und Netzwerkstrukturen nur mit den im Codebook genannten Art.-21-Feldern: darauf_ausgehen, zurechnung, potentialitaet.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Netzwerkgraph braucht Kantenbeleg: Person, Datum, Ereignis, Quelle, Kantenart.",
+          "example": "Schematisch: Ein Beleg zu VG-06 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "darauf_ausgehen",
+            "zurechnung",
+            "potentialitaet"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-07",
+          "label": "Gewaltbereite und kampfsportorientierte Vorfeldmilieus",
+          "definition": "Keine Schutztruppenbehauptung ohne direkte Primärkette.",
+          "include": "Zuordnung zu Gewaltbereite und kampfsportorientierte Vorfeldmilieus nur mit den im Codebook genannten Art.-21-Feldern: potentialitaet, darauf_ausgehen, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Keine Schutztruppenbehauptung ohne direkte Primärkette.",
+          "example": "Schematisch: Ein Beleg zu VG-07 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "potentialitaet",
+            "darauf_ausgehen",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-08",
+          "label": "Waffenrecht, Bewaffnung und Sicherheitsrisiko",
+          "definition": "Bundesweite Statistik nur bei amtlicher Statistik; Einzelfälle nicht zur Gesamtpartei aufblasen.",
+          "include": "Zuordnung zu Waffenrecht, Bewaffnung und Sicherheitsrisiko nur mit den im Codebook genannten Art.-21-Feldern: rechtsstaatsprinzip, potentialitaet, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Bundesweite Statistik nur bei amtlicher Statistik; Einzelfälle nicht zur Gesamtpartei aufblasen.",
+          "example": "Schematisch: Ein Beleg zu VG-08 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "rechtsstaatsprinzip",
+            "potentialitaet",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-09",
+          "label": "Spionage-, Einflussnahme- und Fremdfinanzierungsrisiken im AfD-Umfeld",
+          "definition": "Ermittlungsstand, Anklage, Urteil, Rechtskraft und Parteizurechnung strikt trennen.",
+          "include": "Zuordnung zu Spionage-, Einflussnahme- und Fremdfinanzierungsrisiken im AfD-Umfeld nur mit den im Codebook genannten Art.-21-Feldern: rechtsstaatsprinzip, potentialitaet, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Ermittlungsstand, Anklage, Urteil, Rechtskraft und Parteizurechnung strikt trennen.",
+          "example": "Schematisch: Ein Beleg zu VG-09 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "rechtsstaatsprinzip",
+            "potentialitaet",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-10",
+          "label": "Sabotage parlamentarischer Gewaltenteilung und Verfahren",
+          "definition": "Presseanker durch Parlamentsprotokoll, Beschluss/Urteil und konkrete blockierte Funktion ergaenzen.",
+          "include": "Zuordnung zu Sabotage parlamentarischer Gewaltenteilung und Verfahren nur mit den im Codebook genannten Art.-21-Feldern: demokratieprinzip, rechtsstaatsprinzip, darauf_ausgehen.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Presseanker durch Parlamentsprotokoll, Beschluss/Urteil und konkrete blockierte Funktion ergaenzen.",
+          "example": "Schematisch: Ein Beleg zu VG-10 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "demokratieprinzip",
+            "rechtsstaatsprinzip",
+            "darauf_ausgehen"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-11",
+          "label": "Untergrabung demokratischer Wahlen, Parteienrecht und Verfahren",
+          "definition": "Botnetze und Wahlfaelschung nur mit Primärquellen; Finanzierungssanktionen sauber als Parteienrechtsbelege.",
+          "include": "Zuordnung zu Untergrabung demokratischer Wahlen, Parteienrecht und Verfahren nur mit den im Codebook genannten Art.-21-Feldern: demokratieprinzip, rechtsstaatsprinzip, potentialitaet.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Botnetze und Wahlfaelschung nur mit Primärquellen; Finanzierungssanktionen sauber als Parteienrechtsbelege.",
+          "example": "Schematisch: Ein Beleg zu VG-11 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "demokratieprinzip",
+            "rechtsstaatsprinzip",
+            "potentialitaet"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-12",
+          "label": "Delegitimierung und Einschuechterung von Justiz, Verfassungsschutz und Presse",
+          "definition": "Zulässige Institutionenkritik nicht mit verfassungsfeindlicher Delegitimierung verwechseln; Muster und Stellenwert codieren.",
+          "include": "Zuordnung zu Delegitimierung und Einschuechterung von Justiz, Verfassungsschutz und Presse nur mit den im Codebook genannten Art.-21-Feldern: demokratieprinzip, rechtsstaatsprinzip, darauf_ausgehen.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Zulässige Institutionenkritik nicht mit verfassungsfeindlicher Delegitimierung verwechseln; Muster und Stellenwert codieren.",
+          "example": "Schematisch: Ein Beleg zu VG-12 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "demokratieprinzip",
+            "rechtsstaatsprinzip",
+            "darauf_ausgehen"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-13",
+          "label": "Minderheitenrechte, Remigration und Entrechtungslogik",
+          "definition": "Correctiv nicht als alleiniger Datenanker; Partei- und Amtsquellen priorisieren.",
+          "include": "Zuordnung zu Minderheitenrechte, Remigration und Entrechtungslogik nur mit den im Codebook genannten Art.-21-Feldern: menschenwuerde, darauf_ausgehen, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Correctiv nicht als alleiniger Datenanker; Partei- und Amtsquellen priorisieren.",
+          "example": "Schematisch: Ein Beleg zu VG-13 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "menschenwuerde",
+            "darauf_ausgehen",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-14",
+          "label": "Diffamierung zivilgesellschaftlicher Akteure",
+          "definition": "Originalquellen und Kampagnenkontext staerker verdrahten.",
+          "include": "Zuordnung zu Diffamierung zivilgesellschaftlicher Akteure nur mit den im Codebook genannten Art.-21-Feldern: demokratieprinzip, darauf_ausgehen, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Originalquellen und Kampagnenkontext staerker verdrahten.",
+          "example": "Schematisch: Ein Beleg zu VG-14 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "demokratieprinzip",
+            "darauf_ausgehen",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-15",
+          "label": "Zugaenge von Verfassungsfeinden zu Parlament, Behoerden und Sicherheitsbereichen",
+          "definition": "Systematik erst aus Fallzahl, Muster, Parteireaktion und Zugangsebene herleiten.",
+          "include": "Zuordnung zu Zugaenge von Verfassungsfeinden zu Parlament, Behoerden und Sicherheitsbereichen nur mit den im Codebook genannten Art.-21-Feldern: rechtsstaatsprinzip, potentialitaet, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Systematik erst aus Fallzahl, Muster, Parteireaktion und Zugangsebene herleiten.",
+          "example": "Schematisch: Ein Beleg zu VG-15 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "rechtsstaatsprinzip",
+            "potentialitaet",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-16",
+          "label": "Unwille oder Unfaehigkeit zur innerparteilichen Abgrenzung",
+          "definition": "Präzisierte Sanktion ist nicht automatisch Billigung; Kenntnis, Reaktion, Funktion und Wiederholung codieren.",
+          "include": "Zuordnung zu Unwille oder Unfaehigkeit zur innerparteilichen Abgrenzung nur mit den im Codebook genannten Art.-21-Feldern: zurechnung, darauf_ausgehen, demokratieprinzip.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Präzisierte Sanktion ist nicht automatisch Billigung; Kenntnis, Reaktion, Funktion und Wiederholung codieren.",
+          "example": "Schematisch: Ein Beleg zu VG-16 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "zurechnung",
+            "darauf_ausgehen",
+            "demokratieprinzip"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-17",
+          "label": "Gerichtlich bestaetigte Beobachtungs- und Einstufungsachsen",
+          "definition": "Bund: rechtskraeftig Verdachtsfall; gesichert-Bund nur als eigene streitige Statusachse mit Stillhalte-/Eilverfahrenshinweis.",
+          "include": "Zuordnung zu Gerichtlich bestaetigte Beobachtungs- und Einstufungsachsen nur mit den im Codebook genannten Art.-21-Feldern: zurechnung, menschenwuerde, demokratieprinzip, rechtsstaatsprinzip.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Bund: rechtskraeftig Verdachtsfall; gesichert-Bund nur als eigene streitige Statusachse mit Stillhalte-/Eilverfahrenshinweis.",
+          "example": "Schematisch: Ein Beleg zu VG-17 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "zurechnung",
+            "menschenwuerde",
+            "demokratieprinzip",
+            "rechtsstaatsprinzip"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        },
+        {
+          "code": "VG-18",
+          "label": "Durchsetzungskraft: keine marginale Gruppierung",
+          "definition": "Finanzzahlen exakt berechnen; Lagebildzahlen nicht als Straftat-Zurechnung behandeln.",
+          "include": "Zuordnung zu Durchsetzungskraft: keine marginale Gruppierung nur mit den im Codebook genannten Art.-21-Feldern: potentialitaet, darauf_ausgehen, zurechnung.",
+          "exclude": "Keine automatische Gesamtparteizurechnung, kein Ersatz fuer Originalquelle, Pinpoint oder Verfahrensstatus.",
+          "counterexample": "Finanzzahlen exakt berechnen; Lagebildzahlen nicht als Straftat-Zurechnung behandeln.",
+          "example": "Schematisch: Ein Beleg zu VG-18 wird mit Originalquelle, Pinpoint, Akteur, Zurechnung und Status geprueft; der Repo-Status bleibt `BELEGT_UND_VERDRAHTET`.",
+          "article21_fields": [
+            "potentialitaet",
+            "darauf_ausgehen",
+            "zurechnung"
+          ],
+          "repo_status": "BELEGT_UND_VERDRAHTET"
+        }
+      ]
+    }
+  ]
+}

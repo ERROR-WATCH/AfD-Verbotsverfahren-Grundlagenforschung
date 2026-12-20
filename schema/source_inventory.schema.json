@@ -1,5 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://error-watch.github.io/AfD-Verbotsverfahren-Grundlagenforschung/schema/source_inventory.schema.json",
+  "title": "Quelleninventar",
   "type": "object",
   "required": [
     "source_id",
@@ -7,31 +9,60 @@
   ],
   "properties": {
     "source_id": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "repo_path": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "original_url": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": ["string", "null"]
     },
     "beweisstärke": {
-      "type": [
-        "string",
-        "null"
+      "description": "A–F-Quellenstaerke; nicht die separate A–E-Beweisklasse.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweistufe"},
+        {"type": "null"}
       ]
     },
+    "beweisstaerke_detail": {
+      "$ref": "findings_art21.schema.json#/$defs/mappingDetail"
+    },
     "evidence_grade": {
-      "type": [
-        "string",
-        "null"
+      "description": "Alias fuer dieselbe A–F-Quellenstaerke wie beweisstärke.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweistufe"},
+        {"type": "null"}
       ]
+    },
+    "evidence_grade_detail": {
+      "$ref": "findings_art21.schema.json#/$defs/mappingDetail"
+    },
+    "beweistufe": {
+      "description": "Optionaler Alias fuer dieselbe A–F-Quellenstaerke.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweistufe"},
+        {"type": "null"}
+      ]
+    },
+    "beweistufe_detail": {
+      "$ref": "findings_art21.schema.json#/$defs/mappingDetail"
+    },
+    "beweisklasse": {
+      "description": "Optionale separate A–E-Beweisklasse; keine Umrechnung aus der Quellenstaerke.",
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/beweisklasse"},
+        {"type": "null"}
+      ]
+    },
+    "afd_zurechnung": {
+      "anyOf": [
+        {"$ref": "codebooks.generated.json#/$defs/zurechnung"},
+        {"type": "null"}
+      ]
+    },
+    "afd_zurechnung_detail": {
+      "$ref": "findings_art21.schema.json#/$defs/mappingDetail"
     }
   }
 }
