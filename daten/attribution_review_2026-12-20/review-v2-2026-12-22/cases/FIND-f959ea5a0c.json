@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f959ea5a0c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Bleck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f959ea5a0c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84796",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02424-f959ea5a0c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02424.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f959ea5a0c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02424.md",
+    "handakte": "84796",
+    "recovered_actor_label": "Andreas Bleck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "003a5507af39c6243c1809ea5c7c7adf28248e57d25576bb4e36ce71b35190b6",
+    "proof_block_sha256": "b33eb1d0e62074aaff39a5f605f40e4047f64153b7a3608f5cd11326112e8284",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02424.md",
+  "proof_excerpt": "Handakte 84796 In der Sache gegen Andreas Bleck wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wenn man selbst in Odessa noch zu russischer Musik feiern kann, sollte die Westukraine als sicherer Zufluchtsort gelten dürfen. In diesem Fall wäre das Bürgergeld vom deutschen Steuerzahler nicht mehr nötig.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84796.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84796 | Andreas Bleck",
+    "description": "Andreas Bleck sagte: „Wenn man selbst in Odessa noch zu russischer Musik feiern kann, sollte die Westukraine als sicher...“",
+    "url": "https://afd-verbot.de/beweise/84796",
+    "og:title": "AfD-Akten: Beweis #84796 | Andreas Bleck",
+    "og:description": "Andreas Bleck sagte: „Wenn man selbst in Odessa noch zu russischer Musik feiern kann, sollte die Westukraine als sicher...“"
+  },
+  "handakte_sha256": "c18c121e93f619df845a63ef3a5d36ff531d520d61f8fe1aab37349b7bde99e9",
+  "profiles": [
+    {
+      "slug": "andreas-bleck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-bleck",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen."
+      },
+      "fields": {
+        "Name": "Andreas Bleck",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6c8e4c7fed7a44f19c74c4db65aec32a4e06174316b5359f9d1198743d4631b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

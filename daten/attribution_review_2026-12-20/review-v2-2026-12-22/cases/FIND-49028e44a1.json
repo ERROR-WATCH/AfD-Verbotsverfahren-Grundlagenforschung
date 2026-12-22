@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-49028e44a1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-49028e44a1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90813",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00036-49028e44a1",
+    "source_medium": "Buch: Nie zweimal in denselben Fluß",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00036.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-49028e44a1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00036.md",
+    "handakte": "90813",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a51910ea0eb539f3cea44865af78bcf635fa84f33858c710a9cdb1061d169e7a",
+    "proof_block_sha256": "bedf7d319b6f008a8450213931d9d34c387f9302cc75c5f244ad314877e83fbf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00036.md",
+  "proof_excerpt": "Handakte 90813 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus. Beweisstück „Vor allem eine neue politische Führung wird dann schwere moralische Spannungen auszuhalten haben: Sie ist den Interessen der autochthonen Bevölkerung verpflichtet und muß aller Voraussicht nach Maßnahmen ergreifen, die ihrem eigentlichen moralischen Empfinden zuwider laufen. […..] Ja, neben dem Schutz unserer nationalen und europäischen Außengrenzen wird ein großangelegtes Remigrationsprojekt notwendig sein. Und bei dem wird man, so fürchte ich, nicht um eine Politik der 'wohltemperierten Grausamkeit', wie es Peter Sloterdijk nannte, herumkommen. Das heißt, daß sich menschliche Härten und unschöne Szenen nicht immer vermeiden lassen werden. Man sollte seitens der staatlichen Exekutivorgane daher so human wie irgend möglich, aber auch so konsequent wie nötig vorgehen.“ Quelle: Buch: Nie zweimal in denselben Fluß",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90813.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90813 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Vor allem eine neue politische Führung wird dann schwere moralische Spannungen auszuhalten haben...“",
+    "url": "https://afd-verbot.de/beweise/90813",
+    "og:title": "AfD-Akten: Beweis #90813 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Vor allem eine neue politische Führung wird dann schwere moralische Spannungen auszuhalten haben...“"
+  },
+  "handakte_sha256": "cdaf9fd8b26660e7ebb01e2a708855018e14329ef32627fd6904c12952c5116b",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3c312dfb30",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3c312dfb30",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "71777",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02957-3c312dfb30",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02957.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02957.md",
+      "local_preamble_categories": "Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "e7a4323111b08dcb2e458851d8af53ffdcbdc0ccc0207dce51159d28a310d435",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=451",
+      "catalog_page": 451,
+      "catalog_row_sha256": "8d6f7c2ee837929f8c6263d2ef76409482f8b0f3f2cadde52dbebc0ed714e4c3",
+      "catalog_quote_sha256": "e7a4323111b08dcb2e458851d8af53ffdcbdc0ccc0207dce51159d28a310d435",
+      "proof_url": "https://afd-verbot.de/beweise/71777",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3c312dfb30",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02957.md",
+    "handakte": "71777",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e05d85590deded28ff40538bea0a5779e17407666d605d93794542260094097c",
+    "proof_block_sha256": "516d6b143b96f409c3895b279f523f0c9a6137c408d64d3e16b0ea124d676d81",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02957.md",
+  "proof_excerpt": "Handakte 71777 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Pauschale Agitation gegen Muslime. Beweisstück „Und ja, der in der Schule gelehrte Koran und der von den Salafisten verteilte ist derselbe.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/71777.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #71777 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Und ja, der in der Schule gelehrte Koran und der von den Salafisten verteilte ist derselbe.“",
+    "url": "https://afd-verbot.de/beweise/71777",
+    "og:title": "AfD-Akten: Beweis #71777 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Und ja, der in der Schule gelehrte Koran und der von den Salafisten verteilte ist derselbe.“"
+  },
+  "handakte_sha256": "82cb78c37dc5ed41fbb6b1e00eedbe02fabdb39058999e7b47d2f61e3a79a7be",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

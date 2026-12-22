@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-14c482ee5a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hannes Gnauck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-14c482ee5a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "11383",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03227-14c482ee5a",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03227.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-14c482ee5a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03227.md",
+    "handakte": "11383",
+    "recovered_actor_label": "Hannes Gnauck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/4/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "82df014aa9a5fcb5d228d43b38bbc035bfe15289db2ba7a9c29fa1ae87ef2dfa",
+    "proof_block_sha256": "6fbc1462cc801bd150059669bc77d33743e50d84f37ff294b59a3fff3457922a",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03227.md",
+  "proof_excerpt": "Handakte 11383 In der Sache gegen Hannes Gnauck wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/4/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien. Beweisstück „Eskalationsdiplomatie der Kartellparteien“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/11383.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #11383 | Hannes Gnauck",
+    "description": "Hannes Gnauck sagte: „Eskalationsdiplomatie der Kartellparteien“",
+    "url": "https://afd-verbot.de/beweise/11383",
+    "og:title": "AfD-Akten: Beweis #11383 | Hannes Gnauck",
+    "og:description": "Hannes Gnauck sagte: „Eskalationsdiplomatie der Kartellparteien“"
+  },
+  "handakte_sha256": "5c2f7509c118fa83ada54ac3916f268db4347ab7bb9843fa5102f0f3b95b5f13",
+  "profiles": [
+    {
+      "slug": "hannes-gnauck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hannes Gnauck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hannes Gnauck belegen.",
+        "url": "https://afd-verbot.de/personen/hannes-gnauck",
+        "og:title": "AfD-Verbot: Beweise gegen Hannes Gnauck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hannes Gnauck belegen."
+      },
+      "fields": {
+        "Name": "Hannes Gnauck",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e3e5163e5b6070a1929eaf14c7678834af706f378be3c3869ada44cf36e76302",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 952,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 53,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0952.txt",
+      "image_path": null,
+      "text_sha256": "8fa84b686fc6d5cd52c06bec586b060f502fddea8ed62d3b46755909e7f83d45",
+      "image_sha256": "d5fadc18e6a5cb542a6daf9338d33af6576584ed510bf40ae5da2d06c1c364ad",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 100.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 951,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 52,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0951.txt",
+      "image_path": null,
+      "text_sha256": "02f2594afbf11d81e5e1184ff70a01a374e589358666f8bf3ac7f008f14819cc",
+      "image_sha256": "eedd7253d363b00e82aa10fada50e7f4e44acc0e2184d5679448c5cc4d9dd8a4",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

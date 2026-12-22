@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1d242f0d25",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1d242f0d25",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62804",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00864-1d242f0d25",
+    "source_medium": "Landtagsrede, Videomittschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00864.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1d242f0d25",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00864.md",
+    "handakte": "62804",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8bf55d95fafe037305be4f6b30edb9b474878855e8828c4ac5ae7a5b8741bc6f",
+    "proof_block_sha256": null,
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00864.md",
+  "proof_excerpt": "Handakte 62804 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Es geht um finales Denken. Dieses finale Denken, das sucht man bei der Landesregierung im Allgemeinen und bei der Ministerin, Frau Denstädt, im Besonderen leider vergeblich. Es geht darum, dass Sie, sehr geehrte Ministerin, und Sie, sehr geehrte Landesregierungsmitglieder, einen Großteil der Sozialmigranten, die Sie nach Thüringen gelockt haben keine humane Entwicklungsperspektive geben können. Es geht um die Existenz unseres Sozialstaats. In NRW sind mittlerweile über 50% der Bürgergeldempfänger Asylzuwanderer. Es geht um importierten Antisemitismus vor dem Professor Schramm gerade in den letzten Tagen nochmal intensiv gewarnt hat. Ja, und es geht auch, und vor allem der AfD geht es auch um unsere Identität. Sehr geehrte Damen und Herren, Rot-Rot-Grün hat seit 8 Jahren um jeden illegalen Migranten für Thüringen gekämpft und tut es bis heute. [...] Auch Sie, sehr geehrte Ministerin Denstädt vertreten diese teure, zukunftsgefährdende, antideutsche Einwanderungspolitik.“ Quelle: Landtagsrede, Videomittschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62804.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62804 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Es geht um finales Denken. Dieses finale Denken, das sucht man bei der Landesregierung im Allgeme...“",
+    "url": "https://afd-verbot.de/beweise/62804",
+    "og:title": "AfD-Akten: Beweis #62804 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Es geht um finales Denken. Dieses finale Denken, das sucht man bei der Landesregierung im Allgeme...“"
+  },
+  "handakte_sha256": "5c1128f97ee6099a69649993e159a6db6b3064d54e74a1cf9e13d87d1d69866f",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

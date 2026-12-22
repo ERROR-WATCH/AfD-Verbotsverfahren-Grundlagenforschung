@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d6faaa5d52",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Egbert Ermer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d6faaa5d52",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79608",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03605-d6faaa5d52",
+    "source_medium": "Rede anlässlich des Besuchs des damaligen Bundesjustizministers Heiko Maas in Dresden, Videomitschnitt auf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03605.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d6faaa5d52",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03605.md",
+    "handakte": "79608",
+    "recovered_actor_label": "Egbert Ermer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.07.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "29fcc16bce26b2a2ef678a070d131eb32a0fa00e89070f503b306cc219dc4968",
+    "proof_block_sha256": "33e2e56190450728048529f68559ab6bbf6687f5014d3912bca310ef4054ab6a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03605.md",
+  "proof_excerpt": "Handakte 79608 In der Sache gegen Egbert Ermer wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.07.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „In dem Zusammenhang freue ich mich, dass am Samstag dieses hochstilisierte, böse Nazi-Rockkonzert in Thüringen [gemeint ist die rechtsextremistische Musikveranstaltung 'Rock gegen Überfremdung', die am 15. Juli 2017 im thüringischen Themar stattfand] – mit über 6.000 Leuten wohl noch mehr gekommen sind als überhaupt angenommen – ohne jegliche Vorfälle vonstattengegangen ist. So sieht deutscher Nationalstolz aus, Freunde [Applaus], so sieht Demonstration, so sieht Rockkonzert aus! [Johlen] Ich habe die Bilder nur kurz im Fernsehen verfolgt. Dort stand die Polizei ohne Helm, ganz entspannt im Umfeld derer und hat aufgepasst, dass nichts passiert. Das einzige, damit sie überhaupt was in die Presse bringen können, in ihre Lügenpresse, ist das, dass gesagt wurde, es sind 40 'Symbolvergehen' begangen worden. Also, da hatte mal einer irgendeinen verkehrten Aufnäher am Hemdsärmel und der nächste hatte vielleicht noch von der Mutti das Küchenmesser in der Hosentasche, das mussten sie natürlich auch noch finden, damit überhaupt irgendwas zustande kommen kann. Leute, und so muss unser Widerstand sein und bleiben. Wir lassen uns nicht provozieren, um hier in irgendwelche gestellten Fallen zu laufen [Applaus].“ Quelle: Rede anlässlich des Besuchs des damaligen Bundesjustizministers Heiko Maas in Dresden, Videomitschnitt auf Youtube vom 17.07.2017, Kanal: Für Gerechtigkeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79608.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79608 | Egbert Ermer",
+    "description": "Egbert Ermer sagte: „In dem Zusammenhang freue ich mich, dass am Samstag dieses hochstilisierte, böse Nazi-Rockkonzer...“",
+    "url": "https://afd-verbot.de/beweise/79608",
+    "og:title": "AfD-Akten: Beweis #79608 | Egbert Ermer",
+    "og:description": "Egbert Ermer sagte: „In dem Zusammenhang freue ich mich, dass am Samstag dieses hochstilisierte, böse Nazi-Rockkonzer...“"
+  },
+  "handakte_sha256": "ffd04dfc1aa055828bc51364ed6e5250f2d4af187db44e7f554a60987243966a",
+  "profiles": [
+    {
+      "slug": "egbert-ermer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Egbert Ermer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Egbert Ermer belegen.",
+        "url": "https://afd-verbot.de/personen/egbert-ermer",
+        "og:title": "AfD-Verbot: Beweise gegen Egbert Ermer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Egbert Ermer belegen."
+      },
+      "fields": {
+        "Name": "Egbert Ermer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "6d194140998f3fc9b8796a548c489d1602ade7596c43e352bfeb7172a4c586ae",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

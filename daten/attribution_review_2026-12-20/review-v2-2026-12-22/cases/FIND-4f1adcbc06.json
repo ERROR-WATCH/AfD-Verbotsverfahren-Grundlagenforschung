@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4f1adcbc06",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kristin Brinker",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4f1adcbc06",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55583",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02055-4f1adcbc06",
+    "source_medium": "Artikel in: Blauer Bote",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02055.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f1adcbc06",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02055.md",
+    "handakte": "55583",
+    "recovered_actor_label": "Kristin Brinker",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Sommer/Herbst2022",
+    "date_precision": "period_or_text_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a038614c393a5475d075af56eaa8ce0699fdc172378bb329e230042eb63c1738",
+    "proof_block_sha256": "81425e48734db2bcd8ebcd2ce7a0864e4297a45d341016bfec88819d84b86673",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02055.md",
+  "proof_excerpt": "Handakte 55583 In der Sache gegen Kristin Brinker wird in diesem Zusammenhang der Verdacht erhoben, am/im Sommer/Herbst2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Fast eine Million Ukrainer sind in unser Land geflüchtet, und wir haben uns entschieden, ihnen zu helfen. Denn im Unterschied zu 2015 handelt es sich bei ihnen tatsächlich um Kriegs­flüchtlinge.“ Quelle: Artikel in: Blauer Bote",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55583.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55583 | Kristin Brinker",
+    "description": "Kristin Brinker sagte: „Fast eine Million Ukrainer sind in unser Land geflüchtet, und wir haben uns entschieden, ihnen z...“",
+    "url": "https://afd-verbot.de/beweise/55583",
+    "og:title": "AfD-Akten: Beweis #55583 | Kristin Brinker",
+    "og:description": "Kristin Brinker sagte: „Fast eine Million Ukrainer sind in unser Land geflüchtet, und wir haben uns entschieden, ihnen z...“"
+  },
+  "handakte_sha256": "cb6b5a52d97ae207ecfe4887d88b9ffc20a844d110ab0bb4fc75e70b380fa016",
+  "profiles": [
+    {
+      "slug": "kristin-brinker",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kristin Brinker",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kristin Brinker belegen.",
+        "url": "https://afd-verbot.de/personen/kristin-brinker",
+        "og:title": "AfD-Verbot: Beweise gegen Kristin Brinker",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kristin Brinker belegen."
+      },
+      "fields": {
+        "Name": "Kristin Brinker",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzende eines Landesverbands (Berlin)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "653171de37a79cf19369aad5c4ad43d6d3a761d25d2dcff52803cb2a257fce47",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

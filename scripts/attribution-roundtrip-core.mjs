@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { reviewPayload } from './apply-attribution-resolutions.mjs';
 
 export const ATTRIBUTION_BASELINE_COMMIT = '546f7ca3c220101d9a0934fe115a1262e1b10386';
 export const ATTRIBUTION_BASELINE_SHA256 = 'ac92c3666a94e83d29dac558ddd4fb7c7a43b1c1d819eed7f62363bb59307b51';
@@ -44,6 +45,9 @@ export function restoreAttributionRows({ baseline, current, reviewDir, debug = f
     field,
     { config, rules: new Map(config.rules.map(rule => [rule.original, rule])) },
   ]));
+  const resolutionPath = path.join(reviewDir, 'attribution-resolutions-2026-12-22.json');
+  const resolutionDocument = fs.existsSync(resolutionPath) ? readJson(resolutionPath) : null;
+  const attributionResolutions = resolutionDocument?.resolutions || {};
 
   if (baseline.length !== current.length) throw new Error(`Zeilenzahl abweichend: ${baseline.length} != ${current.length}`);
   const changedIds = [];
@@ -65,7 +69,18 @@ export function restoreAttributionRows({ baseline, current, reviewDir, debug = f
         markChanged(copy.finding_id, `manual-mapping ${JSON.stringify({ actualCode: copy.afd_zurechnung, expectedCode: expected.afd_zurechnung, actualDetail: detail, expectedDetail: expected.afd_zurechnung_detail })}`);
       }
     }
-    if (detail && Object.hasOwn(detail, 'original')) {
+    if (detail?.mapping_status === 'reviewed') {
+      const resolution = attributionResolutions[copy.finding_id];
+      const expectedReview = resolution && resolutionDocument ? reviewPayload(resolution, resolutionDocument.reviewed_at) : null;
+      if (!resolution || copy.afd_zurechnung !== resolution.code || detail.reason !== resolution.reason || JSON.stringify(canonical(detail.review)) !== JSON.stringify(canonical(expectedReview))) {
+        markChanged(copy.finding_id, 'reviewed-resolution-check');
+      }
+      if (Object.hasOwn(detail, 'original')) {
+        if (detail.added) delete copy.afd_zurechnung;
+        else copy.afd_zurechnung = detail.original;
+        delete copy.afd_zurechnung_detail;
+      }
+    } else if (detail && Object.hasOwn(detail, 'original')) {
       const migration = migrationByField.afd_zurechnung;
       const rule = migration.rules.get(detail.original);
       const expectedCode = rule?.code ?? null;

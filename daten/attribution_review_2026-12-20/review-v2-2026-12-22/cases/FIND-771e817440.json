@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-771e817440",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mariana Iris Harder-Kühnel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-771e817440",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86849",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02368-771e817440",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02368.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-771e817440",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02368.md",
+    "handakte": "86849",
+    "recovered_actor_label": "Mariana Iris Harder-Kühnel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a5db3eeb782d3fd22dff25514f1beac5b98ffec94bbd59b77efef62e8101309a",
+    "proof_block_sha256": "f4831ce162767af9223bd67134a0f4d0e6f2018bc3cef763c99a962fe0f0f511",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02368.md",
+  "proof_excerpt": "Handakte 86849 In der Sache gegen Mariana Iris Harder-Kühnel wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Deutschland darf nicht länger zu einem multikulturellen Versuchslabor verkommen; denn es verträgt diese importierten Konflikte nicht. Es muss sich endlich wieder auf seine Kultur und Tradition besinnen. Deutschland muss endlich wieder deutsch werden.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86849.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86849 | Mariana Iris Harder-Kühnel",
+    "description": "Mariana Iris Harder-Kühnel sagte: „Deutschland darf nicht länger zu einem multikulturellen Versuchslabor verkommen; denn es verträ...“",
+    "url": "https://afd-verbot.de/beweise/86849",
+    "og:title": "AfD-Akten: Beweis #86849 | Mariana Iris Harder-Kühnel",
+    "og:description": "Mariana Iris Harder-Kühnel sagte: „Deutschland darf nicht länger zu einem multikulturellen Versuchslabor verkommen; denn es verträ...“"
+  },
+  "handakte_sha256": "c4d3a320b591ae682fe35fb0544542750c0626d58584aef4ac7b2ea678b49c4c",
+  "profiles": [
+    {
+      "slug": "mariana-iris-harder-kuehnel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mariana Iris Harder-Kühnel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mariana Iris Harder-Kühnel belegen.",
+        "url": "https://afd-verbot.de/personen/mariana-iris-harder-kuehnel",
+        "og:title": "AfD-Verbot: Beweise gegen Mariana Iris Harder-Kühnel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mariana Iris Harder-Kühnel belegen."
+      },
+      "fields": {
+        "Name": "Mariana Iris Harder-Kühnel",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "8af3e37e4aa3ba382a65812a9f11ddc3dc96e04cc1de36e0009f81ead51d8f57",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

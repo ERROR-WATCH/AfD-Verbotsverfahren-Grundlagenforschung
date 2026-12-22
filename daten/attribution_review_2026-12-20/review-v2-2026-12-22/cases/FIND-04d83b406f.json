@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-04d83b406f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-04d83b406f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "17255",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00460-04d83b406f",
+    "source_medium": "Artikel auf Spiegel.de vom 26.05.2020",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00460.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-04d83b406f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00460.md",
+    "handakte": "17255",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2016",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "eb722a99d730c328bbbf7215161f96be1a2dd054af91554196320461e8c294ea",
+    "proof_block_sha256": "97f7cb0d8e8758bee06dc2de1b96dd83e8c7b23a0bdbd0dbbb7094a0b7e3f254",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00460.md",
+  "proof_excerpt": "Handakte 17255 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im 2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „... parlamentarischer Staat, oder wie auch immer diese Demokratie heißt, ... die wollen wir ja aber gar nicht. Die wollen wir doch abschaffen.“ Quelle: Artikel auf Spiegel.de vom 26.05.2020 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/17255.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #17255 | Enrico Komning",
+    "description": "Enrico Komning sagte: „... parlamentarischer Staat, oder wie auch immer diese Demokratie heißt, ... die wollen wir ja a...“",
+    "url": "https://afd-verbot.de/beweise/17255",
+    "og:title": "AfD-Akten: Beweis #17255 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: „... parlamentarischer Staat, oder wie auch immer diese Demokratie heißt, ... die wollen wir ja a...“"
+  },
+  "handakte_sha256": "c31e253dd81731a19efe8e7b199fdce64318cb848c7e468385078ef71ea34fb3",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-eab02d93a6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Benjamin Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eab02d93a6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30651",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00068-eab02d93a6",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00068.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eab02d93a6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00068.md",
+    "handakte": "30651",
+    "recovered_actor_label": "Benjamin Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.06.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "53eddaf4eb531ffc2ab5f72a13a7f8c1ceb8be941f6d5bdf3fed14ecc2fde3e1",
+    "proof_block_sha256": "da05140a05891a6fd4abe012f6de4837ef2cc77beaf4864edfb9571f9ef2a9c9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00068.md",
+  "proof_excerpt": "Handakte 30651 In der Sache gegen Benjamin Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.06.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Deutschland muss das Land der Deutschen bleiben, das Land derjenigen, die hier seit Generationen leben, arbeiten, Steuern zahlen, die dieses Land aufgebaut haben und es erhalten wollen, die es lieben und wertschätzen, die unsere Kultur leben und unsere Sprache sprechen, die hier ihre Kinder aufwachsen sehen wollen, die unsere Freiheit schätzen und verteidigen wollen, die gerne Deutsche sind und Deutsche bleiben wollen. Mit anderen Worten: Deutschland den Deutschen!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30651.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30651 | Benjamin Nolte",
+    "description": "Benjamin Nolte sagte: „Deutschland muss das Land der Deutschen bleiben, das Land derjenigen, die hier seit Generationen ...“",
+    "url": "https://afd-verbot.de/beweise/30651",
+    "og:title": "AfD-Akten: Beweis #30651 | Benjamin Nolte",
+    "og:description": "Benjamin Nolte sagte: „Deutschland muss das Land der Deutschen bleiben, das Land derjenigen, die hier seit Generationen ...“"
+  },
+  "handakte_sha256": "ff0617f010095dd8f67a596bc568efd9eafb41a91a204cea24b167ec687a8320",
+  "profiles": [
+    {
+      "slug": "benjamin-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Benjamin Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Benjamin Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/benjamin-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Benjamin Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Benjamin Nolte belegen."
+      },
+      "fields": {
+        "Name": "Benjamin Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa87fe5da16d770b69f1532d8d77f031d146fa365c572e39fe17fdd9c4641e1f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

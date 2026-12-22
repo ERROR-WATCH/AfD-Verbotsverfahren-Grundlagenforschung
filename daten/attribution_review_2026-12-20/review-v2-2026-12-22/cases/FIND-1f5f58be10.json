@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1f5f58be10",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1f5f58be10",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75562",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00123-1f5f58be10",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00123.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1f5f58be10",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00123.md",
+    "handakte": "75562",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "048062d2809a9544764b2e842f673f0035da09d44f2c3247c9dde9811b38ec1f",
+    "proof_block_sha256": "b03c00a0ae30aa022b0317cd48719cb313f6caa1550a13984cd0355fa4e65991",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00123.md",
+  "proof_excerpt": "Handakte 75562 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der NS-Verbrechen. Beweisstück „Der 8. Mai hat nicht das Potential zu einem Feiertag, weil er ein ambivalenter Tag ist. Für die KZ-Insassen ist er ein Tag der Befreiung gewesen. Aber es war auch ein Tag der absoluten Niederlage, ein Tag des Verlusts von großen Teilen Deutschlands und des Verlusts der Gestaltungsmöglichkeit. Es gibt Positives am 8. Mai, aber die in Berlin vergewaltigten Frauen werden das ganz anders sehen als der KZ-Insasse. Man kann den 8. Mai nicht zum Glückstag für Deutschland machen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75562.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75562 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Der 8. Mai hat nicht das Potential zu einem Feiertag, weil er ein ambivalenter Tag ist. Für die ...“",
+    "url": "https://afd-verbot.de/beweise/75562",
+    "og:title": "AfD-Akten: Beweis #75562 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Der 8. Mai hat nicht das Potential zu einem Feiertag, weil er ein ambivalenter Tag ist. Für die ...“"
+  },
+  "handakte_sha256": "a9bea768a4776941acf8dae0ec5857b4194a0dbdbe39d73e94e28d17dd0dd39b",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

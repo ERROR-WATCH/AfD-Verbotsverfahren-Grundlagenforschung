@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fbaea53456",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fbaea53456",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84284",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01488-fbaea53456",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01488.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fbaea53456",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01488.md",
+    "handakte": "84284",
+    "recovered_actor_label": "Niedersachsen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2019",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "56f600e63cf146d3a6be362ac2a4f8cacba8389ceacf88a33cd9acc94a3d7d58",
+    "proof_block_sha256": "bcb6222413c629f1d9f3f5d20dcbf06d111c4d96645156bc63b52a9763714d99",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01488.md",
+  "proof_excerpt": "Handakte 84284 In der Sache gegen Niedersachsen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus, Verachtung von Andersdenkenden. Beweisstück „Linke Gewalt entschieden bekämpfen. Die Altparteien haben den Kampf gegen den Linksextremismus nicht nur aufgegeben. Sie haben ihn in den letzten Jahren nicht einmal geführt. Der Linksextremismus überschreitet zunehmend die Schwelle zum Linksterrorismus. Wir fordern daher verstärkte Anstrengungen im Kampf gegen den Linksextremismus. Der Staat drückt schon lange ein Auge zu, wenn es um Gewalt von links geht.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84284.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84284 | Niedersachsen Landesvorstand",
+    "description": "Niedersachsen Landesvorstand sagte: „Linke Gewalt entschieden bekämpfen. Die Altparteien haben den Kampf gegen den Linksextremismus n...“",
+    "url": "https://afd-verbot.de/beweise/84284",
+    "og:title": "AfD-Akten: Beweis #84284 | Niedersachsen Landesvorstand",
+    "og:description": "Niedersachsen Landesvorstand sagte: „Linke Gewalt entschieden bekämpfen. Die Altparteien haben den Kampf gegen den Linksextremismus n...“"
+  },
+  "handakte_sha256": "b50f10b89ade946efdcbe3e95099d529204611eac76cb982bad3b94e30f2fe19",
+  "profiles": [
+    {
+      "slug": "niedersachsen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/niedersachsen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Niedersachsen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa31904f80ee4e8a3d67e42090c6304860ade8eb693452347153e1c6f545f262",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

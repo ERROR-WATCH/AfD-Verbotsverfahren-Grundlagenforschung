@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-1a33e8ce94",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1a33e8ce94",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33359",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01992-1a33e8ce94",
+    "source_medium": "Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01992.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1a33e8ce94",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01992.md",
+    "handakte": "33359",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.06.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7ad9dd8b152869a88bd232340933d0d0294ac947d902c2e09bf9ddfb4f4fde5a",
+    "proof_block_sha256": "3b355b24e6c2bc92df1a7fd621ee8a826aaf4b2b7280b1bdf043aefedbbc2d83",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01992.md",
+  "proof_excerpt": "Handakte 33359 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.06.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns gefragt, ob wir in einem Vielvölkerstaat aufgehen wollen, und doch zahlen wir jeden Tag die Zeche für diesen Irrsinn.“ Quelle: Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33359.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33359 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns g...“",
+    "url": "https://afd-verbot.de/beweise/33359",
+    "og:title": "AfD-Akten: Beweis #33359 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns g...“"
+  },
+  "handakte_sha256": "cff531f4cf5c5044903ec272ec6e395253325e5cb9bbf102e5067d2b921c6858",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns gefragt, ob wir in einem Vielvölkerstaat aufgehen wollen, und doch zahlen wir jeden Tag die Zeche für diesen Irrsinn. D",
+      "context": "deutschen Volkes weiter tragen oder zulassen, dass seine Bedeutung mehr und mehr auf die eines identitätslosen Territoriums zurückgestutzt wird. Dazu zählt aber auch im Felde der regulierten und wirtschaftlich sinnvollen Migration nach dem Vorbild Kanadas, klarzustellen, dass der Fortbestand unseres Volkes ohne Wenn und Aber über wirtschaftlichen Zielen stehen muss.“ (Bl. 820 GA des Verfahrens 13 K 208/20)\n\n\n304\nAuch dort kommt ein ethnisches Volksverständnis zum Vorschein und wird der Fortbestand durch Einwanderung infrage gestellt.\n\n\n305\nDie in den Gerichtsakten und Verwaltungsvorgängen dokumentierten Beiträge des niedersächsischen Landesverbandes der JA können unerwähnt bleiben, da der Landesverband vor dem maßgeblichen Zeitpunkt, nämlich im November 2018, aufgelöst worden ist.\n\n\n306\nSchließlich bekennen sich auch weitere exponierte Repräsentanten der JA ausdrücklich zu einem völkisch-ethnischen Volksverständnis. So sprach etwa der damalige Vorsitzende des Bremer Landesverbandes Teske in einer Twitter-Nachricht unter dem Hashtag „Remigration“ vom 15. Februar 2017, der „große Austausch“ sei Wirklichkeit (Belegsammlung I, Bl. 3950, 4246).\n\n\n307\nDer damalige hessische Landesvorsitzende der JA und Abgeordnete der Fraktion der Klägerin Nolte sprach am 10. Juni 2017 auf seiner Facebook-Seite, dass die „Altparteien [...] nichts weniger als die Abschaffung unserer Nation“ betrieben (Belegsammlung I Bl. 3886). In einer Rede am 19. Juni 2017 legte er einen ethnischen Volksbegriff zugrunde:\n\n\n308\n„Man will uns anerziehen, dass Nationalität, Geschlecht und sexuelle Orientierung selbst wählbare Beliebigkeiten seien, sodass sie sich wie ein Kleidungsstil nach Trends und den Erwartungen anderer richten könnten. Es ist kein Volk von Natur aus schlicht, auch das Deutsche nicht.[...] und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns gefragt, ob wir in einem Vielvölkerstaat aufgehen wollen, und doch zahlen wir jeden Tag die Zeche für diesen Irrsinn. Dass wir zu uns selbst und unserer Kultur und unserer Nation stehen, ist erste Voraussetzung dafür, Einwanderer überhaupt erfolgreich integrieren zu können. Es ist richtig, zu sagen, dass wir nach etwas Natürlichem und ganz und gar Gesundem streben, wenn wir die deutsche Identität entkrampfen wollen. Aber das wäre noch zu kurz gegriffen. Dass wir uns unserer Identität, unseres Volkes und unseres kulturellen Erbes bewusst sind, ist unabdingbare Grundlage für einen lebensfähigen deutschen Staat.[...] und obwohl wir unseren Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächlich bereichern wollen, nicht verschließen, sagen wir doch ganz klar, dass jede Politik darauf ausgerichtet sein muss, dass das deutsche Volk in diesem Lande immer die Mehrheit stellt.“ (Gutachten I, S. 256 f., Belegsammlung I Bl. 3887-3889).\n\n\n309\nEr stellt klar, dass in seinen Augen zwischen Migranten und Deutschen ein unüberbrückbarer Unterschied liegt. Wenn er sich dagegen wendet, dass Nationalität, Geschlecht und sexuelle Orientierung selbst wählbare Beliebigkeiten seien, kann dies im Kontext mit den Beispielen Geschlecht und sexuelle Orientierung nur so verstanden werden, dass auch die Nationalität nach seiner Lesart angeboren und unveränderlich ist. Ausländern ist damit der Zugang zum deutschen Volk verwehrt.\n\n\n310\nDa damalige Landesvorsitzende in Sachsen der JA, Matthias Scholz, prangerte auf einer Kundgebung der JA am 24. März 2018 in Dresden Einwanderung als „Multikulti-Kriminalität“ an:\n\n\n311\n„Doch die Multikulti-Kriminalität ist nur ein Symptom, ein Symptom einer falschen Ideologie der Selbstaufgabe. Die Auswüchse der 68er haben unter dem Schleier der Gleichberechtigung ihren krankhaften Geist der Gleichmacherei Stück für Stück in den Geist unseres Volkes gesät. Dem Vo",
+      "dossier_pinpoint": "Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

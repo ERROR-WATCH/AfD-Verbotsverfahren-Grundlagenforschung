@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7841a270cd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Maier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7841a270cd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42019",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02001-7841a270cd",
+    "source_medium": "Rede bei Veranstaltung in Dresden, Artikel in: WELT Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02001.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7841a270cd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02001.md",
+    "handakte": "42019",
+    "recovered_actor_label": "Jens Maier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Januar 2017",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "97cb839962cdab693c77e3948eaf08b02f3108e5ffa8ee47370c7b007babd954",
+    "proof_block_sha256": "7b76351bbcd9d3d12d10eb8ebc4ef6824073ffe7aaff7843199e9cceb98d385f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02001.md",
+  "proof_excerpt": "Handakte 42019 In der Sache gegen Jens Maier wird in diesem Zusammenhang der Verdacht erhoben, am/im Januar 2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus. Beweisstück „Viele haben die NPD deshalb gewählt, weil dies die einzige Partei war, die immer entschlossen, zu Deutschland gestanden hat.“ Quelle: Rede bei Veranstaltung in Dresden, Artikel in: WELT Online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42019.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42019 | Jens Maier",
+    "description": "Jens Maier sagte: „Viele haben die NPD deshalb gewählt, weil dies die einzige Partei war, die immer entschlossen, z...“",
+    "url": "https://afd-verbot.de/beweise/42019",
+    "og:title": "AfD-Akten: Beweis #42019 | Jens Maier",
+    "og:description": "Jens Maier sagte: „Viele haben die NPD deshalb gewählt, weil dies die einzige Partei war, die immer entschlossen, z...“"
+  },
+  "handakte_sha256": "59c36cf3ac4dcd12a276b3d735e0a66d9a04569b4a55e1414b7db36f5999df76",
+  "profiles": [
+    {
+      "slug": "jens-maier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen.",
+        "url": "https://afd-verbot.de/personen/jens-maier",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen."
+      },
+      "fields": {
+        "Name": "Jens Maier",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9da09497fc8860d33c3167a48b16a85a820c5d0f337280e306c70210e0cef6b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

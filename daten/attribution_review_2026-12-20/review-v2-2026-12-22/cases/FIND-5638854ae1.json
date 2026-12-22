@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5638854ae1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5638854ae1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35978",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03190-5638854ae1",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03190.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5638854ae1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03190.md",
+    "handakte": "35978",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.02.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fe735dd522d91cf49d4d9ce882b40fd84f0a1055a5b9a028ee42232b7a88d6d5",
+    "proof_block_sha256": "5366caf0c24b32432051a058565d479530052a44b084731d66a78a7a71f60ca8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03190.md",
+  "proof_excerpt": "Handakte 35978 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.02.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Da muss man sich eben fragen, wo die wirklichen Verfassungsfeinde sitzen. Sie sitzen dort auf der Regierungsbank und hier bei Ihnen in der Ampelkoalition.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35978.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35978 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Da muss man sich eben fragen, wo die wirklichen Verfassungsfeinde sitzen. Sie sitzen dort auf der...“",
+    "url": "https://afd-verbot.de/beweise/35978",
+    "og:title": "AfD-Akten: Beweis #35978 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Da muss man sich eben fragen, wo die wirklichen Verfassungsfeinde sitzen. Sie sitzen dort auf der...“"
+  },
+  "handakte_sha256": "9f26ae78578d8a37c4421fa23044ff97ffec84668844454a22de2b6bb1699b0d",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

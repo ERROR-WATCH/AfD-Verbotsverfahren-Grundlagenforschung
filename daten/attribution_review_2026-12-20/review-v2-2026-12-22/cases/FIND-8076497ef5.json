@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8076497ef5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roland Hartwig",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8076497ef5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35866",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Diffamierung demokratischer Parteien",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03413-8076497ef5",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03413.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03413.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien",
+      "local_proof_sha256": "1ccb3640490ff2ea124e2bc5aa6fae833ae7c956ffce984a067f7822330fefdb",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=543",
+      "catalog_page": 543,
+      "catalog_row_sha256": "c755a499e9fbad152fa64413b8efdcdb7ae7c1137a815b376e4de1e03e058681",
+      "catalog_quote_sha256": "1ccb3640490ff2ea124e2bc5aa6fae833ae7c956ffce984a067f7822330fefdb",
+      "proof_url": "https://afd-verbot.de/beweise/35866",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8076497ef5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03413.md",
+    "handakte": "35866",
+    "recovered_actor_label": "Roland Hartwig",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "dddc6758a2b36a795a8d287fc6e3c513cc10e671e2b9ca1ad28a3da1bfefd168",
+    "proof_block_sha256": "7ecd04aabf5194c781c27e16cf09260e44053ca5233a9fbac9bd212c70bcea0c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03413.md",
+  "proof_excerpt": "Handakte 35866 In der Sache gegen Roland Hartwig wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Aber Sie müssen doch selbst einmal drüber nachdenken, was Ihr Vorgehen mit dem gesellschaftlichen Klima zu tun hat, in dem Mord an Walter Lübcke und die schrecklichen Anschläge in Hanau und Halle überhaupt möglich wurden. Wenn in Frankfurt ein Kind vor einen Zug gestoßen wird, dann geht man schnell zum Tagesgeschehen über. Der Täter sei psychisch krank gewesen, heißt es dann. Wenn in Hanau ein psychisch Kranker Menschen erschießt, wird daraus rechter Terrorismus.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35866.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35866 | Roland Hartwig",
+    "description": "Roland Hartwig sagte: „Aber Sie müssen doch selbst einmal drüber nachdenken, was Ihr Vorgehen mit dem gesellschaftlich...“",
+    "url": "https://afd-verbot.de/beweise/35866",
+    "og:title": "AfD-Akten: Beweis #35866 | Roland Hartwig",
+    "og:description": "Roland Hartwig sagte: „Aber Sie müssen doch selbst einmal drüber nachdenken, was Ihr Vorgehen mit dem gesellschaftlich...“"
+  },
+  "handakte_sha256": "6d03b24377372c676e78a7506e72a2f32d319aa8063248335fbdc15d95e18c29",
+  "profiles": [
+    {
+      "slug": "roland-hartwig",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roland Hartwig",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Hartwig belegen.",
+        "url": "https://afd-verbot.de/personen/roland-hartwig",
+        "og:title": "AfD-Verbot: Beweise gegen Roland Hartwig",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Hartwig belegen."
+      },
+      "fields": {
+        "Name": "Roland Hartwig",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2e9c4d29903d2c01d24cc55337641d0abc8ccd6fde5e8129be68dee299d41036",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

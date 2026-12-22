@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4035d4fdfe",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4035d4fdfe",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36428",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03313-4035d4fdfe",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03313.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03313.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit",
+      "local_proof_sha256": "ae071f9b464784b27c09ed1cc9554f5a58f1008820509119f7ce19484278b25a",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=533",
+      "catalog_page": 533,
+      "catalog_row_sha256": "87fd7361c00b905a8ffd9561bb73f068d3960bc6aa0fd7477fb964483e6231f0",
+      "catalog_quote_sha256": "ae071f9b464784b27c09ed1cc9554f5a58f1008820509119f7ce19484278b25a",
+      "proof_url": "https://afd-verbot.de/beweise/36428",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4035d4fdfe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03313.md",
+    "handakte": "36428",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d0e02a11c4691722f7c7a400074c0283d14e201e99ee592acfc70177707b6c95",
+    "proof_block_sha256": "911c8c96c43715ad523e6f426883b2a47571fb36c3b4c539034d9d7dbba3bf0d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03313.md",
+  "proof_excerpt": "Handakte 36428 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Ginge es Ihnen tatsächlich in erster Linie um die Pandemiebekämpfung, hätten Sie längst geeignete und zielgerichtete Maßnahmen ergreifen können. [...] Sie wollen mit diesem Gesetz etwas anderes: den endlosen Bundes-Lockdown, obwohl fünf Monate Wellenbrecher-Lockdown mehr als genug gezeigt haben, dass dieses primitive Rezept überhaupt nicht funktioniert. [...] Die Bürger verlieren das Vertrauen in einen Staat, der mit Polizeikommandos Rentnergeburtstage stürmt und Kinder vom Bolzplatz jagt, aber Drogenhändler im Park gewähren lässt. Die Bürger verlieren das Vertrauen in einen Staat, dessen Polizisten Erholungssuchende in Parks mit Zollstöcken schikanieren, aber bei Clan- Großhochzeiten untätig danebenstehen müssen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36428.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36428 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Ginge es Ihnen tatsächlich in erster Linie um die Pandemiebekämpfung, hätten Sie längst geeig...“",
+    "url": "https://afd-verbot.de/beweise/36428",
+    "og:title": "AfD-Akten: Beweis #36428 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Ginge es Ihnen tatsächlich in erster Linie um die Pandemiebekämpfung, hätten Sie längst geeig...“"
+  },
+  "handakte_sha256": "0e8f501f06a087a7b9da7b52cef5063a0e7478fa34023af70a1eac81b6c120fd",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

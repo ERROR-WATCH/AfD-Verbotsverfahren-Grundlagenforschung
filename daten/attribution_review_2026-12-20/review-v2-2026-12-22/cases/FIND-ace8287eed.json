@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ace8287eed",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ace8287eed",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68768",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00831-ace8287eed",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00831.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ace8287eed",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00831.md",
+    "handakte": "68768",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "November 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2cc9a56f7d2b4c3f5e798b43d971f43aa8f680128087f4d893ebefa6f2922a87",
+    "proof_block_sha256": "67cfc9a68b32c6e8562e3091f8a9a16559447d1eb7e01faac95502a84ad412c9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00831.md",
+  "proof_excerpt": "Handakte 68768 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im November 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Angriff auf die Kunstfreiheit. Beweisstück „Dass ausgleichend zu avantgardistischen Aufführungen auch identitätsstiftende Stücke zur Besinnung auf die deutsche Leitkultur angeboten werden sollen, kann nicht verwerflich sein.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68768.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68768 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: „Dass ausgleichend zu avantgardistischen Aufführungen auch identitätsstiftende Stücke zur Besin...“",
+    "url": "https://afd-verbot.de/beweise/68768",
+    "og:title": "AfD-Akten: Beweis #68768 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: „Dass ausgleichend zu avantgardistischen Aufführungen auch identitätsstiftende Stücke zur Besin...“"
+  },
+  "handakte_sha256": "895fd3689c686efdb50f4f88279ae1254b1eaf26f19c72317be4207b8a77e1bb",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

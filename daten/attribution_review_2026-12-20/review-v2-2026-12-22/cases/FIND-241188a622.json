@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-241188a622",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-241188a622",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67495",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01481-241188a622",
+    "source_medium": "Artikel in: The European",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01481.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-241188a622",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01481.md",
+    "handakte": "67495",
+    "recovered_actor_label": "Nordrhein-Westfalen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.08.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0b04bdce0d2d98157776a448b835e64dd3f128231b729ffe05c71882bcd6f8a5",
+    "proof_block_sha256": "7b070b93b388681e518a7b706903b649e2c08334c71514d5f994c3bdceedce3e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01481.md",
+  "proof_excerpt": "Handakte 67495 In der Sache gegen Nordrhein-Westfalen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.08.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „'Die Europäer könnten ihr schlechtes Gewissen beruhigen, den Afrikanern würde tatsächlich geholfen, und der schleichenden Zerstörung der westlichen Zivilisation durch die Einwanderung nichtintegrierbarer Tribalgesellschaftsgeprägter wäre zumindest Einhalt geboten.'“ Quelle: Artikel in: The European Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67495.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67495 | Nordrhein-Westfalen Landesvorstand",
+    "description": "Nordrhein-Westfalen Landesvorstand sagte: „'Die Europäer könnten ihr schlechtes Gewissen beruhigen, den Afrikanern würde tatsächlich geh...“",
+    "url": "https://afd-verbot.de/beweise/67495",
+    "og:title": "AfD-Akten: Beweis #67495 | Nordrhein-Westfalen Landesvorstand",
+    "og:description": "Nordrhein-Westfalen Landesvorstand sagte: „'Die Europäer könnten ihr schlechtes Gewissen beruhigen, den Afrikanern würde tatsächlich geh...“"
+  },
+  "handakte_sha256": "adea656fbdd29a2e15cea14234e5be6a8f1362f1010492213462782829dd5db0",
+  "profiles": [
+    {
+      "slug": "nordrhein-westfalen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/nordrhein-westfalen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Nordrhein-Westfalen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b76e1646cda5a61a8b1f022177e5cbae785093b1c3a0cd1653852bc1ce84a43",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

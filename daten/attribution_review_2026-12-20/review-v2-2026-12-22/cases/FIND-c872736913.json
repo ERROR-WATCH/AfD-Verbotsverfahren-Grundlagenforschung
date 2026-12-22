@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c872736913",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gerhard Vierfuß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c872736913",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82841",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00120-c872736913",
+    "source_medium": "X/Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00120.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c872736913",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00120.md",
+    "handakte": "82841",
+    "recovered_actor_label": "Gerhard Vierfuß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.05.0202",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "c787a2d62a40e37ada806f1ee7aa0b0f9f792a0267a552c0ae64d5b1480e9977",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00120.md",
+  "proof_excerpt": "Handakte 82841 In der Sache gegen Gerhard Vierfuß wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.05.0202 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück Beschreibt den Tag des 8.Mai als „Katastrophe“ und damit als singuläres Unglücksereignis für das deutsche Volk. Quelle: X/Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82841.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82841 | Gerhard Vierfuß",
+    "description": "Gerhard Vierfuß sagte: Beschreibt den Tag des 8.Mai als „Katastrophe“ und damit als singuläres Unglücksereignis für ...“",
+    "url": "https://afd-verbot.de/beweise/82841",
+    "og:title": "AfD-Akten: Beweis #82841 | Gerhard Vierfuß",
+    "og:description": "Gerhard Vierfuß sagte: Beschreibt den Tag des 8.Mai als „Katastrophe“ und damit als singuläres Unglücksereignis für ...“"
+  },
+  "handakte_sha256": "686ea5bab65544353baeef566cd07e24c16e7d726d727ace9a1d64650076ea23",
+  "profiles": [
+    {
+      "slug": "gerhard-vierfuss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gerhard Vierfuß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Vierfuß belegen.",
+        "url": "https://afd-verbot.de/personen/gerhard-vierfuss",
+        "og:title": "AfD-Verbot: Beweise gegen Gerhard Vierfuß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Vierfuß belegen."
+      },
+      "fields": {
+        "Name": "Gerhard Vierfuß",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0229864bd3169e4a0e78568de53cc36f769e258375fb5372cf43ae183a316779",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9191528af4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9191528af4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76582",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02228-9191528af4",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02228.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02228.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte",
+      "local_proof_sha256": "e9a66be3748ba21250eacdded07fde5c6689e4b61e114eb6c3e4e75f510f3d3a",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=305",
+      "catalog_page": 305,
+      "catalog_row_sha256": "dbeb39559e196f154ecea165d4e2aeb18eee8d10fc37ce137243fd012092ce6b",
+      "catalog_quote_sha256": "e9a66be3748ba21250eacdded07fde5c6689e4b61e114eb6c3e4e75f510f3d3a",
+      "proof_url": "https://afd-verbot.de/beweise/76582",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9191528af4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02228.md",
+    "handakte": "76582",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "46cb51e05f6533ff9af460762d33f8ab076a8a2de796eb7fbccd4a619c227b98",
+    "proof_block_sha256": "78032448cf65dce23ac7b15651763f840441178a20dc5878f64cf90e53781be7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02228.md",
+  "proof_excerpt": "Handakte 76582 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte. Beweisstück „Das Ziel Deutschlands muss es sein, den Flüchtlingsstrom aus Afghanistan zu stoppen und die in Deutschland lebenden afghanischen Flüchtlinge in ihre Heimat zurückzubringen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76582.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76582 | René Springer",
+    "description": "René Springer sagte: „Das Ziel Deutschlands muss es sein, den Flüchtlingsstrom aus Afghanistan zu stoppen und die in D...“",
+    "url": "https://afd-verbot.de/beweise/76582",
+    "og:title": "AfD-Akten: Beweis #76582 | René Springer",
+    "og:description": "René Springer sagte: „Das Ziel Deutschlands muss es sein, den Flüchtlingsstrom aus Afghanistan zu stoppen und die in D...“"
+  },
+  "handakte_sha256": "aae340e217002d211bda3826396380100dda3bb36d531f084fa5de17afa12624",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-e36054ea36",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Georg Hock",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 465",
+    "finding_id": "FIND-e36054ea36",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "49385",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00883-e36054ea36",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 465",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00883.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e36054ea36",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00883.md",
+    "handakte": "49385",
+    "recovered_actor_label": "Georg Hock",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.10.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "25f93fad2c456122ebedffce6cf42ccac42b79c06940d429f5ea9e5089825f0e",
+    "proof_block_sha256": "46983a43085950edb5e97a343bb56d360c5b6cb398ff1c3f3042086340adb1aa",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00883.md",
+  "proof_excerpt": "Handakte 49385 In der Sache gegen Georg Hock wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.10.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der Islam ist nicht nach Europa gekommen, um mit euch Multi-Kulti zu feiern! Der Islam ist gekommen um zu herrschen!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 465",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/49385.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #49385 | Georg Hock",
+    "description": "Georg Hock sagte: „Der Islam ist nicht nach Europa gekommen, um mit euch Multi-Kulti zu feiern! Der Islam ist gekomm...“",
+    "url": "https://afd-verbot.de/beweise/49385",
+    "og:title": "AfD-Akten: Beweis #49385 | Georg Hock",
+    "og:description": "Georg Hock sagte: „Der Islam ist nicht nach Europa gekommen, um mit euch Multi-Kulti zu feiern! Der Islam ist gekomm...“"
+  },
+  "handakte_sha256": "f0235642085c029913bda1cfda5b66c8d855bdf4e8138f13d220c664449a6673",
+  "profiles": [
+    {
+      "slug": "georg-hock",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Georg Hock",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Georg Hock belegen.",
+        "url": "https://afd-verbot.de/personen/georg-hock",
+        "og:title": "AfD-Verbot: Beweise gegen Georg Hock",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Georg Hock belegen."
+      },
+      "fields": {
+        "Name": "Georg Hock",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a1859b12f5885ca37c92048b271991c8cf9edd1eb07598b6c6c5874f387cd5b0",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 465,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 74,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0465.txt",
+      "image_path": null,
+      "text_sha256": "62f10b851fef5a54688598d127503ac5dc6949b83d72d7e15351ad87bc9b5709",
+      "image_sha256": "d6e38416f4d9357be8e4dc8abe5b0bdd77f020c6f412f619cd053afc0e1023df",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

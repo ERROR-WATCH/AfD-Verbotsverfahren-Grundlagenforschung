@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-507f177c96",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 110",
+    "finding_id": "FIND-507f177c96",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83652",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01349-507f177c96",
+    "source_medium": "Buch: Nie zweimal in denselben Fluß S. 110f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01349.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-507f177c96",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01349.md",
+    "handakte": "83652",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1e859f180dc53222bf454eed69fb1860c0349d8487f3e0a14ea2ceee410fc7f9",
+    "proof_block_sha256": "7192df33a5253f1411bb7f6493c456005331233c0c0128dfb609e1b9b85c7012",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01349.md",
+  "proof_excerpt": "Handakte 83652 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Ein weiteres Anzeichen dieser bedenklichen Entwicklung ist die Einrichtung einer sogenannten 'Dokumentationsstelle für Menschenrechte, Grundrechte und Demokratie', die den Auftrag hat, die öffentlichen und halböffentlichen Äußerungen von Thüringer Bürgern zu kontrollieren und sogar zur Denunziation aufruft. [...] Diese 'Dokumentationsstelle' ist daher in meinen Augen zurecht als private Stasi 2.0 bezeichnet worden.“ Quelle: Buch: Nie zweimal in denselben Fluß S. 110f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83652.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83652 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Ein weiteres Anzeichen dieser bedenklichen Entwicklung ist die Einrichtung einer sogenannten 'Dok...“",
+    "url": "https://afd-verbot.de/beweise/83652",
+    "og:title": "AfD-Akten: Beweis #83652 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Ein weiteres Anzeichen dieser bedenklichen Entwicklung ist die Einrichtung einer sogenannten 'Dok...“"
+  },
+  "handakte_sha256": "220ce74d96ef29867374fc01badbb290e9a350fa4660fbcb87fe7d8cf713572e",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c1f50a9dd3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernhard Zimniok",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c1f50a9dd3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80558",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00853-c1f50a9dd3",
+    "source_medium": "Artikel in: RTL",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00853.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c1f50a9dd3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00853.md",
+    "handakte": "80558",
+    "recovered_actor_label": "Bernhard Zimniok",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.12.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a1706b688f1dee8c772c6033f16efbb67c24afaee383dad64967aef1fb844928",
+    "proof_block_sha256": "a12a6624f94842d6d1df5bdee48176f70555873e6dab3560ad917d14099d1427",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00853.md",
+  "proof_excerpt": "Handakte 80558 In der Sache gegen Bernhard Zimniok wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.12.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „[Man müsse] einen Schweinekopf vor einer Moschee ablegen.“ Quelle: Artikel in: RTL Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80558.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80558 | Bernhard Zimniok ",
+    "description": "Bernhard Zimniok  sagte: „[Man müsse] einen Schweinekopf vor einer Moschee ablegen.“",
+    "url": "https://afd-verbot.de/beweise/80558",
+    "og:title": "AfD-Akten: Beweis #80558 | Bernhard Zimniok ",
+    "og:description": "Bernhard Zimniok  sagte: „[Man müsse] einen Schweinekopf vor einer Moschee ablegen.“"
+  },
+  "handakte_sha256": "2c5d3a9a0ef29da9b7f18928377623d43eb9ba2644ecca8f4abb06ae790f574b",
+  "profiles": [
+    {
+      "slug": "bernhard-zimniok",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen.",
+        "url": "https://afd-verbot.de/personen/bernhard-zimniok",
+        "og:title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen."
+      },
+      "fields": {
+        "Name": "Bernhard Zimniok",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6f463e6f5042681f7924b0e10baf8a3ae5d4b4217c357550ab0d20aac962c0d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

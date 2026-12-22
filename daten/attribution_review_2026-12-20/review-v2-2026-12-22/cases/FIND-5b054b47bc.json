@@ -1,0 +1,123 @@
+{
+  "finding_id": "FIND-5b054b47bc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tino Chrupalla",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 409",
+    "finding_id": "FIND-5b054b47bc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48797",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01134-5b054b47bc",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 409 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01134.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5b054b47bc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01134.md",
+    "handakte": "48797",
+    "recovered_actor_label": "Tino Chrupalla",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.09.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "826a416b2cb718064d9cc0c7a89210dbea6bdc473df6f79910c115cb0a9ad431",
+    "proof_block_sha256": "d9bc5afc51939baf63ae1a21a0dc764d5df103fdc62914553fbeca59ff9b8ba9",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01134.md",
+  "proof_excerpt": "Handakte 48797 In der Sache gegen Tino Chrupalla wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.09.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wir reden hier über die Jugend, auch die hat einen sehr tollen Wahlkampf hier in Brandenburg mit geleistet, auch im Übrigen in den anderen Landtagswahlkämpfen, und auch sie hat ein Recht ausgelassen zu feiern. Ja, und ich meine, es wurde ja erst schon gesagt, sie haben ein Lied gesungen, was in keinster Weise in irgendeiner Art verboten ist oder auf einem irgendeinem Index steht. [...] Es ist die Jugend, die auch beteilgt war, die auch gestern bei der Wahlfeier mit dabei war und ich sehe das aktuell zumindest nichts Anstößiges.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 409 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48797.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48797 | Tino Chrupalla",
+    "description": "Tino Chrupalla sagte: „Wir reden hier über die Jugend, auch die hat einen sehr tollen Wahlkampf hier in Brandenburg mit...“",
+    "url": "https://afd-verbot.de/beweise/48797",
+    "og:title": "AfD-Akten: Beweis #48797 | Tino Chrupalla",
+    "og:description": "Tino Chrupalla sagte: „Wir reden hier über die Jugend, auch die hat einen sehr tollen Wahlkampf hier in Brandenburg mit...“"
+  },
+  "handakte_sha256": "1c89670cc01ecd5d54ebabb2059d9c40b6af3befd0531a49424570801e2b9cba",
+  "profiles": [
+    {
+      "slug": "tino-chrupalla",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen.",
+        "url": "https://afd-verbot.de/personen/tino-chrupalla",
+        "og:title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen."
+      },
+      "fields": {
+        "Name": "Tino Chrupalla",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "00a43f080a2fbc0d8e2b212b8155277218e731e1e5580e62d5d97dc0b4b1f215",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 409,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 18,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0409.txt",
+      "image_path": null,
+      "text_sha256": "26c31f50b3821078e92e2f3e12a06fb1f8517ac3def281f57c2b654d2ab4eb8c",
+      "image_sha256": "260f29253d7b2f5c6bb6013f8a15c18ea901d5eebf64fda3ec5f3518b8b83973",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 410,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 19,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0410.txt",
+      "image_path": null,
+      "text_sha256": "cf06c8eb7a7301de8e6ab9efcafce7abf7bb2ff183e65471efa884bde391f154",
+      "image_sha256": "44b0597b877c15ea9743d0f4a8c0dc20c392d2844b3b5367124a8b3564114b2a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

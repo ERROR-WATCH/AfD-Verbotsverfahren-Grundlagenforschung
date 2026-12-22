@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7dc3863eb8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7dc3863eb8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83334",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Das #TeamRemigration war am Samstag wieder in Berlin auf der Straße. Nur mit der #AfD wird es die Migrationswende und millionenfache Remigration geben. #KäptnRückflug und seine Bodencrew bekamen viel Zuspruch. Wir erleben eine Zeitenwende!",
+    "originaltext_auszug": "Das #TeamRemigration war am Samstag wieder in Berlin auf der Straße. Nur mit der #AfD wird es die Migrationswende und millionenfache Remigration geben. #KäptnRückflug und seine Bodencrew bekamen viel Zuspruch. Wir erleben eine Zeitenwende!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00339-7dc3863eb8",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00339.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7dc3863eb8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00339.md",
+    "handakte": "83334",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/10/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "196bcd76dc282d56392ade296f33304e33445832546b3b4dc5c06dc6bf785649",
+    "proof_block_sha256": "0ef8681f0d8f03a3397574344da60bb42a6399ba40afe52614ba685801e52e6e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00339.md",
+  "proof_excerpt": "Handakte 83334 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/10/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Das #TeamRemigration war am Samstag wieder in Berlin auf der Straße. Nur mit der #AfD wird es die Migrationswende und millionenfache Remigration geben. #KäptnRückflug und seine Bodencrew bekamen viel Zuspruch. Wir erleben eine Zeitenwende!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83334.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83334 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „Das #TeamRemigration war am Samstag wieder in Berlin auf der Straße. Nur mit der #AfD wird es di...“",
+    "url": "https://afd-verbot.de/beweise/83334",
+    "og:title": "AfD-Akten: Beweis #83334 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „Das #TeamRemigration war am Samstag wieder in Berlin auf der Straße. Nur mit der #AfD wird es di...“"
+  },
+  "handakte_sha256": "9fadc77bca570fd6ceee36a0c4f2556185f3e4d1548d375a25c31cdd9e241861",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f131a3085b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f131a3085b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "92493",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wir von der AfD-Bundestagsfraktion als inhaltliche und antithetische einzige Opposition gegen die 'Neue sozialistische Einheitspartei Deutschlands', die man auch als 'NSED' abkürzen kann.",
+    "originaltext_auszug": "Wir von der AfD-Bundestagsfraktion als inhaltliche und antithetische einzige Opposition gegen die 'Neue sozialistische Einheitspartei Deutschlands', die man auch als 'NSED' abkürzen kann.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01002-f131a3085b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01002.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f131a3085b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01002.md",
+    "handakte": "92493",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "7/6/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "46d85f1258683d11d7037cd8aa5301b3d0ecc05c829d553541c9041606e5b24d",
+    "proof_block_sha256": "849cfd5766708ff27d556a6a4220c29e33c65c37763fbf906135522bb83eb268",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01002.md",
+  "proof_excerpt": "Handakte 92493 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 7/6/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Wir von der AfD-Bundestagsfraktion als inhaltliche und antithetische einzige Opposition gegen die 'Neue sozialistische Einheitspartei Deutschlands', die man auch als 'NSED' abkürzen kann.\" Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/92493.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #92493 | Martin Renner",
+    "description": "Martin Renner sagte: „Wir von der AfD-Bundestagsfraktion als inhaltliche und antithetische einzige Opposition gegen die...“",
+    "url": "https://afd-verbot.de/beweise/92493",
+    "og:title": "AfD-Akten: Beweis #92493 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Wir von der AfD-Bundestagsfraktion als inhaltliche und antithetische einzige Opposition gegen die...“"
+  },
+  "handakte_sha256": "aaed067242a8ce7a646dde2dcd6e2bb3bd0dbf631b4299f80a4a33db8425b62f",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

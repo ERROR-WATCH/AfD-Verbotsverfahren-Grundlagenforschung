@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-563089eb55",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-563089eb55",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "51997",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03568-563089eb55",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03568.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-563089eb55",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03568.md",
+    "handakte": "51997",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3e1bc1c449e6e1923eeeb23fb00691cc0482d325f7f5304875f25ca40414796b",
+    "proof_block_sha256": "a40d19a1a49c3319ae4e3a5f39e1bfd123e214f1d6ae58da8fb1b7547a0b3274",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03568.md",
+  "proof_excerpt": "Handakte 51997 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „[Deutschlandfahne] Wählt diese Deutschlandabschaffer endlich ab ! Sie sind unfähig oder dumm, wahrscheinlich beides zusammen [Deutschlandfahne] In trauter Runde mit der CDU, der SPD und der FDP haben die Grünen die Autoindustrie in Deutschland zerstört, vor allem in BaWü. Wir waren die Einzigen, die sich für den Diesel eingesetzt haben und dafür verhöhnt und diffamiert wurden. Dass wir auch diesbezüglich recht hatten, tröstet nicht über den schweren ökonomischen Schaden hinweg, denn die grün/schwarzen Versager bereits verursacht haben.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/51997.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #51997 | Christina Baum",
+    "description": "Christina Baum sagte: „[Deutschlandfahne] Wählt diese Deutschlandabschaffer endlich ab ! Sie sind unfähig oder dumm, w...“",
+    "url": "https://afd-verbot.de/beweise/51997",
+    "og:title": "AfD-Akten: Beweis #51997 | Christina Baum",
+    "og:description": "Christina Baum sagte: „[Deutschlandfahne] Wählt diese Deutschlandabschaffer endlich ab ! Sie sind unfähig oder dumm, w...“"
+  },
+  "handakte_sha256": "68c4a4dd0ff216f3cc9f8345c23950107770aa36e7a4163b4bd5120bb37b5ed9",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

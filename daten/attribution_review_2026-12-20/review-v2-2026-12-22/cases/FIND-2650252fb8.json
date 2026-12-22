@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2650252fb8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Wald",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2650252fb8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19135",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01824-2650252fb8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01824.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2650252fb8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01824.md",
+    "handakte": "19135",
+    "recovered_actor_label": "Daniel Wald",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.12.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fa614ec35963df6b1e3450229dd25a7893a20b96a024730d1acba98b75e00638",
+    "proof_block_sha256": "d13e06b5241d8de30a02fd72a70cd5b5d1ebb71dbcf63086377ff2c70a8c4b9b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01824.md",
+  "proof_excerpt": "Handakte 19135 In der Sache gegen Daniel Wald wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.12.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Auffällig ist der massive Anstieg der Straftaten ab dem Jahr 2015 - die Folgen der #Willkommenskultur machen auch vor #Merseburg nicht Halt. Wir werden den Verlust des öffentlichen Raums nicht hinnehmen! An der Stelle der Bürger stellen wir uns der ethnischen Verdrängung und der #Ausländerkriminalität entgegen “ für ein sicheres Merseburg!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19135.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19135 | Daniel Wald",
+    "description": "Daniel Wald sagte: „Auffällig ist der massive Anstieg der Straftaten ab dem Jahr 2015 - die Folgen der #Willkommensk...“",
+    "url": "https://afd-verbot.de/beweise/19135",
+    "og:title": "AfD-Akten: Beweis #19135 | Daniel Wald",
+    "og:description": "Daniel Wald sagte: „Auffällig ist der massive Anstieg der Straftaten ab dem Jahr 2015 - die Folgen der #Willkommensk...“"
+  },
+  "handakte_sha256": "4cbc0972c1e143f42840d38426d77dd7f38c47d6727e2d314344898eb5b66612",
+  "profiles": [
+    {
+      "slug": "daniel-wald",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Wald",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Wald belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-wald",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Wald",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Wald belegen."
+      },
+      "fields": {
+        "Name": "Daniel Wald",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b1102b95ac71180f2c655f5c712d3546a4ab6c489a6aaabd16b895595c79f531",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

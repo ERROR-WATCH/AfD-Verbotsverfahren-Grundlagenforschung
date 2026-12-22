@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-8a7af31d74",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tomasz Froelich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 180",
+    "finding_id": "FIND-8a7af31d74",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "64939",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03256-8a7af31d74",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 180",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03256.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8a7af31d74",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03256.md",
+    "handakte": "64939",
+    "recovered_actor_label": "Tomasz Froelich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.02.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "78f854cd4f28fe763debc761bae43b2a500de3214fc70b6bc30c785cb61dda58",
+    "proof_block_sha256": "1957b9a928f36ebe58cdc8ea7a3f67a982aba80dc0f6083ef2d7b7c157b4a6ec",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03256.md",
+  "proof_excerpt": "Handakte 64939 In der Sache gegen Tomasz Froelich wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.02.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Der 'Große Austausch' ist kein rechtsextremes Narrativ, auch keine Verschwörungstheorie, sondern ein real stattfindender, durch nüchterne demographische Empirie gestützter, politisch offenkundig gewollter Prozesse.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 180",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/64939.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #64939 | Tomasz Froelich",
+    "description": "Tomasz Froelich sagte: „Der 'Große Austausch' ist kein rechtsextremes Narrativ, auch keine Verschwörungstheorie, sonder...“",
+    "url": "https://afd-verbot.de/beweise/64939",
+    "og:title": "AfD-Akten: Beweis #64939 | Tomasz Froelich",
+    "og:description": "Tomasz Froelich sagte: „Der 'Große Austausch' ist kein rechtsextremes Narrativ, auch keine Verschwörungstheorie, sonder...“"
+  },
+  "handakte_sha256": "3c240de74b9ed50f43b8c68c147129932ca6431cc57766f682c0973a693d0f92",
+  "profiles": [
+    {
+      "slug": "tomasz-froelich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tomasz Froelich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tomasz Froelich belegen.",
+        "url": "https://afd-verbot.de/personen/tomasz-froelich",
+        "og:title": "AfD-Verbot: Beweise gegen Tomasz Froelich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tomasz Froelich belegen."
+      },
+      "fields": {
+        "Name": "Tomasz Froelich",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f93d35204370679a231e6ae0e1e3b2a1e2e4047e26eba1e0b0874239247850ba",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 180,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 89,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0180.txt",
+      "image_path": null,
+      "text_sha256": "5e418e6c27d40636743186b0ceefc0d390fd3cc31e464e96024bf56f3dd44a88",
+      "image_sha256": "599f0877e04d1d9f5cb784391afff337ac3209075340c66921361580c7818461",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e294501c34",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Joa",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e294501c34",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85712",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01889-e294501c34",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01889.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e294501c34",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01889.md",
+    "handakte": "85712",
+    "recovered_actor_label": "Matthias Joa",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "120a41d3c608a968cf0e2b6791a2283d290dfde52b5c84317c37d6058e25befc",
+    "proof_block_sha256": "56b547ed8bd89cbafd0da629c1954b4fd89d3c211d8c441fc433e7675a846b47",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01889.md",
+  "proof_excerpt": "Handakte 85712 In der Sache gegen Matthias Joa wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Aktuell jedoch wird unser Pass, und die Aufenthaltserlaubnisse verschleudert – es sind immer dieselben Kulturkreise, die hier ihr eigenes Ding aufziehen wollen – oftmals noch bestätigt durch speichelleckende Altparteien. Viele Migranten erkennen unsere Schwäche instinktiv – doch letztlich ist es ganz einfach: Es ist nicht die Stärke dieser Gruppe, sie nehmen nur ein Vakkum ein. Es ist unsere Schwäche, unsere Dekadenz, unsere völlig falsch verstandene Toleranz – und unser Unvermögen. Regeln zu setzen und einzufordern.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85712.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85712 | Matthias Joa",
+    "description": "Matthias Joa sagte: „Aktuell jedoch wird unser Pass, und die Aufenthaltserlaubnisse verschleudert – es sind immer di...“",
+    "url": "https://afd-verbot.de/beweise/85712",
+    "og:title": "AfD-Akten: Beweis #85712 | Matthias Joa",
+    "og:description": "Matthias Joa sagte: „Aktuell jedoch wird unser Pass, und die Aufenthaltserlaubnisse verschleudert – es sind immer di...“"
+  },
+  "handakte_sha256": "b9028954cc892b568593956b90db3b642c7fddc7796d0bee530cf9ebfe99098b",
+  "profiles": [
+    {
+      "slug": "matthias-joa",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Joa",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Joa belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-joa",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Joa",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Joa belegen."
+      },
+      "fields": {
+        "Name": "Matthias Joa",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8f07858cdee5afad072c243a1eddca33e3dc8deff64b4eb5786348393c4e0d09",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-bc837e2f17",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bc837e2f17",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29142",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02866-bc837e2f17",
+    "source_medium": "Interview bei AUF1, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02866.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bc837e2f17",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02866.md",
+    "handakte": "29142",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "50be604fb538d073ca4c8927c5accf741b714f531adf81731ac747c2481b166e",
+    "proof_block_sha256": "ae4097a183a46d9a78cca41d9518614f02efe6a5307ed7a3a86ccfe821641401",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02866.md",
+  "proof_excerpt": "Handakte 29142 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Versuch der Ausbürgerung von Menschen. Beweisstück „[Erst die die kulturelle Hegemonie zu erringen und dann die Wahlergebnisse haben?] Ja, das ist der der elegante Weg zu den Hebeln der Macht. Aber wir müssen realistisch sein, wir haben die Zeit nicht.“ Quelle: Interview bei AUF1, Videomitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29142.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29142 | Björn Höcke",
+    "description": "Björn Höcke sagte: „[Erst die die kulturelle Hegemonie zu erringen und dann die Wahlergebnisse haben?] Ja, das ist de...“",
+    "url": "https://afd-verbot.de/beweise/29142",
+    "og:title": "AfD-Akten: Beweis #29142 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „[Erst die die kulturelle Hegemonie zu erringen und dann die Wahlergebnisse haben?] Ja, das ist de...“"
+  },
+  "handakte_sha256": "ad9928d39438dca62f80470da5b789e13c1ea6920b7b3dae68dcf81cc58ac734",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

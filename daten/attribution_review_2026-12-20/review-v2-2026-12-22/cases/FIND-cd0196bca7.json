@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cd0196bca7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Bochmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 550",
+    "finding_id": "FIND-cd0196bca7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96341",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02590-cd0196bca7",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 550",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02590.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cd0196bca7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02590.md",
+    "handakte": "96341",
+    "recovered_actor_label": "René Bochmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10/1/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0cbdcf9263b6c790571bbd379f3fdba65025ef33ebee9751162cca87f366014f",
+    "proof_block_sha256": "d44dc7f25bf4704ddf9911d2824f658e868dc67317a66d88271ab23f6f529cf6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02590.md",
+  "proof_excerpt": "Handakte 96341 In der Sache gegen René Bochmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 10/1/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Gemeinsam mit den USA hat die Scholz Regierung unser Land angegriffen. [...] Sie haben uns verraten und bewusst und gewollt unser Land wirtschaftlich ruiniert. Und sie lachen uns dabei aus [...] Und sie stürzen uns durch Waffenlieferungen in einen Krieg gegen Russland.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 550",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96341.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96341 | René Bochmann",
+    "description": "René Bochmann sagte: „Gemeinsam mit den USA hat die Scholz Regierung unser Land angegriffen. [...] Sie haben uns verrat...“",
+    "url": "https://afd-verbot.de/beweise/96341",
+    "og:title": "AfD-Akten: Beweis #96341 | René Bochmann",
+    "og:description": "René Bochmann sagte: „Gemeinsam mit den USA hat die Scholz Regierung unser Land angegriffen. [...] Sie haben uns verrat...“"
+  },
+  "handakte_sha256": "2866e1aaa5b795966b9e846f877cc311871be93bcec1e450249684f53763e98a",
+  "profiles": [
+    {
+      "slug": "rene-bochmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Bochmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Bochmann belegen.",
+        "url": "https://afd-verbot.de/personen/rene-bochmann",
+        "og:title": "AfD-Verbot: Beweise gegen René Bochmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Bochmann belegen."
+      },
+      "fields": {
+        "Name": "René Bochmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c5c40e2d944cde18bfdf0c2e9d9e0d223a077d6ec8377ffbf697f59358061d53",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 550,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 51,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0550.txt",
+      "image_path": null,
+      "text_sha256": "51c0aae2818fda07a7e2f54274bf4bf5bda1d4bf729329da88a54a3f5819b93e",
+      "image_sha256": "4611218dcb1cfff6bebdeb6dd6b5893ceec8498b93b10a6adab2b0addc2f25c4",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

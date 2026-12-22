@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-fb5289f5fd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fb5289f5fd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31215",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00683-fb5289f5fd",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00683.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fb5289f5fd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00683.md",
+    "handakte": "31215",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ee7476b1dcc27c11f999d84b3ca65275a7fbfc40c4d0a5f6555e0eb67201b567",
+    "proof_block_sha256": "c2052f836f7e8a4e9dfaf515c0c45ef804a4f52fe5d771db9e321f40ad428783",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00683.md",
+  "proof_excerpt": "Handakte 31215 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Brecht gegen Schuldkult! 'Ich hör die Herrn in Downingstreet noch schelten! / Weil Ihr's gelitten, trüget Ihr die Schuld. / Wie dem nun sei: Die Herren schelten selten /der Völker unerklärliche Geduld.' Das sind meine Lieblingsverse von Berthold Brecht. Sie stehen in der Kriegsfibel neben einem Hitlerbild und eignen sich hervorragend, um den herrschenden Schuldkult zu hinterfragen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31215.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31215 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Brecht gegen Schuldkult! 'Ich hör die Herrn in Downingstreet noch schelten! / Weil Ihr's gelitte...“",
+    "url": "https://afd-verbot.de/beweise/31215",
+    "og:title": "AfD-Akten: Beweis #31215 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Brecht gegen Schuldkult! 'Ich hör die Herrn in Downingstreet noch schelten! / Weil Ihr's gelitte...“"
+  },
+  "handakte_sha256": "017fa584c65a10dde25520dac8c6e2a7d8129d5e3385c53cdcef85066dbf0ca6",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 687,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 88,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0687.txt",
+      "image_path": null,
+      "text_sha256": "a34f114af8a95589c46143135f408b2d09d815293d487604b1d09b73a225197f",
+      "image_sha256": "f21c6ad5a1298eca5f715246f194b57c65d678d61cb6276668be02dedd5e35c0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 91.05,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 686,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 87,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0686.txt",
+      "image_path": null,
+      "text_sha256": "117b44583f90eddd8593b0d43ebf5a8c73cd070fd734f132f7db710a9478c797",
+      "image_sha256": "89bc37505230ff6fcd054cb4725a12d8719edcaa802a4a19fe71900ef4824b58",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

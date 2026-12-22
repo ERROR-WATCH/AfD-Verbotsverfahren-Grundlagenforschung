@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-f9b228e789",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 125",
+    "finding_id": "FIND-f9b228e789",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70539",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verstoß gegen Grund- und Menschenrechte und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00434-f9b228e789",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 125",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00434.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00434.md",
+      "local_preamble_categories": "Rechtsextremismus, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "e0c0b8ac41ef2a0555ec793c416cb1893a9ee3dd1a263dc5cd9e22531e1d1047",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=126",
+      "catalog_page": 126,
+      "catalog_row_sha256": "fa7bc5cd5e41ca016613a6665731745fea9f358a709b49bbda401789cbefcc0b",
+      "catalog_quote_sha256": "e0c0b8ac41ef2a0555ec793c416cb1893a9ee3dd1a263dc5cd9e22531e1d1047",
+      "proof_url": "https://afd-verbot.de/beweise/70539",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f9b228e789",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00434.md",
+    "handakte": "70539",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "5ec85cdc9d3a649dc94bf1a368ea92b0472263e76206347070bb42e29c0b9317",
+    "proof_block_sha256": "aa32d36705bcb39de954216bf097d1a21a30016dfe7eaa67f52df0fdedddd726",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00434.md",
+  "proof_excerpt": "Handakte 70539 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Menschenrechte sind nicht absolut, sondern im Kontext der Gesellschaft zu definieren und dürfen nicht gesellschaftszerstörerisch wirken. Rechte Politik schätzt, was historisch und natürlich gewachsen ist, und will dem Einzelnen in seiner Verwurzelung dienen. Das Konzept der reinen Menschenrechte hat für diese Einbettung keine Instrumente und wirkt daher potentiell destruktiv.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 125",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70539.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70539 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Menschenrechte sind nicht absolut, sondern im Kontext der Gesellschaft zu definieren und dürfen ...“",
+    "url": "https://afd-verbot.de/beweise/70539",
+    "og:title": "AfD-Akten: Beweis #70539 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Menschenrechte sind nicht absolut, sondern im Kontext der Gesellschaft zu definieren und dürfen ...“"
+  },
+  "handakte_sha256": "9d36636d601d85252477d6c69a3c1f891b76b8c52b3495eb94dac2a57af2cae3",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

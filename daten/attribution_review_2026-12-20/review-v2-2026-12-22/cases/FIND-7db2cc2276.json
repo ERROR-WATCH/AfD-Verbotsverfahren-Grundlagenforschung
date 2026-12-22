@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7db2cc2276",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dominik Kaufner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7db2cc2276",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68158",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00490-7db2cc2276",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00490.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7db2cc2276",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00490.md",
+    "handakte": "68158",
+    "recovered_actor_label": "Dominik Kaufner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/27/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "018e0ae86295b1440ea23870ae5ad522be5525992166c8014668e059413b73f8",
+    "proof_block_sha256": "be2ce431a06f255876bee5c74916a6d3815e2f98a85323010056e3424c6f3e64",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00490.md",
+  "proof_excerpt": "Handakte 68158 In der Sache gegen Dominik Kaufner wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/27/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verschweigen der Menschheitsverbrechen des Nationalsozialismus. Beweisstück „Für uns ist klar: der 8. Mai ist kein Tag zum Feiern.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68158.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68158 | Dominik Kaufner",
+    "description": "Dominik Kaufner sagte: „Für uns ist klar: der 8. Mai ist kein Tag zum Feiern.“",
+    "url": "https://afd-verbot.de/beweise/68158",
+    "og:title": "AfD-Akten: Beweis #68158 | Dominik Kaufner",
+    "og:description": "Dominik Kaufner sagte: „Für uns ist klar: der 8. Mai ist kein Tag zum Feiern.“"
+  },
+  "handakte_sha256": "8df295ee54b99f4fa0c3a87161aae7fe7524dd4a4f2af59fe7ae76d96b8a3aba",
+  "profiles": [
+    {
+      "slug": "dominik-kaufner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen.",
+        "url": "https://afd-verbot.de/personen/dominik-kaufner",
+        "og:title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen."
+      },
+      "fields": {
+        "Name": "Dominik Kaufner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d1bd234687caad7c6ee917bb8e6bbe7e501ff46ea444d28ef02907a51821946b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

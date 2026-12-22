@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-aa53757e12",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-aa53757e12",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59326",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02442-aa53757e12",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02442.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-aa53757e12",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02442.md",
+    "handakte": "59326",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "815986cc07ad6ee025e89f84fa36e6791a7312e7e61af450fb6d72afc2ddd519",
+    "proof_block_sha256": "f0a725b5d59d256634080077d5a1d3e343ad0ebed0e0e15769ce05d09933e72d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02442.md",
+  "proof_excerpt": "Handakte 59326 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Es ist eine Schande, dass in Deutschland Asylbewerber in Luxushotels residieren, während Deutsche sich im Winter nicht mehr trauen, die Heizung aufzudrehen.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59326.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59326 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Es ist eine Schande, dass in Deutschland Asylbewerber in Luxushotels residieren, während Deutsch...“",
+    "url": "https://afd-verbot.de/beweise/59326",
+    "og:title": "AfD-Akten: Beweis #59326 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Es ist eine Schande, dass in Deutschland Asylbewerber in Luxushotels residieren, während Deutsch...“"
+  },
+  "handakte_sha256": "d969af79812aad41c3abd7580c4005c11121f34ead756a6f4a8b1095d62371a4",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

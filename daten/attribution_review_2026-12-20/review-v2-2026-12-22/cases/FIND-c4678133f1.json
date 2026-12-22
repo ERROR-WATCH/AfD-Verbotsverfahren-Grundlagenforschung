@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c4678133f1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiner Merz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c4678133f1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75433",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00763-c4678133f1",
+    "source_medium": "Website: Mannsichten",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00763.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00763.md",
+      "local_preamble_categories": "Sexismus",
+      "local_proof_sha256": "6adeca62a207be8263b05e0701874f5519d268695d8f7d10e21903560b9480eb",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=73",
+      "catalog_page": 73,
+      "catalog_row_sha256": "26b7a0e1030d7c47aab905f0438b093b3606942320ec3f2cc4cbe53d952db3fc",
+      "catalog_quote_sha256": "6adeca62a207be8263b05e0701874f5519d268695d8f7d10e21903560b9480eb",
+      "proof_url": "https://afd-verbot.de/beweise/75433",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c4678133f1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00763.md",
+    "handakte": "75433",
+    "recovered_actor_label": "Heiner Merz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "efccfdedba8c7a86aac3d901b8201f8d4def6a99397e4d0dd99d94fb005cb0df",
+    "proof_block_sha256": "d7e20f18456da4012ac4a2c1f6d37049531e6f895af47e9c640e378f21b60a4f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00763.md",
+  "proof_excerpt": "Handakte 75433 In der Sache gegen Heiner Merz wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus. Beweisstück „Frauenquoten nützen übrigens nur unqualifizierten, dummen, faulen, hässlichen und widerwärtigen Frauen.“ Quelle: Website: Mannsichten Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75433.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75433 | Heiner Merz",
+    "description": "Heiner Merz sagte: „Frauenquoten nützen übrigens nur unqualifizierten, dummen, faulen, hässlichen und widerwärtig...“",
+    "url": "https://afd-verbot.de/beweise/75433",
+    "og:title": "AfD-Akten: Beweis #75433 | Heiner Merz",
+    "og:description": "Heiner Merz sagte: „Frauenquoten nützen übrigens nur unqualifizierten, dummen, faulen, hässlichen und widerwärtig...“"
+  },
+  "handakte_sha256": "3c5f6969b822ae96954696dc14f9fec22365128d24831180f134744a0b7e15c9",
+  "profiles": [
+    {
+      "slug": "heiner-merz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiner Merz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiner Merz belegen.",
+        "url": "https://afd-verbot.de/personen/heiner-merz",
+        "og:title": "AfD-Verbot: Beweise gegen Heiner Merz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiner Merz belegen."
+      },
+      "fields": {
+        "Name": "Heiner Merz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c27f607fe64d4d39b19dee15cc8dfbd08f0ba4919b7666792f44d05b30f9273d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

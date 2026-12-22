@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0178991f2b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Armin Paul Hampel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0178991f2b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32044",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01752-0178991f2b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01752.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0178991f2b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01752.md",
+    "handakte": "32044",
+    "recovered_actor_label": "Armin Paul Hampel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.12.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "351c7cc103e2bffdce26236975e705c4284d71629276dff88e841a4c915c88a4",
+    "proof_block_sha256": "f73dc439ed20463f1195a9db9c3f63efd12dce0b8d1b01ce6cfb4da555933ed3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01752.md",
+  "proof_excerpt": "Handakte 32044 In der Sache gegen Armin Paul Hampel wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.12.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Sie mögen mich für verrückt oder zumindest gagga halten, aber ich prophezeie Ihnen, das einundzwanzigste Jahrhundert wird das Jahrhundert der Reconquista sein. Das Abendland wird den Glauben wiederentdecken und diesen Glauben stärker verinnerlichen, als in den vielen Jahrzehnten zuvor. Das Abendland wird christlich sein, oder es wird gar nicht sein.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32044.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32044 | Armin Paul Hampel",
+    "description": "Armin Paul Hampel sagte: „Sie mögen mich für verrückt oder zumindest gagga halten, aber ich prophezeie Ihnen, das einund...“",
+    "url": "https://afd-verbot.de/beweise/32044",
+    "og:title": "AfD-Akten: Beweis #32044 | Armin Paul Hampel",
+    "og:description": "Armin Paul Hampel sagte: „Sie mögen mich für verrückt oder zumindest gagga halten, aber ich prophezeie Ihnen, das einund...“"
+  },
+  "handakte_sha256": "d07967ec1b8cbb0d76dcb92250c8f189671e81d76886003fa2433f82fecc78e5",
+  "profiles": [
+    {
+      "slug": "armin-paul-hampel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Armin Paul Hampel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Armin Paul Hampel belegen.",
+        "url": "https://afd-verbot.de/personen/armin-paul-hampel",
+        "og:title": "AfD-Verbot: Beweise gegen Armin Paul Hampel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Armin Paul Hampel belegen."
+      },
+      "fields": {
+        "Name": "Armin Paul Hampel",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3769bfd6f1321c4599b237a72269eecc819274ea9581b55142b0ef5e5a4a0828",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

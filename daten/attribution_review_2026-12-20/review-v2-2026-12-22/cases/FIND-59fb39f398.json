@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-59fb39f398",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-59fb39f398",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53406",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02179-59fb39f398",
+    "source_medium": "Beitrag in: Youtube, Kanal: Deutschland Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02179.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-59fb39f398",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02179.md",
+    "handakte": "53406",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "27ef3f85610f0cfaa069441f442af984c379cd933dfbd3f2983933a70fde0f69",
+    "proof_block_sha256": "7e3099bf4265ccb1759ed8fb12779f1806706b451c17003e8cf7fc11bc0f34e5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02179.md",
+  "proof_excerpt": "Handakte 53406 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Politik von Ampel und CDU, sie ist auf eine ganz wundersame Weise immer schlecht. Sie schaffen es nicht, unsere Industrie und unseren Wohlstand zu sichern, weil ihnen diese Industrie und dieser Wohlstand übehaupt nichts bedeuten. Sie reden ja über das Klima in 100 Jahren, das Weltklima wohlgemerkt, sie schaffen es nicht, die Grenzen zu sichern, weil sie Einwanderungsfetischisten sind, weil ihnen jeder Einwanderer mehr wert ist als ein eigener deutscher Mitbürger.“ Quelle: Beitrag in: Youtube, Kanal: Deutschland Kurier",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53406.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53406 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Die Politik von Ampel und CDU, sie ist auf eine ganz wundersame Weise immer schlecht. Sie schaffe...“",
+    "url": "https://afd-verbot.de/beweise/53406",
+    "og:title": "AfD-Akten: Beweis #53406 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Die Politik von Ampel und CDU, sie ist auf eine ganz wundersame Weise immer schlecht. Sie schaffe...“"
+  },
+  "handakte_sha256": "82b10b8a9ae921676d415986be769f968099712461b1030745e9a97639ccefef",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

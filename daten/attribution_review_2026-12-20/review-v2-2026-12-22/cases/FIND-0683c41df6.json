@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0683c41df6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0683c41df6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26693",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01826-0683c41df6",
+    "source_medium": "Malbuch: Nordrhein-Westfalen zum Ausmalen",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01826.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0683c41df6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01826.md",
+    "handakte": "26693",
+    "recovered_actor_label": "Nordrhein-Westfalen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2019",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "8c5acc30e66acd0f0f0c853752f0a89b50ea29a9edbd6bf6e19e2ffecd78e268",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01826.md",
+  "proof_excerpt": "Handakte 26693 In der Sache gegen Nordrhein-Westfalen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück Die AfD Landtagsfraktion veröffentlichte ein Malbuch mit Abbildungen, wie Männer mit Knochen in den Haaren in einem Schwimmbad nach Mädchen greifen, Männer mit Krummsäbeln und Schwertern bewaffnet auf einem fliegenden Teppich den Kölner Dom umkreisen und Skelette sowie zerstückelte Menschen Fahnen mit dem Wort „bunt“ hochhalten. Quelle: Malbuch: Nordrhein-Westfalen zum Ausmalen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26693.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26693 | Nordrhein-Westfalen Landesvorstand",
+    "description": "Nordrhein-Westfalen Landesvorstand sagte: Die AfD Landtagsfraktion veröffentlichte ein Malbuch mit Abbildungen, wie Männer mit Knochen in de...“",
+    "url": "https://afd-verbot.de/beweise/26693",
+    "og:title": "AfD-Akten: Beweis #26693 | Nordrhein-Westfalen Landesvorstand",
+    "og:description": "Nordrhein-Westfalen Landesvorstand sagte: Die AfD Landtagsfraktion veröffentlichte ein Malbuch mit Abbildungen, wie Männer mit Knochen in de...“"
+  },
+  "handakte_sha256": "95e80359c09a18f44eed71792509631a5392e9627dbfc0e66dc18584cf28b48b",
+  "profiles": [
+    {
+      "slug": "nordrhein-westfalen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/nordrhein-westfalen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Nordrhein-Westfalen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b76e1646cda5a61a8b1f022177e5cbae785093b1c3a0cd1653852bc1ce84a43",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-238a9c1a00",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Laatsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 630",
+    "finding_id": "FIND-238a9c1a00",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55480",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02619-238a9c1a00",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 630",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02619.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-238a9c1a00",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02619.md",
+    "handakte": "55480",
+    "recovered_actor_label": "Harald Laatsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/20/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "336fc935ffd641ccf61bd68343dd4de1608f9eae23683b06da5036073e914cad",
+    "proof_block_sha256": "2d4692575bfd8ee802bcc61a25615df153fb4bfe5fed0db20611de17776fa949",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02619.md",
+  "proof_excerpt": "Handakte 55480 In der Sache gegen Harald Laatsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/20/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück „Es gibt keine Gewaltenteilung mehr in Deutschland, es gibt eine Gewaltenkoppelung.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 630",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55480.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55480 | Harald Laatsch",
+    "description": "Harald Laatsch sagte: „Es gibt keine Gewaltenteilung mehr in Deutschland, es gibt eine Gewaltenkoppelung.“",
+    "url": "https://afd-verbot.de/beweise/55480",
+    "og:title": "AfD-Akten: Beweis #55480 | Harald Laatsch",
+    "og:description": "Harald Laatsch sagte: „Es gibt keine Gewaltenteilung mehr in Deutschland, es gibt eine Gewaltenkoppelung.“"
+  },
+  "handakte_sha256": "d3435eb5911fb8507333d4ad1e9720331ac1832a8d0779c620aa67270df59c93",
+  "profiles": [
+    {
+      "slug": "harald-laatsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen.",
+        "url": "https://afd-verbot.de/personen/harald-laatsch",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen."
+      },
+      "fields": {
+        "Name": "Harald Laatsch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b52e7b484394674bb6c7ea17b8d5b1f728809633d8f9afd2f340703dc265127",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 630,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 31,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0630.txt",
+      "image_path": null,
+      "text_sha256": "4eedb8497e9f3df560c6a814a4fc2df2e151c45c697e5f7f9dda3ec80ca8844c",
+      "image_sha256": "091b6ac2f39a9d1e2530415ba499fd87be03c7ba6cb0330f54e992445d7cb7b0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 629,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 30,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0629.txt",
+      "image_path": null,
+      "text_sha256": "fb433aac6f61a7066601597342c47deb4d6ed0e293003f540d8fab844c1e592b",
+      "image_sha256": "4de2c635d30514c0f708e6134650ccde31e425870149ff0cdb50e9b6411d1b60",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

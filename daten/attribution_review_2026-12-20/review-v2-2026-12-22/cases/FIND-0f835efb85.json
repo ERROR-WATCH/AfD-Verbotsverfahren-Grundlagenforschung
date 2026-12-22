@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0f835efb85",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0f835efb85",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86666",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03394-0f835efb85",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03394.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03394.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "c2fb8cc6b4e60d745ae18a52fb66cf49eff5e0a2866225884f0ec04e06343a65",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=541",
+      "catalog_page": 541,
+      "catalog_row_sha256": "4f7a97446dcad64adda8562325753abf67ef1415bdcce7f922c13a8e439ce036",
+      "catalog_quote_sha256": "c2fb8cc6b4e60d745ae18a52fb66cf49eff5e0a2866225884f0ec04e06343a65",
+      "proof_url": "https://afd-verbot.de/beweise/86666",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0f835efb85",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03394.md",
+    "handakte": "86666",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d5e23b9dd400676e05afd6faedd6a5c257af4ec08a3dfad2ea008835f398bac7",
+    "proof_block_sha256": "3ffc9d9caae90c6c2f7b140cabe6711a08f25b70550fd35c0045755350093d04",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03394.md",
+  "proof_excerpt": "Handakte 86666 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Gewalt ist Teil der linken politischen DNA.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86666.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86666 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Gewalt ist Teil der linken politischen DNA.“",
+    "url": "https://afd-verbot.de/beweise/86666",
+    "og:title": "AfD-Akten: Beweis #86666 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Gewalt ist Teil der linken politischen DNA.“"
+  },
+  "handakte_sha256": "3c8f0b1290f596a7f6d106da3a2523ad538be5e571c55f9a6a39848de0106d80",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

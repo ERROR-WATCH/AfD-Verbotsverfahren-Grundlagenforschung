@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9c7c723b83",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Grobe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9c7c723b83",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41357",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtlosstellung vulnerabler Gruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01801-9c7c723b83",
+    "source_medium": "Website: Frank Grobe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01801.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01801.md",
+      "local_preamble_categories": "Rechtlosstellung vulnerabler Gruppen",
+      "local_proof_sha256": "4ab3ee35db2602b36216fccaa9429646aaa7cee69294b16d865eb8441c2fe3ca",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=245",
+      "catalog_page": 245,
+      "catalog_row_sha256": "c0173d89c390f1a7320c23a88c22875cf64239327700ef5f0c21accc40d4caa4",
+      "catalog_quote_sha256": "4ab3ee35db2602b36216fccaa9429646aaa7cee69294b16d865eb8441c2fe3ca",
+      "proof_url": "https://afd-verbot.de/beweise/41357",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9c7c723b83",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01801.md",
+    "handakte": "41357",
+    "recovered_actor_label": "Frank Grobe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "345a8a880a502be54cc6aad293d4d2975796f7851f124c46b5b9a7d402b55369",
+    "proof_block_sha256": "e9f04b801a23f684a43b68e16aff24c80b64f513d7fa69c95d8564890624b7ac",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01801.md",
+  "proof_excerpt": "Handakte 41357 In der Sache gegen Frank Grobe wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtlosstellung vulnerabler Gruppen. Beweisstück „Ich werde mich dafür einsetzen, dass [...] Wohnraum zuerst für die einheimische Bevölkerung geschaffen wird.“ Quelle: Website: Frank Grobe",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41357.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41357 | Frank Grobe",
+    "description": "Frank Grobe sagte: „Ich werde mich dafür einsetzen, dass [...] Wohnraum zuerst für die einheimische Bevölkerung ge...“",
+    "url": "https://afd-verbot.de/beweise/41357",
+    "og:title": "AfD-Akten: Beweis #41357 | Frank Grobe",
+    "og:description": "Frank Grobe sagte: „Ich werde mich dafür einsetzen, dass [...] Wohnraum zuerst für die einheimische Bevölkerung ge...“"
+  },
+  "handakte_sha256": "5a5ce6c6687cd502fbb71baae983cf674a286bdc10ce738af07b89351e3c7cba",
+  "profiles": [
+    {
+      "slug": "frank-grobe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Grobe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Grobe belegen.",
+        "url": "https://afd-verbot.de/personen/frank-grobe",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Grobe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Grobe belegen."
+      },
+      "fields": {
+        "Name": "Frank Grobe",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3b39ac2246c491adb425ec9d9816d1a32135344b988d0b2cf7df74cdac96ec26",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

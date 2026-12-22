@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8bfab54e27",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8bfab54e27",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72442",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02669-8bfab54e27",
+    "source_medium": "Redebeitrag auf dem Kyffhäusertreffen, Videomitschnitt auf Youtube vom 14.11.2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02669.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8bfab54e27",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02669.md",
+    "handakte": "72442",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "793eb04c6f2681297e13802e598e9c8f6a1b80a763797634868a5b0521a6be78",
+    "proof_block_sha256": "5628dd33ca3d23e5b05b68706befe6a5600b3f7846e9c2e77f97b6a10063cdfb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02669.md",
+  "proof_excerpt": "Handakte 72442 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Da es sich fast ausnahmslos um ungebildete, zu großen Teilen stammesgesellschaftlich erzogene und bis zur Arbeitsunlust fromme Personen handelt [Gelächter], wird sich ihr Beitrag zum Bruttosozialprodukt umgekehrt reziprok zu ihrem Anteil am Aufbau innerer Spannungen verhalten.“ Quelle: Redebeitrag auf dem Kyffhäusertreffen, Videomitschnitt auf Youtube vom 14.11.2018",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72442.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72442 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Da es sich fast ausnahmslos um ungebildete, zu großen Teilen stammesgesellschaftlich erzogene un...“",
+    "url": "https://afd-verbot.de/beweise/72442",
+    "og:title": "AfD-Akten: Beweis #72442 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Da es sich fast ausnahmslos um ungebildete, zu großen Teilen stammesgesellschaftlich erzogene un...“"
+  },
+  "handakte_sha256": "a8eb10b3e18165696199414921297cc9832a3fcb3ba0266775c1429ff4d1a57f",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

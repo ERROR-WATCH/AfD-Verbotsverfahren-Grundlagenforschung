@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-838c1b45d4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-838c1b45d4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90247",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00839-838c1b45d4",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00839.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-838c1b45d4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00839.md",
+    "handakte": "90247",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "02c5043f04194187fd5da934b0fef25f29dc43923e02421d759d3c596b0ec622",
+    "proof_block_sha256": "c840d76ca10dfeff353f07c9da469390c734cc50d25b904e571ea568934dc671",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00839.md",
+  "proof_excerpt": "Handakte 90247 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Migration wird nicht gestoppt, sondern als Fachkräfteeinwanderung getarnt und weiterhin angefeuert. Das Staatsbürgerschaftsrecht wird geschliffen, deutsche Pässe für alle, am besten gleich morgen. [...] Wer hat denn diese Zustände in unseren Städten eigentlich zu verantworten? Und das, meine Damen und Herren, sind Sie, das sind die Zuwanderungsfans in allen Altparteien, all jene heimatfeindlichen Kräfte denen ein deutsches Deutschland stets ein Dorn im Auge war.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90247.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90247 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Migration wird nicht gestoppt, sondern als Fachkräfteeinwanderung getarnt und weiterhin angefeue...“",
+    "url": "https://afd-verbot.de/beweise/90247",
+    "og:title": "AfD-Akten: Beweis #90247 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Migration wird nicht gestoppt, sondern als Fachkräfteeinwanderung getarnt und weiterhin angefeue...“"
+  },
+  "handakte_sha256": "06a3688a2be4e49c63003eaa0c1ec1454c6ac04c3c9925a1367fd6c5075b9591",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

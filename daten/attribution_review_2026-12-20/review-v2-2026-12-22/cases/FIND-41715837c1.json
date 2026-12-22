@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-41715837c1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-41715837c1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16715",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00931-41715837c1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00931.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-41715837c1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00931.md",
+    "handakte": "16715",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/26/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "62f7e688c4a19ee250de284db3b0b2542bfb5f63d84d22f12f9ecf4deb42fe42",
+    "proof_block_sha256": "9c7cd7b8d0f5a9feccf926405fcd5dbefc6b4259ee76853ab0bab95a509956fd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00931.md",
+  "proof_excerpt": "Handakte 16715 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/26/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Altparteien nutzen den Israel-Palästina-Konflikt um noch mehr Menschen aus dem arabischen Raum nach Deutschland zu holen. [...] Das ist hochgefährlich. Die Mehrheit der Menschen in Gaza wurden über Jahrzehnte zu fanatischen Juden-Hassern erzogen.[...] Es ist völlig verantwortungslos von der Bundesregierung, Palästinenser jetzt nach Deutschland zu holen. Unsere eigenen Bürger werden die Leidtragenden sein.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16715.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16715 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Die Altparteien nutzen den Israel-Palästina-Konflikt um noch mehr Menschen aus dem arabischen Ra...“",
+    "url": "https://afd-verbot.de/beweise/16715",
+    "og:title": "AfD-Akten: Beweis #16715 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Die Altparteien nutzen den Israel-Palästina-Konflikt um noch mehr Menschen aus dem arabischen Ra...“"
+  },
+  "handakte_sha256": "e9ebce858fbdb7d5707275a99b847c226a939e7010b72c6744495f6beb269356",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

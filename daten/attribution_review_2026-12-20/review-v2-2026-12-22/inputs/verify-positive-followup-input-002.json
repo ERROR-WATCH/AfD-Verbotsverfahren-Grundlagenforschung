@@ -1,0 +1,204 @@
+[
+  {
+    "finding_id": "FIND-855a0b50ec",
+    "candidate": {
+      "finding_id": "FIND-855a0b50ec",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-855a0b50ec.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0633.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0632.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0633.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0632.jpg"
+      ],
+      "evidence_quote": "Das damalige AfD-Landesvorstandsmitglied Roman Kuffert (mittlerweile MdL BB) äußerte auf dem Landesparteitag der AfD Brandenburg im April 2024:",
+      "missing_elements": [],
+      "rationale": "Vorseite 632 liefert die fehlende Rolle im selben Satz wie das Ereignis: „Das damalige AfD-Landesvorstandsmitglied Roman Kuffert (mittlerweile MdL BB) äußerte auf dem Landesparteitag der AfD Brandenburg im April 2024“. Zitat (S. 632 f.) deckungsgleich mit Dossier, Fn 1751 (S. 633): Rede auf dem Parteitag der AfD Brandenburg, veröffentlicht 07.04.2024; Dossier „Apr.-24“ konsistent. Alle fünf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases4 gelesen; OCR-Texte und hash-verifizierte Seitenbilder S. 632/633 gesichtet (SHA-256 OK); Rollen-/Ereignissatz auf der Vorseite bildlich verifiziert; fünf Gate-Elemente einzeln geprüft, alle erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Roman Kuffert",
+        "role_at_event": "damaliges AfD-Landesvorstandsmitglied (mittlerweile MdL BB)",
+        "action": "Rede auf dem Landesparteitag der AfD Brandenburg im April 2024 mit dem zitierten Migrationswaffen-Zitat (Fn 1751)",
+        "event_date": "2024-04 (Fn 1751: veröffentlicht 07.04.2024)",
+        "pinpoint": "Drucks. 632–633, PDF-S. 33–34 (Geheimgutachten_Teil B_pages_101_to_200.pdf), Fn 1751",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-004.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0c7e36308d",
+    "candidate": {
+      "finding_id": "FIND-0c7e36308d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-0c7e36308d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0379.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0378.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0379.jpg"
+      ],
+      "evidence_quote": "In einem Facebook-Post vom 14. April 2023 bezeichnete die sächsische AfD-Bundestagsabgeordnete Caroline Bachmann Migranten als „Invasoren“ und sprach von einem „Asyl-Tsunami“:",
+      "missing_elements": [],
+      "rationale": "S. 379 (Bild geprüft) enthält die volle Kette: „sächsische AfD-Bundestagsabgeordnete Caroline Bachmann“, Facebook-Post vom 14.04.2023, Zitat mit Fn 1109 („Bachmann, Carolin: Facebook-Eintrag vom 14.04.2023“). Fließtext schreibt „Caroline“, Fn 1109 und Dossier „Carolin“ – orthographische Variante derselben Person im selben Evidenzkontext; Fn-Zuordnung deckungsgleich mit Dossier-Akteur und -Datum, kein konkurrierender Akteur. Vorseite 378 ohne relevanten Zusatz.",
+      "review_method": "Fallakte cases4 gelesen; OCR-Texte S. 378/379 und Seitenbild S. 379 gesichtet, SHA-256 verifiziert (OK); fünf Gate-Elemente einzeln gegen den Bildkontext geprüft, Namensvariante Caroline/Carolin dokumentiert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Carolin Bachmann (Fließtext S. 379: „Caroline“; Fn 1109: „Bachmann, Carolin“)",
+        "role_at_event": "sächsische AfD-Bundestagsabgeordnete",
+        "action": "Facebook-Post vom 14.04.2023 mit „Invasoren“-/„Asyl-Tsunami“-Zitat (Fn 1109)",
+        "event_date": "2023-04-14",
+        "pinpoint": "Drucks. 379, PDF-S. 88 (Teil A_pages_301_to_400.pdf), Fn 1109; Vorseite Drucks. 378, PDF-S. 87",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-004.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ed1c9403cd",
+    "candidate": {
+      "finding_id": "FIND-ed1c9403cd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-ed1c9403cd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0154.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0154.jpg"
+      ],
+      "evidence_quote": "In diesem Sinne schrieb Michael Adam, Bundesvorstandsmitglied der Christen in der AfD, im Januar 2023 in seinem Text „Der kulturfremde Deutsche – Ein Rechtsproblem“ über die Entwicklung Deutschlands im letzten Jahrtausend:",
+      "missing_elements": [],
+      "rationale": "Vorseite 154 liefert die Rolle im selben Satz wie das Ereignis: „Bundesvorstandsmitglied der Christen in der AfD“ – ausdrückliche AfD-Gliederungsfunktion zum Januar 2023. Zitat S. 155 über Fn 497–499 („Adam, Michael: Facebook-Eintrag vom 13.01.2023“) zugeordnet; Dossier-Datum deckungsgleich. Dossier-Zitat weicht in drei Wörtern ab („und“/„oder“, „blebend“/„bleibend“, „Staatbürgern“/„Staatsbürgern“) – Übertragungsfehler, Passage über Fn und identischen Apartheid-Satz eindeutig zugeordnet.",
+      "review_method": "Fallakte cases4 gelesen; OCR-Texte und hash-verifizierte Seitenbilder S. 154/155 gesichtet (SHA-256 OK); Rollen-/Ereignissatz auf Vorseite bildlich verifiziert; fünf Gate-Elemente geprüft, Zitatabweichung dokumentiert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Michael Adam",
+        "role_at_event": "Bundesvorstandsmitglied der Christen in der AfD (Januar 2023)",
+        "action": "Text/Facebook-Eintrag „Der kulturfremde Deutsche – Ein Rechtsproblem“ vom 13.01.2023 mit Apartheid-Vergleich (Fn 497–499)",
+        "event_date": "2023-01-13",
+        "pinpoint": "Drucks. 154–155, PDF-S. 63–64 (Teil A_pages_101_to_200.pdf), Fn 497–499",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-004.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ea7120f031",
+    "candidate": {
+      "finding_id": "FIND-ea7120f031",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-ea7120f031.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0152.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0151.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0152.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0151.jpg"
+      ],
+      "evidence_quote": "Der damalige nordrhein-westfälische AfD-Europaabgeordnete Gunnar Beck nahm beispielsweise die Abbildung eines nicht-weißen Models auf einem internationalen Magazin zum Anlass, Europäer als vom Aussterben bedrohte Spezies („endangered species“) darzustellen.",
+      "missing_elements": [],
+      "rationale": "Vorseite 151 liefert die fehlende Rolle im selben Absatz wie das Ereignis: „Der damalige nordrhein-westfälische AfD-Europaabgeordnete Gunnar Beck“ – ausdrückliche AfD-Mandatsrolle. Zitat auf S. 152 wortgleich mit Dossier, Fn 489: „Beck, Gunnar: Tweet vom 29.08.2022“; Dossier-Datum deckungsgleich. Alle fünf Elemente im eigenen Evidenzkontext (S. 151 f.).",
+      "review_method": "Fallakte cases4 gelesen; OCR-Texte und hash-verifizierte Seitenbilder S. 151/152 gesichtet (SHA-256 OK); Rollenabsatz auf Vorseite bildlich verifiziert; fünf Gate-Elemente einzeln geprüft, alle erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Beck",
+        "role_at_event": "damaliger nordrhein-westfälischer AfD-Europaabgeordneter",
+        "action": "Tweet vom 29.08.2022 mit „endangered species“-Zitat (Fn 489)",
+        "event_date": "2022-08-29",
+        "pinpoint": "Drucks. 151–152, PDF-S. 60–61 (Teil A_pages_101_to_200.pdf), Fn 489",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-004.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-715431c8d4",
+    "candidate": {
+      "finding_id": "FIND-715431c8d4",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-715431c8d4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0396.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0396.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0395.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0395.jpg"
+      ],
+      "evidence_quote": "Auch Reimond Hoffmann, Landesvorstandsmitglied der AfD Baden-Württemberg, verwendete den Slogan im August 2022 auf Facebook",
+      "missing_elements": [],
+      "rationale": "Vorseite 395 (bildverifiziert) ohne Hoffmann-Bezug, kein Widerspruch. Bild S. 396 (hash-verifiziert, OCR links abgeschnitten) voll lesbar: 'Auch Reimond Hoffmann, Landesvorstandsmitglied der AfD Baden-Württemberg, verwendete den Slogan im August 2022 auf Facebook' mit wortgleichem Zitat, Fn 1148: 'Hoffmann, Reimond: Facebook-Eintrag vom 02.08.2022'. Alle fuenf Elemente im eigenen Evidenzkontext; Dossier deckungsgleich.",
+      "review_method": "Fallakte cases4/FIND-715431c8d4.json gelesen; primary_evidence inkl. Vorseite (context_role=preceding_page) gegen das Positiv-Gate geprueft. OCR-Texte per SHA-256 gegen die Fallakte verifiziert, Seitenbilder gesichtet (OCR links abgeschnitten, Bild voll lesbar; Kette und Fussnoten am Bild verifiziert). Dossier-Metadaten (proof_excerpt/Handakte/Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet, keine OCR-Luecken ergaenzt, keine Werte geraten. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Reimond Hoffmann",
+        "role_at_event": "Landesvorstandsmitglied der AfD Baden-Württemberg",
+        "action": "Facebook-Eintrag im August 2022 mit Slogan-Zitat 'Abschieben schafft Wohnraum' (Fn 1148)",
+        "event_date": "02.08.2022",
+        "pinpoint": "Druckseite 396, PDF-S. 5 (Geheimgutachten Teil A 401-500), Fn 1148",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-605e0a0f51",
+    "candidate": {
+      "finding_id": "FIND-605e0a0f51",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-605e0a0f51.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0625.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0625.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0624.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0624.jpg"
+      ],
+      "evidence_quote": "Stephan Brandner, Bundestagsabgeordneter (TH) und stellvertretender Bundessprecher der AfD, schrieb nach Veröffentlichung des Gerichtsbeschlusses am 30. November 2021 auf Facebook",
+      "missing_elements": [],
+      "rationale": "Vorseite 624 (bildverifiziert) enthaelt die volle Kette: 'Stephan Brandner, Bundestagsabgeordneter (TH) und stellvertretender Bundessprecher der AfD, schrieb ... am 30. November 2021 auf Facebook' mit wortgleichem Zitat, fortgesetzt auf S. 625 bis Fn 1725: 'Brandner, Stephan: Facebook-Eintrag vom 30.11.2021'. Alle fuenf Elemente im eigenen Evidenzkontext (624+625); Dossier deckungsgleich.",
+      "review_method": "Fallakte cases4/FIND-605e0a0f51.json gelesen; primary_evidence inkl. Vorseite (context_role=preceding_page) gegen das Positiv-Gate geprueft. OCR-Texte per SHA-256 gegen die Fallakte verifiziert, Seitenbilder gesichtet (OCR links abgeschnitten, Bild voll lesbar; Kette und Fussnoten am Bild verifiziert). Dossier-Metadaten (proof_excerpt/Handakte/Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet, keine OCR-Luecken ergaenzt, keine Werte geraten. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Stephan Brandner",
+        "role_at_event": "Bundestagsabgeordneter (TH) und stellvertretender Bundessprecher der AfD",
+        "action": "Facebook-Eintrag vom 30.11.2021 mit Zitat '#Büttel der Regierenden' (Fn 1725)",
+        "event_date": "30.11.2021",
+        "pinpoint": "Drucks. 624-625, PDF-S. 25-26 (Geheimgutachten Teil B 101-200), Fn 1725",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3fff442a9c",
+    "candidate": {
+      "finding_id": "FIND-3fff442a9c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-3fff442a9c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0544.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0544.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0543.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0543.jpg"
+      ],
+      "evidence_quote": "Am 21. Mai 2022 sprach Höcke im Rahmen einer Wahlkampfkundgebung der AfD Sachsen in Grimma (SN).",
+      "missing_elements": [],
+      "rationale": "Vorseite 543 (bildverifiziert) schliesst die Luecke: 'Am 21. Mai 2022 sprach Höcke im Rahmen einer Wahlkampfkundgebung der AfD Sachsen in Grimma (SN)' - ausdruecklicher AfD-Gliederungs-Bezug zum exakten Ereignis. S. 544: wortgleiches Zitat mit Fn-Marker 1503; Fn 1503: 'Höcke, Björn: Redebeitrag in Grimma (SN) am 21.05.2022 ... Kanal: Weichreite TV'. Alle fuenf Elemente im eigenen Evidenzkontext (543+544); Dossier deckungsgleich.",
+      "review_method": "Fallakte cases4/FIND-3fff442a9c.json gelesen; primary_evidence inkl. Vorseite (context_role=preceding_page) gegen das Positiv-Gate geprueft. OCR-Texte per SHA-256 gegen die Fallakte verifiziert, Seitenbilder gesichtet (OCR links abgeschnitten, Bild voll lesbar; Kette und Fussnoten am Bild verifiziert). Dossier-Metadaten (proof_excerpt/Handakte/Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet, keine OCR-Luecken ergaenzt, keine Werte geraten. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Björn Höcke",
+        "role_at_event": "Redner im Rahmen einer Wahlkampfkundgebung der AfD Sachsen in Grimma (SN) am 21.05.2022",
+        "action": "Redebeitrag in Grimma (SN) mit Zitat (Fn 1503, Kanal Weichreite TV)",
+        "event_date": "21.05.2022",
+        "pinpoint": "Drucks. 543-544, PDF-S. 44-45 (Geheimgutachten Teil B 1-100), Fn 1503",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-005.jsonl"
+    }
+  }
+]

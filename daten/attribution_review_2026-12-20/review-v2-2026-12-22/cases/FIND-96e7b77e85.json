@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-96e7b77e85",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-96e7b77e85",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91890",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02951-96e7b77e85",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02951.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02951.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "280bea9efc13d82f17f05265077d922953ae537b4a644ee62b805706a0aabf97",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=450",
+      "catalog_page": 450,
+      "catalog_row_sha256": "658a979fab474544c5cb5581962f1f8d2f3c31c39100787d95eca28dc8d94745",
+      "catalog_quote_sha256": "280bea9efc13d82f17f05265077d922953ae537b4a644ee62b805706a0aabf97",
+      "proof_url": "https://afd-verbot.de/beweise/91890",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-96e7b77e85",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02951.md",
+    "handakte": "91890",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "f208961547f390e21a42acab21a421137d5cb29e97000c0703fdb6cf52e1d453",
+    "proof_block_sha256": "a069309a37c3072e57a47911ff99ba6a3e5d9a1aad93e65fb0be0300e7a9e824",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02951.md",
+  "proof_excerpt": "Handakte 91890 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Den Unterstützern der offenen Grenzkultur geht es um den Umbau der einheimischen Bevölkerung durch jedwede Zuwanderung samt entsprechender Konsequenzen für die Wahlbevölkerung. Die UN- Umsiedlungspläne, Resettlement von Afrika nach Europa, de facto nach Deutschland, hat Frau Merkel, die Kanzlerin der Ausländer, der Union in das Parteiprogramm geschrieben. [...] Dem dient die Bemäntelung der völligen Unmachbarkeit dieser Völkerrechtsverschiebung, wenn für die sogenannten Integration nicht erwerbsfähiger Personen jährlich über 50 Milliarden Euro veruntreut werden. Das ist Diebstahl am deutschen Volk.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91890.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91890 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Den Unterstützern der offenen Grenzkultur geht es um den Umbau der einheimischen Bevölkerung du...“",
+    "url": "https://afd-verbot.de/beweise/91890",
+    "og:title": "AfD-Akten: Beweis #91890 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Den Unterstützern der offenen Grenzkultur geht es um den Umbau der einheimischen Bevölkerung du...“"
+  },
+  "handakte_sha256": "b1af82ad0587c056c2e5c8b301237795ed531a5a4ea30c8e7ae00fd5e04a13df",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

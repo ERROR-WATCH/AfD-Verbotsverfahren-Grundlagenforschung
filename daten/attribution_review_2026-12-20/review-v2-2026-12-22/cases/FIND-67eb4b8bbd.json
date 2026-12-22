@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-67eb4b8bbd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-67eb4b8bbd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55455",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02667-67eb4b8bbd",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02667.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-67eb4b8bbd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02667.md",
+    "handakte": "55455",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2e4425d0a8bd09405739787620abc3b44ab61064b8a5576413a75df217192738",
+    "proof_block_sha256": "4a2c1492cbc15e4e8e7318caf5fc27b346b7bff8a69f00bb64c854588d12be06",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02667.md",
+  "proof_excerpt": "Handakte 55455 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Man kann nüchtern feststellen, dass es seit der Ausrufung der Willkommenskultur 2015 zu einer gewaltigen Radikalisierung und Spaltung der gesamten Gesellschaft gekommen ist. Für diese allgemeine Radikalisierung haben jene die Ursache gesetzt, die in einem historisch beispiellosen Akt mehr als 1,5 Millionen unserer Kultur fremder Menschen ins Land gelassen haben.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55455.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55455 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Man kann nüchtern feststellen, dass es seit der Ausrufung der Willkommenskultur 2015 zu einer ge...“",
+    "url": "https://afd-verbot.de/beweise/55455",
+    "og:title": "AfD-Akten: Beweis #55455 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Man kann nüchtern feststellen, dass es seit der Ausrufung der Willkommenskultur 2015 zu einer ge...“"
+  },
+  "handakte_sha256": "77a5e3eb8fb41474aa9bfa7d4ba9eb09c09d58951e666825122d16590c231d9a",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

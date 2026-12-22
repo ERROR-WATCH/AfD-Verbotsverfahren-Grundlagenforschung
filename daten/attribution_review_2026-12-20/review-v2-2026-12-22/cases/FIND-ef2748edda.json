@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-ef2748edda",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ef2748edda",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50788",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00675-ef2748edda",
+    "source_medium": "Belegsammlung 2 Bl. 2995, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00675.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ef2748edda",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00675.md",
+    "handakte": "50788",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c1e807e3414cde7821c3aed6c3940f36c20270307cbacd9caea96f8d24979529",
+    "proof_block_sha256": "392dc4fa06e0a6ef568f7ce02b7a5ce463e812de086eeaa206784ad244cfd29d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00675.md",
+  "proof_excerpt": "Handakte 50788 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Allerdings reproduziert leider auch der aktuelle Verfassungsschutzbericht die Falschdifferenzierung in einen angeblich harmlosen Islam und einen gefährlichen Islamismus. [...] Fakt ist: Es gibt eine solche Unterscheidung innerislamisch nicht. Es gibt nur den einen Islam, der entweder konsequent und dann nicht grundgesetzkonform, oder grundgesetzkonform und dann nicht konsequent gelebt werden kann. Das Landesamt für Verfassungsschutz sollte diese Differenzierung aufgeben und seinen Beobachtungsradius über die 300 'Islamisten' hinaus ausweiten. Überall, wo besonderer Wert auf orthodoxe Lebensweisen gelegt wird, ist Vorsicht geboten, denn nicht die AfD ist ein Prüffall für den Verfassungsschutz, sondern jede Moscheegemeinde im Land.“ Quelle: Belegsammlung 2 Bl. 2995, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50788.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50788 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Allerdings reproduziert leider auch der aktuelle Verfassungsschutzbericht die Falschdifferenzieru...“",
+    "url": "https://afd-verbot.de/beweise/50788",
+    "og:title": "AfD-Akten: Beweis #50788 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Allerdings reproduziert leider auch der aktuelle Verfassungsschutzbericht die Falschdifferenzieru...“"
+  },
+  "handakte_sha256": "4b081db6ada557178bb6f08e1a7dcbd2971557d2b5b0cb3287af59c8cf49beca",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Allerdings reproduziert leider auch der aktuelle Verfassungsschutzbericht die Falschdifferenzierung in einen angeblich harmlosen Islam und einen gefährlichen Islamismus. [...] Fakt ist: Es gibt eine solche Unterscheidung innerislamisch nicht. Es gibt nur den einen Islam, der entweder konsequent und dann nicht grundgesetzkonform, oder grundgesetzkonform und dann nicht konsequent gelebt werden kann. Das Landesamt für Verfassungsschutz sollte diese Differenzierung aufgeben und seinen Beobachtungsradius über die 300 ‚Islamisten‘ hinaus ausweiten. Überall, wo besonderer Wert auf orthodoxe Lebensweisen gelegt wird, ist Vorsicht geboten, denn nicht die AfD ist ein Prüffall für den Verfassungsschutz, sondern jede Moscheegemeinde im Land.“ (B",
+      "context": "ng anders Gläubiger. Einzelne Religionen dürfen gegenüber anderen weder bevorzugt noch benachteiligt werden,\n\n\n715\nBVerfG, Beschluss vom 22. Oktober 2014 - 2 BvR 661/12 -, juris Rn. 86.\n\n\n716\nDer Staat ist daher nicht befugt, Programme (welcher Art. auch immer) aufzulegen, die die Ausreise von Anhängern bestimmter Religionen zum Ziel haben.\n\n\n717\nTillschneider erkennt den Islam zwar als Religion an, meint aber, dass Grenzen gesetzt werden müssten.\n\n\n718\n„Die Grenzen aber, in denen er dies kann, diese Grenzen setzen wir. Jede Berufung auf die Religionsfreiheit muß unter den stärkstmöglichen Kulturvorbehalt gestellt werden. Die Väter des Grundgesetzes hatten, als sie Art. 4 formulierten, die Situation eines zwischen Protestantismus und Katholizismus geteilten Landes vor Augen; sie haben ganz sicher nicht die Anwesenheit von Millionen von Muslimen vorhergesehen. Das Grundgesetz ist nicht für den Islam gemacht.“ (Belegsammlung I Bl. 4673 ff., 31. Januar 2016)\n\n\n719\n„Die Vertreter der Islamverbände maßen sich an, uns vorzuschreiben, wie wir leben sollen. Sie maßen sich an, hier mitzubestimmen und unser Land zu verändern. [...] Pustekuchen! Wenn sie sich fügen, dürfen sie in dem Rahmen, den wir ihnen anweisen, ihre Religion praktizieren und darüber hinaus haben sie nichts zu melden.“ Belegsammlung I Bl. 4443, 4447, 13. September 2017)\n\n\n720\nDaraus folgt, dass Anhängern des Islam nur eine eingeschränkte Ausübung ihrer Religion zugebilligt wird. Das Grundgesetz macht aber - anders als Tillschneider meint - keinen Unterschied zwischen den unterschiedlichen Religionen.\n\n\n721\nEr wiederholte in einem Beitrag vom 18. April 2019 die vom Flügel geäußerte Behauptung, dass „ein konsequent gelebter Islam“ nicht grundgesetzkonform sein könne, und setzt Islam und Islamismus gleich:\n\n\n722\n„Allerdings reproduziert leider auch der aktuelle Verfassungsschutzbericht die Falschdifferenzierung in einen angeblich harmlosen Islam und einen gefährlichen Islamismus. [...] Fakt ist: Es gibt eine solche Unterscheidung innerislamisch nicht. Es gibt nur den einen Islam, der entweder konsequent und dann nicht grundgesetzkonform, oder grundgesetzkonform und dann nicht konsequent gelebt werden kann. Das Landesamt für Verfassungsschutz sollte diese Differenzierung aufgeben und seinen Beobachtungsradius über die 300 ‚Islamisten‘ hinaus ausweiten. Überall, wo besonderer Wert auf orthodoxe Lebensweisen gelegt wird, ist Vorsicht geboten, denn nicht die AfD ist ein Prüffall für den Verfassungsschutz, sondern jede Moscheegemeinde im Land.“ (Belegsammlung II Bl. 2995)\n\n\n723\nDie Forderung, jede Moscheegemeinde im Land - offenbar unabhängig vom Vorliegen tatsächlicher Anhaltspunkte - als Fall für den Verfassungsschutz einzuordnen und zu beobachten, verstößt ersichtlich gegen die Grundrechte der betroffenen Gemeinden.\n\n\n724\nEine generelle verfassungsschutzbehördliche Überwachung aller Moscheen forderte auch Jörg Urban in einem Facebook-Eintrag vom 2. März 2019:\n\n\n725\n„Neben diesem offensichtlichen Extremismus müssen wir beim Islam jedoch generell genauer hinschauen. Die Mehrheit der Muslime, selbst in westlichen Ländern, will Homosexualität unter Strafe stellen. Zudem sind sie der Ansicht, Frauen müssten Männern gehorchen. Ein solch archaisches Weltbild ist mit dem Grundgesetz unvereinbar. Der Verfassungsschutz gehört deshalb in jede Moschee! Wir würden damit vermitteln, daß jeder, der die strengen Regeln des Islams befolgen will, dies gerne tun kann, aber nicht in unserem freiheitlichen Land.“ (Gutachten II, S. 136)\n\n\n726\nThorsten Weiß kommentierte am 7. März 2019 die Interviewäußerung des CDU-Fraktionsvorsitzenden Brinkhaus, er könne sich 2030 einen Muslim als CDU-Bundeskanzler vorstellen damit, dass dies eine „irrsinnige Aussage“ sei und die Klägerin ein „vom Islam regiertes Deutschland“ werde zu verhindern wissen (Belegsammlung II Bl. 3006). Damit wird einem Muslim generell die Fähigkeit abgesprochen, Kanzlerkandidat werden zu können.\n\n\n727\nArt. 4 GG garantiert als Menschenrecht in Absatz 1 die Freiheit des Glaubens, des Gewissens und des religiösen und weltanschaulichen Bekenntnisses, in Absatz 2 das Recht der ungestörten Religionsausübung. Beide Absätze des Art. 4 GG enthalten ein umfassend zu verstehendes einheitliches Grundrecht der Glaubensfreiheit. Es erstreckt sich nicht nur auf die innere Freiheit, ",
+      "dossier_pinpoint": "Belegsammlung 2 Bl. 2995, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

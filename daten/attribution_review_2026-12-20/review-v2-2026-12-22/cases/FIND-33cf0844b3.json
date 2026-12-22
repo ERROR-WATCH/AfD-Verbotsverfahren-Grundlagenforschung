@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-33cf0844b3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Doris von Sayn-Wittgenstein",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-33cf0844b3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65911",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02924-33cf0844b3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02924.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-33cf0844b3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02924.md",
+    "handakte": "65911",
+    "recovered_actor_label": "Doris von Sayn-Wittgenstein",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.12.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "839d055a70150955e1424ec8ef4852892257ee1b2ef26642593fb48f738edbf4",
+    "proof_block_sha256": "8ffc394d0ad15cd491998927604ca979308fc48be53c5325fec66b4e06b2cf63",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02924.md",
+  "proof_excerpt": "Handakte 65911 In der Sache gegen Doris von Sayn-Wittgenstein wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.12.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Europäische Kommission legt Programm zur dauerhaften Neuansiedlung von 50.000 'Flüchtlingen' vor! Ohne demokratische Meinungsbildung soll europaweit der Bevölkerungsaustausch vorangetrieben werden!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65911.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65911 | Doris von Sayn-Wittgenstein",
+    "description": "Doris von Sayn-Wittgenstein sagte: „Die Europäische Kommission legt Programm zur dauerhaften Neuansiedlung von 50.000 'Flüchtlingen...“",
+    "url": "https://afd-verbot.de/beweise/65911",
+    "og:title": "AfD-Akten: Beweis #65911 | Doris von Sayn-Wittgenstein",
+    "og:description": "Doris von Sayn-Wittgenstein sagte: „Die Europäische Kommission legt Programm zur dauerhaften Neuansiedlung von 50.000 'Flüchtlingen...“"
+  },
+  "handakte_sha256": "a60b8431a41948bd2289fb74ae49d2f5e56cb542d9ce69eb8c17712a6b05765a",
+  "profiles": [
+    {
+      "slug": "doris-von-sayn-wittgenstein",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Doris von Sayn-Wittgenstein",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Doris von Sayn-Wittgenstein belegen.",
+        "url": "https://afd-verbot.de/personen/doris-von-sayn-wittgenstein",
+        "og:title": "AfD-Verbot: Beweise gegen Doris von Sayn-Wittgenstein",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Doris von Sayn-Wittgenstein belegen."
+      },
+      "fields": {
+        "Name": "Doris von Sayn-Wittgenstein",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals Vorsitzende eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f2798ab6f35164de55e6954000e7f9a062cc44389889d8b292e5434ae5f77b24",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

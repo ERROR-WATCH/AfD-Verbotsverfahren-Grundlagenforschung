@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9f24bf6ddb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 590",
+    "finding_id": "FIND-9f24bf6ddb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98206",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01112-9f24bf6ddb",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 590",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01112.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9f24bf6ddb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01112.md",
+    "handakte": "98206",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/10/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "09ff9d100144459b0bdb4eddea17f668cc9eb481a45656f31a0ecde53b47f334",
+    "proof_block_sha256": "113f70ad0f03760ebc73e49c61fe0762978691062469c75f88a516991e5ac4a3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01112.md",
+  "proof_excerpt": "Handakte 98206 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/10/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Das ist nichts anderes als ein Kommissar-System, wie wir es in der Sowjetunion erlebt haben, in der, in der Roten Armee damals. Völlig klar, wer da also ausschert, 'ne andere Meinung hat, der kriegt gleich einen Punkt in der Akte und dessen Beförderung ist dann passé. Das ist nichts anderes als eine Säuberung.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 590",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98206.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98206 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Das ist nichts anderes als ein Kommissar-System, wie wir es in der Sowjetunion erlebt haben, in d...“",
+    "url": "https://afd-verbot.de/beweise/98206",
+    "og:title": "AfD-Akten: Beweis #98206 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Das ist nichts anderes als ein Kommissar-System, wie wir es in der Sowjetunion erlebt haben, in d...“"
+  },
+  "handakte_sha256": "2b580d950e92675ed0cc40534309afe1a3bb6968b0a6bed01d14e9e46318434c",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 590,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 91,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0590.txt",
+      "image_path": null,
+      "text_sha256": "67722bc5010828b433c0fe73762d28a88e191b9944c6f28c610dd8520f2eb2f0",
+      "image_sha256": "bcfe65d9ab2b2cd5e41352f29f150c067de5a396019cf7639286db31ea4dd01f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

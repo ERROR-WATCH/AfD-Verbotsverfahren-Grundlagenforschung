@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cd4d4ea325",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 55",
+    "finding_id": "FIND-cd4d4ea325",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75405",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02327-cd4d4ea325",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 55",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02327.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02327.md",
+      "local_preamble_categories": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "00f92ff8cbb4269dc19ed036a51c64a34a372f2d525636fd8656f22552bec018",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=358",
+      "catalog_page": 358,
+      "catalog_row_sha256": "5ace1b86664e2362a58bac6284b6876757c1e4f354c9631ac3f0051834a0f034",
+      "catalog_quote_sha256": "00f92ff8cbb4269dc19ed036a51c64a34a372f2d525636fd8656f22552bec018",
+      "proof_url": "https://afd-verbot.de/beweise/75405",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cd4d4ea325",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02327.md",
+    "handakte": "75405",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "faa5e600a5fbf176c0a93c923c8bc6e08b7e2e1218418e4850e99c27307c8281",
+    "proof_block_sha256": "b17afbda1cd252bb67ef41737a86e467111febacbf4923767064a6ea6150e399",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02327.md",
+  "proof_excerpt": "Handakte 75405 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Und nur durch den Erhalt des Volkes ist es möglich, daß Europa europäisch und Deutschland deutsch bleiben.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 55",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75405.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75405 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Und nur durch den Erhalt des Volkes ist es möglich, daß Europa europäisch und Deutschland deut...“",
+    "url": "https://afd-verbot.de/beweise/75405",
+    "og:title": "AfD-Akten: Beweis #75405 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Und nur durch den Erhalt des Volkes ist es möglich, daß Europa europäisch und Deutschland deut...“"
+  },
+  "handakte_sha256": "2043712cf89f4ac514e1ca28e5c02f2a622696556eb502093565a6bac0bf74e4",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

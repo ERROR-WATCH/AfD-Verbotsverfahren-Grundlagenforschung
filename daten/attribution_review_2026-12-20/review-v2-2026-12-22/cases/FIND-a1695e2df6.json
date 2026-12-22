@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-a1695e2df6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carolin Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 639",
+    "finding_id": "FIND-a1695e2df6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30506",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03023-a1695e2df6",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 639",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03023.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a1695e2df6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03023.md",
+    "handakte": "30506",
+    "recovered_actor_label": "Carolin Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/5/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8fd3ed2d64b89531e7c25d6761df021adc4118ba914fcf75ec95c9147ed5f8a4",
+    "proof_block_sha256": "7eee6ff2f2399022f6958d945e4d254e913a09ec85cc290112d3629e5f2ec89f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03023.md",
+  "proof_excerpt": "Handakte 30506 In der Sache gegen Carolin Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/5/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden. Beweisstück „Arbeit muss sich wieder lohnen und diese Deutschlandzerstörer dürfen nicht länger unser schönes Vaterland regieren. Wir sehen uns auf der Straße.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 639",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30506.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30506 | Carolin Bachmann",
+    "description": "Carolin Bachmann sagte: „Arbeit muss sich wieder lohnen und diese Deutschlandzerstörer dürfen nicht länger unser schön...“",
+    "url": "https://afd-verbot.de/beweise/30506",
+    "og:title": "AfD-Akten: Beweis #30506 | Carolin Bachmann",
+    "og:description": "Carolin Bachmann sagte: „Arbeit muss sich wieder lohnen und diese Deutschlandzerstörer dürfen nicht länger unser schön...“"
+  },
+  "handakte_sha256": "c00c505b516bfb2c162aa863ffbf5df4b0142ff7427bdfce412823d6072d9d46",
+  "profiles": [
+    {
+      "slug": "carolin-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/carolin-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Carolin Bachmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "73decd8d8e71cad2807d52c61f85baa322168b7718d0fd43dd6c034c7365f6cc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 639,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 40,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0639.txt",
+      "image_path": null,
+      "text_sha256": "9c0104bbfd3633ba695e08064eb9c4636d423e3f96ed39e4e19b2b4e79e12497",
+      "image_sha256": "d3d86ff7893733e86457510c788ccc73c5a4e2e36e58eb3e30d4bda4a69d11f5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 638,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 39,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0638.txt",
+      "image_path": null,
+      "text_sha256": "e29c06555c96454003076b9d87b0c7f6b6ecee4a0a61b615b5166bde10b3b0e1",
+      "image_sha256": "1685f8324e900ebef93ad054392b7de6b091f493d0eff1b9099beffdcbfad5e3",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

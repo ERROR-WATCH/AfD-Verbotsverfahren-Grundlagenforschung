@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f93e77d656",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiko Scholz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f93e77d656",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39813",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02469-f93e77d656",
+    "source_medium": "Rede, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02469.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f93e77d656",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02469.md",
+    "handakte": "39813",
+    "recovered_actor_label": "Heiko Scholz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "193976c15da09bc7ac1c096cc874f6ff707c553e828872f9a3c4794a95ad6336",
+    "proof_block_sha256": "57eca3c07c04b01508123da47b669c239ee7362e4278da1e36341a0e8197a5c8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02469.md",
+  "proof_excerpt": "Handakte 39813 In der Sache gegen Heiko Scholz wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Nach einer Idee der FDP-Schulministerin Yvonne Gebauer sollen jetzt Flüchtlinge auf das Unterrichten an deutschen Schulen vorbereitet werden. Es genügt also bereits noch nicht, dass sowieso schon massenhaft Quereinsteiger ohne jegliche pädagogische Qualifikation auf unsere Schüler losgelassen werden. Nein, jetzt müssen auch noch orientalische Fachkräfte unsere Schulen besetzen.“ Quelle: Rede, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39813.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39813 | Heiko Scholz",
+    "description": "Heiko Scholz sagte: „Nach einer Idee der FDP-Schulministerin Yvonne Gebauer sollen jetzt Flüchtlinge auf das Unterric...“",
+    "url": "https://afd-verbot.de/beweise/39813",
+    "og:title": "AfD-Akten: Beweis #39813 | Heiko Scholz",
+    "og:description": "Heiko Scholz sagte: „Nach einer Idee der FDP-Schulministerin Yvonne Gebauer sollen jetzt Flüchtlinge auf das Unterric...“"
+  },
+  "handakte_sha256": "e361f1e3dc94b717342dc7a6ff12d4bd96bd708e47d7ab227e8ecb8ae283f748",
+  "profiles": [
+    {
+      "slug": "heiko-scholz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiko Scholz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Scholz belegen.",
+        "url": "https://afd-verbot.de/personen/heiko-scholz",
+        "og:title": "AfD-Verbot: Beweise gegen Heiko Scholz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Scholz belegen."
+      },
+      "fields": {
+        "Name": "Heiko Scholz",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "0ae6320e75daf362a8274eb038ac1cc16543d1322c360f20bf152a72689eca76",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

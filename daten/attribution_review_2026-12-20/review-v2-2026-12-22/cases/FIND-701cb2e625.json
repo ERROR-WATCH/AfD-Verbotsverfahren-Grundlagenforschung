@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-701cb2e625",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 600",
+    "finding_id": "FIND-701cb2e625",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38124",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00997-701cb2e625",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 600",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00997.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-701cb2e625",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00997.md",
+    "handakte": "38124",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "6/11/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7bb45cf25f4fa4568ef41307618b7fe98ae2715e9bfe3a9058396fd65c3c9c0f",
+    "proof_block_sha256": "e0549139acce0772e2d5e9860288c4e95b477e968a90e01e690f66f0676e0209",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00997.md",
+  "proof_excerpt": "Handakte 38124 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 6/11/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Die NED (Neue Einheitspartei Deutschlands) führt unseren Staat, unsere Nation und unsere Gesellschaft geplant und willentlich in den Abgrund. Aus reiner Machtgewinnungs- und Machterhaltungsabsicht und aus Opportunitätsgründen zerstören diese Politiker der NED alles, was die Grundlagen unseres gemeinschaftlichen Lebens ausmachen. Nation. Freiheit. Demokratie. Rechtsstaat. Wohlstand.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 600",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38124.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38124 | Martin Renner",
+    "description": "Martin Renner sagte: „Die NED (Neue Einheitspartei Deutschlands) führt unseren Staat, unsere Nation und unsere Gesells...“",
+    "url": "https://afd-verbot.de/beweise/38124",
+    "og:title": "AfD-Akten: Beweis #38124 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Die NED (Neue Einheitspartei Deutschlands) führt unseren Staat, unsere Nation und unsere Gesells...“"
+  },
+  "handakte_sha256": "3415f5d8bfe3488086bd9eb3be81c7f9e5dd153b6aa5e8d1b17324727b2e7015",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 600,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 1,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0600.txt",
+      "image_path": null,
+      "text_sha256": "574725f968bf6339b11c6d8b8d102ff27fa1675f4469189c95ef04248c587378",
+      "image_sha256": "4a81eacdf49bb3dbb976f2093afcb5fe7fcb03e9ad1832ec44c4e7fa747b6855",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

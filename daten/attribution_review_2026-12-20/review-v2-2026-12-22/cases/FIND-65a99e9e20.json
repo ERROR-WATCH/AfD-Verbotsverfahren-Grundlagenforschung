@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-65a99e9e20",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Tassis",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-65a99e9e20",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "49287",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01673-65a99e9e20",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01673.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-65a99e9e20",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01673.md",
+    "handakte": "49287",
+    "recovered_actor_label": "Alexander Tassis",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1bb039b1f4a7cb27480f847382861e278b61883d4aeab37807b17ef155f2ebdf",
+    "proof_block_sha256": "785334ea6b9fc8e01d553de51eefea6744cf2a697d9c9a7bc80ae9d84c51699c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01673.md",
+  "proof_excerpt": "Handakte 49287 In der Sache gegen Alexander Tassis wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „In tiefster Dankbarkeit sind wir es Ihnen schuldig, umzusetzen und anzuwenden, was sie uns an Gottvertrauen, Werten und eigener Identität mit auf den Weg gaben. [...] Und ich sage: Diese ‘Kanzelerin‘ ist das Verderben in Person, sie IST die Krise – und sie trägt in Ihrer dümmlichen Arroganz einen Scheiß dazu bei, sie zu meistern. Sie schafft Heimat ab, zerstört den Geist unserer Altvorderen und verfolgt eine stumpfsinnige, maximal bildungsferne Ideologie voller Menschenverachtung. Diese Frau kann gar nichts – außer alles Eigene zu zerstören. [...] und zwingt mir, zwingt uns, ungefragt und kackfrech eine ‘Buntheit‘ auf, mit der ich mich nicht in dieser Masse beschäftigen will, nicht werde und die ich schlichtweg in dieser ‘Masse ablehne‘.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/49287.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #49287 | Alexander Tassis",
+    "description": "Alexander Tassis sagte: „In tiefster Dankbarkeit sind wir es Ihnen schuldig, umzusetzen und anzuwenden, was sie uns an Got...“",
+    "url": "https://afd-verbot.de/beweise/49287",
+    "og:title": "AfD-Akten: Beweis #49287 | Alexander Tassis",
+    "og:description": "Alexander Tassis sagte: „In tiefster Dankbarkeit sind wir es Ihnen schuldig, umzusetzen und anzuwenden, was sie uns an Got...“"
+  },
+  "handakte_sha256": "3b3d15f56c1524d7fe62d6397fefa619c1625cc7b1b2d40a5b75378522d0a80e",
+  "profiles": [
+    {
+      "slug": "alexander-tassis",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Tassis",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Tassis belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-tassis",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Tassis",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Tassis belegen."
+      },
+      "fields": {
+        "Name": "Alexander Tassis",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "1ac7afd5705b33467102a29168d883a8f64fdbc0970ba4a1ce0281db77096018",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

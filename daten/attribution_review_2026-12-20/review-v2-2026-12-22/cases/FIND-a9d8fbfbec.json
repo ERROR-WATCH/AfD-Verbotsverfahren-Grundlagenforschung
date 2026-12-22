@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a9d8fbfbec",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marcel Grauf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a9d8fbfbec",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "11258",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Billigen der NS-Verbrechen, Glorifizierung der NS-Verbrechen und Bekenntnis zum Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00091-a9d8fbfbec",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00091.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00091.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Billigen der NS- Verbrechen, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus",
+      "local_proof_sha256": "9c98dd1e3fad8d26784c78acd967f5e70c3388ad50a9d8ea496361a9bacd4f98",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=9",
+      "catalog_page": 9,
+      "catalog_row_sha256": "1c4a716f9f3d5093223fd4a7718957b87212799e42bbab81fef4078928a9c112",
+      "catalog_quote_sha256": "9c98dd1e3fad8d26784c78acd967f5e70c3388ad50a9d8ea496361a9bacd4f98",
+      "proof_url": "https://afd-verbot.de/beweise/11258",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a9d8fbfbec",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00091.md",
+    "handakte": "11258",
+    "recovered_actor_label": "Marcel Grauf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c31a6f60bd9ff00167e8246e90e676598acc1e419b0f7cb0b2ef92b36cc5b016",
+    "proof_block_sha256": "a1941909c0b896e6d06c3868ead24abb331627905a3569c2b5a268ddc1d2fd2a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00091.md",
+  "proof_excerpt": "Handakte 11258 In der Sache gegen Marcel Grauf wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Billigen der NS- Verbrechen, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „Immerhin haben wir jetzt so viele Ausländer im Land, dass sich ein Holocaust mal wieder lohnen würde.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/11258.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #11258 | Marcel Grauf",
+    "description": "Marcel Grauf sagte: „Immerhin haben wir jetzt so viele Ausländer im Land, dass sich ein Holocaust mal wieder lohnen w...“",
+    "url": "https://afd-verbot.de/beweise/11258",
+    "og:title": "AfD-Akten: Beweis #11258 | Marcel Grauf",
+    "og:description": "Marcel Grauf sagte: „Immerhin haben wir jetzt so viele Ausländer im Land, dass sich ein Holocaust mal wieder lohnen w...“"
+  },
+  "handakte_sha256": "ba051d1dde3a7ec4a4102c4dc8176abc41feb3af8328d1c4d800685a9016ef04",
+  "profiles": [
+    {
+      "slug": "marcel-grauf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen.",
+        "url": "https://afd-verbot.de/personen/marcel-grauf",
+        "og:title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen."
+      },
+      "fields": {
+        "Name": "Marcel Grauf",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5199fbaf6acb2721e6fa3d5b8faca0be37e0362bb22a24abeb91dac37d1d2d4c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

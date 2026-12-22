@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5b706815f9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5b706815f9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84077",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Antisemitismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03072-5b706815f9",
+    "source_medium": "YouTube-Kanal: Marcus Fuchs",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03072.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Antisemitismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5b706815f9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03072.md",
+    "handakte": "84077",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1a9c8b95f6d9db1c90b3e8f03f98208f0f75a16f12704bdc131dc760f2f8effc",
+    "proof_block_sha256": "0571702ab07719c542a6715fb239c8803d5024b4df7894c9924ae8d11ced06f8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03072.md",
+  "proof_excerpt": "Handakte 84077 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Antisemitismus. Beweisstück „Wir lieben das Eigene und wissen den Wert um die Gemeinschaft. Wir haben Wurzeln geschlagen. Wir wissen, wer wir sind, ohne dabei ein losgelöstes Individuum, ohne Bindung zu sein. Wir stehen ein für die Familie und sind Teil einer sichtbaren Ahnenkette. Für uns ist Deutschland nicht nur ein Ort, sondern Heimat, mit der wir kulturell und historisch verbunden sind.“ Quelle: YouTube-Kanal: Marcus Fuchs",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84077.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84077 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: „Wir lieben das Eigene und wissen den Wert um die Gemeinschaft. Wir haben Wurzeln geschlagen. Wir ...“",
+    "url": "https://afd-verbot.de/beweise/84077",
+    "og:title": "AfD-Akten: Beweis #84077 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: „Wir lieben das Eigene und wissen den Wert um die Gemeinschaft. Wir haben Wurzeln geschlagen. Wir ...“"
+  },
+  "handakte_sha256": "9e9cbb29dae70c5a5643debcedbc4f441d58d24e4c00af4da7fd0fbc14f2fb93",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

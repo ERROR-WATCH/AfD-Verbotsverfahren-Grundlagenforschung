@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-73deb9a3e6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-73deb9a3e6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65592",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02831-73deb9a3e6",
+    "source_medium": "Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin, 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02831.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-73deb9a3e6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02831.md",
+    "handakte": "65592",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b5ff387682982280f24c7a492263090ee550f8e7fa64871f6ae4cf80b7fd91ce",
+    "proof_block_sha256": "af392e068864dca152f11343f5de604f3e6fbca791116bcc02128fa428d08d6b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02831.md",
+  "proof_excerpt": "Handakte 65592 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat. Beweisstück „In der erhofften Wendephase stünden uns harte Zeiten bevor, denn umso länger der Patient die drängende Operation verweigert, desto härter werden zwangsläufig die erforderlichen Schnitte werden.“ Quelle: Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin, 2018 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65592.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65592 | Björn Höcke",
+    "description": "Björn Höcke sagte: „In der erhofften Wendephase stünden uns harte Zeiten bevor, denn umso länger der Patient die dr...“",
+    "url": "https://afd-verbot.de/beweise/65592",
+    "og:title": "AfD-Akten: Beweis #65592 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „In der erhofften Wendephase stünden uns harte Zeiten bevor, denn umso länger der Patient die dr...“"
+  },
+  "handakte_sha256": "84dbd074c965f61159e7422559e4b1644392f1ba1296fef011ecb9b9f3b3c45c",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

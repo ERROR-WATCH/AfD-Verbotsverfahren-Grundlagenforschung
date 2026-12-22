@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d9d65e8d9e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Ernst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d9d65e8d9e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67270",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00056-d9d65e8d9e",
+    "source_medium": "Artikel in: SPIEGEL Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00056.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00056.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "152d9b35d955de964ce1a99187ae8e69b1fd7a99605164390b5b401a1fd6e059",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=4",
+      "catalog_page": 4,
+      "catalog_row_sha256": "a42739b6aa4cb379468b2f4f9f61e7e57001e29839f905e2a82dd9275c554c45",
+      "catalog_quote_sha256": "152d9b35d955de964ce1a99187ae8e69b1fd7a99605164390b5b401a1fd6e059",
+      "proof_url": "https://afd-verbot.de/beweise/67270",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d9d65e8d9e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00056.md",
+    "handakte": "67270",
+    "recovered_actor_label": "Stephan Ernst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "83f3eaf861c9d602f7e575be1f1214509c5e877713b33491d47e6b7dd8680bac",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00056.md",
+  "proof_excerpt": "Handakte 67270 In der Sache gegen Stephan Ernst wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Wurde wegen des Mordes an Walter Lübcke verurteilt. Quelle: Artikel in: SPIEGEL Online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67270.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67270 | Stephan Ernst",
+    "description": "Stephan Ernst sagte: Wurde wegen des Mordes an Walter Lübcke verurteilt.",
+    "url": "https://afd-verbot.de/beweise/67270",
+    "og:title": "AfD-Akten: Beweis #67270 | Stephan Ernst",
+    "og:description": "Stephan Ernst sagte: Wurde wegen des Mordes an Walter Lübcke verurteilt."
+  },
+  "handakte_sha256": "7f1198be914e8bf1c040f1024d6b17fbdc3060d1c3e9b363aba312300eea5f1e",
+  "profiles": [
+    {
+      "slug": "stephan-ernst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Ernst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Ernst belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-ernst",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Ernst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Ernst belegen."
+      },
+      "fields": {
+        "Name": "Stephan Ernst",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Anhänger",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "895fa1484e54ae228d9d8c388c95e38c7b3cb0892ca4c87560e75aeb3eead36f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

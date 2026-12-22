@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-eb90f15e24",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eb90f15e24",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72542",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02077-eb90f15e24",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02077.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02077.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Rechtsextremismus",
+      "local_proof_sha256": "a5928f8c89e74135095210e86587a69014f0894bdecee4334faf76d4263499fb",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=290",
+      "catalog_page": 290,
+      "catalog_row_sha256": "25d1926b5af4c1449426ba9084eca1c10ba9cd7953bd0a999b2979ea18133f3f",
+      "catalog_quote_sha256": "a5928f8c89e74135095210e86587a69014f0894bdecee4334faf76d4263499fb",
+      "proof_url": "https://afd-verbot.de/beweise/72542",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eb90f15e24",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02077.md",
+    "handakte": "72542",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "310c2c5338063132b7c058292c91dd7fed80002034987ab821cedb71097fe488",
+    "proof_block_sha256": "d29664473ba648d06243f8de225a48f6e64f78be714df3d9f358e4ac3121e50c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02077.md",
+  "proof_excerpt": "Handakte 72542 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Auf die Frage, ob die kuratorischen und konservatorischen Leistungen der ethnologischen Sammlungen in Berlin jemals gewürdigt worden sind durch afrikanische Staaten, antwortet die Bundesregierung, diese Frage stelle sich gar nicht. Auch ob die Kunstwerke dort überhaupt sachgerecht konserviert und präsentiert werden können, spiel offenbar keine Rolle. Es geht in dieser Debatte gar nicht um die Wertschätzung der betroffenen Objekte, meine Damen und Herren, es geht einzig und allein [...] um die Kultivierung eines Schuldkomplexes in Bezug auf die deutsche Kolonialgeschichte. Dieser hat einen ganz bestimmten Zweck: Er soll als psychopolitische Grundlage dienen für die Akzeptanz von Massenmigration und Multikulturalismus. Das ist das erklärte Ziel der Restitutionsaktivisten.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72542.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72542 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Auf die Frage, ob die kuratorischen und konservatorischen Leistungen der ethnologischen Sammlunge...“",
+    "url": "https://afd-verbot.de/beweise/72542",
+    "og:title": "AfD-Akten: Beweis #72542 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Auf die Frage, ob die kuratorischen und konservatorischen Leistungen der ethnologischen Sammlunge...“"
+  },
+  "handakte_sha256": "abd6e4197388d4a18e3ea5d52376a9b8b9a7869af0162ca0b89eb15dabb33ecc",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3d389286ae",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "David Eckert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3d389286ae",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80060",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00645-3d389286ae",
+    "source_medium": "Tweet",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00645.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3d389286ae",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00645.md",
+    "handakte": "80060",
+    "recovered_actor_label": "David Eckert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "80751f94207184c4f4a7b9f6a037bc7d9500ab8f7ee3ee14b7e753a96b7577b6",
+    "proof_block_sha256": "a4efc164cf230c77c0e838cea31da2807fd061107f5044adc9a0a22ce81bbb2e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00645.md",
+  "proof_excerpt": "Handakte 80060 In der Sache gegen David Eckert wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus. Beweisstück „Genieße die Zeit in Freiheit. Genieße alle Vorzüge des deutschen Sozialsystems. Gott Gnade dir, wenn die AfD an der Regierung ist.“ Quelle: Tweet",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80060.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80060 | David Eckert",
+    "description": "David Eckert sagte: „Genieße die Zeit in Freiheit. Genieße alle Vorzüge des deutschen Sozialsystems. Gott Gnade dir...“",
+    "url": "https://afd-verbot.de/beweise/80060",
+    "og:title": "AfD-Akten: Beweis #80060 | David Eckert",
+    "og:description": "David Eckert sagte: „Genieße die Zeit in Freiheit. Genieße alle Vorzüge des deutschen Sozialsystems. Gott Gnade dir...“"
+  },
+  "handakte_sha256": "c108a5da5b2b8807187838cd054f02ef4c8b9358804ef4b6fde415b3ea5eae5b",
+  "profiles": [
+    {
+      "slug": "david-eckert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen David Eckert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen.",
+        "url": "https://afd-verbot.de/personen/david-eckert",
+        "og:title": "AfD-Verbot: Beweise gegen David Eckert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen."
+      },
+      "fields": {
+        "Name": "David Eckert",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bbd7d6888b072bf5fdcd6801d3d8bf310468240369e397da613e6bbf20b81fb7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

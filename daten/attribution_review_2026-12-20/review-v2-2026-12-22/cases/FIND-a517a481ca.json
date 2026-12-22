@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a517a481ca",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Otti",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a517a481ca",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23566",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": ".",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03517-a517a481ca",
+    "source_medium": "Facebook. Gemeinsam für das Grundgesetz",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03517.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": ".",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a517a481ca",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03517.md",
+    "handakte": "23566",
+    "recovered_actor_label": "Andreas Otti",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd768a2b7dae798a21f71e88e4dbc364651a6b8ab38e8027d59e0c9f2b7b471c",
+    "proof_block_sha256": "86f4951d3a1da0acce2f83155cc9b9148752b255cbb01f0eb89882865bb541c0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03517.md",
+  "proof_excerpt": "Handakte 23566 In der Sache gegen Andreas Otti wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: . Beweisstück „Wer auch nur zum persönlichen Ziel erklärt, reich und wohlhabend werden zu wollen, muss, wenn es nach den Linken geht, damit rechnen erschossen zu werden oder im Gulag aufzuwachen.“ Quelle: Facebook. Gemeinsam für das Grundgesetz",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23566.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23566 | Andreas Otti",
+    "description": "Andreas Otti sagte: „Wer auch nur zum persönlichen Ziel erklärt, reich und wohlhabend werden zu wollen, muss, wenn e...“",
+    "url": "https://afd-verbot.de/beweise/23566",
+    "og:title": "AfD-Akten: Beweis #23566 | Andreas Otti",
+    "og:description": "Andreas Otti sagte: „Wer auch nur zum persönlichen Ziel erklärt, reich und wohlhabend werden zu wollen, muss, wenn e...“"
+  },
+  "handakte_sha256": "bfdfb352c6a905d207305499dff1b90bda6122c4d5b4a61e07a30884ffe2c102",
+  "profiles": [
+    {
+      "slug": "andreas-otti",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Otti",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Otti belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-otti",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Otti",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Otti belegen."
+      },
+      "fields": {
+        "Name": "Andreas Otti",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b68d4e22b4cf7204769e5adef41245a50962e8d1ea845faa40ea1b348131affa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-73cf9b8fb5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-73cf9b8fb5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85703",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02738-73cf9b8fb5",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02738.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-73cf9b8fb5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02738.md",
+    "handakte": "85703",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "325b3be53f8dcdaa287eafb050290487a713976dab3e8c5e8b171485c5816d82",
+    "proof_block_sha256": "5fe3ae460618c03fcda94b5b995b52c90f3be6d79f67091d71ddfa4e80f716e8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02738.md",
+  "proof_excerpt": "Handakte 85703 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „dass wir nicht ohne Not zusätzliche Horden testosterongesteuerter junger Männer aus islamistisch geprägten Kulturkreisen en masse importieren und uns mit Messern oder sonst wie abschlachten lassen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85703.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85703 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „dass wir nicht ohne Not zusätzliche Horden testosterongesteuerter junger Männer aus islamistisc...“",
+    "url": "https://afd-verbot.de/beweise/85703",
+    "og:title": "AfD-Akten: Beweis #85703 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „dass wir nicht ohne Not zusätzliche Horden testosterongesteuerter junger Männer aus islamistisc...“"
+  },
+  "handakte_sha256": "7793df4a7f8b8fa2e2d159939dfd0c72034938cbad550aedcbda1141ac5c58b1",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

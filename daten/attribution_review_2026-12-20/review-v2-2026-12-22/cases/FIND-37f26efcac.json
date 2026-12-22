@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-37f26efcac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Robert Teske",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-37f26efcac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98694",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02229-37f26efcac",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02229.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-37f26efcac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02229.md",
+    "handakte": "98694",
+    "recovered_actor_label": "Robert Teske",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.09.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9700b754a317109751e6456fa1bb03d5a86dbb00823c86dcf8601b638c823075",
+    "proof_block_sha256": "33cd266c1249180a01995910647677037f79792d884a172f7538be0b70f95ef1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02229.md",
+  "proof_excerpt": "Handakte 98694 In der Sache gegen Robert Teske wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.09.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden. Beweisstück „Chemnitz zeigt es überdeutlich: Wir leben in einem Unrechtsregime. Während der Staat nicht fähig ist, zu verhindern, dass unsere Landsleute auf offener Straße von vorbestraften, illegalen Einwanderern erstochen werden, schließen sich Systempresse und Kartellparteipolitiker mit den linksextremen Horden der Antifa zusammen. […] Nicht zum ersten Mal, aber in plakativer Deutlichkeit, macht sich das Regime der Altparteien mit antideutschen Straßenbanden gemein, um das eigene Volk zum Schweigen zu bringen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98694.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98694 | Robert Teske",
+    "description": "Robert Teske sagte: „Chemnitz zeigt es überdeutlich: Wir leben in einem Unrechtsregime. Während der Staat nicht fäh...“",
+    "url": "https://afd-verbot.de/beweise/98694",
+    "og:title": "AfD-Akten: Beweis #98694 | Robert Teske",
+    "og:description": "Robert Teske sagte: „Chemnitz zeigt es überdeutlich: Wir leben in einem Unrechtsregime. Während der Staat nicht fäh...“"
+  },
+  "handakte_sha256": "11c21efc4fd4e5c26b51ef4197b7a22e3dd243a7d1a112cb426bff9fd2075d05",
+  "profiles": [
+    {
+      "slug": "robert-teske",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Robert Teske",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Robert Teske belegen.",
+        "url": "https://afd-verbot.de/personen/robert-teske",
+        "og:title": "AfD-Verbot: Beweise gegen Robert Teske",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Robert Teske belegen."
+      },
+      "fields": {
+        "Name": "Robert Teske",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ab7809136c035c2dc8521bcf6c7cb4a3bf4ca216917a1aecda95c963b24453f6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

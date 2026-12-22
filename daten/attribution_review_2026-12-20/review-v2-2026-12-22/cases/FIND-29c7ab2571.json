@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-29c7ab2571",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Poggenburg",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-29c7ab2571",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50498",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02696-29c7ab2571",
+    "source_medium": "Website: Brigitte Zypries",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02696.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-29c7ab2571",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02696.md",
+    "handakte": "50498",
+    "recovered_actor_label": "André Poggenburg",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.10.2015",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7cb271eab082329f74a4b7112058ad41626df9a3e6d32d71c0ad1aa443f2b692",
+    "proof_block_sha256": "bf5f3a69f04630d668a22cd914d69457da6b5ed0bb952a97764139c67832e079",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02696.md",
+  "proof_excerpt": "Handakte 50498 In der Sache gegen André Poggenburg wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.10.2015 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Wie krank im Geschlecht und im Geiste, wie unnatürlich verkommen ist diese Rot-Grüne-Gefolgschaft? Deutschland schafft sich gerade selbst ab.“ Quelle: Website: Brigitte Zypries Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50498.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50498 | André Poggenburg",
+    "description": "André Poggenburg sagte: „Wie krank im Geschlecht und im Geiste, wie unnatürlich verkommen ist diese Rot-Grüne-Gefolgscha...“",
+    "url": "https://afd-verbot.de/beweise/50498",
+    "og:title": "AfD-Akten: Beweis #50498 | André Poggenburg",
+    "og:description": "André Poggenburg sagte: „Wie krank im Geschlecht und im Geiste, wie unnatürlich verkommen ist diese Rot-Grüne-Gefolgscha...“"
+  },
+  "handakte_sha256": "d3b4c47072f64c6a06b75aca21464ee2137cb28c47746d55e53d1bc27afc3ce8",
+  "profiles": [
+    {
+      "slug": "andre-poggenburg",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Poggenburg",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Poggenburg belegen.",
+        "url": "https://afd-verbot.de/personen/andre-poggenburg",
+        "og:title": "AfD-Verbot: Beweise gegen André Poggenburg",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Poggenburg belegen."
+      },
+      "fields": {
+        "Name": "André Poggenburg",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "6f33dbcbe92cee418c0626b495a18c933fe818042ed413182153d2e29efb1699",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

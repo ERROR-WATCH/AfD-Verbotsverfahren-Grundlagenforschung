@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c3ed6f7511",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mario Aßmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c3ed6f7511",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83313",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Abwertung, Diffamierung, Verleumdung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02100-c3ed6f7511",
+    "source_medium": "Artikel in: Vice",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02100.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02100.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen",
+      "local_proof_sha256": "c79e7f997841e6f8337d96d1ff2182d205240d33925deea88ba8867eac8e8d56",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=292",
+      "catalog_page": 292,
+      "catalog_row_sha256": "0b47c530f86e301064d642a97ab66e2cf171e986bf38e3ae6d6e6025d0ca08b1",
+      "catalog_quote_sha256": "c79e7f997841e6f8337d96d1ff2182d205240d33925deea88ba8867eac8e8d56",
+      "proof_url": "https://afd-verbot.de/beweise/83313",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c3ed6f7511",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02100.md",
+    "handakte": "83313",
+    "recovered_actor_label": "Mario Aßmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "938005c7d22702636f6729fb361c7dafda964c30f2bc918e8aec2fecb5f1ea7b",
+    "proof_block_sha256": "c5f2a5b586b5dcf0462757f88d742b71ffee99a63efb222ce0d4f54fbd41620d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02100.md",
+  "proof_excerpt": "Handakte 83313 In der Sache gegen Mario Aßmann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „In Sachsen gibt es einen ehemaligen Polizisten, der Menschen zerstückelt hatte, dafür im Gefängnis saß und dann den Grünen beigetreten ist, die ihn auch gewählt haben.“ Quelle: Artikel in: Vice Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83313.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83313 | Mario Aßmann",
+    "description": "Mario Aßmann sagte: „In Sachsen gibt es einen ehemaligen Polizisten, der Menschen zerstückelt hatte, dafür im Gefän...“",
+    "url": "https://afd-verbot.de/beweise/83313",
+    "og:title": "AfD-Akten: Beweis #83313 | Mario Aßmann",
+    "og:description": "Mario Aßmann sagte: „In Sachsen gibt es einen ehemaligen Polizisten, der Menschen zerstückelt hatte, dafür im Gefän...“"
+  },
+  "handakte_sha256": "a41fe669b23e4609085de53e2209329a8f2233e1ee51a9d838f0cbdf61060c2d",
+  "profiles": [
+    {
+      "slug": "mario-assmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mario Aßmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mario Aßmann belegen.",
+        "url": "https://afd-verbot.de/personen/mario-assmann",
+        "og:title": "AfD-Verbot: Beweise gegen Mario Aßmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mario Aßmann belegen."
+      },
+      "fields": {
+        "Name": "Mario Aßmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9e6fff5cc1f6a4b32c2d43b11cad0fedced92676007d2d2b298fc09315c3e015",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

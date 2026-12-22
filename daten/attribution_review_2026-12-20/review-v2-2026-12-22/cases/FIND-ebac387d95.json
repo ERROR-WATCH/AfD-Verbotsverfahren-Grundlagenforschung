@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ebac387d95",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ebac387d95",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46989",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03136-ebac387d95",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03136.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ebac387d95",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03136.md",
+    "handakte": "46989",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/3/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "44d7175dd7ee29da23948d683663d4a5575989f7c0614731b3caf0f328d687c5",
+    "proof_block_sha256": "2c7f8c42c103eb3835077ba3da93c48bd694ef86b98e97c034834717fa9cf546",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03136.md",
+  "proof_excerpt": "Handakte 46989 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/3/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Diese ganzen Berufsdemonstranten und vom System bezahlten Regierungsextremisten, die meinen, sie würden Widerstand gegen 'den Faschismus' leisten, sind in Wahrheit nur die übelsten Denunzianten, die unsere Demokratie in der Form angreifen, die fast beispiellos ist in der Geschichte der BRD, wenn man mal die Zeit des Linksterrorismus der RAF ausklammert.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46989.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46989 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Diese ganzen Berufsdemonstranten und vom System bezahlten Regierungsextremisten, die meinen, sie ...“",
+    "url": "https://afd-verbot.de/beweise/46989",
+    "og:title": "AfD-Akten: Beweis #46989 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Diese ganzen Berufsdemonstranten und vom System bezahlten Regierungsextremisten, die meinen, sie ...“"
+  },
+  "handakte_sha256": "b516898e54d1213d6196fe54d9e712b02f223d8f0b6faa65d77328b46b1c6c93",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

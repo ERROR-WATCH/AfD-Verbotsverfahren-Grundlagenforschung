@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6b7e68b972",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6b7e68b972",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44232",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Remigration ist möglich. Es ist alles eine Frage des Wollens. Staatspolitisches Handeln kann da sehr schnell, sehr viel ändern. Man muss es nur tun.",
+    "originaltext_auszug": "Remigration ist möglich. Es ist alles eine Frage des Wollens. Staatspolitisches Handeln kann da sehr schnell, sehr viel ändern. Man muss es nur tun.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00474-6b7e68b972",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00474.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6b7e68b972",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00474.md",
+    "handakte": "44232",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/21/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "55277e35823bd847815b7a306e0555b4521fa84e3a8b616b2b5ff65b3feda639",
+    "proof_block_sha256": "940330878d67a1f4cd9819913cda7feca56bddaac80910f9e67a308842dd3032",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00474.md",
+  "proof_excerpt": "Handakte 44232 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/21/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Remigration ist möglich. Es ist alles eine Frage des Wollens. Staatspolitisches Handeln kann da sehr schnell, sehr viel ändern. Man muss es nur tun.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44232.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44232 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Remigration ist möglich. Es ist alles eine Frage des Wollens. Staatspolitisches Handeln kann da ...“",
+    "url": "https://afd-verbot.de/beweise/44232",
+    "og:title": "AfD-Akten: Beweis #44232 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Remigration ist möglich. Es ist alles eine Frage des Wollens. Staatspolitisches Handeln kann da ...“"
+  },
+  "handakte_sha256": "87ad7f68859c25249fdeae6e782257a5f7b78fb0e205d30157204843f6f39ec4",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-0c7e36308d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carolin Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 379",
+    "finding_id": "FIND-0c7e36308d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68317",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03140-0c7e36308d",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 379",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03140.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0c7e36308d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03140.md",
+    "handakte": "68317",
+    "recovered_actor_label": "Carolin Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.04.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b2e3a7e6d9839317132182115e44401356e33222186bad12d7eb0286c17c15a7",
+    "proof_block_sha256": "8b16745432ff0480251efd445f09641cce3a266cb85cdbb039cd70f2ff9b4a32",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03140.md",
+  "proof_excerpt": "Handakte 68317 In der Sache gegen Carolin Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.04.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Anti-Deutschland-Ampel mit ihrem Sozial-Paradies Deutschland zerschmettert uns. Geheimdienste warnen - Terroristen reisen als Asylbewerber nach Deutschland ein! Asyl-Tsunami: Italien ruft Ausnahmezustand aus!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 379",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68317.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68317 | Carolin Bachmann",
+    "description": "Carolin Bachmann sagte: „Die Anti-Deutschland-Ampel mit ihrem Sozial-Paradies Deutschland zerschmettert uns. Geheimdienste...“",
+    "url": "https://afd-verbot.de/beweise/68317",
+    "og:title": "AfD-Akten: Beweis #68317 | Carolin Bachmann",
+    "og:description": "Carolin Bachmann sagte: „Die Anti-Deutschland-Ampel mit ihrem Sozial-Paradies Deutschland zerschmettert uns. Geheimdienste...“"
+  },
+  "handakte_sha256": "26d507e5395d815a230c833b3b69ffa7f67e7b859fe5ae1729a266ee3ec0e348",
+  "profiles": [
+    {
+      "slug": "carolin-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/carolin-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Carolin Bachmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "73decd8d8e71cad2807d52c61f85baa322168b7718d0fd43dd6c034c7365f6cc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 379,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 88,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0379.txt",
+      "image_path": null,
+      "text_sha256": "c6da34e94268cdd61b9a873a8c4f7fe217cd197b0c4d4bf2609a226e6732090b",
+      "image_sha256": "ad052c3f346bad615c1de2789df79b879e263b7feed028416c191c7d97ddd9bf",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 378,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 87,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0378.txt",
+      "image_path": null,
+      "text_sha256": "5f14e1d0ad5055613ca8d308e0df5d1294abf44301a55f84da593364aa3a1eaf",
+      "image_sha256": "3887d251b929a99f57dca1c52f406029c3638f534e477c4fbc44ddba1c4da8d6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

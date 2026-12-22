@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-85df782d0a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Rainer Kraft",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-85df782d0a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59286",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit und Wissenschaftsfeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02221-85df782d0a",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02221.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02221.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Wissenschaftsfeindlichkeit",
+      "local_proof_sha256": "046c5e1efd620926b1875ba04b7ac90979afbf6aa722672e2638a775ebc17de7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=304",
+      "catalog_page": 304,
+      "catalog_row_sha256": "a3ee3fbf09597924132f7ee6c113523d391600654c5ae122130f5fe2428fa3d9",
+      "catalog_quote_sha256": "046c5e1efd620926b1875ba04b7ac90979afbf6aa722672e2638a775ebc17de7",
+      "proof_url": "https://afd-verbot.de/beweise/59286",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-85df782d0a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02221.md",
+    "handakte": "59286",
+    "recovered_actor_label": "Rainer Kraft",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d95056f0fe154fe2323c9f8c44b4fe3e7052b25d97598edd77471f97b20e8ca4",
+    "proof_block_sha256": "b430644c6e040e8b74d050ff9413521969a02d98515e5af1605df72c7454e280",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02221.md",
+  "proof_excerpt": "Handakte 59286 In der Sache gegen Rainer Kraft wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Wissenschaftsfeindlichkeit. Beweisstück „Werden diese dann gesellschaftlich geächtet wie all die Kritiker der widersprüchlichen Coronamaßnahmen? Wird man deren Grundrechte beschneiden wollen wie die derjenigen, die einer Impfung mit einem halbausgegorenen Imofstoff kritisch gegenüberstehen? Oder aber droht am Ende diesen Leuten der Klima-Gulag?“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59286.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59286 | Rainer Kraft",
+    "description": "Rainer Kraft sagte: „Werden diese dann gesellschaftlich geächtet wie all die Kritiker der widersprüchlichen Coronama...“",
+    "url": "https://afd-verbot.de/beweise/59286",
+    "og:title": "AfD-Akten: Beweis #59286 | Rainer Kraft",
+    "og:description": "Rainer Kraft sagte: „Werden diese dann gesellschaftlich geächtet wie all die Kritiker der widersprüchlichen Coronama...“"
+  },
+  "handakte_sha256": "c771ca0026c22ee585219ce793a5a0effd78d659d5685296a6b21c665dc4d6de",
+  "profiles": [
+    {
+      "slug": "rainer-kraft",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Rainer Kraft",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Kraft belegen.",
+        "url": "https://afd-verbot.de/personen/rainer-kraft",
+        "og:title": "AfD-Verbot: Beweise gegen Rainer Kraft",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Kraft belegen."
+      },
+      "fields": {
+        "Name": "Rainer Kraft",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "111ae20de4ae6e49bd9a7844c457af0953f856660ecad04cc5dd96d7dc6ceb74",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

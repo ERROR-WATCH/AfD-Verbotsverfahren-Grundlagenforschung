@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9827e13fae",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9827e13fae",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15859",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Soll mir doch keiner mehr erzählen, wir hätten es hier nicht mit einem Parteienkartell zu tun, das inhaltliche Unterschiede allenfalls noch simuliert.",
+    "originaltext_auszug": "Soll mir doch keiner mehr erzählen, wir hätten es hier nicht mit einem Parteienkartell zu tun, das inhaltliche Unterschiede allenfalls noch simuliert.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03254-9827e13fae",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03254.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9827e13fae",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03254.md",
+    "handakte": "15859",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/6/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3a2ec78a2048f78af61a6fc562652cc8e5b2a451eea19adc5ddd19799671cd14",
+    "proof_block_sha256": "4164260e583d190a7e33ad292ba2b2e0e656ae7ff370b9ded5e4cd3284e64569",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03254.md",
+  "proof_excerpt": "Handakte 15859 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/6/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien. Beweisstück „Soll mir doch keiner mehr erzählen, wir hätten es hier nicht mit einem Parteienkartell zu tun, das inhaltliche Unterschiede allenfalls noch simuliert.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15859.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15859 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „Soll mir doch keiner mehr erzählen, wir hätten es hier nicht mit einem Parteienkartell zu tun, ...“",
+    "url": "https://afd-verbot.de/beweise/15859",
+    "og:title": "AfD-Akten: Beweis #15859 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „Soll mir doch keiner mehr erzählen, wir hätten es hier nicht mit einem Parteienkartell zu tun, ...“"
+  },
+  "handakte_sha256": "809e9926910f6bb0429a0d3e76d07a766a35742a5f9f289d21ea4e03a401b1eb",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

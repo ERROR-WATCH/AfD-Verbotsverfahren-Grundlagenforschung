@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b9c3a463be",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicolaus Fest",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b9c3a463be",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27254",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02189-b9c3a463be",
+    "source_medium": "Artikel in: Der Tagesspiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02189.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b9c3a463be",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02189.md",
+    "handakte": "27254",
+    "recovered_actor_label": "Nicolaus Fest",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.03.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ead387125a2fba15cef1e73bdcea2370ee096a36012e274d5a6b5d8a6f0e02ad",
+    "proof_block_sha256": "b75ba74e41e9f11e3deb8f6f7b67691e6da2d1645722bfa50b6ba819d14882b0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02189.md",
+  "proof_excerpt": "Handakte 27254 In der Sache gegen Nicolaus Fest wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.03.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „[Man macht] immer die gleiche Erfahrung: Keiner der Jugendlichen denkt nur im Mindesten daran, ein wenig Platz zu machen, aus dem Weg zu treten, den Älteren durchzulassen. Alle sind laut, aggressiv, präpotent, ohne den Willen zur einfachsten Höflichkeit, ohne jede soziale Intelligenz. Nicht einfach sind diese Leute, sondern primitiv und bösartig.“ Quelle: Artikel in: Der Tagesspiegel Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27254.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27254 | Nicolaus Fest",
+    "description": "Nicolaus Fest sagte: „[Man macht] immer die gleiche Erfahrung: Keiner der Jugendlichen denkt nur im Mindesten daran, ei...“",
+    "url": "https://afd-verbot.de/beweise/27254",
+    "og:title": "AfD-Akten: Beweis #27254 | Nicolaus Fest",
+    "og:description": "Nicolaus Fest sagte: „[Man macht] immer die gleiche Erfahrung: Keiner der Jugendlichen denkt nur im Mindesten daran, ei...“"
+  },
+  "handakte_sha256": "975b5f465f99358586d6072d1f30446f8a6d4d2be35f2596b44720ba81273fdb",
+  "profiles": [
+    {
+      "slug": "nicolaus-fest",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicolaus Fest",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolaus Fest belegen.",
+        "url": "https://afd-verbot.de/personen/nicolaus-fest",
+        "og:title": "AfD-Verbot: Beweise gegen Nicolaus Fest",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolaus Fest belegen."
+      },
+      "fields": {
+        "Name": "Nicolaus Fest",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e7238edf37b3b0fa22a2d4aaf0c60543f8ae7906814928785e63cbb5fbdc352c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

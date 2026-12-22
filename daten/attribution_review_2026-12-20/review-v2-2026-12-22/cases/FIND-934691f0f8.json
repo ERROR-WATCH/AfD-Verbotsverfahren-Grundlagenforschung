@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-934691f0f8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Moosdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-934691f0f8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79338",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01798-934691f0f8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01798.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-934691f0f8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01798.md",
+    "handakte": "79338",
+    "recovered_actor_label": "Matthias Moosdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0a5587ab46e8bb544420c51ca2af036357fec3d32d7bf5d992df60673dc17e71",
+    "proof_block_sha256": "83aaad0f123d905df26ab03682e003671adf910a6d617cbc5b6872912ea1a407",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01798.md",
+  "proof_excerpt": "Handakte 79338 In der Sache gegen Matthias Moosdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden. Beweisstück „Einmal im Lande benehmen sich die Gäste wie Kriminelle. Wer den Gedanken an eine Invasion von sich weist, muss verblendet oder bescheuert sein.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79338.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79338 | Matthias Moosdorf",
+    "description": "Matthias Moosdorf sagte: „Einmal im Lande benehmen sich die Gäste wie Kriminelle. Wer den Gedanken an eine Invasion von si...“",
+    "url": "https://afd-verbot.de/beweise/79338",
+    "og:title": "AfD-Akten: Beweis #79338 | Matthias Moosdorf",
+    "og:description": "Matthias Moosdorf sagte: „Einmal im Lande benehmen sich die Gäste wie Kriminelle. Wer den Gedanken an eine Invasion von si...“"
+  },
+  "handakte_sha256": "982a5af43a73eee2e3c9ca65bbf405f37431da3ed7e2e6d445919e50bc49def7",
+  "profiles": [
+    {
+      "slug": "matthias-moosdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-moosdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen."
+      },
+      "fields": {
+        "Name": "Matthias Moosdorf",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "109740fed71c4ad5a7ad2532d9e4e0e97a20e005079e874435ba43041cd9dd15",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

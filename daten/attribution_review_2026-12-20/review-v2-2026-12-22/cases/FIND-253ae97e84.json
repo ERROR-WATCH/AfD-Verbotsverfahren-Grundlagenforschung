@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-253ae97e84",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Materner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-253ae97e84",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46159",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00828-253ae97e84",
+    "source_medium": "Links anzeigen",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00828.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-253ae97e84",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00828.md",
+    "handakte": "46159",
+    "recovered_actor_label": "Thomas Materner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2017",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "a4d608881e46b0ef1e7e11c052f6d490e18292be50620f777a5518939acafb1e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00828.md",
+  "proof_excerpt": "Handakte 46159 In der Sache gegen Thomas Materner wird in diesem Zusammenhang der Verdacht erhoben, am/im 2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Angriff auf die Kunstfreiheit. Beweisstück Bezeichnete einen Obelisken samt dem darauf zu findenden Bibel-Zitat, „Ich war ein Fremdling und ihr habt mich beherbergt“ des documenta- Künstlers Olu Oguibe als „ideologisch polarisierende und entstellte Kunst“ und drohte damit, „bei jedem von einem Flüchtling begangenen Anschlag“ zu Demonstrationen vor dem Obelisken aufzurufen. Quelle: Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46159.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46159 | Thomas Materner",
+    "description": "Thomas Materner sagte: Bezeichnete einen Obelisken samt dem darauf zu findenden Bibel-Zitat, „Ich war ein Fremdling und i...“",
+    "url": "https://afd-verbot.de/beweise/46159",
+    "og:title": "AfD-Akten: Beweis #46159 | Thomas Materner",
+    "og:description": "Thomas Materner sagte: Bezeichnete einen Obelisken samt dem darauf zu findenden Bibel-Zitat, „Ich war ein Fremdling und i...“"
+  },
+  "handakte_sha256": "be86f470ad65647a3077cbb3f822a1c54cf01d6e7388f8870839d53f24e4286f",
+  "profiles": [
+    {
+      "slug": "thomas-materner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Materner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Materner belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-materner",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Materner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Materner belegen."
+      },
+      "fields": {
+        "Name": "Thomas Materner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "07ceecb1a14f14874fc5916c7220c9ea35d151a585d78ffc9ffc04301375fa0f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

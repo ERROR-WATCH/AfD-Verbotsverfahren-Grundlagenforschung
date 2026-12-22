@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d6c3623038",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lena Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d6c3623038",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20320",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00358-d6c3623038",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00358.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d6c3623038",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00358.md",
+    "handakte": "20320",
+    "recovered_actor_label": "Lena Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/12/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7537a606380bd8d2a6c00daf05d4359ea74be84add073c77009f280f0e7460f3",
+    "proof_block_sha256": "3d111928735486ce4b8fddc380742672aff6e477aaef3528fc3e9558267aecf9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00358.md",
+  "proof_excerpt": "Handakte 20320 In der Sache gegen Lena Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/12/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Remigration kann auch ganz schnell funktionieren, wenn die richtigen Anreize gesetzt werden. Ich bin sicher, dass wir die Remigration der Afghanen in Deutschland auch innerhalb eines Jahres bewerkstelligen können, wenn wir uns entsprechend mit den Taliban einigen.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20320.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20320 | Lena Kotré",
+    "description": "Lena Kotré sagte: „Remigration kann auch ganz schnell funktionieren, wenn die richtigen Anreize gesetzt werden. Ich ...“",
+    "url": "https://afd-verbot.de/beweise/20320",
+    "og:title": "AfD-Akten: Beweis #20320 | Lena Kotré",
+    "og:description": "Lena Kotré sagte: „Remigration kann auch ganz schnell funktionieren, wenn die richtigen Anreize gesetzt werden. Ich ...“"
+  },
+  "handakte_sha256": "c2facf149bf61de21a914c58a5d611260fc65576254998142ec1488e1e04c289",
+  "profiles": [
+    {
+      "slug": "lena-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/lena-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen."
+      },
+      "fields": {
+        "Name": "Lena Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88ffa73fd11d5f8fd811e09c6f024f99ff6f36acdd0910dee4be70fd585a91a3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

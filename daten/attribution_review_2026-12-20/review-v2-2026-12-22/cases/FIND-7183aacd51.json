@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7183aacd51",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Antonin Brousek",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7183aacd51",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18979",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02729-7183aacd51",
+    "source_medium": "Beitrag in: Youtube, Kanal: Deutschland Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02729.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7183aacd51",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02729.md",
+    "handakte": "18979",
+    "recovered_actor_label": "Antonin Brousek",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e9ec4858468bf74923ca7b23f8812547b5596ec5667e0d6d379159fee3d317d2",
+    "proof_block_sha256": "af6df6d4009ba588d5fac77424e35b667bf84f8a4d7462b902e3e3434d9f7197",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02729.md",
+  "proof_excerpt": "Handakte 18979 In der Sache gegen Antonin Brousek wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „An meiner Stadt Berlin kann man deutlich sehen, was uns droht, wenn wir jetzt nicht die Notbremse ziehen – Kriminalität, Armut, Überfremdung, der Verlust unserer Identität, ja, sogar der Verlust unserer nationalen Souveränität. [...] Wir wollen Deutschland retten. Dafür brauchen wir Anstand, Mut und Leidenschaft für Deutschland, Leidenschaft für unser deutsches Vaterland.“ Quelle: Beitrag in: Youtube, Kanal: Deutschland Kurier",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18979.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18979 | Antonin Brousek",
+    "description": "Antonin Brousek sagte: „An meiner Stadt Berlin kann man deutlich sehen, was uns droht, wenn wir jetzt nicht die Notbremse...“",
+    "url": "https://afd-verbot.de/beweise/18979",
+    "og:title": "AfD-Akten: Beweis #18979 | Antonin Brousek",
+    "og:description": "Antonin Brousek sagte: „An meiner Stadt Berlin kann man deutlich sehen, was uns droht, wenn wir jetzt nicht die Notbremse...“"
+  },
+  "handakte_sha256": "1b2ab9de3754c95e145f0fc2f7e0eee8e66aa82c447ec446a15fa82b1e67aaad",
+  "profiles": [
+    {
+      "slug": "antonin-brousek",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Antonin Brousek",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Antonin Brousek belegen.",
+        "url": "https://afd-verbot.de/personen/antonin-brousek",
+        "og:title": "AfD-Verbot: Beweise gegen Antonin Brousek",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Antonin Brousek belegen."
+      },
+      "fields": {
+        "Name": "Antonin Brousek",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8b544b8d6325d87ff8c61d2adfa7eeb8bfd511e06c870a3a9fe10c1e5c85b49b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

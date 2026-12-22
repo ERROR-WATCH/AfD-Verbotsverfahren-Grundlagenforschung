@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-d86a5db614",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 162",
+    "finding_id": "FIND-d86a5db614",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "87655",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01241-d86a5db614",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 162",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01241.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d86a5db614",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01241.md",
+    "handakte": "87655",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bb975ef2233996240e3e12229163289e59771f19043a277668845abc0f74acbd",
+    "proof_block_sha256": "025a7b13b10e14884209db036b7582cbb3d4832c16b3271510a5be510de4f6c3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01241.md",
+  "proof_excerpt": "Handakte 87655 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Natürlich ist das bei uns möglich, weil dadurch die Parallelgesellschaften gefördert wurden, wenn sie einfach zu…einen zu großen Influx haben von Menschen aus einem kulturfremden Kontext, aus gewaltbereiten Kulturen, so Messerkriminalität zum Beispiel. Es ist uns in unser Kultur völlig unbekannt. Das gab es nicht. Das Phänomen gibt es bei uns nicht. Das gibt es in Kulturkreisen in Afrika und im Nahen Osten, um es mal ganz klar zu sagen. Und wenn sie diese Leute aus gewaltbereiten Gesellschaften in ihr Land lassen, die auf eine freiheitlich...Ich sage mal eine gleichberechtigte - Frauen und Männer sind gleichberechtigt - auf eine Gesellschaft stoßen, die diese Werte teilt. Ja, dann kommt es zu einem Clash, Clash of Cultures.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 162",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/87655.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #87655 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Natürlich ist das bei uns möglich, weil dadurch die Parallelgesellschaften gefördert wurden, w...“",
+    "url": "https://afd-verbot.de/beweise/87655",
+    "og:title": "AfD-Akten: Beweis #87655 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Natürlich ist das bei uns möglich, weil dadurch die Parallelgesellschaften gefördert wurden, w...“"
+  },
+  "handakte_sha256": "6245b36293aa4a64062b005a1a26a007c5c2ed0d7df818eb9d4797e551fa3606",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 162,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 71,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0162.txt",
+      "image_path": null,
+      "text_sha256": "074daae8b16c0db0f2be9e51aab971aaeb7c1ee39daeb41eb8ff5245bfeb2c9d",
+      "image_sha256": "0a126e6fc121fdc80b6fb44162324d7b2ad8dc1765dd7b276e9d0baec23267da",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 161,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 70,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0161.txt",
+      "image_path": null,
+      "text_sha256": "93953de7d60fa513230d7e8b56e49b5fae622afb0ebcb4ce7f16bc8f09e6e92b",
+      "image_sha256": "bdff3b781bdf855c2dbafd98511d71a849be28e696935f496b84319474f6d414",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

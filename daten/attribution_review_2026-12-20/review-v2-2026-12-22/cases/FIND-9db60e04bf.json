@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9db60e04bf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9db60e04bf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58867",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Ja, es ist schon wieder passiert. 20 jugendliche Syrer und Afghanen haben einen Deutschen zusammengeschlagen, haben ihn gequält [...] Wer sowas macht, der ist unser persönlicher Feind und wir werden unsere Energie als politische Kraft da reinstecken, dass es euch an den Kragen geht. [...] Bei zukünftigen Wahlen kann sich jeder entscheiden, ob er für die Schläger stimmt oder für die Alternative für Deutschland",
+    "originaltext_auszug": "Ja, es ist schon wieder passiert. 20 jugendliche Syrer und Afghanen haben einen Deutschen zusammengeschlagen, haben ihn gequält [...] Wer sowas macht, der ist unser persönlicher Feind und wir werden unsere Energie als politische Kraft da reinstecken, dass es euch an den Kragen geht. [...] Bei zukünftigen Wahlen kann sich jeder entscheiden, ob er für die Schläger stimmt oder für die Alternative für Deutschland",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00916-9db60e04bf",
+    "source_medium": "TikTok-Kanal: jan_nolte_bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00916.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9db60e04bf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00916.md",
+    "handakte": "58867",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "6/20/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3bf2f4ad55a7e12c05f73500428f52e09064efcd7e17e397fb479e55a8f6aeab",
+    "proof_block_sha256": "850abd9b48c85012863569a427942960bcda02c163d02478b33b37a702d01563",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00916.md",
+  "proof_excerpt": "Handakte 58867 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 6/20/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ja, es ist schon wieder passiert. 20 jugendliche Syrer und Afghanen haben einen Deutschen zusammengeschlagen, haben ihn gequält [...] Wer sowas macht, der ist unser persönlicher Feind und wir werden unsere Energie als politische Kraft da reinstecken, dass es euch an den Kragen geht. [...] Bei zukünftigen Wahlen kann sich jeder entscheiden, ob er für die Schläger stimmt oder für die Alternative für Deutschland\" Quelle: TikTok-Kanal: jan_nolte_bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58867.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58867 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Ja, es ist schon wieder passiert. 20 jugendliche Syrer und Afghanen haben einen Deutschen zusamme...“",
+    "url": "https://afd-verbot.de/beweise/58867",
+    "og:title": "AfD-Akten: Beweis #58867 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Ja, es ist schon wieder passiert. 20 jugendliche Syrer und Afghanen haben einen Deutschen zusamme...“"
+  },
+  "handakte_sha256": "895772e0726bd97fb882ccd4e021f6dd732457e61bb40487b89bf26b43160671",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

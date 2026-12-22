@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-38510a56c3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Leif-Erik Holm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-38510a56c3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30731",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03382-38510a56c3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03382.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-38510a56c3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03382.md",
+    "handakte": "30731",
+    "recovered_actor_label": "Leif-Erik Holm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9faec699bfd84e032fb7d5d2333cbe667e646dbce8f21adeb6a738b5159b322f",
+    "proof_block_sha256": "40b0342251849859d7f8df8e8836e5c5e8dae84d68ff340cabcc861fa03b88a7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03382.md",
+  "proof_excerpt": "Handakte 30731 In der Sache gegen Leif-Erik Holm wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Auch der grüne Oberbürgermeister von Tübingen, Boris Palmer, hat erkannt, daß beispielsweise Schwarzafrikaner überproportional kriminell werden. Da frage ich mich ernsthaft, wieso der Bundesregierung nach eigenen Angaben zur Gewaltaffinität keine Daten vorliegen. Es spricht Bände, daß ein Grünen-Funktionär hier weiter ist als Seehofer.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30731.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30731 | Leif-Erik Holm",
+    "description": "Leif-Erik Holm sagte: „Auch der grüne Oberbürgermeister von Tübingen, Boris Palmer, hat erkannt, daß beispielsweise ...“",
+    "url": "https://afd-verbot.de/beweise/30731",
+    "og:title": "AfD-Akten: Beweis #30731 | Leif-Erik Holm",
+    "og:description": "Leif-Erik Holm sagte: „Auch der grüne Oberbürgermeister von Tübingen, Boris Palmer, hat erkannt, daß beispielsweise ...“"
+  },
+  "handakte_sha256": "c7f430cc0af8395f61634dc8a4c6b06f42369995ed8a4060e6fa916fbff12def",
+  "profiles": [
+    {
+      "slug": "leif-erik-holm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Leif-Erik Holm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Leif-Erik Holm belegen.",
+        "url": "https://afd-verbot.de/personen/leif-erik-holm",
+        "og:title": "AfD-Verbot: Beweise gegen Leif-Erik Holm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Leif-Erik Holm belegen."
+      },
+      "fields": {
+        "Name": "Leif-Erik Holm",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Mecklenburg-Vorpommern)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b9e82bc38710aefc97f51a5635e10eb24e8a27f161534f3aaa77481bd5fe6c8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

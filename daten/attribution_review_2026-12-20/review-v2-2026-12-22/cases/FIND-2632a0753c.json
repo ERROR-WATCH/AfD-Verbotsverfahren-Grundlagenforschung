@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-2632a0753c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sylvia Limmer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 320",
+    "finding_id": "FIND-2632a0753c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63111",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03423-2632a0753c",
+    "source_medium": "Gutachten 3, S. 320, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03423.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03423.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "9c74e121720b2205c1bc57dcf9bf8ed792cd254b8ff1340ea886bcf9c2905a9e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=544",
+      "catalog_page": 544,
+      "catalog_row_sha256": "53493759562bc7c6c1cb9d4dacaa5d266fa0f6ee67650bd8c4b7366897fd4257",
+      "catalog_quote_sha256": "9c74e121720b2205c1bc57dcf9bf8ed792cd254b8ff1340ea886bcf9c2905a9e",
+      "proof_url": "https://afd-verbot.de/beweise/63111",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2632a0753c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03423.md",
+    "handakte": "63111",
+    "recovered_actor_label": "Sylvia Limmer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "1f843df24fad0b8e5368dd53f1501efd985415533177e99dc25ec4155227fe89",
+    "proof_block_sha256": "3e18f569bb1c29a6ea8bc3d15283823e634ed3ca44a6b105495da9dde08c8565",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03423.md",
+  "proof_excerpt": "Handakte 63111 In der Sache gegen Sylvia Limmer wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Für zu viele der Schon-länger-hier-Lebenden endet dieses illusorische Multikulti-Experiment tödlich.“ Quelle: Gutachten 3, S. 320, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63111.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63111 | Sylvia Limmer",
+    "description": "Sylvia Limmer sagte: „Für zu viele der Schon-länger-hier-Lebenden endet dieses illusorische Multikulti-Experiment tö...“",
+    "url": "https://afd-verbot.de/beweise/63111",
+    "og:title": "AfD-Akten: Beweis #63111 | Sylvia Limmer",
+    "og:description": "Sylvia Limmer sagte: „Für zu viele der Schon-länger-hier-Lebenden endet dieses illusorische Multikulti-Experiment tö...“"
+  },
+  "handakte_sha256": "eae8c0d0c834ee5fbe2e5892446a0e004b365a1f5216bb201b22fa30c420f278",
+  "profiles": [
+    {
+      "slug": "sylvia-limmer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sylvia Limmer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sylvia Limmer belegen.",
+        "url": "https://afd-verbot.de/personen/sylvia-limmer",
+        "og:title": "AfD-Verbot: Beweise gegen Sylvia Limmer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sylvia Limmer belegen."
+      },
+      "fields": {
+        "Name": "Sylvia Limmer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9cd4422fde2dba9c5214d6d664624fb70813549c74f7d0a9f0328cd3b24d8e6b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Für zu viele der schon-länger-hier-Lebenden endet dieses illusorische Multikulti-Experiment tödlich.“ (G",
+      "context": "it Zugewanderten von „Kriminalitätsimport“ (Gutachten III, S. 304 f.):\n\n\n896\n„In keinem europäischen Land gelingt die Integration des Jugendüberschusses aus Afrika und dem Orient obwohl er die Europäer Milliarden kostet. [...] Wer diese Politik als das bezeichnet, was sie ist: Ausplünderung der Steuerzahler, Kriminalitätsimport, Untreue der Regierenden, die auf das Wohl des Volkes vereidigt sind, ist ein... Naja, sie wissen schon, was sie dann sind im öffentlichen Diskurs.“\n\n\n897\nCurio bezeichnete junge zugewanderte Männer als „Hochrisikogruppe“ (Gutachten III, S. 307). Im Rahmen einer Wahlkampfveranstaltung im August 2019 sagte er:\n\n\n898\n„Es ist so, meine Damen und Herren, Menschen sterben hier, weil diese Regierung unbedingt das Unintegrierbare integrieren will. Es ist doch komisch, dass Afrikaner und Araber und Moslems gewisse Werte erst lernen müssen. Alle anderen - Amerikaner, Osteuropäer, Russen, Chinesen, Japaner, Koreaner - denen musste man das nicht erklären. Die haben hier nicht Clans gebildet, vergewaltigt, gemordet, zwingen anderen ihre Religion auf'. (Gutachten III, S. 319)\n\n\n899\nDer Bundestagsabgeordnete Spangenberg sprach von einem „massiven Kriminalitätsimport“ (Gutachten III, S. 304), der Bundestagsabgeordnete Hilse von einem lebensbedrohlichen Dauerzustand, in dem „fast täglich Frauen vergewaltigt, Menschen erstochen werden“ (Gutachten III, S. 307), und zwar von „Menschen aus anderen Kulturkreisen“:\n\n\n900\n„Dass fast täglich Frauen vergewaltigt, Menschen erstochen werden oder wie zum Beispiel, wann war‘s, vorgestern, ein Terroranschlag. [...] Wir werden uns niemals damit abfinden, dass Menschen aus anderen Kulturkreisen unsere Mütter, Frauen und Töchter zu Freiwild erklären“.\n\n\n901\nIn vergleichbarer Diktion beklagte die Europaabgeordnete Limmer:\n\n\n902\n„Für zu viele der schon-länger-hier-Lebenden endet dieses illusorische Multikulti-Experiment tödlich.“ (Gutachten III, S. 320)\n\n\n903\nAuch auf Ebene der Landes- und Kreisverbänden finden sich zahlreiche Äußerungen, die Migranten zu Gewalttäter degradieren (Gutachten III, S. 354-360, 377-392).\n\n\n904\nBesonders fallen im Rahmen des pauschalen Kriminalitätsvorwurfs die Bezeichnungen der „Messermigration“ (MdB von Storch, Gutachten III, S. 310, MdB Braun, Gutachten III B. 310, MdEP Braun, Gutachten III, S. 310 f.), der „Messermigranten“ (Fraktion Sachsen-Anhalt, Gutachten III, S. 332 f., 939 der „Messerstechermigration“ (MdB Brandner, Gutachten III, S. 310), der „Messereinwanderung“ (MdB von Storch, Gutachten III, S. 310), der „Messerleichenberge“ (MdB Höchst, Gutachten III, S. 311), der „Messer-Kultur“ (MdB Spaniel, Gutachten III, S. 308 f.) und der „Messermänner“ (MdB Hohmann, Gutachten III, S. 309; MdB Seitz, Gutachten III, S. 309; MdB Hessenkemper, Gutachten III, S. 310) auf, mit denen männlichen Migranten pauschal der Vorwurf gemacht wird, Gewaltstraftäter zu sein.\n\n\n905\nEs findet sich auch eine pauschale Diffamierung von Flüchtlingen als „Invasoren“ (Gutachten III, S. 313 ff., 340 f.). Auch wird ihnen pauschal die Integrationsbereitschaft abgesprochen (Gutachten III, S. 300 ff.) und vorgeworfen, das deutsche Sozialsystem auszubeuten (Gutachten III, S. 312, 333 ff., 939). Dies führt zu der anzutreffenden Forderung nach „Re-Migration“ und „Massenabschiebung“ (Gutachten III, S. 303 f., 317, 351 ff., 403 f.). Der Bundestagsabgeordnete Seitz befand zudem, die Wiedereinführung der Todesstrafe dürfe kein Tabu sein und bezog sich auf den Fall der Wiedereinreise eines Kameruners, bei dessen erster Abschiebung sich zahlreiche zumeist männliche Bewohner eines Wohnheims mit ihm solidarisiert und Polizeikräfte angegriffen hatten:\n\n\n906\n„Für solche Fälle braucht es einer wirksamen Absch",
+      "dossier_pinpoint": "Gutachten 3, S. 320, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

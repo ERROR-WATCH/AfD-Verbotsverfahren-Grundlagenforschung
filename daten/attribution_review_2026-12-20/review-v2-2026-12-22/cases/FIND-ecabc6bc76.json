@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-ecabc6bc76",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ecabc6bc76",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46526",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02521-ecabc6bc76",
+    "source_medium": "Buch: Marcus Bensmann/Correctiv, Niemand kann sagen, er hätte es nicht gewusst. Die ungeheuerlichen Pläne der",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02521.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02521.md",
+      "local_preamble_categories": "Homophobie, Transphobie",
+      "local_proof_sha256": "8463ea2b83cdeba25abf4ebefaf49a7ab217cedc81b3e10bdd440119957627ab",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=378",
+      "catalog_page": 378,
+      "catalog_row_sha256": "9fc0672dd3027a8a32a60a1fc93b63ec8d790cd188f3d660ea91727de3a47f8c",
+      "catalog_quote_sha256": "8463ea2b83cdeba25abf4ebefaf49a7ab217cedc81b3e10bdd440119957627ab",
+      "proof_url": "https://afd-verbot.de/beweise/46526",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ecabc6bc76",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02521.md",
+    "handakte": "46526",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9a0b61e1150d172acbfae61c861a0d4c49b38a96a0c0dce145f38eb008ec21c2",
+    "proof_block_sha256": "9b9882bfd9e7f68b72ecb2e88680f19a007d4f7c10141a9106be4147feaa279c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02521.md",
+  "proof_excerpt": "Handakte 46526 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie. Beweisstück „Ich finde den [Pride Month] ganz widerlich. Ich finde den ganz widerlich.“ Quelle: Buch: Marcus Bensmann/Correctiv, Niemand kann sagen, er hätte es nicht gewusst. Die ungeheuerlichen Pläne der AfD, S. 91",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46526.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46526 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Ich finde den [Pride Month] ganz widerlich. Ich finde den ganz widerlich.“",
+    "url": "https://afd-verbot.de/beweise/46526",
+    "og:title": "AfD-Akten: Beweis #46526 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Ich finde den [Pride Month] ganz widerlich. Ich finde den ganz widerlich.“"
+  },
+  "handakte_sha256": "7d64d43c8d60bebfb3c05616a9746ce07cc92a5fe2e59a40437a0fb38a37c50f",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-619616e4a0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-619616e4a0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18042",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01811-619616e4a0",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01811.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-619616e4a0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01811.md",
+    "handakte": "18042",
+    "recovered_actor_label": "Niedersachsen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "97b26c62a163a510088ea9779c730ae2aeaf5988ea0d127617dddf1cb0ca600c",
+    "proof_block_sha256": "1905a7776e1815341758dba87058a75f42ad57bd24deb0103e89451024f61848",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01811.md",
+  "proof_excerpt": "Handakte 18042 In der Sache gegen Niedersachsen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust. Beweisstück „Wer sich fragt warum Hitler nicht gestoppt wurde, der sollte sich fragen, warum Merkel noch regiert.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18042.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18042 | Niedersachsen Landesvorstand",
+    "description": "Niedersachsen Landesvorstand sagte: „Wer sich fragt warum Hitler nicht gestoppt wurde, der sollte sich fragen, warum Merkel noch regie...“",
+    "url": "https://afd-verbot.de/beweise/18042",
+    "og:title": "AfD-Akten: Beweis #18042 | Niedersachsen Landesvorstand",
+    "og:description": "Niedersachsen Landesvorstand sagte: „Wer sich fragt warum Hitler nicht gestoppt wurde, der sollte sich fragen, warum Merkel noch regie...“"
+  },
+  "handakte_sha256": "dbb42ab6ed1ebf1fe888557b5a6f7a2d877e6a016c487c5ae47731eb2cb240f0",
+  "profiles": [
+    {
+      "slug": "niedersachsen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/niedersachsen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Niedersachsen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa31904f80ee4e8a3d67e42090c6304860ade8eb693452347153e1c6f545f262",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

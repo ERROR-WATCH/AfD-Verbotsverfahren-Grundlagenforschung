@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-04551059dc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Yannick Noe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-04551059dc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68370",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03519-04551059dc",
+    "source_medium": "Website, Markus Mohr",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03519.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-04551059dc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03519.md",
+    "handakte": "68370",
+    "recovered_actor_label": "Yannick Noe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Zugriff am 11.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1aaf63e502c202e5a888b2a7c3e24eadcbe01c6236b53a4a03c5733b0683884e",
+    "proof_block_sha256": "d2202e99480a12a320f5d3475d4c01158e72ea71f3f74fc51e67bdd81a22855a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03519.md",
+  "proof_excerpt": "Handakte 68370 In der Sache gegen Yannick Noe wird in diesem Zusammenhang der Verdacht erhoben, am/im Zugriff am 11.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Der politische Islam ist intolerant gegenüber Andersgläubigen und mit unserem Rechtssystem nicht kompatibel.“ Quelle: Website, Markus Mohr Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68370.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68370 | Yannick Noe",
+    "description": "Yannick Noe sagte: „Der politische Islam ist intolerant gegenüber Andersgläubigen und mit unserem Rechtssystem nich...“",
+    "url": "https://afd-verbot.de/beweise/68370",
+    "og:title": "AfD-Akten: Beweis #68370 | Yannick Noe",
+    "og:description": "Yannick Noe sagte: „Der politische Islam ist intolerant gegenüber Andersgläubigen und mit unserem Rechtssystem nich...“"
+  },
+  "handakte_sha256": "baf1ae4ac3158c7ad78f9ffd202ece2e69cabe0ce06c267e227d746e4ab811a4",
+  "profiles": [
+    {
+      "slug": "yannick-noe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Yannick Noe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yannick Noe belegen.",
+        "url": "https://afd-verbot.de/personen/yannick-noe",
+        "og:title": "AfD-Verbot: Beweise gegen Yannick Noe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yannick Noe belegen."
+      },
+      "fields": {
+        "Name": "Yannick Noe",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "db41e7442f56aa4e565b982f88724c0bfe6729a6fbfa0d2205c12c492babce6f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

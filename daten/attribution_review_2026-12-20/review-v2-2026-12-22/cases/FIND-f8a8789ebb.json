@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-f8a8789ebb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Sobolewski",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f8a8789ebb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34106",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02018-f8a8789ebb",
+    "source_medium": "Rede auf Bundeskongress der Jungen Alternative, Videomitschnitt auf Youtube vom 20.02.2018, Kanal: hessencam",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02018.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f8a8789ebb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02018.md",
+    "handakte": "34106",
+    "recovered_actor_label": "Jörg Sobolewski",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.02.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c6323f11be30332c159043b33bdae45cade7f2d807f208d52efc79550ff245fa",
+    "proof_block_sha256": "0e92dc2e2897533fde6271929c8c4c661c24cfaf529fd3cbf29489c8640aa410",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02018.md",
+  "proof_excerpt": "Handakte 34106 In der Sache gegen Jörg Sobolewski wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.02.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Sobald die 'Identitäre Bewegung' aus dem Fokus des Verfassungsschutzes raus ist – und da muss sie jetzt auch endlich raus, soweit ich weiß, wird dagegen auch geklagt – dann muss natürlich auch dieser Abgrenzungsbeschluss wieder auf den Prüfstand. Aber solange er da ist und solange die Beobachtung da ist, muss das auch eingehalten werden.“ Quelle: Rede auf Bundeskongress der Jungen Alternative, Videomitschnitt auf Youtube vom 20.02.2018, Kanal: hessencam",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34106.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34106 | Jörg Sobolewski",
+    "description": "Jörg Sobolewski sagte: „Sobald die 'Identitäre Bewegung' aus dem Fokus des Verfassungsschutzes raus ist – und da muss ...“",
+    "url": "https://afd-verbot.de/beweise/34106",
+    "og:title": "AfD-Akten: Beweis #34106 | Jörg Sobolewski",
+    "og:description": "Jörg Sobolewski sagte: „Sobald die 'Identitäre Bewegung' aus dem Fokus des Verfassungsschutzes raus ist – und da muss ...“"
+  },
+  "handakte_sha256": "6ff81ef4ce0a2d72c84fe4094f77cf22d11ecdc00cc8e380c742164917d5f136",
+  "profiles": [
+    {
+      "slug": "joerg-sobolewski",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Sobolewski",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Sobolewski belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-sobolewski",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Sobolewski",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Sobolewski belegen."
+      },
+      "fields": {
+        "Name": "Jörg Sobolewski",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ba671cf0bef08383206a2cb3a043674ca9064765ed0e13a72d2a9551279b9330",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 98.56,
+      "matched_text": "e:\n\n\n323\n„Sobald die ‚Identitäre Bewegung‘ aus dem Fokus des Verfassungsschutzes raus ist - und da muss sie jetzt auch endlich raus, soweit ich weiß, wird dagegen auch geklagt - muss natürlich auch dieser Abgrenzungsbeschluss wieder auf den Prüfstand. Aber solange er da ist und solange die Beobachtung da ist, muss das auch eingehalten werden.“ (G",
+      "context": "üpfte in einem Tweet am 7. Mai 2021 an die Forderung der „Remigration“ an:\n\n\n316\n„Die einzige Ansiedlung, die es geben darf und muß, ist eine zurück in ihre Heimatländer.“ (Fortschreibung Materialsammlung, Bl. 81)\n\n\n317\nAuch Verbindungen zu als verfassungsfeindlich eingestuften Organisationen liefern im hier maßgeblichen Zusammenhang tatsächliche Anhaltspunkte.\n\n\n318\nZwar geht aus der Bundessatzung der JA hervor, dass die Mitgliedschaft in der „Identitären Bewegung Deutschland“ und deren Beobachtung durch die Verfassungsschutzbehörden,\n\n\n319\nvgl. zu Anhaltspunkten einer verfassungsfeindlichen Bestregung hinsichtlich der Identitären Bewegung und ihres Volksverständnisses VG Berlin, Urteil vom 12. November 2020 - VG 1 K 606.17 -, juris; Oberverwaltungsgericht Berlin-Brandenburg, Beschluss vom 23. Juni 2021 - OVG 1 N 96.20 -, juris,\n\n\n320\ngrundsätzlich mit einem Engagement innerhalb der JA unvereinbar ist. Funktionäre der JA äußern sich in dieser Hinsicht aber uneinheitlich. So bestätigte der Berliner Landesvorsitzende der JA im Januar 2017 gegenüber der Presse die Existenz von Doppelmitgliedschaften. Er stellte auch klar, die Mitglieder der Identitären Bewegung „ticken gar nicht so unterschiedlich zu uns, sie drücken sich nur anders aus“ (Gutachten I, S. 304).\n\n\n321\nDer damalige Bundesvorsitzende der JA, Markus Frohnmaier, erklärte im April 2017, dass eine Kooperation mit der Bewegung nicht erfolgen könne, solange diese durch den Verfassungsschutz beobachtet werde. Es gelte jedoch, fortwährend die inhaltliche Rechtfertigung dieser Beobachtung zu kontrollieren (Gutachten I, S. 304 f.).\n\n\n322\nDer Berliner Funktionär der JA, Jörg Sobolewski, äußerte sich auf dem Bundeskongress der JA im Februar 2018, bei dem er in das Amt des stellvertretenden Bundesvorsitzenden gewählt wurde:\n\n\n323\n„Sobald die ‚Identitäre Bewegung‘ aus dem Fokus des Verfassungsschutzes raus ist - und da muss sie jetzt auch endlich raus, soweit ich weiß, wird dagegen auch geklagt - muss natürlich auch dieser Abgrenzungsbeschluss wieder auf den Prüfstand. Aber solange er da ist und solange die Beobachtung da ist, muss das auch eingehalten werden.“ (Gutachten I, S. 305).\n\n\n324\nDer Vorsitzende des Bremer Landesverbandes der JA Teske erklärte im Juni 2017:\n\n\n325\n„Die Identitären machen gute Aktionen und werden zu Unrecht vom Verfassungsschutz beobachtet.“ (Gutachten I, S. 305)\n\n\n326\nDarüber hinaus waren hochrangige Funktionäre der JA jedenfalls zeitweise auch für die Identitäre Bewegung aktiv, ohne dass dies in jedem Fall geahndet worden ist (vgl. im Einzelnen Gutachten I, S. 306). Die Klägerin hat sich dazu nicht erklärt.\n\n\n327\nAm 17. Juni 2016 haben mehrere Funktionäre der JA - darunter der stellvertretende rheinland-pfälzische Vorsitzende der JA Salka, das Berliner Landesvorstandsmitglied Ha und der Schatzmeister des Berliner Landesverbands der JA - an einer Demonstration der Identitären Bewegung teilgenommen. Der Vorsitzende des Bremer Landesverbandes der JA Teske und sein Stellvertreter Mergard beteiligten sich im Juni 2017 ebenfalls an einer solchen Demonstration. Konsequenzen sind nicht bekannt geworden und wurden von der JA und der Klägerin auch nicht vorgetragen (vgl. dazu im Einzelnen Gutachten I, S. 308) - Teske und Mergard behielten ihre Ämter im Landesvorstand.\n\n\n328\nDer ehemalige Bundesvorsitzende der JA, Lohr, lief im Rahmen einer Demonstration im März 2018 unmittelbar vor dem Block der Identitären Bewegung (vgl. Gutachten I, S. 309). Der rheinland-pfälzische Landesvorsitzende Junge stellte diesen Umstand als bedeutungslos dar:\n\n\n329\n„Solche Zusammenkünfte können durchaus passieren in einem Demonstrationszug. Damian Lohr skandiert nicht mit, er ist nicht für die breite Masse erkennbar als AfD-Abgeordneter. Ich sehe da überhaupt kein Problem, finde ich alles in Ordnung.“ (Gutachten I, S. 309).\n\n\n330\nHinzu kommt, dass Vertreter der JA und Vertreter der Identitären Bewegung ähnliches Vokabular verwenden. E",
+      "dossier_pinpoint": "Rede auf Bundeskongress der Jungen Alternative, Videomitschnitt auf Youtube vom 20.02.2018, Kanal: hessencam"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

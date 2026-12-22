@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-00763ef210",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 572",
+    "finding_id": "FIND-00763ef210",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75122",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03145-00763ef210",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 572",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03145.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00763ef210",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03145.md",
+    "handakte": "75122",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/4/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "eb3a8b24356fb3b05e54886953208a8b8afd68b3c4d5c9c0dc629d140a75ba7d",
+    "proof_block_sha256": "f20d5ec1ff45d7f81a2961ff7463f02a20e8ecbea0c50404c741f9890ea59cf5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03145.md",
+  "proof_excerpt": "Handakte 75122 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/4/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Wer nicht zum Kartell gehört, soll verboten werden — namens der Demokratie. Was für eine Verkommenheit!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 572",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75122.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75122 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Wer nicht zum Kartell gehört, soll verboten werden — namens der Demokratie. Was für eine Verk...“",
+    "url": "https://afd-verbot.de/beweise/75122",
+    "og:title": "AfD-Akten: Beweis #75122 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Wer nicht zum Kartell gehört, soll verboten werden — namens der Demokratie. Was für eine Verk...“"
+  },
+  "handakte_sha256": "0635d128ae37f0dcff43d385f8c1b9644dbbfaa989359ea0e81d1ec817a49f49",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 572,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 73,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0572.txt",
+      "image_path": null,
+      "text_sha256": "48df0ac7f2e25f93eb557b042cc969f1bcb23ccddac7f4e8ac6706bb53dd5655",
+      "image_sha256": "d1844969858fef3939260ab8e6b3927ef5ecae097756afbb4d58026d9e21ce5b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6606a107a6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Räpple",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6606a107a6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48431",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Entmachtung des Parlaments, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03606-6606a107a6",
+    "source_medium": "Landtagsdebatte, Mitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03606.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Entmachtung des Parlaments, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6606a107a6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03606.md",
+    "handakte": "48431",
+    "recovered_actor_label": "Stefan Räpple",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.12.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "b5436ded9c543bf754de5254bc358e0bf56f9beef8dc42052be1911209b018c7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03606.md",
+  "proof_excerpt": "Handakte 48431 In der Sache gegen Stefan Räpple wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.12.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Entmachtung des Parlaments, Demokratiefeindlichkeit. Beweisstück Muss von Polizeibeamten aus dem Landtag von Baden-Württemberg geleitet werden, nachdem er nach wiederkehrenden Zwischenrufen und Beleidigungen, die Weisung der Landtagspräsidentin ignorierte und sich weigerte den Saal zu verlassen. Quelle: Landtagsdebatte, Mitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48431.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48431 | Stefan Räpple",
+    "description": "Stefan Räpple sagte: Muss von Polizeibeamten aus dem Landtag von Baden-Württemberg geleitet werden, nachdem er nach wied...“",
+    "url": "https://afd-verbot.de/beweise/48431",
+    "og:title": "AfD-Akten: Beweis #48431 | Stefan Räpple",
+    "og:description": "Stefan Räpple sagte: Muss von Polizeibeamten aus dem Landtag von Baden-Württemberg geleitet werden, nachdem er nach wied...“"
+  },
+  "handakte_sha256": "a169a51b3acc3fb28425719e3f8896b0c68d48066aa3eeac1e92819c772c9021",
+  "profiles": [
+    {
+      "slug": "stefan-raepple",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-raepple",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen."
+      },
+      "fields": {
+        "Name": "Stefan Räpple",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5acece636440f9087487f7ca0f46d55f1506d0a7ca8e35f7ac904ed038c378c9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

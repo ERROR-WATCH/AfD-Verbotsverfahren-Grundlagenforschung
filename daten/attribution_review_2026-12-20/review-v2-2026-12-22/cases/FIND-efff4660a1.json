@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-efff4660a1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Robert Teske",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-efff4660a1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22549",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02529-efff4660a1",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02529.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-efff4660a1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02529.md",
+    "handakte": "22549",
+    "recovered_actor_label": "Robert Teske",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bc11b05a62115a6970d3966b772320fde77fce4ea89c6ef917afb720cc979839",
+    "proof_block_sha256": "634cc8f9697eeb76d86450e68f4f7e44587d17a18efbd8b1b91868ab9735737d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02529.md",
+  "proof_excerpt": "Handakte 22549 In der Sache gegen Robert Teske wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „In unseren Straßen grassiert der Hass. Hass gegen dich, weil du Deutscher bist. Hass auf dich, weil du Weisser bist. An Tagen wie heute fragt man sich manchmal wie viele Videos, wie von den schrecklichen Szenen in Gera es eigentlich noch geben muss, bis auch der Letzte versteht, dass wir in diesem Land nur eine lebenswerte Zukunft haben werden, wenn wir eine Migrationspolitische Wende um 180 hinbekommen.“ Quelle: X.com",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22549.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22549 | Robert Teske",
+    "description": "Robert Teske sagte: „In unseren Straßen grassiert der Hass. Hass gegen dich, weil du Deutscher bist. Hass auf dich, w...“",
+    "url": "https://afd-verbot.de/beweise/22549",
+    "og:title": "AfD-Akten: Beweis #22549 | Robert Teske",
+    "og:description": "Robert Teske sagte: „In unseren Straßen grassiert der Hass. Hass gegen dich, weil du Deutscher bist. Hass auf dich, w...“"
+  },
+  "handakte_sha256": "659e5cc501f032855de0e6c5365ec310c8a728412dc9ea14687ae48dc2c22b0b",
+  "profiles": [
+    {
+      "slug": "robert-teske",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Robert Teske",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Robert Teske belegen.",
+        "url": "https://afd-verbot.de/personen/robert-teske",
+        "og:title": "AfD-Verbot: Beweise gegen Robert Teske",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Robert Teske belegen."
+      },
+      "fields": {
+        "Name": "Robert Teske",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ab7809136c035c2dc8521bcf6c7cb4a3bf4ca216917a1aecda95c963b24453f6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

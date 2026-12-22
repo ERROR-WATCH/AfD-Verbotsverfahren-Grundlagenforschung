@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2f1213466e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Rinck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2f1213466e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61082",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00835-2f1213466e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00835.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2f1213466e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00835.md",
+    "handakte": "61082",
+    "recovered_actor_label": "Frank Rinck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.06.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "02d526be3c6d032f207d79635b669c4b901c43eed78273b2e06668188494f981",
+    "proof_block_sha256": "76d1ee5a4a348d8388b73b9807320c4390ab5628a8740e99520f2ab04979bcc8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00835.md",
+  "proof_excerpt": "Handakte 61082 In der Sache gegen Frank Rinck wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.06.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Fragen wir doch mal Alex und Thomas, wie oft sie bisher im Freibad ausgerastet sind und sich Massenschlägereien, Messerattacken und Angriffe auf das Sicherheitspersonal geleistet haben. Oder ob sie schon mal mit ihren Freunden Rüdiger, Andreas, Jochen und vielen weiteren minderjährige Mädchen eingekreist haben um sie zu begrapschen und zu schlagen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61082.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61082 | Frank Rinck",
+    "description": "Frank Rinck sagte: „Fragen wir doch mal Alex und Thomas, wie oft sie bisher im Freibad ausgerastet sind und sich Mass...“",
+    "url": "https://afd-verbot.de/beweise/61082",
+    "og:title": "AfD-Akten: Beweis #61082 | Frank Rinck",
+    "og:description": "Frank Rinck sagte: „Fragen wir doch mal Alex und Thomas, wie oft sie bisher im Freibad ausgerastet sind und sich Mass...“"
+  },
+  "handakte_sha256": "b41bd2b77fbadd4f9d4ab59e7b3c2ca3e6d5bb3a7464f98e0ffe82e330214dd5",
+  "profiles": [
+    {
+      "slug": "frank-rinck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Rinck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Rinck belegen.",
+        "url": "https://afd-verbot.de/personen/frank-rinck",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Rinck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Rinck belegen."
+      },
+      "fields": {
+        "Name": "Frank Rinck",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "972c0c7b729669cd532a08f88ae74e1736e87ff8d502751b4816054d61a6dd75",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

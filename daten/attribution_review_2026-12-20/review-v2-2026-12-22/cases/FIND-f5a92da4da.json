@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f5a92da4da",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f5a92da4da",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79830",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00838-f5a92da4da",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00838.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f5a92da4da",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00838.md",
+    "handakte": "79830",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a760cb2ac07cf89669f1e36b9233bddce60a27bc15ddf2db1834282fb9f0b5e5",
+    "proof_block_sha256": "28985a859c381830fec7cb3667923ac35cf0c75d8807d17fe8da209d55c007d2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00838.md",
+  "proof_excerpt": "Handakte 79830 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Ich als lesbische Frau habe doch keine Lust, dann später von einer muslimischen Mehrheitsgesellschaft nach dem Scharia-Gesetz vom Dach gestürzt zu werden!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79830.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79830 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Ich als lesbische Frau habe doch keine Lust, dann später von einer muslimischen Mehrheitsgesells...“",
+    "url": "https://afd-verbot.de/beweise/79830",
+    "og:title": "AfD-Akten: Beweis #79830 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Ich als lesbische Frau habe doch keine Lust, dann später von einer muslimischen Mehrheitsgesells...“"
+  },
+  "handakte_sha256": "fe305d1472c045464121edf70e7bacb8164ed6f69b16ab9c5f6736e207f88d6b",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

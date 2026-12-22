@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-de7798046a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-de7798046a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99098",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03304-de7798046a",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03304.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-de7798046a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03304.md",
+    "handakte": "99098",
+    "recovered_actor_label": "Baden-Württemberg Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "26c4da0a653099edc957738823e9c3bb8dff2b26d8fe8f568f8f5729e1dd4e70",
+    "proof_block_sha256": "af53c3cb34f5230471e405d18542deb79d6ac625ffd93884d0c2ea1cef24c40e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03304.md",
+  "proof_excerpt": "Handakte 99098 In der Sache gegen Baden-Württemberg Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime. Beweisstück „Asylbewerberheime schießen wie Pilze aus dem Boden.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99098.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99098 | Baden-Württemberg Landesvorstand",
+    "description": "Baden-Württemberg Landesvorstand sagte: „Asylbewerberheime schießen wie Pilze aus dem Boden.“",
+    "url": "https://afd-verbot.de/beweise/99098",
+    "og:title": "AfD-Akten: Beweis #99098 | Baden-Württemberg Landesvorstand",
+    "og:description": "Baden-Württemberg Landesvorstand sagte: „Asylbewerberheime schießen wie Pilze aus dem Boden.“"
+  },
+  "handakte_sha256": "02293ba0c92435e01d9b7698eedb5eb78878277cee8a6edade305ba1c3c5d781",
+  "profiles": [
+    {
+      "slug": "baden-wuerttemberg-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/baden-wuerttemberg-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Baden-Württemberg Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1764794a4f167d99680ea27c565a9eb6c4cb63f013fdddcdea458759726f23f3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

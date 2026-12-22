@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-33bc36a4be",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-33bc36a4be",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62363",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02489-33bc36a4be",
+    "source_medium": "YouTube-Kanal Maximilian Krah",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02489.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-33bc36a4be",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02489.md",
+    "handakte": "62363",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "737dda5e9ad0a61dd4122c3f9e618a96efd79cb07e6aafa8c9b7e8f3eceac4ae",
+    "proof_block_sha256": "cb2fade79b7176e0f4ded396eed065b646339d60b6d27a69b21351938511f9c7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02489.md",
+  "proof_excerpt": "Handakte 62363 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus. Beweisstück „Wir wollen einen völlig reformierten Parteienstaat. Wir wissen, dass dieser Staat ein Raub der Parteien geworden ist. Zusätzlich kommen natürlich in Deutschland auch die Komponente, dass wir ein fremdbestimmtes Land sind. [...] Also auch der 2+4 Vertrag leitet ja Bestimmungen aus dem deutschen Vertrag über, die letztlich darauf hinweisen, dass wir immer noch in gewisser Weise eine Besatzungszone sind. Das sind die schwierigen Gelingensbedingungen, unter denen wir operieren, also gegen das Establishment, das zum grossen Teil ferngesteuert ist…“ Quelle: YouTube-Kanal Maximilian Krah",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62363.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62363 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Wir wollen einen völlig reformierten Parteienstaat. Wir wissen, dass dieser Staat ein Raub der P...“",
+    "url": "https://afd-verbot.de/beweise/62363",
+    "og:title": "AfD-Akten: Beweis #62363 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Wir wollen einen völlig reformierten Parteienstaat. Wir wissen, dass dieser Staat ein Raub der P...“"
+  },
+  "handakte_sha256": "4983fd5bbeeca33e957fd8d14fc6f12d6f6236afe3ef7cb4691159d0ba49c406",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

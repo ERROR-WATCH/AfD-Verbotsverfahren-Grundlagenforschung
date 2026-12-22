@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1c7affb436",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1c7affb436",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98870",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Der Import von kulturfremden Konflikten hat erneut zu Angriffen auf Polizeibeamte geführt, von denen einer schwer verletzt wurde. Nur durch Remigration lässt sich dieses Problem lösen. Den verletzten Beamten wünsche ich eine schnelle Genesung.",
+    "originaltext_auszug": "Der Import von kulturfremden Konflikten hat erneut zu Angriffen auf Polizeibeamte geführt, von denen einer schwer verletzt wurde. Nur durch Remigration lässt sich dieses Problem lösen. Den verletzten Beamten wünsche ich eine schnelle Genesung.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00338-1c7affb436",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00338.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1c7affb436",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00338.md",
+    "handakte": "98870",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/16/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d1729eec7ea50861b7d68fead3dfd29e981f8cd11a592083f6bcc88be3d56259",
+    "proof_block_sha256": "23a8ceb24cb88175d15441e7c3e73e0b86d3cfd025d6bfa802ee143ca58c67be",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00338.md",
+  "proof_excerpt": "Handakte 98870 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/16/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Der Import von kulturfremden Konflikten hat erneut zu Angriffen auf Polizeibeamte geführt, von denen einer schwer verletzt wurde. Nur durch Remigration lässt sich dieses Problem lösen. Den verletzten Beamten wünsche ich eine schnelle Genesung.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98870.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98870 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „Der Import von kulturfremden Konflikten hat erneut zu Angriffen auf Polizeibeamte geführt, von d...“",
+    "url": "https://afd-verbot.de/beweise/98870",
+    "og:title": "AfD-Akten: Beweis #98870 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „Der Import von kulturfremden Konflikten hat erneut zu Angriffen auf Polizeibeamte geführt, von d...“"
+  },
+  "handakte_sha256": "9e3fe43e0e40e65bb698201be6e9bc5a48c5b2ceacfedb7f37a168c3e81b899b",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

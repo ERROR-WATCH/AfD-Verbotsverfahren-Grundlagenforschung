@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1bdb1c71c6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Joachim Paul",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 471",
+    "finding_id": "FIND-1bdb1c71c6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98250",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03233-1bdb1c71c6",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 471",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03233.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1bdb1c71c6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03233.md",
+    "handakte": "98250",
+    "recovered_actor_label": "Joachim Paul",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.04.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "65de86276e10fbd6c9ec021576fd8962adc8d97954f609d3814c8ba835f7b1ae",
+    "proof_block_sha256": "08a587a71b30ccc72ccd6a436ebd316d20e3b51aa805bc56b2a54ea8ae2f86d2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03233.md",
+  "proof_excerpt": "Handakte 98250 In der Sache gegen Joachim Paul wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.04.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Das Kölner 'Modellprojekt' war, wie von der AfD bereits befürchtet, nur der Auftakt zu einer bundesweiten Muezzin-Ruf-Offensive. [...] Seltsam: im 'Wahl-O-Mat' hat die CDU bei der Frage, ob Moscheegemeinden zum Freitagsgebet rufen dürfen sollten, zugestimmt. Das passt auch zum Verhalten der CDU-Ratsfraktionen in Köln und Koblenz - sie duckten sich beim Thema weg und bahnten oder bahnen so den Weg für diese Machtdemonstrationen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 471",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98250.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98250 | Joachim Paul",
+    "description": "Joachim Paul sagte: „Das Kölner 'Modellprojekt' war, wie von der AfD bereits befürchtet, nur der Auftakt zu einer bu...“",
+    "url": "https://afd-verbot.de/beweise/98250",
+    "og:title": "AfD-Akten: Beweis #98250 | Joachim Paul",
+    "og:description": "Joachim Paul sagte: „Das Kölner 'Modellprojekt' war, wie von der AfD bereits befürchtet, nur der Auftakt zu einer bu...“"
+  },
+  "handakte_sha256": "acca5120f6909b201650e6818baed83aa42c3ab5b5b4094ddd854ebe601ee75c",
+  "profiles": [
+    {
+      "slug": "joachim-paul",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Joachim Paul",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Paul belegen.",
+        "url": "https://afd-verbot.de/personen/joachim-paul",
+        "og:title": "AfD-Verbot: Beweise gegen Joachim Paul",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Paul belegen."
+      },
+      "fields": {
+        "Name": "Joachim Paul",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "111cc9ff942d7f95a8c2707783d66b22b0ed5c77d8298c5c4a005085dc81cfda",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 471,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 80,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0471.txt",
+      "image_path": null,
+      "text_sha256": "3054d252db36f88d20d01a79f928c9eca2cf6a5d663a26bd63f1d24be9e7e1df",
+      "image_sha256": "3a5f1a22203c6c7296726383cf070dea78a78885e81506c95e8b4eacb44b077b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

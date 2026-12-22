@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2fdfa7f4c2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2fdfa7f4c2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70242",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00641-2fdfa7f4c2",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00641.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2fdfa7f4c2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00641.md",
+    "handakte": "70242",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3bfe4ea8bb70245fa3785d4883502410ff12c7b0e3e6ff68446d0840bd28bb82",
+    "proof_block_sha256": "ca60fde01e770d2a83e2be9699fea38ffe16651bfd81c99095bf8b676a2d1352",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00641.md",
+  "proof_excerpt": "Handakte 70242 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Nachdem die Wahl nun vorbei ist und die Altparteien ihre Politik der Deutschlandzerstörung weiter betreiben können, werden sie auch ihre markigen Sprüche wieder einpacken und zurück zum Tagesgeschäft gehen: Zurück zur Agenda des 'Großen Austausches', offiziell 'Replacement' genannt.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70242.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70242 | Christina Baum",
+    "description": "Christina Baum sagte: „Nachdem die Wahl nun vorbei ist und die Altparteien ihre Politik der Deutschlandzerstörung weite...“",
+    "url": "https://afd-verbot.de/beweise/70242",
+    "og:title": "AfD-Akten: Beweis #70242 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Nachdem die Wahl nun vorbei ist und die Altparteien ihre Politik der Deutschlandzerstörung weite...“"
+  },
+  "handakte_sha256": "ace334c6645d4c8a9958e02eda0212c383f08e86f431ae850e83bcd0354ef1c3",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

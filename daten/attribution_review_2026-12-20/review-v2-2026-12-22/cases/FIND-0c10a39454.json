@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0c10a39454",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0c10a39454",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84275",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02165-0c10a39454",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02165.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0c10a39454",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02165.md",
+    "handakte": "84275",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.10.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5fa0b8c85e85332a8c19f6bbc4f65bfcb548305fb98fd22bf9c446dad42b6160",
+    "proof_block_sha256": "fb3bfa1a0272c534ea9e6019ad1cad4bd664ef1eea082fbe11f1781c1a06f0ba",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02165.md",
+  "proof_excerpt": "Handakte 84275 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.10.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Kollektiver sexueller Missbrauch europäischer Mädchen ist die typische Begleiterscheinung der orientalischen Landnahme. Was in Freiburg und nun in München geschah, hat sein Vorbild im englischen Rotherham – die Beschwichtigung, Verleugnung und Fraternisierung mit den Tätern inklusive.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84275.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84275 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Kollektiver sexueller Missbrauch europäischer Mädchen ist die typische Begleiterscheinung der o...“",
+    "url": "https://afd-verbot.de/beweise/84275",
+    "og:title": "AfD-Akten: Beweis #84275 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Kollektiver sexueller Missbrauch europäischer Mädchen ist die typische Begleiterscheinung der o...“"
+  },
+  "handakte_sha256": "b51b6a9d57b491a3cacf9c8de7179ff750af91a625a39e79a948fbe1276014e6",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-ccbe4ad6ef",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Dietz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 585",
+    "finding_id": "FIND-ccbe4ad6ef",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75358",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00508-ccbe4ad6ef",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 585",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00508.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ccbe4ad6ef",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00508.md",
+    "handakte": "75358",
+    "recovered_actor_label": "Thomas Dietz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/10/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1335cb43737a0b50bb81d50e4693c70c53251400fa181f9bbcb7a6d357a59776",
+    "proof_block_sha256": "3a111f41711b96e9175c542a3d43fcc82c1ff0f7956d56ab515f9d33cbb2f06d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00508.md",
+  "proof_excerpt": "Handakte 75358 In der Sache gegen Thomas Dietz wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/10/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Dass ausgerechnet in Deutschland Jahrzehnte nach der Bücherverbrennung Menschen mit 'falscher' Meinung wieder reihenweise zensiert, schikaniert, entmenschlicht und verhetzt werden, dass Buchhändler wieder Bücher sortieren, um politisch 'unreine' Bücher aus dem Sortiment zu halten, ist unerträglich.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 585",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75358.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75358 | Thomas Dietz",
+    "description": "Thomas Dietz sagte: „Dass ausgerechnet in Deutschland Jahrzehnte nach der Bücherverbrennung Menschen mit 'falscher' M...“",
+    "url": "https://afd-verbot.de/beweise/75358",
+    "og:title": "AfD-Akten: Beweis #75358 | Thomas Dietz",
+    "og:description": "Thomas Dietz sagte: „Dass ausgerechnet in Deutschland Jahrzehnte nach der Bücherverbrennung Menschen mit 'falscher' M...“"
+  },
+  "handakte_sha256": "d949f76014906bb388b56da10a11cd267efc02b40406b0a31c5057d1adcf3704",
+  "profiles": [
+    {
+      "slug": "thomas-dietz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Dietz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Dietz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-dietz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Dietz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Dietz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Dietz",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "493d1d3dd67dc3d781b4a018076a75d9d21a814d09d422fc6f0ae33b1c2df90c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 585,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 86,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0585.txt",
+      "image_path": null,
+      "text_sha256": "646e679f987fd8262b2fca77016c716c1c48128e16f82fd72f90d77e8cfc1e87",
+      "image_sha256": "b9fe4a2d4b45e29521708006b49cc90622b0c0a45d9b7abf91a0bb4fd389336a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

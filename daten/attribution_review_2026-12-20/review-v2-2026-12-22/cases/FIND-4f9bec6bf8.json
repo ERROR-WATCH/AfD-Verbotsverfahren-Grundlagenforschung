@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4f9bec6bf8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tim Krause",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4f9bec6bf8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27744",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03610-4f9bec6bf8",
+    "source_medium": "Artikel in: Tagesspiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03610.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f9bec6bf8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03610.md",
+    "handakte": "27744",
+    "recovered_actor_label": "Tim Krause",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.09.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "bc75617ddf13532a5311c71975b46d511a4f8728b287cad8d090500f4f6d1bc0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03610.md",
+  "proof_excerpt": "Handakte 27744 In der Sache gegen Tim Krause wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.09.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Judikative. Beweisstück Die Staatsanwaltschaft Potsdam ermittelt wegen des Verdachts auf Verletzung der Unterhaltspflicht. Quelle: Artikel in: Tagesspiegel Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27744.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27744 | Tim Krause ",
+    "description": "Tim Krause  sagte: Die Staatsanwaltschaft Potsdam ermittelt wegen des Verdachts auf Verletzung der Unterhaltspflicht.",
+    "url": "https://afd-verbot.de/beweise/27744",
+    "og:title": "AfD-Akten: Beweis #27744 | Tim Krause ",
+    "og:description": "Tim Krause  sagte: Die Staatsanwaltschaft Potsdam ermittelt wegen des Verdachts auf Verletzung der Unterhaltspflicht."
+  },
+  "handakte_sha256": "b59e4073c866f7ef5b4b76f1ceb4bfb2fdb49f2dc4fc9bb6084b22c7ef91aabc",
+  "profiles": [
+    {
+      "slug": "tim-krause",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tim Krause ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tim Krause  belegen.",
+        "url": "https://afd-verbot.de/personen/tim-krause",
+        "og:title": "AfD-Verbot: Beweise gegen Tim Krause ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tim Krause  belegen."
+      },
+      "fields": {
+        "Name": "Tim Krause",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5de2b9f00f4a3d22e92bf6435e47774ca098b86676f1b27b08f2471ac674cfa2",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

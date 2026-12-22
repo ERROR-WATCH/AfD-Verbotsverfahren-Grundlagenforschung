@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-38b1a0b59b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-38b1a0b59b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "64329",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02837-38b1a0b59b",
+    "source_medium": "Rede beim Kyffhäusertreffen, Beitrag in: Deutschlandfunk",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02837.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-38b1a0b59b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02837.md",
+    "handakte": "64329",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3be1ef63aa43990adc19db7329743ea0317a9eefad97f62e59f0eb28a7241855",
+    "proof_block_sha256": "fe3ff5090edaccfcff89438c2f944f289f12134dfdb42a3b430eb9715ebffbd2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02837.md",
+  "proof_excerpt": "Handakte 64329 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Heute, liebe Freunde, lautet die Frage nicht Hammer oder Amboss. Heute lautet die Frage: Schaf oder Wolf. Und ich, nein, wir entscheiden uns in dieser Lage, Wolf zu sein.“ Quelle: Rede beim Kyffhäusertreffen, Beitrag in: Deutschlandfunk Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/64329.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #64329 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Heute, liebe Freunde, lautet die Frage nicht Hammer oder Amboss. Heute lautet die Frage: Schaf od...“",
+    "url": "https://afd-verbot.de/beweise/64329",
+    "og:title": "AfD-Akten: Beweis #64329 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Heute, liebe Freunde, lautet die Frage nicht Hammer oder Amboss. Heute lautet die Frage: Schaf od...“"
+  },
+  "handakte_sha256": "a3ae447649d208de6db44609a1fba42b27e53812e5cf7d5d75a3b0a3a767021b",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

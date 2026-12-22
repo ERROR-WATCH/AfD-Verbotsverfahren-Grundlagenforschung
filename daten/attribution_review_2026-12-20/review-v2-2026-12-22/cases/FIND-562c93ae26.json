@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-562c93ae26",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jochen Roos",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-562c93ae26",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "54024",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01158-562c93ae26",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01158.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-562c93ae26",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01158.md",
+    "handakte": "54024",
+    "recovered_actor_label": "Jochen Roos",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/18/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "6320cb3dbc7511454a6d2687ec540ba029e1c4364417ad6f56f7f0c8901e7a1e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01158.md",
+  "proof_excerpt": "Handakte 54024 In der Sache gegen Jochen Roos wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/18/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Und erneut wurden unschuldige Bürger zu Opfern der ungezügelten Messer-Migration der vergangenen Jahre. Und wer diese Missstände klar beim Namen nennt, landet am Ende im Bericht des 'Verfassungsschutzes '. Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/54024.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #54024 | Jochen Roos",
+    "description": "Jochen Roos sagte: „Und erneut wurden unschuldige Bürger zu Opfern der ungezügelten Messer-Migration der vergangene...“",
+    "url": "https://afd-verbot.de/beweise/54024",
+    "og:title": "AfD-Akten: Beweis #54024 | Jochen Roos",
+    "og:description": "Jochen Roos sagte: „Und erneut wurden unschuldige Bürger zu Opfern der ungezügelten Messer-Migration der vergangene...“"
+  },
+  "handakte_sha256": "be61ff172c7e9bdf17caef302eccb9146fcef3bfe0083abdf87d4a6c2a60c946",
+  "profiles": [
+    {
+      "slug": "jochen-roos",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jochen Roos",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jochen Roos belegen.",
+        "url": "https://afd-verbot.de/personen/jochen-roos",
+        "og:title": "AfD-Verbot: Beweise gegen Jochen Roos",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jochen Roos belegen."
+      },
+      "fields": {
+        "Name": "Jochen Roos",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c2aaacca74a3e4ccf5f987cc8b96955ae6578b7c6bd4163c060793ad199a6bdd",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

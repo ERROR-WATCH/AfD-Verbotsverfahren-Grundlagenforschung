@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d27cda3c0e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d27cda3c0e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "66421",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02297-d27cda3c0e",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02297.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02297.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "375cfdd4e63075bd66aa23f004690720fa86d79d4d930bbb51cf0216ef0f5d46",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=312",
+      "catalog_page": 312,
+      "catalog_row_sha256": "14815aab320e0ba953ed91c74f2391849977aeaf4ee8be206bc1ff18e40e4b23",
+      "catalog_quote_sha256": "375cfdd4e63075bd66aa23f004690720fa86d79d4d930bbb51cf0216ef0f5d46",
+      "proof_url": "https://afd-verbot.de/beweise/66421",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d27cda3c0e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02297.md",
+    "handakte": "66421",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2160c2d3e79592627a1fb5c423b40984dc4385684ad7410f094e13e19fef2368",
+    "proof_block_sha256": "d5258222c334cc752157c4e9a3f0776e91aa1041f0e8dfea9ca9619efb303252",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02297.md",
+  "proof_excerpt": "Handakte 66421 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Was ist ein Einbruch in eine Bank gegen die parlamentarische Mitbegründung und staatliche Finanzierung der zumindest linksradikalen Amadeu-Antonio-Stiftung? [...] Ein Beispiel. In der Gemeinde Kandel hat sich bekanntlich ein Bürgermeister als Kuppler minderjähriger Mädchen mit erwachsenen muslimischen Männern hervorgetan. Diese perverse Idee endete mit der grausamen Ermordung eines blutjungen 15-jährigen Mädchens.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/66421.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #66421 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „Was ist ein Einbruch in eine Bank gegen die parlamentarische Mitbegründung und staatliche Finanz...“",
+    "url": "https://afd-verbot.de/beweise/66421",
+    "og:title": "AfD-Akten: Beweis #66421 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „Was ist ein Einbruch in eine Bank gegen die parlamentarische Mitbegründung und staatliche Finanz...“"
+  },
+  "handakte_sha256": "51552fb587c60a5cc6deccf63d9d55580cf2382c8a986ec89fafa8fcf63cd834",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

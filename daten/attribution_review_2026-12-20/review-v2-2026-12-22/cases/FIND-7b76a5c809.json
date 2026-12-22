@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7b76a5c809",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enxhi Seli-Zacharias",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7b76a5c809",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73331",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00823-7b76a5c809",
+    "source_medium": "Landtagsrede, Mitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00823.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7b76a5c809",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00823.md",
+    "handakte": "73331",
+    "recovered_actor_label": "Enxhi Seli-Zacharias",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b092ab083763b56e398aa853d7aca5eb6a76efc560a45312360fd6b48b0b56e3",
+    "proof_block_sha256": "3659148b42d48ac5423c99c25a243d8454372038258d846631d0f4a2ec044c17",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00823.md",
+  "proof_excerpt": "Handakte 73331 In der Sache gegen Enxhi Seli-Zacharias wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Doch längst sind die Frauen in der Szene nicht mehr nur Gebärmaschinen für das Kalifat und den Dschihad, die zur schnellen Vergrößerung der sogenannten Umma verpflichtet sind.“ Quelle: Landtagsrede, Mitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73331.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73331 | Enxhi Seli-Zacharias",
+    "description": "Enxhi Seli-Zacharias sagte: „Doch längst sind die Frauen in der Szene nicht mehr nur Gebärmaschinen für das Kalifat und den...“",
+    "url": "https://afd-verbot.de/beweise/73331",
+    "og:title": "AfD-Akten: Beweis #73331 | Enxhi Seli-Zacharias",
+    "og:description": "Enxhi Seli-Zacharias sagte: „Doch längst sind die Frauen in der Szene nicht mehr nur Gebärmaschinen für das Kalifat und den...“"
+  },
+  "handakte_sha256": "78e06b5da23e13b9a84224b73fba9caf721a6e3c95b06d52fc4d03bc381e13a5",
+  "profiles": [
+    {
+      "slug": "enxhi-seli-zacharias",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen.",
+        "url": "https://afd-verbot.de/personen/enxhi-seli-zacharias",
+        "og:title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen."
+      },
+      "fields": {
+        "Name": "Enxhi Seli-Zacharias",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "32af5c2769024614240443911843611017a9d624ccbaf1736a8d0f6986b920fe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

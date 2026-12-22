@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b436fc1414",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b436fc1414",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91604",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00567-b436fc1414",
+    "source_medium": "Rede auf dem Marktplatz Elsterwerda, Artikel in: FAZ",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00567.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b436fc1414",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00567.md",
+    "handakte": "91604",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4e1bc74f4f08b43b9e7a8b1f05e6fa98093642fdff0502d480e620ef7b0ed21e",
+    "proof_block_sha256": "a33d89d3ff08c927602469f7096977dda42ae730846ef65c17b0e1b84003e158",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00567.md",
+  "proof_excerpt": "Handakte 91604 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Und es gibt genügend gesellschaftliche Kräfte, die das für richtig halten. Erinnern Sie sich, als der neue Reichstag wieder aufgebaut wurde oder der alte wieder hergestellt? Da steht oben, wer heute durch Berlin fährt, immer noch 'Dem deutschen Volke'. Das fanden die Grünen damals ganz fürchterlich und wollten das ersetzen durch 'Der Bevölkerung'. Da gab es noch keine Flüchtlinge, da hatten sie schon diese Art, den Versuch, das Deutsche auszulöschen. Große deutsche Geschichte, Tradition und Kultur ist vielen Menschen ein Dorn im Auge. Leider. Und man muss sich anhören, dass Menschen sagen, die in unserer politischen Klasse eine Rolle spielen: 'Deutschland ist Scheiße.' Da kann ich nur sagen: Wer so was in den Mund nimmt, gehört nicht zu unserem Volk und hat hier keinen Platz. Er soll gefälligst verschwinden und da hingehen, wo der Pfeffer wächst.“ Quelle: Rede auf dem Marktplatz Elsterwerda, Artikel in: FAZ Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91604.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91604 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Und es gibt genügend gesellschaftliche Kräfte, die das für richtig halten. Erinnern Sie sich, ...“",
+    "url": "https://afd-verbot.de/beweise/91604",
+    "og:title": "AfD-Akten: Beweis #91604 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Und es gibt genügend gesellschaftliche Kräfte, die das für richtig halten. Erinnern Sie sich, ...“"
+  },
+  "handakte_sha256": "49ddc87ea118d27377556821a3a53f75e18e0f51a81a5d66313adeee3e85ee5d",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

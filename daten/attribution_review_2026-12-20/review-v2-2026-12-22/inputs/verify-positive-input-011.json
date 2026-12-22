@@ -1,0 +1,685 @@
+[
+  {
+    "finding_id": "FIND-6a455c2d61",
+    "candidate": {
+      "finding_id": "FIND-6a455c2d61",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6a455c2d61.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0293.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0293.jpg"
+      ],
+      "evidence_quote": "Später äußerte das Bundesvorstandsmitglied Dennis Hohloch (MdL BB) im Facebook-Eintrag ähnlich:",
+      "missing_elements": [],
+      "rationale": "BfV S. 293 zeigt Dennis Hohloch als Bundesvorstandsmitglied und MdL BB; der konkrete Facebook-Eintrag mit dem zitierten Abschiebe-Terminal-Text ist Fußnote 880 auf den 30.01.2023 datiert. Seite 293/PDF 2 und Hashes verifiziert; direkte Funktionszuordnung im AfD-Kontext.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 293/2 T=7522a8b256e1370f9f696e1f6a65d11606f1091118c969768e68892629d0e138 B=a474a0d9ee2de1deb5a41d69ff3fdde66390824c6622427453ed2b80c5267861. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "Bundesvorstandsmitglied und MdL BB, im AfD-Gutachtenkontext",
+        "action": "Facebook-Eintrag zur Schließung des Abschiebe-Terminals und pauschaler Messergewalt-Zuschreibung",
+        "event_date": "2023-01-30",
+        "pinpoint": "Druck S. 293; PDF S. 2 (Teil A), Fußnote 880",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-5ac6e66e81",
+    "candidate": {
+      "finding_id": "FIND-5ac6e66e81",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-5ac6e66e81.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0325.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0325.jpg"
+      ],
+      "evidence_quote": "Der Bundesschriftführer Dennis Hohloch (MdL BB) schrieb im Juli 2023 auf Facebook:",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild 325 legt im Gegensatz zur lückenhaften OCR die Kette frei: Bundesschriftführer Dennis Hohloch (MdL BB), Facebook im Juli 2023; Fußnote 965 datiert den konkreten Eintrag auf 20.07.2023. Zitat, Rolle und Druck-/PDF-Pinpoint sind damit eigene Primärevidenz.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 325/34 T=905eba50775792ee3d5183ead2f2d69ecb4bc5c2a306a809b74f52734f8e3ee1 B=56518fa9fe6512785c88ff7df3e289c73fa9c38a3b7258f709b59f713ef76fa8. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "Bundesschriftführer und MdL BB, im AfD-Gutachtenkontext",
+        "action": "Facebook-Eintrag mit Zuschreibung von Gewaltverbrechen an Politiker und Ausländer",
+        "event_date": "2023-07-20",
+        "pinpoint": "Druck S. 325; PDF S. 34 (Teil A), Fußnote 965",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1027697ddb",
+    "candidate": {
+      "finding_id": "FIND-1027697ddb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1027697ddb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0202.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0202.jpg"
+      ],
+      "evidence_quote": "Lena Kotré (MdL BB) kommentierte in einem am 1. Oktober 2024 veröffentlichten Video die Idee der Einführung einer Quote für Personen mit Migrationsgeschichte im Staatsdienst folgendermaßen:",
+      "missing_elements": [],
+      "rationale": "Eigene BfV-Seite 202 nennt Lena Kotré (MdL BB), das Video vom 01.10.2024 und die Migrantenquote; Fußnote 637 bestätigt Tweet/Kanal KotreLena und Datum. Akteur, Mandatsrolle im AfD-Kontext, Handlung, Datum und Pinpoint sind vollständig; Hashes OK.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 202/11 T=03954df872143d8aec2494ab452a0872057b0e2e9dea7bccfdf55839c2d5648d B=aa2a48d1aa0da11cb9a384d075b29aac78ff788092e730754231995e2f8beb0e. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Lena Kotré",
+        "role_at_event": "MdL BB, im AfD-Gutachtenkontext",
+        "action": "Videostatement/Tweet zur behaupteten Migrantenquote und Bevorzugung von Migranten",
+        "event_date": "2024-10-01",
+        "pinpoint": "Druck S. 202; PDF S. 11 (Teil A), Fußnote 637",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a2dfa8dd0a",
+    "candidate": {
+      "finding_id": "FIND-a2dfa8dd0a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a2dfa8dd0a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0463.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0463.jpg"
+      ],
+      "evidence_quote": "Ähnlich äußerte sich Lena Kotré (MdL BB) am 6. Oktober 2024 in einem Videobeitrag auf X:",
+      "missing_elements": [],
+      "rationale": "BfV S. 463 ordnet den Videobeitrag vom 06.10.2024 ausdrücklich Lena Kotré (MdL BB) zu und gibt das Zitat wieder. Die eigene Seite enthält damit Akteur, Mandatsrolle im AfD-Kontext, Handlung, Datum und Pinpoint; OCR- und Bild-Hashes stimmen.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 463/72 T=68f0dc49ef965b701234d11d2f86668c24ed97f3d90bb7b29278c0eb184729cd B=ebe46812f355425617a6f1394eca197da0b366b0f9e7b9043abc8c1c1fb705d6. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Lena Kotré",
+        "role_at_event": "MdL BB, im AfD-Gutachtenkontext",
+        "action": "Videobeitrag auf X zu afghanischen Frauen, Scharia und behaupteter Islamisierung",
+        "event_date": "2024-10-06",
+        "pinpoint": "Druck S. 463; PDF S. 72 (Teil A)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b5f8953db9",
+    "candidate": {
+      "finding_id": "FIND-b5f8953db9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b5f8953db9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0463.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0463.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0464.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0464.jpg"
+      ],
+      "evidence_quote": "Wir deutschen Frauen sind dann die Leidtragenden. Das darf nicht sein. Wir müssen uns immer wieder gegen diese schleichende Islamisierung stellen.",
+      "missing_elements": [],
+      "rationale": "Die eigenen Seiten 463/464 bilden eine durchgehende Kette: Lena Kotré (MdL BB), Videobeitrag auf X am 06.10.2024, Zitatbeginn auf S. 463 und Fortsetzung auf S. 464; Fußnote 1312 bestätigt Tweet und Datum. Beide Druck-/PDF-Pinpoints und Hashes verifiziert.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 463/72 T=68f0dc49ef965b701234d11d2f86668c24ed97f3d90bb7b29278c0eb184729cd B=ebe46812f355425617a6f1394eca197da0b366b0f9e7b9043abc8c1c1fb705d6; 464/73 T=0ed35c763f2c16838086a3d65b4b29561fb52c11a6206bfd852ed93c9359f6e1 B=0ec4047c7eb38b30ea895226902e757cfc04b5c8407b70cff82931d8ebe564c1. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Lena Kotré",
+        "role_at_event": "MdL BB, im AfD-Gutachtenkontext",
+        "action": "Videobeitrag auf X zu Familiennachzug, Frauenbild und behaupteter Islamisierung",
+        "event_date": "2024-10-06",
+        "pinpoint": "Druck S. 463–464; PDF S. 72–73 (Teil A), Fußnote 1312",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7c39b15f1a",
+    "candidate": {
+      "finding_id": "FIND-7c39b15f1a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7c39b15f1a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0296.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0296.jpg"
+      ],
+      "evidence_quote": "[I]m Kern spricht man nicht an, dass wir eine Gewaltfantasie in einigen Kulturen haben, die durch das Messer [...] unterstrichen wird. Darüber reden wir nicht offen.",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild nennt Enxhi Seli-Zacharias ausdrücklich als Mitglied der AfD-Landtagsfraktion NRW, datiert den Interviewbeitrag bei „Hallo Meinung“ auf den 27.12.2022 und ordnet das Zitat zu. Pinpoint: Druckseite 296, PDF-Seite 5; direkte Gliederungskante.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Enxhi Seli-Zacharias",
+        "role_at_event": "Mitglied der AfD-Landtagsfraktion in Nordrhein-Westfalen",
+        "action": "Äußerung in einem Interviewbeitrag bei „Hallo Meinung“",
+        "event_date": "2022-12-27",
+        "pinpoint": "Druckseite 296; PDF-Seite 5 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-fc7a1231c9",
+    "candidate": {
+      "finding_id": "FIND-fc7a1231c9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-fc7a1231c9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0461.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0461.jpg"
+      ],
+      "evidence_quote": "Seli-Zacharias (MdL NW) veröffentlichte am 31. Oktober 2023 einen Tweet, in dem sie eine voranschreitende Islamisierung Deutschlands behauptet:",
+      "missing_elements": [],
+      "rationale": "S. 461 bezeichnet Enxhi Seli-Zacharias als nordrhein-westfälische AfD-Landtagsabgeordnete und ordnet ihr den Tweet vom 31.10.2023 mit dem zitierten Wortlaut zu; Fn. 1306 bestätigt Datum und Urheberin. Pinpoint: Druckseite 461, PDF-Seite 70; direkt.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Enxhi Seli-Zacharias",
+        "role_at_event": "nordrhein-westfälische AfD-Landtagsabgeordnete; MdL NW",
+        "action": "Veröffentlichung eines Tweets zur behaupteten „Entgrenzung des Islams“",
+        "event_date": "2023-10-31",
+        "pinpoint": "Druckseite 461; PDF-Seite 70 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e3b6704e4f",
+    "candidate": {
+      "finding_id": "FIND-e3b6704e4f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e3b6704e4f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0311.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0311.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0312.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0312.jpg"
+      ],
+      "evidence_quote": "Oliver Kirchner, stellvertretender AfD-Landesvorsitzender Sachsen-Anhalt und einer der AfD-Fraktionsvorsitzenden im Landtag von Sachsen-Anhalt, äußerte auf einer Demonstration am 5. Dezember 2021:",
+      "missing_elements": [],
+      "rationale": "S. 311 nennt Oliver Kirchner mit seinen AfD-Ämtern und die Demonstration am 05.12.2021; das Zitat läuft auf S. 312 aus, Fn. 929 bestätigt Redebeitrag und Kanal „AfD Brandenburg“. Vollständige direkte Kette über Druckseiten 311–312/PDF-Seiten 20–21.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Oliver Kirchner",
+        "role_at_event": "stellvertretender AfD-Landesvorsitzender Sachsen-Anhalt und einer der AfD-Fraktionsvorsitzenden im Landtag von Sachsen-Anhalt",
+        "action": "Redebeitrag auf einer Demonstration in Frankfurt (Oder), veröffentlicht über den Kanal „AfD Brandenburg“",
+        "event_date": "2021-12-05",
+        "pinpoint": "Druckseiten 311–312; PDF-Seiten 20–21 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-6920fba54a",
+    "candidate": {
+      "finding_id": "FIND-6920fba54a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6920fba54a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0300.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0300.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0301.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0301.jpg"
+      ],
+      "evidence_quote": "Der Vorsitzende der AfD-Fraktion im Landtag Mecklenburg-Vorpommern Nikolaus Kramer veröffentlichte am 6. Dezember 2022 einen Facebook-Eintrag",
+      "missing_elements": [],
+      "rationale": "S. 300 nennt Nikolaus Kramer als Vorsitzenden der AfD-Fraktion im Landtag Mecklenburg-Vorpommern und datiert den Facebook-Eintrag auf den 06.12.2022; das Zitat steht auf S. 301, Fn. 902 bestätigt ihn. Direkte Kette, PDF-Seiten 9–10.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Nikolaus Kramer",
+        "role_at_event": "Vorsitzender der AfD-Fraktion im Landtag Mecklenburg-Vorpommern",
+        "action": "Facebook-Eintrag zur Messerattacke in Illerkirchberg",
+        "event_date": "2022-12-06",
+        "pinpoint": "Druckseiten 300–301; PDF-Seiten 9–10 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3f202291b7",
+    "candidate": {
+      "finding_id": "FIND-3f202291b7",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3f202291b7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0146.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0146.jpg"
+      ],
+      "evidence_quote": "Stephan Protschka, zum damaligen Zeitpunkt Bundesvorstandsmitglied und Bundestagsabgeordneter der AfD, fragte in einem Tweet:",
+      "missing_elements": [],
+      "rationale": "S. 146 nennt Stephan Protschka ausdrücklich als damaligen Bundesvorstandsmitglied und Bundestagsabgeordneten der AfD und ordnet den Tweet zu; Fn. 479 datiert ihn auf den 05.12.2018. Pinpoint: Druckseite 146/PDF-Seite 55; direkt.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Stephan Protschka",
+        "role_at_event": "zum damaligen Zeitpunkt Bundesvorstandsmitglied und Bundestagsabgeordneter der AfD",
+        "action": "Veröffentlichung eines Tweets mit Tiermetapher und #Passbeschenkter",
+        "event_date": "2018-12-05",
+        "pinpoint": "Druckseite 146; PDF-Seite 55 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-75040c5c56",
+    "candidate": {
+      "finding_id": "FIND-75040c5c56",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-75040c5c56.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0175.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0175.jpg"
+      ],
+      "evidence_quote": "Der AfD-Kreisverband Kleve (NW) veröffentlichte im Juni 2022 einen Beitrag seines rege publizierenden Parteimitglieds Adolf Frerk mit folgenden Aussagen: „Das Kartell der Altparteien hat sich von der deutschen Kulturnation verabschiedet“",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 175 (OCR und Referenzbild deckungsgleich): Der AfD-Kreisverband Kleve (NW) veröffentlichte im Juni 2022 einen Beitrag seines Parteimitglieds Adolf Frerk; Zitat stimmt wörtlich mit dem Dossier überein; Fn. 634: Beitrag vom 16.06.2022 auf afd-kleve.de. Alle fünf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (BfV-Direkt-OCR, footer_verified, Hashes verifiziert) mit Referenzbild page-0175.jpg abgeglichen; Akteur, AfD-Rolle, Handlung/Zitat, Datum und Pinpoint im eigenen Evidenzkontext verifiziert; Positiv-Gate erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Adolf Frerk",
+        "role_at_event": "Parteimitglied der AfD (AfD-Kreisverband Kleve, NW)",
+        "action": "Veröffentlichung des zitierten Beitrags auf afd-kleve.de",
+        "event_date": "16.06.2022 (Beitrag im Juni 2022, Fn. 634)",
+        "pinpoint": "Druckseite 175, PDF-Seite 84 (Teil A_pages_101_to_200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a25e00a7d8",
+    "candidate": {
+      "finding_id": "FIND-a25e00a7d8",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a25e00a7d8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0132.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0132.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0133.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0133.jpg"
+      ],
+      "evidence_quote": "Ähnlich äußerte sich der sächsische AfD-Bundestagsabgeordnete Matthias Moosdorf, als er am 8. März 2022 Bezug auf die Entscheidung des Verwaltungsgerichts Köln zur Verdachtsfalleinstufung vom selben Tag nahm.",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 132 f.: sächsischer AfD-Bundestagsabgeordneter Matthias Moosdorf äußerte sich am 8. März 2022, „Zur Begründung führte er aus:“ mit wörtlich übereinstimmendem Dossier-Zitat (Schluss auf S. 133: „Mensch mehr illegal‘ ist, aber auch sonst kein Stein mehr auf dem anderen gelassen wird.“); Fn. 440: Facebook-Eintrag vom 08.03.2022. Alle fünf Elemente belegt.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (zwei Seiten, BfV-Direkt-OCR, footer_verified, Hashes verifiziert) mit Referenzbildern page-0132.jpg/page-0133.jpg abgeglichen; Zitat über den Seitenumbruch vollständig verifiziert; Positiv-Gate erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Moosdorf",
+        "role_at_event": "sächsischer AfD-Bundestagsabgeordneter",
+        "action": "Facebook-Eintrag mit dem zitierten Text (Bezug auf VG-Köln-Entscheidung zur Verdachtsfalleinstufung)",
+        "event_date": "08.03.2022",
+        "pinpoint": "Druckseite 132 f., PDF-Seiten 41-42 (Teil A_pages_101_to_200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-045a71b80c",
+    "candidate": {
+      "finding_id": "FIND-045a71b80c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-045a71b80c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.jpg"
+      ],
+      "evidence_quote": "Jean-Pascal Hohm, Vorsitzender der AfD Cottbus (BB), äußerte in einem Tweet vom Juni 2022: „Das Deutsche Volk als ethnische und kulturelle Gemeinschaft ist nicht verhandelbar. Punkt.“",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 130 (OCR und Referenzbild deckungsgleich): Jean-Pascal Hohm, Vorsitzender der AfD Cottbus (BB), Tweet im Juni 2022 mit wörtlich übereinstimmendem Dossier-Zitat; Fn. 431: Tweet vom 14.06.2022, abgerufen am 14.06.2022. Alle fünf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (BfV-Direkt-OCR, footer_verified, Hashes verifiziert) mit Referenzbild page-0130.jpg abgeglichen; Akteur, AfD-Rolle, Handlung/Zitat, Datum und Pinpoint verifiziert; Positiv-Gate erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jean-Pascal Hohm",
+        "role_at_event": "Vorsitzender der AfD Cottbus (BB)",
+        "action": "Tweet mit dem zitierten Text",
+        "event_date": "14.06.2022 (Tweet im Juni 2022, Fn. 431)",
+        "pinpoint": "Druckseite 130, PDF-Seite 39 (Teil A_pages_101_to_200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9e7b1462e8",
+    "candidate": {
+      "finding_id": "FIND-9e7b1462e8",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9e7b1462e8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0207.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0207.jpg"
+      ],
+      "evidence_quote": "Jean-Pascal Hohm (zum damaligen Zeitpunkt Vorsitzender der AfD Cottbus, mittlerweile MdL BB) schrieb in einem Tweet vom 27. April 2023: „Die Arbeit des #Verfassungsschutzes richtet sich nicht gegen einzelne Organisationen, sondern gegen das Deutsche Volk.",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 207 (OCR und Referenzbild deckungsgleich): Jean-Pascal Hohm, zum damaligen Zeitpunkt Vorsitzender der AfD Cottbus, Tweet vom 27. April 2023 mit wörtlich übereinstimmendem Dossier-Zitat; Fn. 668: Tweet vom 27.04.2023. Alle fünf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (BfV-Direkt-OCR, footer_verified, Hashes verifiziert) mit Referenzbild page-0207.jpg abgeglichen; Akteur, AfD-Rolle, Handlung/Zitat, Datum und Pinpoint verifiziert; Positiv-Gate erfüllt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jean-Pascal Hohm",
+        "role_at_event": "Vorsitzender der AfD Cottbus (zum damaligen Zeitpunkt)",
+        "action": "Tweet mit dem zitierten Text",
+        "event_date": "27.04.2023",
+        "pinpoint": "Druckseite 207, PDF-Seite 16 (Teil A_pages_201_to_300)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3ba3e6faf0",
+    "candidate": {
+      "finding_id": "FIND-3ba3e6faf0",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3ba3e6faf0.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0212.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0212.jpg"
+      ],
+      "evidence_quote": "Marvin Weber (Vorsitzender der AfD-Stadtratsfraktion Paderborn, NW) schrieb am 11. Dezember 2022 auf Telegram:",
+      "missing_elements": [],
+      "rationale": "Die eigene BfV-Seite nennt Akteur, AfD-Funktion, Telegram-Handlung und Datum zusammen mit dem folgenden Ersetzungsmigrations-Zitat; Druckseite 212/PDF-Seite 21 ist angegeben. Damit ist die direkte Parteikante ereignisspezifisch belegt.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Marvin Weber",
+        "role_at_event": "Vorsitzender der AfD-Stadtratsfraktion Paderborn (NW)",
+        "action": "Telegram-Beitrag mit der Äußerung „Die Masse der Deutschen wird diese fatalen Zustände der Ersetzungsmigration …“",
+        "event_date": "2022-12-11",
+        "pinpoint": "Druckseite 212; PDF-Seite 21 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-21888fc74d",
+    "candidate": {
+      "finding_id": "FIND-21888fc74d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-21888fc74d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0225.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0225.jpg"
+      ],
+      "evidence_quote": "Marvin Weber, Vorsitzender der AfD-Stadtratsfraktion Paderborn (NW), sprach in einem auf Telegram veröffentlichten Beitrag vom 12. Dezember 2022 unverhohlen von einer „Umvolkung gen Multikulti-Kalifat“",
+      "missing_elements": [],
+      "rationale": "Dieselbe eigene BfV-Seite verbindet Marvin Weber mit seiner AfD-Stadtratsfraktionsrolle, dem Telegram-Beitrag vom 12.12.2022 und dem Zitat „Umvolkung gen Multikulti-Kalifat“; der Pinpoint Druckseite 225/PDF-Seite 34 ist belegt.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Marvin Weber",
+        "role_at_event": "Vorsitzender der AfD-Stadtratsfraktion Paderborn (NW)",
+        "action": "Telegram-Beitrag mit der Äußerung „Umvolkung gen Multikulti-Kalifat“",
+        "event_date": "2022-12-12",
+        "pinpoint": "Druckseite 225; PDF-Seite 34 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-115e5e3635",
+    "candidate": {
+      "finding_id": "FIND-115e5e3635",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-115e5e3635.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0225.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0225.jpg"
+      ],
+      "evidence_quote": "„Messermorde, Vergewaltigungen und schlimmste Straftaten gegen unsere Frauen und Kinder durch illegal eingewanderte Invasoren“",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild weist dieses Zitat unmittelbar dem Telegram-Beitrag von Marvin Weber vom 12.12.2022 zu und nennt seine Rolle als Vorsitzender der AfD-Stadtratsfraktion Paderborn; Druckseite 225/PDF-Seite 34 vervollständigt die Kette.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Marvin Weber",
+        "role_at_event": "Vorsitzender der AfD-Stadtratsfraktion Paderborn (NW)",
+        "action": "Telegram-Beitrag mit der Äußerung „Messermorde, Vergewaltigungen und schlimmste Straftaten … durch illegal eingewanderte Invasoren“",
+        "event_date": "2022-12-12",
+        "pinpoint": "Druckseite 225; PDF-Seite 34 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-90379aa754",
+    "candidate": {
+      "finding_id": "FIND-90379aa754",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-90379aa754.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0618.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0618.jpg"
+      ],
+      "evidence_quote": "Der Kreisverbandssprecher der AfD Paderborn (NW) Marvin Weber resümierte in einem Facebook-Post vom 6. Februar 2024:",
+      "missing_elements": [],
+      "rationale": "Die eigene BfV-Seite nennt Marvin Weber als Kreisverbandssprecher der AfD Paderborn, den Facebook-Post vom 06.02.2024 und das folgende Regierungskaste-Zitat; Druckseite 618/PDF-Seite 19 belegt die direkte Parteikante vollständig.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Marvin Weber",
+        "role_at_event": "Kreisverbandssprecher der AfD Paderborn (NW)",
+        "action": "Facebook-Post mit der Äußerung „Wie demokratie-, verfassungsfeindlich, demagogisch, korrupt, korrumpiert, psychopathisch, totalitär und faschistoid die Regierungskaste in Deutschland ist …“",
+        "event_date": "2024-02-06",
+        "pinpoint": "Druckseite 618; PDF-Seite 19 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ee85d14e6e",
+    "candidate": {
+      "finding_id": "FIND-ee85d14e6e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ee85d14e6e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0611.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0611.jpg"
+      ],
+      "evidence_quote": "„Deutschland macht sich lächerlich. Das ist das kleinere Übel. Schlimmer ist die Abkehr von den Grundrechten der Menschen. Totalitarismus überrollt uns.“",
+      "missing_elements": [],
+      "rationale": "S. 611 (OCR+Bild, Hashabgleich): \"Auch Erika Steinbach (AfD-Mitglied und Vorsitzende der Desiderius-Erasmus-Stiftung)\" mit Facebook-Beitrag vom 10.09.2022; Zitat woertlich zugeordnet, FN 1680 bestaetigt 10.09.2022. Alle fuenf Elemente (Akteurin, AfD-Rolle, Handlung/Zitat, Datum, Pinpoint Drucks. 611/PDF-S. 12, Teil B) im selben Evidenzkontext belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am hash-verifizierten Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Erika Steinbach",
+        "role_at_event": "AfD-Mitglied und Vorsitzende der Desiderius-Erasmus-Stiftung",
+        "action": "Facebook-Beitrag: \"Deutschland macht sich laecherlich. ... Totalitarismus ueberrollt uns.\"",
+        "event_date": "2022-09-10",
+        "pinpoint": "Druckseite 611, PDF-Seite 12 (Geheimgutachten Teil B, S. 101-200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-095.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4894e7b899",
+    "candidate": {
+      "finding_id": "FIND-4894e7b899",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4894e7b899.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0364.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0364.jpg"
+      ],
+      "evidence_quote": "„Deutschland auf dem Weg zum Shithole-country. Fachkräfte, das Gold aus den Schiffen, sucht man hier vergebens.“",
+      "missing_elements": [],
+      "rationale": "S. 364 (OCR+Bild, Hashabgleich): \"Matthias Moosdorf, AfD-Bundestagsabgeordneter aus Sachsen\" schrieb am 3. Januar 2023 auf Facebook; Zitat woertlich zugeordnet, FN 1057 bestaetigt 03.01.2023. Alle fuenf Elemente inkl. expliziter AfD-Rolle und Pinpoint (Drucks. 364, PDF-S. 73, Teil A S. 301-400) im selben Evidenzkontext belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am hash-verifizierten Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Moosdorf",
+        "role_at_event": "AfD-Bundestagsabgeordneter aus Sachsen",
+        "action": "Facebook-Eintrag: \"Deutschland auf dem Weg zum Shithole-country. ...\"",
+        "event_date": "2023-01-03",
+        "pinpoint": "Druckseite 364, PDF-Seite 73 (Geheimgutachten Teil A, S. 301-400)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-095.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9ffda81aa2",
+    "candidate": {
+      "finding_id": "FIND-9ffda81aa2",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9ffda81aa2.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0384.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0384.jpg"
+      ],
+      "evidence_quote": "„Deine Zukunft ist uns nicht egal. Darum kämpfen wir auch mit aller Entschlossenheit gegen die fortschreitende Überfremdung unserer gemeinsamen Heimat.“",
+      "missing_elements": [],
+      "rationale": "S. 384 (OCR+Bild, Hashabgleich): \"Am 7. Mai 2023 griff auch Jean-Pascal Hohm (Vorsitzender des AfD-Kreisverbands Cottbus, seit Oktober 2024 MdL BB)\"; Tweet-Zitat woertlich zugeordnet, FN 1119 bestaetigt 07.05.2023. Alle fuenf Elemente inkl. AfD-Gliederungsrolle und Pinpoint (Drucks. 384, PDF-S. 93) im selben Evidenzkontext belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am hash-verifizierten Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jean-Pascal Hohm",
+        "role_at_event": "Vorsitzender des AfD-Kreisverbands Cottbus",
+        "action": "Tweet: \"... Deine Zukunft ist uns nicht egal. Darum kaempfen wir auch mit aller Entschlossenheit gegen die fortschreitende Ueberfremdung unserer gemeinsamen Heimat.\"",
+        "event_date": "2023-05-07",
+        "pinpoint": "Druckseite 384, PDF-Seite 93 (Geheimgutachten Teil A, S. 301-400)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-095.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ea83d74e2b",
+    "candidate": {
+      "finding_id": "FIND-ea83d74e2b",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ea83d74e2b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0397.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0397.jpg"
+      ],
+      "evidence_quote": "„Ok. Macht ihr jetzt endlich auch mal etwas gegen die Überfremdung unserer Heimat?“",
+      "missing_elements": [],
+      "rationale": "S. 397 (OCR+Bild, Hashabgleich): \"In einem Tweet vom 28. Maerz 2023 antwortete Jean-Pascal Hohm (Vorsitzender des AfD-Kreisverbands Cottbus und seit Oktober 2024 MdL BB)\"; Zitat woertlich zugeordnet (Befund ohne \"Ok.\"-Auftakt), FN 1154 bestaetigt 28.03.2023. Alle fuenf Elemente inkl. AfD-Rolle und Pinpoint (Drucks. 397, PDF-S. 6) belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am hash-verifizierten Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jean-Pascal Hohm",
+        "role_at_event": "Vorsitzender des AfD-Kreisverbands Cottbus",
+        "action": "Tweet: \"Ok. Macht ihr jetzt endlich auch mal etwas gegen die Ueberfremdung unserer Heimat?\"",
+        "event_date": "2023-03-28",
+        "pinpoint": "Druckseite 397, PDF-Seite 6 (Geheimgutachten Teil A, S. 401-500)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-095.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e15d003fba",
+    "candidate": {
+      "finding_id": "FIND-e15d003fba",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e15d003fba.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0116.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0116.jpg"
+      ],
+      "evidence_quote": "Wer ethnische Afrikaner und Afghanen in die Regierung nimmt, macht die Regierung auch kulturell afrikanischer und afghanischer.",
+      "missing_elements": [],
+      "rationale": "Direkt: S.116 nennt Maximilian Krah mit damaliger Bundesvorstandsrolle und AfD-Spitzenkandidatur, datiert den Tweet auf 29.01.2024 und ordnet ihm das Zitat wörtlich zu; die Fußnote bestätigt das Datum. OCR-Randverluste sind am vollständigen Seitenbild auflösbar.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text d67281b026232ca1f5be0711e344922e65da347baee021bdcc181345c2acfadd; Bild 2345b8b4426f463f93c5483aee7e741c77126632c273e07dbbb24f9b41843dba). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Damaliger Beisitzer im Bundesvorstand, Europaabgeordneter und Spitzenkandidat der AfD für die Europawahl 2024",
+        "action": "Tweet auf X mit der finding-Zitierten Äußerung über ethnische Afrikaner und Afghanen",
+        "event_date": "29.01.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 116; PDF-Seite 25 (geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8749116ec8",
+    "candidate": {
+      "finding_id": "FIND-8749116ec8",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8749116ec8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0203.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0203.jpg"
+      ],
+      "evidence_quote": "In einer Generation werden wir vielerorts eine Minderheit im eigenen Land sein.",
+      "missing_elements": [],
+      "rationale": "Direkt: S.203 nennt Dominik Kaufner ausdrücklich als Vorsitzenden des AfD-Kreisverbands Havelland, ordnet die Äußerung dem Listenparteitag der AfD Brandenburg im April 2024 zu und gibt das Zitat wieder; PDF-Seite 12. Der Dossier-Tippfehler 'dere' steht auf der Seite als 'der'.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 19de7909b6da80548e28c37078707685818c06d012f7580b6e73c120f2ba6fec; Bild 6d60c19706db0d728c18b56a419e2b60b889d21fadfddd31b9c4daecfdaf5ab0). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dominik Kaufner",
+        "role_at_event": "Vorsitzender des AfD-Kreisverbands Havelland (BB)",
+        "action": "Aussage auf dem Listenparteitag der AfD Brandenburg mit dem zitierten Bevölkerungsaustausch-Vergleich",
+        "event_date": "April 2024",
+        "pinpoint": "BfV-Gutachten Druckseite 203; PDF-Seite 12 (geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-daac80ba52",
+    "candidate": {
+      "finding_id": "FIND-daac80ba52",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-daac80ba52.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0249.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0249.jpg"
+      ],
+      "evidence_quote": "Für die Väter des GG war es eine Selbstverständlichkeit, dass die BRD ein Staat der Deutschen sein soll. Verfassungsfeinde sind die, die das GG ohne Volksabstimmung uminterpretieren und aus Deutschland Multikulti-Land machen. #Staatsbürgerschaftsrecht",
+      "missing_elements": [],
+      "rationale": "Direkt: S.249 nennt Alexander Claus ausdrücklich als Beisitzer der JA Thüringen und Landtagswahlkandidaten, datiert den X-Post auf 20.01.2024 und gibt das Finding-Zitat wörtlich wieder; PDF-Seite 58.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 5e6e660405b74a4a2551c02ad9a29ad556863895634faf1d371fd5c354a15fd8; Bild febedbbc4cc665694b8f7aaab723f0b13ea650edcc1ce3c1a408728a0dba47b3). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Alexander Claus",
+        "role_at_event": "Beisitzer der JA Thüringen und Landtagswahlkandidat TH",
+        "action": "Tweet auf X mit dem zitierten Staatsbürgerschaftsrecht-/Multikulti-Statement",
+        "event_date": "20.01.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 249; PDF-Seite 58 (geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  }
+]

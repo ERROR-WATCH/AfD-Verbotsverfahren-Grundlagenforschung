@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4f5c14fa52",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4f5c14fa52",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28657",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02431-4f5c14fa52",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02431.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f5c14fa52",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02431.md",
+    "handakte": "28657",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.09.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b85a4eb99b81df1fbb9b058bc8cd0cd4dfb9677bfb1ddba25194778ad6d23a5f",
+    "proof_block_sha256": "a8aa5801fe76901d5b7912545eddcecee2384bdb5c734c8d60749b0d3d67fb8a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02431.md",
+  "proof_excerpt": "Handakte 28657 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.09.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Nicht Millionen Euro werden diese Gesellschaft zusammenhalten, sondern nur Remigration – millionenfache Remigration.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28657.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28657 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Nicht Millionen Euro werden diese Gesellschaft zusammenhalten, sondern nur Remigration – millio...“",
+    "url": "https://afd-verbot.de/beweise/28657",
+    "og:title": "AfD-Akten: Beweis #28657 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Nicht Millionen Euro werden diese Gesellschaft zusammenhalten, sondern nur Remigration – millio...“"
+  },
+  "handakte_sha256": "9c0358c03c0ff205b20e39faf0324d43917012fb95e77937e9356f91748f657f",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

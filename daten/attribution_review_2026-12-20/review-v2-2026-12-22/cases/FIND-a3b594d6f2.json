@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a3b594d6f2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 271",
+    "finding_id": "FIND-a3b594d6f2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68618",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01013-a3b594d6f2",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 271",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01013.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a3b594d6f2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01013.md",
+    "handakte": "68618",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.03.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "66446791f9eeeebea57811c284a4bd0dc34c930f3e92d0cf040ef9b5ce1d94f3",
+    "proof_block_sha256": "df3ae54fcd67e2e5930247658813f124b3e6327e9f90f993536bdc39095ddb2d",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01013.md",
+  "proof_excerpt": "Handakte 68618 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.03.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Der von Hauptschulen in Problembezirken oder Hauptbahnhöfen zur Dämmerung bekannte Hass von Migranten gegen ethnische, autochtone Deutsche findet hier keinerlei Erwähnung.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 271",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68618.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68618 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Der von Hauptschulen in Problembezirken oder Hauptbahnhöfen zur Dämmerung bekannte Hass von Mig...“",
+    "url": "https://afd-verbot.de/beweise/68618",
+    "og:title": "AfD-Akten: Beweis #68618 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Der von Hauptschulen in Problembezirken oder Hauptbahnhöfen zur Dämmerung bekannte Hass von Mig...“"
+  },
+  "handakte_sha256": "e566b795592fc8241d8abafbf53a37c4243cdd9401ac7a724adc896ac90709b5",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 271,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 80,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0271.txt",
+      "image_path": null,
+      "text_sha256": "e549606254f6ff7492ced09af601c223724cc26653e613bece001e75e3394c73",
+      "image_sha256": "5dcbc361c764c4f9307fe28eed4bf51d57cca64dcfa6d6d649376977a5fcf1a7",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

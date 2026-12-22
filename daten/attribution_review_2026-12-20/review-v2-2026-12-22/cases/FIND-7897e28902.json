@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7897e28902",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7897e28902",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78508",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen und Instrumentalisierung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03399-7897e28902",
+    "source_medium": "Rede: Familie geht uns alle an, Videomittschnitt auf Youtube vom 28.10.2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03399.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03399.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen",
+      "local_proof_sha256": "141c64e71093becc62d3ab84e786628461122d416881fd74cde563a3596a9da3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=541",
+      "catalog_page": 541,
+      "catalog_row_sha256": "b640f581a766b1a286733b75fafffc9b14f6bbc7b3dac3fbadf963f85fa0f174",
+      "catalog_quote_sha256": "141c64e71093becc62d3ab84e786628461122d416881fd74cde563a3596a9da3",
+      "proof_url": "https://afd-verbot.de/beweise/78508",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7897e28902",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03399.md",
+    "handakte": "78508",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9b63248fac96ca8db1f64e11f129ca01c1d47845617cdc9c85c43b34a7a869f4",
+    "proof_block_sha256": "c77585be3df2e4e47ebbf08730a8e1de613e5c4bf85e52240b31764a57548b9a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03399.md",
+  "proof_excerpt": "Handakte 78508 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen. Beweisstück „Wenn man die Tatsachen beim Namen nimmt, dass nämlich, also, die die schon länger hier leben sich nicht ausreichend fortpflanzen in Deutschland, um das Staatsvolk zu erhalten, dann ruft das den Verfassungsschutz auf den Plan und man ist ein böser Rechter, wenn man darauf hinweist, dass dadurch, dass so viele von anderswo kommen und im Grund genommen immer mehr Raum greifen, während die deutsche Bevölkerung, der hier schon länger lebenden immer weniger wird, dann ich das ein Fall für den Verfassungsschutz.“ Quelle: Rede: Familie geht uns alle an, Videomittschnitt auf Youtube vom 28.10.2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78508.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78508 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Wenn man die Tatsachen beim Namen nimmt, dass nämlich, also, die die schon länger hier leben si...“",
+    "url": "https://afd-verbot.de/beweise/78508",
+    "og:title": "AfD-Akten: Beweis #78508 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Wenn man die Tatsachen beim Namen nimmt, dass nämlich, also, die die schon länger hier leben si...“"
+  },
+  "handakte_sha256": "9be78947f295a55eeb91953ba51ee5b205470f839c50cb797f3899b60b17e44e",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

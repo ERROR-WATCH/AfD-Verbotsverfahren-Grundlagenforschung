@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-90b65feff4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Grobe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 335",
+    "finding_id": "FIND-90b65feff4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36292",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00882-90b65feff4",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 335",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00882.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-90b65feff4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00882.md",
+    "handakte": "36292",
+    "recovered_actor_label": "Frank Grobe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.08.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7ff4a578ad895771885a700cb964c0ca0ab5c50aa2c921326677148b8fc64eb6",
+    "proof_block_sha256": "3adf08b9043ac1a182be5502b7eeec47486a5c08abcd621acce230922864c86d",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00882.md",
+  "proof_excerpt": "Handakte 36292 In der Sache gegen Frank Grobe wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.08.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Nach den Hitzewellen kommt jetzt der Messersommer? Nur waren Hitze im Sommer vor 2015 schon normal.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 335",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36292.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36292 | Frank Grobe",
+    "description": "Frank Grobe sagte: „Nach den Hitzewellen kommt jetzt der Messersommer? Nur waren Hitze im Sommer vor 2015 schon norma...“",
+    "url": "https://afd-verbot.de/beweise/36292",
+    "og:title": "AfD-Akten: Beweis #36292 | Frank Grobe",
+    "og:description": "Frank Grobe sagte: „Nach den Hitzewellen kommt jetzt der Messersommer? Nur waren Hitze im Sommer vor 2015 schon norma...“"
+  },
+  "handakte_sha256": "e1eadeb2dbd4fa4c87c43b63354e8a40a6383493163cf73ddd121acd9cc36e75",
+  "profiles": [
+    {
+      "slug": "frank-grobe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Grobe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Grobe belegen.",
+        "url": "https://afd-verbot.de/personen/frank-grobe",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Grobe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Grobe belegen."
+      },
+      "fields": {
+        "Name": "Frank Grobe",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3b39ac2246c491adb425ec9d9816d1a32135344b988d0b2cf7df74cdac96ec26",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 335,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 44,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0335.txt",
+      "image_path": null,
+      "text_sha256": "21f0333eb1971e3b92ff04992f0088f5280c0960ada34a33f3533786a13bc30c",
+      "image_sha256": "4f83879340312eb88c7d46b9884536e742e4ddec2c0258339a49e36833ccf89d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

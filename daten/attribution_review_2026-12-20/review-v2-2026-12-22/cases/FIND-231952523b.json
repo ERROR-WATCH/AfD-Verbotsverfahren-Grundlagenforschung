@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-231952523b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-231952523b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88798",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03138-231952523b",
+    "source_medium": "TikTok",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03138.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-231952523b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03138.md",
+    "handakte": "88798",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/13/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "70935726bbce1b37a26e0da95e3c49c6a8711f0938df7a2f34cd13b49f10c7d1",
+    "proof_block_sha256": "75a9dbbdf7b15e268d1a2e93f342248ebf00faba66855b639e3ef21c1bfb51b9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03138.md",
+  "proof_excerpt": "Handakte 88798 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/13/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Zum Thema Verfassungsschutzbericht in dem ich auch auftauche, muss man mal fragen: Wo sind wir hier gelandet? Wir sind in einer autoritären Demokratur gelandet.“ Quelle: TikTok",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88798.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88798 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Zum Thema Verfassungsschutzbericht in dem ich auch auftauche, muss man mal fragen: Wo sind wir hi...“",
+    "url": "https://afd-verbot.de/beweise/88798",
+    "og:title": "AfD-Akten: Beweis #88798 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Zum Thema Verfassungsschutzbericht in dem ich auch auftauche, muss man mal fragen: Wo sind wir hi...“"
+  },
+  "handakte_sha256": "94f3d4f6229454a79dd90cc3d7219d05a7ff1e45588e3c4334396e7303dc9c15",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

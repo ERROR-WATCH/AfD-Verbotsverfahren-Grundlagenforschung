@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d573298707",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Michael Gleichmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d573298707",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34381",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Das Kartell hat die Grundgesetz-Änderung deshalb so schnell beschlossen, weil das Volk 'falsch' gewählt hat. Völlig schamlos. Statusgetrennter kann man seine Verachtung ggü. dem Souverän nicht mehr ausdrücken.",
+    "originaltext_auszug": "Das Kartell hat die Grundgesetz-Änderung deshalb so schnell beschlossen, weil das Volk 'falsch' gewählt hat. Völlig schamlos. Statusgetrennter kann man seine Verachtung ggü. dem Souverän nicht mehr ausdrücken.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03549-d573298707",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03549.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d573298707",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03549.md",
+    "handakte": "34381",
+    "recovered_actor_label": "Michael Gleichmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/21/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bd8add36d7d2d2ca6fca586a15552a56e29b2c71e3b2a01341ed26462eb5c89c",
+    "proof_block_sha256": "4f0bbdfe990232d1e3a70e1e517e5ebc7cfa71b2b81fa489794097e53432d508",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03549.md",
+  "proof_excerpt": "Handakte 34381 In der Sache gegen Michael Gleichmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/21/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Das Kartell hat die Grundgesetz-Änderung deshalb so schnell beschlossen, weil das Volk 'falsch' gewählt hat. Völlig schamlos. Offener kann man seine Verachtung ggü. dem Souverän nicht mehr ausdrücken.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34381.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34381 | Michael Gleichmann",
+    "description": "Michael Gleichmann sagte: „Das Kartell hat die Grundgesetz-Änderung deshalb so schnell beschlossen, weil das Volk 'falsch' ...“",
+    "url": "https://afd-verbot.de/beweise/34381",
+    "og:title": "AfD-Akten: Beweis #34381 | Michael Gleichmann",
+    "og:description": "Michael Gleichmann sagte: „Das Kartell hat die Grundgesetz-Änderung deshalb so schnell beschlossen, weil das Volk 'falsch' ...“"
+  },
+  "handakte_sha256": "a71ce645042c5661f64d149dd4a7e36aaa0f8596db3e1718fd39de1d0f461ae0",
+  "profiles": [
+    {
+      "slug": "michael-gleichmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Michael Gleichmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Gleichmann belegen.",
+        "url": "https://afd-verbot.de/personen/michael-gleichmann",
+        "og:title": "AfD-Verbot: Beweise gegen Michael Gleichmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Gleichmann belegen."
+      },
+      "fields": {
+        "Name": "Michael Gleichmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "94b811447b4be217c92599056949974419bd2357b2dc4ca96119d793a7fe7d47",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

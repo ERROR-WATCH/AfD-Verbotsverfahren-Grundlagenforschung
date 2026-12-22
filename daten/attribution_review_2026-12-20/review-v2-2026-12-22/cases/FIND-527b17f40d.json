@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-527b17f40d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Johannes Normann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-527b17f40d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48560",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust, Leugnung der NS- Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00764-527b17f40d",
+    "source_medium": "Website: Gloria TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00764.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust, Leugnung der NS- Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-527b17f40d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00764.md",
+    "handakte": "48560",
+    "recovered_actor_label": "Johannes Normann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.03.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ff99a7549010d73a0a985092e5af2465678b7314e0d4430a2e54f42ef80f9e35",
+    "proof_block_sha256": "41b98b34bb3082f1a5996816b11203be2bb20326d218bba1510f4404cf5a4881",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00764.md",
+  "proof_excerpt": "Handakte 48560 In der Sache gegen Johannes Normann wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.03.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust, Leugnung der NS- Verbrechen. Beweisstück „Wir brauchen wahrlich nicht schon wieder einen von Polen provozierten Weltkrieg.“ Quelle: Website: Gloria TV Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48560.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48560 | Johannes Normann",
+    "description": "Johannes Normann sagte: „Wir brauchen wahrlich nicht schon wieder einen von Polen provozierten Weltkrieg.“",
+    "url": "https://afd-verbot.de/beweise/48560",
+    "og:title": "AfD-Akten: Beweis #48560 | Johannes Normann",
+    "og:description": "Johannes Normann sagte: „Wir brauchen wahrlich nicht schon wieder einen von Polen provozierten Weltkrieg.“"
+  },
+  "handakte_sha256": "a65ede2f1a9a9df463f6d8aef45b0fad8e6a176b16844c9a8a5ed0169a252e9f",
+  "profiles": [
+    {
+      "slug": "johannes-normann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Johannes Normann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Normann belegen.",
+        "url": "https://afd-verbot.de/personen/johannes-normann",
+        "og:title": "AfD-Verbot: Beweise gegen Johannes Normann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Normann belegen."
+      },
+      "fields": {
+        "Name": "Johannes Normann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "47baadaddd8794a2b292090d44e8bccc92688e3d7c55827c16e0ad15abf31412",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

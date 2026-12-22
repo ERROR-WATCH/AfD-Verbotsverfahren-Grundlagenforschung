@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-592b005ce9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Rene Dierkes",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-592b005ce9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59703",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03548-592b005ce9",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03548.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-592b005ce9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03548.md",
+    "handakte": "59703",
+    "recovered_actor_label": "Rene Dierkes",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/24/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8908b13cd8c6ecb5f41202e525759e38bdef097046900c30d81e896cac6c8e9c",
+    "proof_block_sha256": "504d565d563bb322a62420f14b01f836ebfdd5410ee984d10c14c9a7adc21d64",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03548.md",
+  "proof_excerpt": "Handakte 59703 In der Sache gegen Rene Dierkes wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/24/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Altparteienkartell entlarvt sich als Einheitspartei“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59703.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59703 | Rene Dierkes",
+    "description": "Rene Dierkes sagte: „Altparteienkartell entlarvt sich als Einheitspartei“",
+    "url": "https://afd-verbot.de/beweise/59703",
+    "og:title": "AfD-Akten: Beweis #59703 | Rene Dierkes",
+    "og:description": "Rene Dierkes sagte: „Altparteienkartell entlarvt sich als Einheitspartei“"
+  },
+  "handakte_sha256": "3af8da03cb4a3dcdd2a6fd591e6c61400b4a522567064dc97991016ffe8c821d",
+  "profiles": [
+    {
+      "slug": "rene-dierkes",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Rene Dierkes",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rene Dierkes belegen.",
+        "url": "https://afd-verbot.de/personen/rene-dierkes",
+        "og:title": "AfD-Verbot: Beweise gegen Rene Dierkes",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rene Dierkes belegen."
+      },
+      "fields": {
+        "Name": "Rene Dierkes",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "eddc18fdc66cb113572d519e79767d62450cd62061466bba5f1e86390bb533eb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 570,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 71,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0570.txt",
+      "image_path": null,
+      "text_sha256": "e2ead472c4da6ed42f054c48e29e88d9d4f273a979bdf86b494b4d03d35a68c0",
+      "image_sha256": "dadca7127140f2ddcd125d522c602884b5b3c439b4a05fa5f7e4662aaf5027fe",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 93.62,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 569,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 70,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0569.txt",
+      "image_path": null,
+      "text_sha256": "2555bd72249f4c9c0aa5f669ba7a7c4772a2224d3fdbca2bca67f363be871a5e",
+      "image_sha256": "7a1c8de2e8f78fa191854f59c0ebe8ad59de5cbd3fe720fdb33fcc52054cb8f7",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

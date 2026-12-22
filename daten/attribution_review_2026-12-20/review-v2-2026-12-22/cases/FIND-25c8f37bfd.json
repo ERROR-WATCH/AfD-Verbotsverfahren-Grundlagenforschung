@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-25c8f37bfd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-25c8f37bfd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "92996",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01727-25c8f37bfd",
+    "source_medium": "X/Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01727.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-25c8f37bfd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01727.md",
+    "handakte": "92996",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "21.09.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "30f37580a20f0fc8230a75997ec8bb0d712acc03442f3ba68ddf87bc20a3f583",
+    "proof_block_sha256": "5453b3d30397a711b852e992359f573b16cf10818c3cc8db4204353af53c44c1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01727.md",
+  "proof_excerpt": "Handakte 92996 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 21.09.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „#allesfuersKlima wäre 1933 in Deutschland #allesfuresreich gewesen. ‘Alles‘ ist Ideologie, ist Totalitarismus. Das Prinzip ist das Gleiche, nur der Götze ist ein anderer.“ Quelle: X/Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/92996.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #92996 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „#allesfuersKlima wäre 1933 in Deutschland #allesfuresreich gewesen. ‘Alles‘ ist Ideologie, i...“",
+    "url": "https://afd-verbot.de/beweise/92996",
+    "og:title": "AfD-Akten: Beweis #92996 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „#allesfuersKlima wäre 1933 in Deutschland #allesfuresreich gewesen. ‘Alles‘ ist Ideologie, i...“"
+  },
+  "handakte_sha256": "3243c52f7eb2af2c6ecfce4d7676dc885a60fabe78e045c0364d4aad396a0911",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

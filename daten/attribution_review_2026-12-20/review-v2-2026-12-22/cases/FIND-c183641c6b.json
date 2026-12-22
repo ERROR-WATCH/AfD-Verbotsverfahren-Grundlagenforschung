@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c183641c6b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hess",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 78",
+    "finding_id": "FIND-c183641c6b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96939",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02458-c183641c6b",
+    "source_medium": "OVG NRW, Urteil vom 13.05.2024, S. 78",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02458.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02458.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "9ce339d58af5b5756f52f28a83b678ce74a6859dc504c4554eb2a293d4fb7bfd",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=371",
+      "catalog_page": 371,
+      "catalog_row_sha256": "908dcd4ac32a39f9106c57a69bca42cf5b4865eb3e32cdc44fff6a0fcdb61682",
+      "catalog_quote_sha256": "9ce339d58af5b5756f52f28a83b678ce74a6859dc504c4554eb2a293d4fb7bfd",
+      "proof_url": "https://afd-verbot.de/beweise/96939",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c183641c6b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02458.md",
+    "handakte": "96939",
+    "recovered_actor_label": "Martin Hess",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "183ad3d9316f35deb5845f3c11dd460affaf51a9c7dbc56786a4d2f9890456a6",
+    "proof_block_sha256": "09c88ea150b07fd1b7a35e3cc3a18f379f617a3b081830120deeac5afe1960b2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02458.md",
+  "proof_excerpt": "Handakte 96939 In der Sache gegen Martin Hess wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Asylbewerber stechen Passanten nieder, vergewaltigen und ermorden junge Frauen und legen Innenstädte in Schutt und Asche.“ Quelle: OVG NRW, Urteil vom 13.05.2024, S. 78",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96939.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96939 | Martin Hess",
+    "description": "Martin Hess sagte: „Asylbewerber stechen Passanten nieder, vergewaltigen und ermorden junge Frauen und legen Innenst�...“",
+    "url": "https://afd-verbot.de/beweise/96939",
+    "og:title": "AfD-Akten: Beweis #96939 | Martin Hess",
+    "og:description": "Martin Hess sagte: „Asylbewerber stechen Passanten nieder, vergewaltigen und ermorden junge Frauen und legen Innenst�...“"
+  },
+  "handakte_sha256": "81c811a35bd207668458de9c57f8c9a48b0e8bacf36d63bf02bd3bd94ee08afb",
+  "profiles": [
+    {
+      "slug": "martin-hess",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hess",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen."
+      },
+      "fields": {
+        "Name": "Martin Hess",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8bfdd26fc788a0aaeb0648256d55a329cfdfe8e09f43a2140d7dfd439d894c20",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-371e406053",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 244",
+    "finding_id": "FIND-371e406053",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69941",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02161-371e406053",
+    "source_medium": "Gutachten 3, S. 244, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02161.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02161.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "d698fe9f4f1abcdb313dc29c62f24ad9d7bd0719741ca94cb147dbff98143b21",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=298",
+      "catalog_page": 298,
+      "catalog_row_sha256": "f3be104779fbde9432be37afc23e0c36c93c09cb3b784f5ff11094ef895e8ea0",
+      "catalog_quote_sha256": "d698fe9f4f1abcdb313dc29c62f24ad9d7bd0719741ca94cb147dbff98143b21",
+      "proof_url": "https://afd-verbot.de/beweise/69941",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-371e406053",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02161.md",
+    "handakte": "69941",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "79da43c00a632cb1cce97b6ab5345ff0f7823f4485c59e49f974af4a16b00a0a",
+    "proof_block_sha256": "982157f3807b60f1f550cb99e0dd8750691a1063f8649312b1cc70787d71dbd8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02161.md",
+  "proof_excerpt": "Handakte 69941 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immernoch kein Goldfisch.“ Quelle: Gutachten 3, S. 244, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69941.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69941 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immernoch kein ...“",
+    "url": "https://afd-verbot.de/beweise/69941",
+    "og:title": "AfD-Akten: Beweis #69941 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immernoch kein ...“"
+  },
+  "handakte_sha256": "8f254e452f0c7a733da1379357ed6c8ecf414c48888a2914bdd3931c2fd9a499",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immer noch kein Goldfisch“. (G",
+      "context": "tigen“ Deutschen und „Passdeutschen“ und sieht letzter demnach als nicht ebenbürtig an.\n\n\n862\n„Ludwig der 14., der Sonnenkönig, hätte sich nicht getraut, was sie sich traut, dass sie ein Volk völlig umkrempelt und viele fremde Menschen uns aufpfropft und uns zwingt, die als eigenes anzuerkennen. Das geht nicht und das geht auch nicht ohne Bundestag und ohne dass Sie gefragt werden, und keiner von uns ist gefragt worden. [...] Das ist leider auch die Politik vieler gesellschaftlicher Kräfte und der Kirchen und es ist ihre Aufgabe, in den Kirchen dagegen zu wirken, dass dieses Land von der Erde verschwindet und sozusagen nur noch irgendeine uns fremde Bevölkerung hier lebt. Wir sind die Deutschen und wir wollen das bleiben“. (Gutachten III, S. 934)\n\n\n863\nVöllig offensichtlich wird seine Haltung in einer Äußerung in seiner Kyffhäuserrede 2016:\n\n\n864\n„Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas, was wir alle zum Leben brauchen“ (Gutachten III, S. 933)\n\n\n865\nDa Kultur laut Gauland angeboren ist, wird deutlich, dass auch das kulturelle Element des Volksverständnisses letztlich abstammungsmäßig begründet wird.\n\n\n866\nGauland bediente sich auch der Formel des „Austauschs“ und des „Umvolkungs“-Vorwurfs (Gutachten III, S. 933 f.).\n\n\n867\nDer Bundestagsabgeordnete Hessenkemper verwendete ebenfalls den „Umvolkungs“-Vorwurf (Gutachten III, S. 712 f.). Der Europaabgeordnete Krah sprach sich für eine möglichst ethnische Homogenität des Volkes aus (Gutachten III, S. 199).\n\n\n868\nEs finden sich auch Tiermetaphern, die zum Ausdruck bringen sollen, dass Migranten mit der Einbürgerung gleichwohl keine Deutschen werden:\n\n\n869\n„Wie wird eine Taube zum Pferd? Ach ja stimmt, durch einen gesunden Tieraustausch“. (Gutachten III, S. 223 f.)\n\n\n870\n„Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immer noch kein Goldfisch“. (Gutachten III, S. 244)\n\n\n871\n„Was wollen die Mainstreammedien den Bürgern hier verkaufen? Warum werden nicht Ross und Reiter genannt? Apropos; Kater die in einem Pferdestall zur Welt kommen, sind Kater und keine Pferde“. (Gutachten III Bl, 246)\n\n\n872\n„Gleiches Spiel mit der Angabe der Täter als Deutsch-Iraner, Deutsch-Kenianer oder gar Deutsch-Kameruner bei anderen Verbrechen wie der Ermordung eines jungen Mädchens in einer Obdachlosenunterkunft in Wiesbaden. [...] Bei solchen Bezeichnungen mit ,Deutsch' und Bindestrichanhang möchte man nur noch scherzhaft ausrufen: Genau mein Humor, das muss ich gleich meiner Hund-Katze erzählen! Natürlich sind derlei Neubezeichnungen der Täter nicht nur eine Erfindung der Presse. Die Politiker der Etablierten haben dieses Paradoxon ganz wissentlich und voll beabsichtigt mit der Einführung eins sognannten ‚modernen Staatsbürgerschaftsrechtes' im Jahre 2000 geschaffen“. (Gutachten III, S. 238)\n\n\n873\nWeitere zahlreiche Beispiele finden sich im Gutachten III, S. 229 ff. Hinsichtlich der Verwendung der Begriffe des „Großen Austauschs“ bzw. Bevölkerungsaustauschs vgl. Gutachten III, S. 201, 208 f, 220 ff, 266 f., 269 ff., zum Begriff Umvolkung Bl. 202, 206, 209 f., 223, 267, 274 ff. Zu weiteren Begriffen vgl. Bl. 332 f. GA.\n\n\n874\nAus jüngerer Zeit seien noch folgende Beispiele genannt:\n\n\n875\nDer sächsische Landtagsabgeordnete Wippel verwendete den „Umvolkungs“-Begriff und sprach am 5. November 2021 von einer „kompletten Änderung der deutschen Bevölkerungsstruktur“:\n\n\n876\n„‚Umvolkung‘ - ein Begriff der in den letzten Jahren rasant an Bedeutung dazugewonnen hat. Er soll die Folgen beschreiben, die eine zunehmende Masseneinwanderung auf ein Volk, ja eine ganze Nation hat. Er warnt vor drastischen Veränderungen der Bevölkerungsstruktur durch mas",
+      "dossier_pinpoint": "Gutachten 3, S. 244, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

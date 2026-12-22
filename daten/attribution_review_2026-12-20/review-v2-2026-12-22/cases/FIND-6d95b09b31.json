@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6d95b09b31",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Felix Menzel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6d95b09b31",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67233",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen und Instrumentalisierung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03430-6d95b09b31",
+    "source_medium": "Rede: Europas familienpolitischer Sonderweg!, Videomittschnitt auf Youtube vom 29.10.2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03430.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03430.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Instrumentalisierung von Menschen",
+      "local_proof_sha256": "74241f48ce13165162a5268c33ec6d1ee3de5b9a72382ef69647ab1d1ca646c3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=544",
+      "catalog_page": 544,
+      "catalog_row_sha256": "ddc9b5d6f1bc212a97dd8bae5f3b2bc7009e7f310ae5e5532999a0b59ffe898e",
+      "catalog_quote_sha256": "74241f48ce13165162a5268c33ec6d1ee3de5b9a72382ef69647ab1d1ca646c3",
+      "proof_url": "https://afd-verbot.de/beweise/67233",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6d95b09b31",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03430.md",
+    "handakte": "67233",
+    "recovered_actor_label": "Felix Menzel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d6d6de475b71e1a81b9b9e5e33ee8a6c8efe27fad55645ff5ce2f9dc7d17a92e",
+    "proof_block_sha256": "5f10865c42f6a3689d43b78515ff0023758671c55363f05765d9b73a2335c0d3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03430.md",
+  "proof_excerpt": "Handakte 67233 In der Sache gegen Felix Menzel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Instrumentalisierung von Menschen. Beweisstück „Aber aus europäischer Perspektive ist es durchaus sinnvoll zu sagen: Wenn Länder überhaupt nichts zur Begrenzungen von ihren Geburten unternehmen, dann zahlen wir selbstverständlich auch keine Entwicklungshilfe.“ Quelle: Rede: Europas familienpolitischer Sonderweg!, Videomittschnitt auf Youtube vom 29.10.2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67233.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67233 | Felix Menzel",
+    "description": "Felix Menzel sagte: „Aber aus europäischer Perspektive ist es durchaus sinnvoll zu sagen: Wenn Länder überhaupt nic...“",
+    "url": "https://afd-verbot.de/beweise/67233",
+    "og:title": "AfD-Akten: Beweis #67233 | Felix Menzel",
+    "og:description": "Felix Menzel sagte: „Aber aus europäischer Perspektive ist es durchaus sinnvoll zu sagen: Wenn Länder überhaupt nic...“"
+  },
+  "handakte_sha256": "816b60d244617e5b9d199f7790e849a8c9bfe8f1a4da08dc1784a40d4697ea09",
+  "profiles": [
+    {
+      "slug": "felix-menzel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Felix Menzel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Felix Menzel belegen.",
+        "url": "https://afd-verbot.de/personen/felix-menzel",
+        "og:title": "AfD-Verbot: Beweise gegen Felix Menzel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Felix Menzel belegen."
+      },
+      "fields": {
+        "Name": "Felix Menzel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "35c1ec0f6a6beb48119804d32532be8c188a86ea6b556fa2ec5ebd1a31717bfc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

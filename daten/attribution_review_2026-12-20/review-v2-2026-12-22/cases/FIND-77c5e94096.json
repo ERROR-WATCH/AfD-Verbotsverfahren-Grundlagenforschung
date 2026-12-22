@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-77c5e94096",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Herbert Gassen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-77c5e94096",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27160",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03365-77c5e94096",
+    "source_medium": "Statusgetrennter Brief nach Merkels Neujahrsansprache zum 01.01.2016",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03365.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-77c5e94096",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03365.md",
+    "handakte": "27160",
+    "recovered_actor_label": "Herbert Gassen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Januar 2016",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "14b4d424b1a7712fd46f1895cd100edc627ec73a4425618ee91e5c83cc53bfb3",
+    "proof_block_sha256": "6d1ef0301ca1f4874ca44a336c9a5e8678d8b671ece1811d1c40edbe3fb181ff",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03365.md",
+  "proof_excerpt": "Handakte 27160 In der Sache gegen Herbert Gassen wird in diesem Zusammenhang der Verdacht erhoben, am/im Januar 2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Die Macht über Deutschland ist Ihnen [Merkel] der Ruf eines Muezzins wert.“ Quelle: Offener Brief nach Merkels Neujahrsansprache zum 01.01.2016 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27160.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27160 | Herbert Gassen",
+    "description": "Herbert Gassen sagte: „Die Macht über Deutschland ist Ihnen [Merkel] der Ruf eines Muezzins wert.“",
+    "url": "https://afd-verbot.de/beweise/27160",
+    "og:title": "AfD-Akten: Beweis #27160 | Herbert Gassen",
+    "og:description": "Herbert Gassen sagte: „Die Macht über Deutschland ist Ihnen [Merkel] der Ruf eines Muezzins wert.“"
+  },
+  "handakte_sha256": "c9292f1c0c95068784b816811bd6316d84582ff313f97ffc203e0e5781d51331",
+  "profiles": [
+    {
+      "slug": "herbert-gassen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Herbert Gassen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Herbert Gassen belegen.",
+        "url": "https://afd-verbot.de/personen/herbert-gassen",
+        "og:title": "AfD-Verbot: Beweise gegen Herbert Gassen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Herbert Gassen belegen."
+      },
+      "fields": {
+        "Name": "Herbert Gassen",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "489da4157bb83586cf70de75c1525d7cecaa3308bd84150c4c99a149cc5b5e90",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

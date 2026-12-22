@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0314eeb4b5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jonas Dünzel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0314eeb4b5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "95466",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Jungen müssen nicht nur die Renten der Alten erwirtschaften, sondern mittlerweile auch massenhaft importierte Sozialhilfeempfänger durchfüttern. Vor zehn Jahren gab es gerade mal 8 Prozent ausländische Sozialhilfeempfänger, heute sind es 40 Prozent. [...] Also hören Sie bitte endlich auf mit Ihrer Fachkräftelüge! [...] Alleine durch KI und Robotik werden in den nächsten Jahre millionen Jobs wegfallen.",
+    "originaltext_auszug": "Die Jungen müssen nicht nur die Renten der Alten erwirtschaften, sondern mittlerweile auch massenhaft importierte Sozialhilfeempfänger durchfüttern. Vor zehn Jahren gab es gerade mal 8 Prozent ausländische Sozialhilfeempfänger, heute sind es 40 Prozent. [...] Also hören Sie bitte endlich auf mit Ihrer Fachkräftelüge! [...] Alleine durch KI und Robotik werden in den nächsten Jahre millionen Jobs wegfallen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01148-0314eeb4b5",
+    "source_medium": "TikTok-Kanal: jonas.duenzel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01148.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0314eeb4b5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01148.md",
+    "handakte": "95466",
+    "recovered_actor_label": "Jonas Dünzel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/23/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "543556170125d6e48b66736ee7aec045a3dfe00a5c1f0214ca82431259e759d8",
+    "proof_block_sha256": "b817c8ebf5e3cfb314e0b78f786122aef15d37835382f17c234e4626db99deb3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01148.md",
+  "proof_excerpt": "Handakte 95466 In der Sache gegen Jonas Dünzel wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/23/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Jungen müssen nicht nur die Renten der Alten erwirtschaften, sondern mittlerweile auch massenhaft importierte Sozialhilfeempfänger durchfüttern. Vor zehn Jahren gab es gerade mal 8 Prozent ausländische Sozialhilfeempfänger, heute sind es 40 Prozent. [...] Also hören Sie bitte endlich auf mit Ihrer Fachkräftelüge! [...] Alleine durch KI und Robotik werden in den nächsten Jahre millionen Jobs wegfallen.\" Quelle: TikTok-Kanal: jonas.duenzel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/95466.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #95466 | Jonas Dünzel",
+    "description": "Jonas Dünzel sagte: „Die Jungen müssen nicht nur die Renten der Alten erwirtschaften, sondern mittlerweile auch masse...“",
+    "url": "https://afd-verbot.de/beweise/95466",
+    "og:title": "AfD-Akten: Beweis #95466 | Jonas Dünzel",
+    "og:description": "Jonas Dünzel sagte: „Die Jungen müssen nicht nur die Renten der Alten erwirtschaften, sondern mittlerweile auch masse...“"
+  },
+  "handakte_sha256": "6c5999eceacc1f62373be17e303d27aa858d7fe72237aea4511e3e81ed216b81",
+  "profiles": [
+    {
+      "slug": "jonas-duenzel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jonas Dünzel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jonas Dünzel belegen.",
+        "url": "https://afd-verbot.de/personen/jonas-duenzel",
+        "og:title": "AfD-Verbot: Beweise gegen Jonas Dünzel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jonas Dünzel belegen."
+      },
+      "fields": {
+        "Name": "Jonas Dünzel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5965bd77b0b3033be9990d683c0992cd5db9240c3d088a0592df08d9276ebba8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

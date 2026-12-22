@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c3eb996f20",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c3eb996f20",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "77700",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02541-c3eb996f20",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02541.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c3eb996f20",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02541.md",
+    "handakte": "77700",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.09.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "929c6c4f640df98aecec918556992d62793aa64c0a34133654c8eb673256bcd3",
+    "proof_block_sha256": "308892d756b80fcd17fd2c9052a8b583196807d5eeb242146c5c6aa934550ea9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02541.md",
+  "proof_excerpt": "Handakte 77700 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.09.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Doch weiterhin lässt diese Regierung rechtswidrig die deutschen Grenzen sperrangelweit offen, um illegale Zuwanderung zu forcieren. Kein Schutz an den deutschen Grenzen, aber ein Graben um den Reichstag gegen das eigene Volk! Mit dieser Politik, meine Damen und Herren, muss Schluss sein. We hold this truth to be self-evident: Der Islam gehört nicht zu Deutschland. Deutschland ist kein Einwanderungsland.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/77700.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #77700 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Doch weiterhin lässt diese Regierung rechtswidrig die deutschen Grenzen sperrangelweit offen, um...“",
+    "url": "https://afd-verbot.de/beweise/77700",
+    "og:title": "AfD-Akten: Beweis #77700 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Doch weiterhin lässt diese Regierung rechtswidrig die deutschen Grenzen sperrangelweit offen, um...“"
+  },
+  "handakte_sha256": "db1c9a06774d006a7df14b303cec23043747aaae783ea248bc08e5940598ad24",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

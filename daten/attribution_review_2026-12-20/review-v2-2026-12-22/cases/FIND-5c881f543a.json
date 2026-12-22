@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5c881f543a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Udo Hemmelgarn",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5c881f543a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78329",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02314-5c881f543a",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02314.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5c881f543a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02314.md",
+    "handakte": "78329",
+    "recovered_actor_label": "Udo Hemmelgarn",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "22a3cd1b49f4b73ceca81f4837d623e83996bc89b2b7704b418a0adc9bf5d5e2",
+    "proof_block_sha256": "e37cc0f27cec78a901c2260e216822f7709ea563fe9bdb329ae1c4de33de0185",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02314.md",
+  "proof_excerpt": "Handakte 78329 In der Sache gegen Udo Hemmelgarn wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Aber die heftigste Verwerfung auf dem Wohnungsmarkt hat das Eindringen von über 1,4 Millionen sogenannter Flüchtlinge seit 2015 hervorgerufen. Dies hat das Fass zum Überlaufen gebracht und bedroht massiv den sozialen Frieden.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78329.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78329 | Udo Hemmelgarn",
+    "description": "Udo Hemmelgarn sagte: „Aber die heftigste Verwerfung auf dem Wohnungsmarkt hat das Eindringen von über 1,4 Millionen so...“",
+    "url": "https://afd-verbot.de/beweise/78329",
+    "og:title": "AfD-Akten: Beweis #78329 | Udo Hemmelgarn",
+    "og:description": "Udo Hemmelgarn sagte: „Aber die heftigste Verwerfung auf dem Wohnungsmarkt hat das Eindringen von über 1,4 Millionen so...“"
+  },
+  "handakte_sha256": "01f36f3dffa8b3b54bcaa8762361c7dee5b4eef0be9924c9115499b77f9398bd",
+  "profiles": [
+    {
+      "slug": "udo-hemmelgarn",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Udo Hemmelgarn",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Hemmelgarn belegen.",
+        "url": "https://afd-verbot.de/personen/udo-hemmelgarn",
+        "og:title": "AfD-Verbot: Beweise gegen Udo Hemmelgarn",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Hemmelgarn belegen."
+      },
+      "fields": {
+        "Name": "Udo Hemmelgarn",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "841b4cce0a71c9c2499edc1bbe9b4c7dcc48a05dd0662ece3500c1827e26bde0",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

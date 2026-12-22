@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-2fff36cb0c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kai Borrmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2fff36cb0c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48248",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Billigen der NS-Verbrechen, Glorifizierung der NS-Verbrechen und Bekenntnis zum Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00088-2fff36cb0c",
+    "source_medium": "Website: InRuR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00088.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00088.md",
+      "local_preamble_categories": "Billigen der NS-Verbrechen, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus",
+      "local_proof_sha256": "b253bb90bce8aeddd0617053ebe480cf56e6c33e6776ca155fe2951a49c102a8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=9",
+      "catalog_page": 9,
+      "catalog_row_sha256": "9f9a6af340b6de88c06035e90a6022391d7250afb12d56bb042948b1f484151d",
+      "catalog_quote_sha256": "b253bb90bce8aeddd0617053ebe480cf56e6c33e6776ca155fe2951a49c102a8",
+      "proof_url": "https://afd-verbot.de/beweise/48248",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2fff36cb0c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00088.md",
+    "handakte": "48248",
+    "recovered_actor_label": "Kai Borrmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "b7f67c4ea14df17038619858064560873ef7a3db25f82844e0a4bcbabf43e2f9",
+    "proof_block_sha256": "2175007d45be4a044adf5ee0c1e6340880d0b5395d8e1814e3ec02545466f2b5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00088.md",
+  "proof_excerpt": "Handakte 48248 In der Sache gegen Kai Borrmann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Billigen der NS-Verbrechen, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „...das mit den Juden ist mir völlig egal, ich fand einfach die Zeit dufte.“ Quelle: Website: InRuR",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48248.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48248 | Kai Borrmann",
+    "description": "Kai Borrmann sagte: „...das mit den Juden ist mir völlig egal, ich fand einfach die Zeit dufte.“",
+    "url": "https://afd-verbot.de/beweise/48248",
+    "og:title": "AfD-Akten: Beweis #48248 | Kai Borrmann",
+    "og:description": "Kai Borrmann sagte: „...das mit den Juden ist mir völlig egal, ich fand einfach die Zeit dufte.“"
+  },
+  "handakte_sha256": "d61847bdf2a25a26b46fe792a41fe84180ed9cde1f20a42b1b421627bc0c3ac0",
+  "profiles": [
+    {
+      "slug": "kai-borrmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kai Borrmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kai Borrmann belegen.",
+        "url": "https://afd-verbot.de/personen/kai-borrmann",
+        "og:title": "AfD-Verbot: Beweise gegen Kai Borrmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kai Borrmann belegen."
+      },
+      "fields": {
+        "Name": "Kai Borrmann",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f77acf6828a102b28f1943a86230b75526aecbe4915ee10af6b8f75739dfb7d9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

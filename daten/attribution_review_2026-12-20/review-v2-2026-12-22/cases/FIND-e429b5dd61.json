@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e429b5dd61",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Scheil",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e429b5dd61",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23424",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01712-e429b5dd61",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01712.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e429b5dd61",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01712.md",
+    "handakte": "23424",
+    "recovered_actor_label": "Stefan Scheil",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3b61f902a618cad90f775debb52422042ac5b4241a41b377ef460c5d33038b93",
+    "proof_block_sha256": "e10f6e1a2b661f61315ac0e6b26593b9d50070ae4d67129d6f95b77192d68d52",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01712.md",
+  "proof_excerpt": "Handakte 23424 In der Sache gegen Stefan Scheil wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Verharmlosung des Holocaust. Beweisstück „Volkstrauertag – Was schreiben, wenn nun gerade an manchen ‘offiziellen‘ Orten wieder über den sogenannten ‘Überfall auf Polen‘ phantasiert wird und der Luftangriff auf den polnischen Divisionsstandort Wielun zum grundlosen Terrorbombardement umgebogen wird? Damit den deutschen Toten letztlich ein Stück ihrer Würde genommen wird. Gönnen wir uns etwas Trotz: ‘Besitz stirbt, Sippen sterben, du selbst stirbst wie sie, eins weiß ich, das ewig lebt: Der Toten Tatenruhm.‘“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23424.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23424 | Stefan Scheil",
+    "description": "Stefan Scheil sagte: „Volkstrauertag – Was schreiben, wenn nun gerade an manchen ‘offiziellen‘ Orten wieder über...“",
+    "url": "https://afd-verbot.de/beweise/23424",
+    "og:title": "AfD-Akten: Beweis #23424 | Stefan Scheil",
+    "og:description": "Stefan Scheil sagte: „Volkstrauertag – Was schreiben, wenn nun gerade an manchen ‘offiziellen‘ Orten wieder über...“"
+  },
+  "handakte_sha256": "76dafdb73fbff9fbdbfcc7fbceb3d693a3605c9fd1ee4154f5704223f239eb89",
+  "profiles": [
+    {
+      "slug": "stefan-scheil",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Scheil",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Scheil belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-scheil",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Scheil",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Scheil belegen."
+      },
+      "fields": {
+        "Name": "Stefan Scheil",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c2af445939c44dfcaf8d24d87772a552c4a00069eddb072999a8c96b2e92a26c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

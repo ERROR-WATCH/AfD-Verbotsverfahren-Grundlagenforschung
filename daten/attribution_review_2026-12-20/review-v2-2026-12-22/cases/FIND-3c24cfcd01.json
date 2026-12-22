@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3c24cfcd01",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3c24cfcd01",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27478",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02322-3c24cfcd01",
+    "source_medium": "Jung & Naiv, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02322.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3c24cfcd01",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02322.md",
+    "handakte": "27478",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c9cfc5f0d892ec96aea3860890569dc56283d878a8e2a462b07417994fa9cf52",
+    "proof_block_sha256": "77ac88f647d839050832b400f9b3912e889fc76c85ce169cd1418a68e0205a2b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02322.md",
+  "proof_excerpt": "Handakte 27478 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wenn du wiederentdeckst, was deine Vorfahren alles getan haben, wirst du auch dich aufrichten können und musst keine Angst mehr haben.“ Quelle: Jung & Naiv, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27478.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27478 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Wenn du wiederentdeckst, was deine Vorfahren alles getan haben, wirst du auch dich aufrichten kö...“",
+    "url": "https://afd-verbot.de/beweise/27478",
+    "og:title": "AfD-Akten: Beweis #27478 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Wenn du wiederentdeckst, was deine Vorfahren alles getan haben, wirst du auch dich aufrichten kö...“"
+  },
+  "handakte_sha256": "8b76e9d2b15edf574f81a794842c4153c50092f613b2a64ee630e4749b209d24",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-31133b391b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-31133b391b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59090",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "#Aschaffenburg #Remigration",
+    "originaltext_auszug": "#Aschaffenburg #Remigration",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00386-31133b391b",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00386.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-31133b391b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00386.md",
+    "handakte": "59090",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/22/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "717fc97dc345995fc168602f1d7024832436f0e5ef7ee31cdde42799feafbb01",
+    "proof_block_sha256": "71a604e13e15c98b42c405c2cddb328b15282ecd8b4a686657819dc8e66c4295",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00386.md",
+  "proof_excerpt": "Handakte 59090 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/22/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „#Aschaffenburg #Remigration\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59090.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59090 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: „#Aschaffenburg #Remigration\"",
+    "url": "https://afd-verbot.de/beweise/59090",
+    "og:title": "AfD-Akten: Beweis #59090 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: „#Aschaffenburg #Remigration\""
+  },
+  "handakte_sha256": "2b538900000277b04c4022ae9d38c83f062ede66493bec05cd31f9f87703dd44",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

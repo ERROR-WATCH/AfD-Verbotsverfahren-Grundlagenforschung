@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-01d56e80d1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tim Krause",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-01d56e80d1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93140",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01959-01d56e80d1",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01959.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-01d56e80d1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01959.md",
+    "handakte": "93140",
+    "recovered_actor_label": "Tim Krause",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "77253c5b9604ebd6995aba74e6fae5dc91dccba29fa98077fa2dff6cfde8de5a",
+    "proof_block_sha256": "5d9645450e86833a7fa6d96331bd34501be666533207ae482096d70b4d938167",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01959.md",
+  "proof_excerpt": "Handakte 93140 In der Sache gegen Tim Krause wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Der Islam hat ein inhärentes, massives Gewaltproblem, auf das Michael Stürzenberger sachkundig und unermüdlich hinweist. Ich wünsche Michael Stürzenberger schnelle und vollständige Genesung, uns allen sichere Grenzen, konsequente #Remigration und ein Aufwachen der Schlafschafe.“ Quelle: X.com Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93140.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93140 | Tim Krause ",
+    "description": "Tim Krause  sagte: „Der Islam hat ein inhärentes, massives Gewaltproblem, auf das Michael Stürzenberger sachkundig ...“",
+    "url": "https://afd-verbot.de/beweise/93140",
+    "og:title": "AfD-Akten: Beweis #93140 | Tim Krause ",
+    "og:description": "Tim Krause  sagte: „Der Islam hat ein inhärentes, massives Gewaltproblem, auf das Michael Stürzenberger sachkundig ...“"
+  },
+  "handakte_sha256": "325aa6c1031e77d2a6344cb3843c864dad3eb1995e1e4d9d7dead6ede2eaa60b",
+  "profiles": [
+    {
+      "slug": "tim-krause",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tim Krause ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tim Krause  belegen.",
+        "url": "https://afd-verbot.de/personen/tim-krause",
+        "og:title": "AfD-Verbot: Beweise gegen Tim Krause ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tim Krause  belegen."
+      },
+      "fields": {
+        "Name": "Tim Krause",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5de2b9f00f4a3d22e92bf6435e47774ca098b86676f1b27b08f2471ac674cfa2",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,680 @@
+[
+  {
+    "finding_id": "FIND-1fa2dde53d",
+    "candidate": {
+      "finding_id": "FIND-1fa2dde53d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1fa2dde53d.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.html"
+      ],
+      "evidence_quote": "Im Juli 2017 äußerte der damalige Bundesvorsitzende der JA, Frohnmaier, in einem Facebook-Eintrag:\n\n\n437\n„Wir haben daneben generell ein Problem mit sich zusammenrottenden Mobs aus jungen männlichen Asylbewerbern, die Straftaten begehen.",
+      "missing_elements": [],
+      "rationale": "VG Köln Rn. 436–437 belegt im eigenen Evidenzkontext Frohnmaier als damaligen JA-Bundesvorsitzenden, seinen Facebook-Eintrag im Juli 2017 und das wörtliche Zitat mit Gutachten I S. 274 f./Bl. 3974. Die JA ist im selben Urteil als satzungsmäßige Jugendorganisation der AfD bezeichnet; daher direkt.",
+      "review_method": "Case3 und amtlichen VG-Volltext gelesen; SHA-256 mit cases3 abgeglichen. Rn. 436–437 auf Akteur, JA-Rolle, Facebook-Handlung, Juli 2017, Zitat und Gutachten-/Blatt-Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Markus Frohnmaier",
+        "role_at_event": "damaliger Bundesvorsitzender der JA (satzungsmäßige Jugendorganisation der AfD)",
+        "action": "Facebook-Eintrag mit der wörtlich wiedergegebenen Forderung nach einer generellen Ausgangssperre für männliche Asylbewerber unter 50 Jahren ab 20 Uhr",
+        "event_date": "Juli 2017",
+        "pinpoint": "VG Köln, 13 K 326/21, Urteil vom 08.03.2022, Rn. 436–437; Gutachten I, S. 274 f., Belegsammlung I, Bl. 3974",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-023.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8759eee202",
+    "candidate": {
+      "finding_id": "FIND-8759eee202",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8759eee202.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.html",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-00850.md"
+      ],
+      "evidence_quote": "Der Bundestagsabgeordnete und innenpolitische Sprecher Curio brachte am 30. Oktober 2021 auf Facebook zum Ausdruck, dass für ihn die deutsche Staatsbürgerschaft nicht die Zugehörigkeit zum deutschen Volk begründet:",
+      "missing_elements": [],
+      "rationale": "Amtlicher VG-Koeln-Volltext 13 K 326/21 (Urteil 8.3.2022), SHA-256 mit Falldatei abgeglichen: Rn. 879 nennt Akteur Curio, Rolle (Bundestagsabgeordneter und innenpolitischer Sprecher) und Datum 30.10.2021 (Facebook); Rn. 880 gibt das Zitat woertlich wieder mit Pinpoint (Bl. 206 GA); Rn. 607 bindet Curio als innenpolitischen Sprecher an die Klaegerin (AfD). Zitat deckungsgleich mit proof_excerpt; alle fuenf Gate-Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (official_vg_koeln_full_text) gegen amtlichen NRW-Justiz-Volltext verifiziert: SHA-256 von html/txt stimmen mit Falldatei ueberein, Passage Rn. 879-880 im Volltext gelesen (txt Z. 3695/3699), Rn. 607 zur Rollenbindung an die Klaegerin geprueft, Zitatabgleich mit proof_excerpt; Positiv-Gate mit allen fuenf Elementen im selben Evidenzkontext erfuellt. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gottfried Curio",
+        "role_at_event": "Bundestagsabgeordneter und innenpolitischer Sprecher (AfD; Klaegerin im Verfahren 13 K 326/21, Rn. 607)",
+        "action": "Facebook-Beitrag zum Volksbegriff/Staatsbuergerschaft, Zitat in Rn. 880 woertlich wiedergegeben",
+        "event_date": "2021-10-30",
+        "pinpoint": "VG Koeln 13 K 326/21, Urteil v. 08.03.2022, Rn. 879-880, Zitat (Bl. 206 GA)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-027.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-88f9fcab0a",
+    "candidate": {
+      "finding_id": "FIND-88f9fcab0a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-88f9fcab0a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0297.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0297.jpg"
+      ],
+      "evidence_quote": "Jan Petersen-Brendel, Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig (SH), äußerte sich am 11. Dezember 2022 wie folgt: „Wer CDU/CSU. SPD, Grün Linke und FDP wählt öffnet den Messermördern die Grenzen“",
+      "missing_elements": [],
+      "rationale": "Vollständige Kette auf Druckseite 297 (PDF-S. 6): benannter Akteur, AfD-Rolle zum Ereignis (Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig, SH), Facebook-Eintrag mit Zitat, Datum 11.12.2022 (Text + Fn. 893), Pinpoint. Seitenbild voll lesbar, Hashes verifiziert; Abweichung nur in Zeichensetzung des Zitats.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild der primary_evidence gelesen (SHA-256 gegen Case-Angaben verifiziert, Fußzeile geprüft). Positiv-Gate: alle 5 Elemente im selben eigenen Evidenzkontext belegt; Codebook 2026.12.20 (direkt: Funktionsträger/Gliederung mit zeitlichem Bezug).",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jan Petersen-Brendel",
+        "role_at_event": "Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig (SH)",
+        "action": "Facebook-Eintrag: „Wer CDU/CSU. SPD, Grün Linke und FDP wählt öffnet den Messermördern die Grenzen“",
+        "event_date": "2022-12-11",
+        "pinpoint": "Druckseite 297, PDF-Seite 6 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-028.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2e050074cb",
+    "candidate": {
+      "finding_id": "FIND-2e050074cb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2e050074cb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0156.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0156.jpg"
+      ],
+      "evidence_quote": "Jan Petersen-Brendel, Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig (SH), verkürzte eine vergleichbare Forderung in einem Facebook-Eintrag vom November 2022 auf folgende Aussage:",
+      "missing_elements": [],
+      "rationale": "Kette auf Druckseite 156 (PDF-S. 65) vollständig: Akteur, AfD-Rolle zum Ereignis (Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig, SH), Facebook-Eintrag mit Zitat, Datum 25.11.2022 (Fn. 502; Fließtext nennt November 2022), Pinpoint. Hinweis: Das Dossier-Zitat enthält den Zusatz „strafunauffällig“, der im Gutachten-Zitat fehlt; die Zitat-Zuordnung ist dennoch eindeutig (Fn. 502).",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild der primary_evidence gelesen (SHA-256 gegen Case-Angaben verifiziert, Fußzeile geprüft). Positiv-Gate: alle 5 Elemente im selben eigenen Evidenzkontext belegt; Codebook 2026.12.20 (direkt: Funktionsträger/Gliederung mit zeitlichem Bezug).",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jan Petersen-Brendel",
+        "role_at_event": "Vorsitzender des AfD-Regionalverbands Flensburg-Schleswig (SH)",
+        "action": "Facebook-Eintrag: „Deutsche Staatsbürgerschaft erst nach 20 Jahren, vollständig assimiliert und der deutschen Sprache in Wort und Schrift vollständig mächtig – sonst raus!“",
+        "event_date": "2022-11-25",
+        "pinpoint": "Druckseite 156, PDF-Seite 65 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-028.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-90b65feff4",
+    "candidate": {
+      "finding_id": "FIND-90b65feff4",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-90b65feff4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0335.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0335.jpg"
+      ],
+      "evidence_quote": "Der hessische AfD-Landtagsabgeordnete Frank Grobe nahm in einem Facebook-Beitrag vom 11. August 2022 Bezug auf den Fall eines Messerangriffs auf einen Mitarbeitenden einer hessischen Ausländerbehörde:",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild nennt Frank Grobe ausdrücklich als hessischen AfD-Landtagsabgeordneten und datiert den Facebook-Beitrag mit dem „Messersommer“-Zitat auf 11.08.2022. Akteur, Rolle, Handlung, Datum und Pinpoint sind auf S. 335 verbunden.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Frank Grobe",
+        "role_at_event": "hessischer AfD-Landtagsabgeordneter",
+        "action": "Facebook-Beitrag mit „Messersommer“-Zitat",
+        "event_date": "2022-08-11",
+        "pinpoint": "BfV-Druck S. 335, PDF S. 44",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e36054ea36",
+    "candidate": {
+      "finding_id": "FIND-e36054ea36",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e36054ea36.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0465.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0465.jpg"
+      ],
+      "evidence_quote": "Georg Hock, Beisitzer im AfD-Landesvorstand Bayern, teilte am 27. Oktober 2024 auf Facebook eine Grafik mit folgender Aufschrift:",
+      "missing_elements": [],
+      "rationale": "Georg Hock wird als Beisitzer im AfD-Landesvorstand Bayern genannt; das Islamzitat wurde am 27.10.2024 als Facebook-Grafik geteilt. Alle fünf Kettenelemente stehen auf Druck S. 465/PDF S. 74.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Georg Hock",
+        "role_at_event": "Beisitzer im AfD-Landesvorstand Bayern",
+        "action": "Facebook-Grafik mit Islamzitat geteilt",
+        "event_date": "2024-10-27",
+        "pinpoint": "BfV-Druck S. 465, PDF S. 74",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3d9f768b8a",
+    "candidate": {
+      "finding_id": "FIND-3d9f768b8a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3d9f768b8a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0182.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0182.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0183.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0183.jpg"
+      ],
+      "evidence_quote": "Am 29. Mai 2024 veröffentlichte die Partei auf AfD Kompakt einen Beitrag von Gottfried Curio (innenpolitischer Sprecher der AfD-Fraktion im Bundestag)",
+      "missing_elements": [],
+      "rationale": "Über S. 182–183 verbunden: Curio als innenpolitischer Sprecher der AfD-Fraktion, Beitrag auf AfD Kompakt am 29.05.2024, Zitatfortsetzung und Datumsfußnote. Das belegt eine direkte Funktions- und Parteikanalkante.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gottfried Curio",
+        "role_at_event": "innenpolitischer Sprecher der AfD-Fraktion im Bundestag",
+        "action": "Beitrag auf AfD Kompakt mit dem zitierten Wahlvolk-Wortlaut",
+        "event_date": "2024-05-29",
+        "pinpoint": "BfV-Druck S. 182–183, PDF S. 91–92",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-dc6c7dd1ef",
+    "candidate": {
+      "finding_id": "FIND-dc6c7dd1ef",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-dc6c7dd1ef.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0191.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0191.jpg"
+      ],
+      "evidence_quote": "In seiner Rede auf dem Landesparteitag der AfD Berlin am 12./13. Oktober 2024 in Potsdam (BB) äußerte Gottfried Curio (MdB, BR):",
+      "missing_elements": [],
+      "rationale": "Curio hält die Rede auf dem AfD-Landesparteitag Berlin am 12./13.10.2024; MdB-Rolle und Wortlaut stehen auf S. 191. Die direkte Funktions- und Mandatskante ist ereignisspezifisch belegt.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gottfried Curio",
+        "role_at_event": "MdB (BR)",
+        "action": "Rede auf dem Landesparteitag der AfD Berlin",
+        "event_date": "2024-10-12/2024-10-13",
+        "pinpoint": "BfV-Druck S. 191, PDF S. 100",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c168443ba6",
+    "candidate": {
+      "finding_id": "FIND-c168443ba6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c168443ba6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0246.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0246.jpg"
+      ],
+      "evidence_quote": "Der Berliner Bundestagsabgeordnete Gottfried Curio wurde in einem Facebook-Beitrag der AfD-Fraktion im Deutschen Bundestag vom 25. November 2021 mit folgender Äußerung zitiert:",
+      "missing_elements": [],
+      "rationale": "Curio wird namentlich als Berliner Bundestagsabgeordneter in einem Facebook-Beitrag der AfD-Fraktion vom 25.11.2021 zitiert. Akteur, Rolle, Handlung, Datum und Pinpoint sind auf S. 246 belegt.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gottfried Curio",
+        "role_at_event": "Berliner Bundestagsabgeordneter",
+        "action": "In einem Facebook-Beitrag der AfD-Fraktion zitiert",
+        "event_date": "2021-11-25",
+        "pinpoint": "BfV-Druck S. 246, PDF S. 55",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f42666b963",
+    "candidate": {
+      "finding_id": "FIND-f42666b963",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f42666b963.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0153.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0153.jpg"
+      ],
+      "evidence_quote": "Zudem äußerte sich auch Gunnar Lindemann (MdA und Landesvorstandsmitglied BR) in einem Telegram-Beitrag vom 26. September 2024:",
+      "missing_elements": [],
+      "rationale": "Lindemanns Telegram-Beitrag vom 26.09.2024 ist mit MdA-/Landesvorstandsrolle und Waschbären-Zitat auf S. 153 belegt; die Fußnote bestätigt das Datum. Direkte Gliederungs- und Mandatskante.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "MdA und Landesvorstandsmitglied BR",
+        "action": "Telegram-Beitrag mit Waschbären-Vergleich",
+        "event_date": "2024-09-26",
+        "pinpoint": "BfV-Druck S. 153, PDF S. 62",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-18f98ebe82",
+    "candidate": {
+      "finding_id": "FIND-18f98ebe82",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-18f98ebe82.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0369.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0369.jpg"
+      ],
+      "evidence_quote": "Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) schrieb in einem Tweet vom 14. September 2023:",
+      "missing_elements": [],
+      "rationale": "Der Lampedusa-Tweet vom 14.09.2023 ist Lindemann mit Landesvorstands- und MdA-Rolle auf S. 369 zugeordnet; die Fußnote bestätigt Datum und Tweet. Alle Positiv-Gate-Elemente sind erfüllt.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA",
+        "action": "Tweet mit Lampedusa-/„Invasoren“-Zitat",
+        "event_date": "2023-09-14",
+        "pinpoint": "BfV-Druck S. 369, PDF S. 78",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-758017fda1",
+    "candidate": {
+      "finding_id": "FIND-758017fda1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-758017fda1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0370.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0370.jpg"
+      ],
+      "evidence_quote": "Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) bezeichnete Geflüchtete in einem Tweet vom 1. August 2022 als „Invasoren“:",
+      "missing_elements": [],
+      "rationale": "Lindemann wird mit Landesvorstands- und MdA-Rolle genannt; der Tweet vom 01.08.2022 und das „Invasoren“-Zitat stehen auf S. 370. Die Fußnote bestätigt den Beitrag und das Datum.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA",
+        "action": "Tweet mit „Invasoren“-Zitat über Geflüchtete",
+        "event_date": "2022-08-01",
+        "pinpoint": "BfV-Druck S. 370, PDF S. 79",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7412158114",
+    "candidate": {
+      "finding_id": "FIND-7412158114",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7412158114.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0383.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0383.jpg"
+      ],
+      "evidence_quote": "Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) schrieb in einem Facebook-Beitrag vom 28. Dezember 2022:",
+      "missing_elements": [],
+      "rationale": "Der Facebook-Beitrag vom 28.12.2022 ist Lindemann mit Landesvorstands- und MdA-Rolle auf S. 383 zugeordnet; Wortlaut und Fußnote sind lesbar. Die direkte Gliederungs-/Mandatskante ist vollständig.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA",
+        "action": "Facebook-Beitrag mit Berliner Senats- und „Amoklauf“-Zitat",
+        "event_date": "2022-12-28",
+        "pinpoint": "BfV-Druck S. 383, PDF S. 92",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-60c79519e2",
+    "candidate": {
+      "finding_id": "FIND-60c79519e2",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-60c79519e2.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0606.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0606.jpg"
+      ],
+      "evidence_quote": "In einem Beitrag vom 13. Juli 2022 verunglimpfte Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) die Bundesregierung als „Hilfs-Maoisten“ und bezeichnete die Bundesrepublik als „linksgrüne[s] Regime“:",
+      "missing_elements": [],
+      "rationale": "Der Beitrag vom 13.07.2022 verbindet Lindemanns Namen, Landesvorstands-/MdA-Rolle und den „Hilfs-Maoisten“-Wortlaut auf S. 606; Fn. 1656 bestätigt den Facebook-Eintrag. Direkte Zurechnung.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA",
+        "action": "Facebook-Beitrag mit „Hilfs-Maoisten“- und „linksgrüne[s] Regime“-Zitat",
+        "event_date": "2022-07-13",
+        "pinpoint": "BfV-Druck S. 606, PDF S. 7",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-96f6b92632",
+    "candidate": {
+      "finding_id": "FIND-96f6b92632",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-96f6b92632.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0623.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0623.jpg"
+      ],
+      "evidence_quote": "Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) bezeichnete die Bundesrepublik am 27. August 2022 angesichts geplanter COVID-19-Schutzmaßnahmen auf Facebook als „bunte[s] Regime“",
+      "missing_elements": [],
+      "rationale": "Die Seite verbindet Lindemanns Namen, Landesvorstands-/MdA-Rolle, Facebook-Handlung und 27.08.2022 mit dem „bunte[s] Regime“-Zitat. Fn. 1722 bestätigt den Eintrag; das Positiv-Gate ist erfüllt.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA",
+        "action": "Facebook-Beitrag mit „bunte[s] Regime“-Zitat",
+        "event_date": "2022-08-27",
+        "pinpoint": "BfV-Druck S. 623, PDF S. 24",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8beb185188",
+    "candidate": {
+      "finding_id": "FIND-8beb185188",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8beb185188.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0648.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0648.jpg"
+      ],
+      "evidence_quote": "Anlässlich der seinerzeitigen Energiemangellage schrieb das Mitglied im Berliner Abgeordnetenhaus Gunnar Lindemann im August 2022 auf Facebook von einer „Energiediktatur“ des „Scholz-Regime[s]“:",
+      "missing_elements": [],
+      "rationale": "Die BfV-Seite verbindet Lindemanns Berliner Mandat mit dem Facebook-Beitrag zur „Energiediktatur“; Fn. 1796 präzisiert den 09.08.2022. Im AfD-Gutachtenkontext ist die direkte Mandatskante ereignisspezifisch belegt.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Mitglied im Berliner Abgeordnetenhaus",
+        "action": "Facebook-Beitrag mit „Energiediktatur“-Zitat",
+        "event_date": "2022-08-09",
+        "pinpoint": "BfV-Druck S. 648, PDF S. 49",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8a4f86db7f",
+    "candidate": {
+      "finding_id": "FIND-8a4f86db7f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8a4f86db7f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0384.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0384.jpg"
+      ],
+      "evidence_quote": "Auch Hannes Gnauck (damaliger JA-Bundesvorsitzender und MdB, BB) verbreitete dieses Bedrohungsszenario:",
+      "missing_elements": [],
+      "rationale": "Gnauck wird ausdrücklich als damaliger JA-Bundesvorsitzender und MdB (BB) bezeichnet; Facebook-Eintrag vom 08.06.2023 und Wortlaut stehen auf S. 384. Direkte JA-/Mandatskante mit vollem Pinpoint.",
+      "review_method": "Case, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes, Footer und Pinpoint geprüft; die ereignisspezifische Fünferkette ausschließlich am eigenen Primärkontext bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hannes Gnauck",
+        "role_at_event": "damaliger JA-Bundesvorsitzender und MdB (BB)",
+        "action": "Facebook-Eintrag mit Uckermark-/„Überfremdung“-Wortlaut",
+        "event_date": "2023-06-08",
+        "pinpoint": "BfV-Druck S. 384, PDF S. 93",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-029.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-935a0743de",
+    "candidate": {
+      "finding_id": "FIND-935a0743de",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-935a0743de.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0551.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0551.jpg"
+      ],
+      "evidence_quote": "Auch Hans-Thomas Tillschneider (MdL ST) unterstellte der Bundesregierung in seinem Redebeitrag auf dem Landesparteitag der AfD Sachsen-Anhalt am 28. August 2022 in Magdeburg (ST)",
+      "missing_elements": [],
+      "rationale": "S.551 verbindet Tillschneider (MdL ST) mit seiner Rede auf dem AfD-Landesparteitag Sachsen-Anhalt am 28.08.2022 und dem wörtlichen Zitat. Pinpoint S.551/PDF52; das Gate ist vollständig.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR/Bild gesichtet, SHA-256 geprüft. S.551/PDF.52: T=aa4178ab5a1ff2fd6386f4c80ea5e5d76561330aa97d6af83aed17eb31c1ebaf, B=a9326fa3a3e98cddd31ffe9a88f5727de49000841585b78816ee7445dd9661f4",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hans-Thomas Tillschneider",
+        "role_at_event": "MdL ST; Redner auf dem Landesparteitag der AfD Sachsen-Anhalt",
+        "action": "Redebeitrag mit dem Europa-/Klimapolitik-Zitat",
+        "event_date": "28.08.2022",
+        "pinpoint": "Druckseite 551, PDF-Seite 52",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-030.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b3f4aa2737",
+    "candidate": {
+      "finding_id": "FIND-b3f4aa2737",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b3f4aa2737.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0552.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0552.jpg"
+      ],
+      "evidence_quote": "Am 16. September 2022 warf Tillschneider der Bundesregierung im Rahmen der durch seinen AfD-Kreisverband Saalekreis (ST) organisierten Veranstaltung „2. Preußenfest“ die „bedingungslose Unterwerfung“ Deutschlands unter die USA vor:",
+      "missing_elements": [],
+      "rationale": "S.552 datiert die Rede auf den 16.09.2022 beim 2. Preußenfest seines AfD-Kreisverbands Saalekreis und ordnet Tillschneider das Zitat zu; die Fußnote 507 nennt den vollen Namen.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR/Bild gesichtet, SHA-256 geprüft. S.552/PDF.53: T=946bc2d10e1a595556b3488dc8e7fdaaca7dd4077ac18eb0ce1cfaafa8aef379, B=f076f9d188eee12e486ed69675dc93b1e67b47873a83921851b5c3e2a705ed83",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hans-Thomas Tillschneider",
+        "role_at_event": "Redner beim 2. Preußenfest seines AfD-Kreisverbands Saalekreis (ST)",
+        "action": "Rede mit dem Bundesregierung/USA-Zitat",
+        "event_date": "16.09.2022",
+        "pinpoint": "Druckseite 552, PDF-Seite 53",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-030.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-78fcd37f1c",
+    "candidate": {
+      "finding_id": "FIND-78fcd37f1c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-78fcd37f1c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0552.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0552.jpg"
+      ],
+      "evidence_quote": "In dieser vermeintlich „antideutschen Politik der Unterwerfung“ unter die USA sieht Tillschneider die „Zerstörung des Rechts im Namen der Menschenrechte“:",
+      "missing_elements": [],
+      "rationale": "Dieselbe Seite 552 ordnet das zweite Zitat über Fußnote 509 („Ebd.“) derselben Rede Tillschneiders am 16.09.2022 beim AfD-Kreisverband Saalekreis zu. Alle fünf Kettenglieder sind belegt.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR/Bild gesichtet, SHA-256 geprüft. S.552/PDF.53: T=946bc2d10e1a595556b3488dc8e7fdaaca7dd4077ac18eb0ce1cfaafa8aef379, B=f076f9d188eee12e486ed69675dc93b1e67b47873a83921851b5c3e2a705ed83",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hans-Thomas Tillschneider",
+        "role_at_event": "Redner beim 2. Preußenfest seines AfD-Kreisverbands Saalekreis (ST)",
+        "action": "Dieselbe Rede mit dem Zitat „Das ist seit eh und je …“",
+        "event_date": "16.09.2022",
+        "pinpoint": "Druckseite 552, PDF-Seite 53",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-030.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4c40faf00a",
+    "candidate": {
+      "finding_id": "FIND-4c40faf00a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4c40faf00a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0133.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0133.jpg"
+      ],
+      "evidence_quote": "Äußerte der sächsische AfD-Landesvorsitzende und Landtagsabgeordnete Jörg Urban im Mai 2023",
+      "missing_elements": [],
+      "rationale": "S.133 nennt Jörg Urban ausdrücklich als sächsischen AfD-Landesvorsitzenden und Landtagsabgeordneten; Mai 2023, JA-Zustimmung und Zitat stehen im Text, die Fußnote präzisiert 01.05.2023.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR/Bild gesichtet, SHA-256 geprüft. S.133/PDF.42: T=9bb18884cd896d3986170189b1e6f755effffef680648d5f1e8b703a0cd11579, B=1e87927f0ef083f051b64f83b72029bf8f954303f2e708136be7cecbf9a344e7",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jörg Urban",
+        "role_at_event": "Sächsischer AfD-Landesvorsitzender und Landtagsabgeordneter",
+        "action": "Facebook-Eintrag mit Zustimmung zur JA-Position und dem Stasi-Behörde-Zitat",
+        "event_date": "01.05.2023",
+        "pinpoint": "Druckseite 133, PDF-Seite 42",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-030.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-40bf651bb9",
+    "candidate": {
+      "finding_id": "FIND-40bf651bb9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-40bf651bb9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0235.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0235.jpg"
+      ],
+      "evidence_quote": "Im September 2023 wurde auf der Internetseite der sächsischen AfD-Landtagsfraktion eine Kolumne von Jörg Urban (MdL SN) veröffentlicht.",
+      "missing_elements": [],
+      "rationale": "S.235 belegt eine Kolumne Jörg Urbans (MdL SN) auf der Website der sächsischen AfD-Landtagsfraktion im September 2023 mit dem Zitat. Der Monat ist ein belegter Zeitraum; der Tag wird nicht ergänzt.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR/Bild gesichtet, SHA-256 geprüft. S.235/PDF.44: T=5d4e3b5167b65d06fafb6e1bb19fdde7fab4c9a8daa9885f9dccfd5a518f0ac5, B=be44a871043892d3689a662d0ef2d98c1d2f36b061939047d50b72b8fafd7ee0",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jörg Urban",
+        "role_at_event": "MdL SN; Kolumnist auf der Internetseite der sächsischen AfD-Landtagsfraktion",
+        "action": "Veröffentlichung einer Kolumne mit dem Verdrängungs-/Massenmigrationszitat",
+        "event_date": "September 2023",
+        "pinpoint": "Druckseite 235, PDF-Seite 44",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-030.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2a9a14307d",
+    "candidate": {
+      "finding_id": "FIND-2a9a14307d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2a9a14307d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0649.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0649.jpg"
+      ],
+      "evidence_quote": "Jörg Urban (Landesvorsitzender und MdL SN) bezeichnete die Ukraine in einem Facebook-Post vom 8. Mai 2023 als „neofaschistisches Regime“",
+      "missing_elements": [],
+      "rationale": "Druck S. 649/PDF 50 stellt den Facebook-Post vom 08.05.2023 in den ausdrücklich AfD-bezogenen Absatz und nennt Jörg Urban als Landesvorsitzenden und MdL SN; Zitat und Fußnotenkontext sind bildlesbar.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 649/PDF 50 T=30fd2cafc26e0a3b560ff778a75fe974eac6aa1c46a70be4ba013df148ec7754 B=41831b87db5fbe12748430ff9e0808e6f2f7adc9bc50e1268a14985848d5ac72. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jörg Urban",
+        "role_at_event": "Landesvorsitzender und MdL SN im AfD-bezogenen Ereignissekontext",
+        "action": "Facebook-Post: Ukraine als „neofaschistisches Regime“ bezeichnet und die Grünen als „profaschistische Partei“ verunglimpft",
+        "event_date": "2023-05-08",
+        "pinpoint": "Druck S. 649; PDF S. 50, Geheimgutachten_Teil B_pages_101_to_200.pdf",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-bc44b94ec3",
+    "candidate": {
+      "finding_id": "FIND-bc44b94ec3",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-bc44b94ec3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0626.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0626.jpg"
+      ],
+      "evidence_quote": "Bundestagsabgeordnete Karsten Hilse, zu diesem Zeitpunkt außerdem Beisitzer im AfD-Landesvorstand Sachsen, äußerte anlässlich einer Entscheidung des Bundesverfassungsgerichts in einem Facebook-Post vom 3. Mai 2021",
+      "missing_elements": [],
+      "rationale": "Druck S. 626/PDF 27 nennt Karsten Hilse, zu diesem Zeitpunkt Beisitzer im AfD-Landesvorstand Sachsen, den Facebook-Post vom 03.05.2021 und das BVerfG-Zitat; Fußnote und Seitenbild bestätigen die Kette.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 626/PDF 27 T=1f1ccbea5267e9bb03a98849a7e7bbaf35d760897cd487d87ccc3cffd88b29b8 B=4078ecf53ab214495d884ccfadfab923a7b0c479793dcb5bea95a4921809184e. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Karsten Hilse",
+        "role_at_event": "MdB; zu diesem Zeitpunkt Beisitzer im AfD-Landesvorstand Sachsen",
+        "action": "Facebook-Post anlässlich der BVerfG-Entscheidung zum Klimaschutz mit dem wiedergegebenen Zitat",
+        "event_date": "2021-05-03",
+        "pinpoint": "Druck S. 626; PDF S. 27, Geheimgutachten_Teil B_pages_101_to_200.pdf",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b05ba27730",
+    "candidate": {
+      "finding_id": "FIND-b05ba27730",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b05ba27730.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0245.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0245.jpg"
+      ],
+      "evidence_quote": "Der Beisitzer im AfD-Bundesvorstand Marc Jongen (damals MdB, mittlerweile MdEP, BW) schrieb in einem Beitrag:",
+      "missing_elements": [],
+      "rationale": "Druck S. 245/PDF 54 nennt Marc Jongen in der Ereigniszeile als Beisitzer im AfD-Bundesvorstand und „damals MdB“; Fn. 778 datiert den Facebook-Beitrag auf 29.10.2021. Zitat, Handlung und Pinpoint stehen im selben Evidenzkontext.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 245/PDF 54 T=d6b9554e35d681b02e8575adbbb875591b35fb9dbc66ee5b3042b45f39e33274 B=8c5908f584f4023bd124876ceea023b4298fe6f449a5dcf73159fcf1fe8582a7. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Marc Jongen",
+        "role_at_event": "Beisitzer im AfD-Bundesvorstand; damals MdB (mittlerweile MdEP)",
+        "action": "Facebook-Beitrag mit dem wiedergegebenen Zitat",
+        "event_date": "2021-10-29",
+        "pinpoint": "Druck S. 245; PDF S. 54, Geheimgutachten_Teil A_pages_201_to_300.pdf, Fn. 778",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  }
+]

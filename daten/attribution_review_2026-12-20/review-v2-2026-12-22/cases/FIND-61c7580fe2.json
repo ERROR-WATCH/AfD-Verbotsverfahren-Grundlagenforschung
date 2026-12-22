@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-61c7580fe2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-61c7580fe2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78844",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01051-61c7580fe2",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01051.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-61c7580fe2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01051.md",
+    "handakte": "78844",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/28/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "33cf2ce3ef71910f68e1b59b981becf2421d316cfce382fa38ee51ae728e8a3a",
+    "proof_block_sha256": "726de9cb083a1c3c9d3b256239fbffc893c309297cdab21296c8fcafcd2a40cd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01051.md",
+  "proof_excerpt": "Handakte 78844 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/28/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Warum wird in #Thüringen überhaupt noch gewählt? Dem Machtkartell sind Wahlergebnisse offensichtlich schnuppe.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78844.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78844 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Warum wird in #Thüringen überhaupt noch gewählt? Dem Machtkartell sind Wahlergebnisse offensic...“",
+    "url": "https://afd-verbot.de/beweise/78844",
+    "og:title": "AfD-Akten: Beweis #78844 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Warum wird in #Thüringen überhaupt noch gewählt? Dem Machtkartell sind Wahlergebnisse offensic...“"
+  },
+  "handakte_sha256": "df8e7747986e940d1a47d18f34ae749b65e31e2e83a88d41acf06a43e24738ea",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 627,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 28,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0627.txt",
+      "image_path": null,
+      "text_sha256": "8ac7ff7d5f81a308b540a2b2459be9df1cace89b9b3569e3a76571b349135b9f",
+      "image_sha256": "673b41deab173c99106d03bf532893beadcaa790642af4aaf50e130de40f8547",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 80.0,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

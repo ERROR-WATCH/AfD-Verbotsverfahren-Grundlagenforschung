@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-51a08bc844",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-51a08bc844",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99691",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01979-51a08bc844",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01979.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-51a08bc844",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01979.md",
+    "handakte": "99691",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c28337299f3786e2ff7118d3900ab6dea13dee5b8836776cbaf5d4b75225a694",
+    "proof_block_sha256": "47195785444dc70d93e068692d479d2621ae22c0a53d4ad624cf940d8b5c1f3b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01979.md",
+  "proof_excerpt": "Handakte 99691 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „In einigen deutschen Schulen kippt die Demographie und migrantische Gruppen können Kraft ihrer Mehrzahl Konformitätsdruck auf einheimische Mitschüler ausüben. Das ist das Ergebnis der Politik der 'Mitte': Unsere Kinder müssen sich den Fremden unterwerfen. Das ist kein utopisches Ideal einer pluralen Gesellschaft, sondern ein Akt der Schande gegen unser Volk. AfD und Remigration als letzte Chance - das kapieren hoffentlich langsam auch die letzten!“ Quelle: X.com Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99691.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99691 | René Springer",
+    "description": "René Springer sagte: „In einigen deutschen Schulen kippt die Demographie und migrantische Gruppen können Kraft ihrer M...“",
+    "url": "https://afd-verbot.de/beweise/99691",
+    "og:title": "AfD-Akten: Beweis #99691 | René Springer",
+    "og:description": "René Springer sagte: „In einigen deutschen Schulen kippt die Demographie und migrantische Gruppen können Kraft ihrer M...“"
+  },
+  "handakte_sha256": "8aa2e6b1c2bd1b73c439282c77a20bd06fb34cca65c15283a14b2e28dce5647d",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

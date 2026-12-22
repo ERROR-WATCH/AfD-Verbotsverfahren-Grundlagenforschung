@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-02ccee3553",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lars Günther",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-02ccee3553",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16405",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Leugnung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01710-02ccee3553",
+    "source_medium": "Kommentar auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01710.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Leugnung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-02ccee3553",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01710.md",
+    "handakte": "16405",
+    "recovered_actor_label": "Lars Günther",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0f9c9e3243fe0aea3b6016bbaaa96f0ae73cc5cc37bba696e4fcedfa3828515d",
+    "proof_block_sha256": "d89294e6b4a470b263bc1fef0909f7735da66252f16b49c064caf642253c86ec",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01710.md",
+  "proof_excerpt": "Handakte 16405 In der Sache gegen Lars Günther wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Leugnung der NS-Verbrechen. Beweisstück „Ich gedenke heute allen Opfern von Krieg und Vertreibungen; gestern, heute und morgen! Was wir nicht brauchen, ist ein uns selbstauferlegter Schuldkult bis in alle Ewigkeit. Deutsch und frei wollen wir sein!“ Quelle: Kommentar auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16405.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16405 | Lars Günther",
+    "description": "Lars Günther sagte: „Ich gedenke heute allen Opfern von Krieg und Vertreibungen; gestern, heute und morgen! Was wir ni...“",
+    "url": "https://afd-verbot.de/beweise/16405",
+    "og:title": "AfD-Akten: Beweis #16405 | Lars Günther",
+    "og:description": "Lars Günther sagte: „Ich gedenke heute allen Opfern von Krieg und Vertreibungen; gestern, heute und morgen! Was wir ni...“"
+  },
+  "handakte_sha256": "99daa1291ffe32447d0f29f0290318e69862efa096f64f930447110cb72c838d",
+  "profiles": [
+    {
+      "slug": "lars-guenther",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lars Günther",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Günther belegen.",
+        "url": "https://afd-verbot.de/personen/lars-guenther",
+        "og:title": "AfD-Verbot: Beweise gegen Lars Günther",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Günther belegen."
+      },
+      "fields": {
+        "Name": "Lars Günther",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1076c149b07622e0a69e9aa91b0ab8a31edf195ba357b55abeb0534d95db6c2c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

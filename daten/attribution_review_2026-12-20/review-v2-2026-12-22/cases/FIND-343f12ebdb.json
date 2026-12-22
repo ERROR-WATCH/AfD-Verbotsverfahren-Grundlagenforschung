@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-343f12ebdb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Siegbert Droese",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-343f12ebdb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91100",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03588-343f12ebdb",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03588.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-343f12ebdb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03588.md",
+    "handakte": "91100",
+    "recovered_actor_label": "Siegbert Droese",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "eda3fd5111841940e250d8662f07b3b156426a9a15f7c3ffb380ec451c31dc80",
+    "proof_block_sha256": "c8f40ccaf878f29bbd6ca480937273e4fc89134d427aee5afaab5f6e9690182b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03588.md",
+  "proof_excerpt": "Handakte 91100 In der Sache gegen Siegbert Droese wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Der Alternative für Deutschland nützt es jedenfalls nichts, wenn der erstklassige, brandenburgische Landesvorsitzende, der schneidige Fraktionschef im Brandenburger Landtag und Garant für fulminante Wahlerfolge, Andreas Kalbitz, in Frage gestellt wird.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91100.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91100 | Siegbert Droese",
+    "description": "Siegbert Droese sagte: „Der Alternative für Deutschland nützt es jedenfalls nichts, wenn der erstklassige, brandenburgi...“",
+    "url": "https://afd-verbot.de/beweise/91100",
+    "og:title": "AfD-Akten: Beweis #91100 | Siegbert Droese",
+    "og:description": "Siegbert Droese sagte: „Der Alternative für Deutschland nützt es jedenfalls nichts, wenn der erstklassige, brandenburgi...“"
+  },
+  "handakte_sha256": "8752681d642e594dadcd300c2d596945c8f5648339d96ec75daef6968121102c",
+  "profiles": [
+    {
+      "slug": "siegbert-droese",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen.",
+        "url": "https://afd-verbot.de/personen/siegbert-droese",
+        "og:title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen."
+      },
+      "fields": {
+        "Name": "Siegbert Droese",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Sachsen)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bb2b91e28c0c404406530bc372fe4323e0bbe1c46d4f16b048680d665207799f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

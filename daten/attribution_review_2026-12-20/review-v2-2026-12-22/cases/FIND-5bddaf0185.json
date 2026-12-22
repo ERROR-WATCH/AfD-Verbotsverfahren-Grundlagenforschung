@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5bddaf0185",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lena Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5bddaf0185",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35930",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00357-5bddaf0185",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00357.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5bddaf0185",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00357.md",
+    "handakte": "35930",
+    "recovered_actor_label": "Lena Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/23/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "eb923e759d91149727bc310ca85d0b8277da913067329d6dfe611dfb5b91fd27",
+    "proof_block_sha256": "7ec50c60be994642c9817e2249b36a49e1ce8eb96d5f233054dca6539be841bc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00357.md",
+  "proof_excerpt": "Handakte 35930 In der Sache gegen Lena Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/23/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Messermigration beenden, robuste Remigration starten!“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35930.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35930 | Lena Kotré",
+    "description": "Lena Kotré sagte: „Messermigration beenden, robuste Remigration starten!“",
+    "url": "https://afd-verbot.de/beweise/35930",
+    "og:title": "AfD-Akten: Beweis #35930 | Lena Kotré",
+    "og:description": "Lena Kotré sagte: „Messermigration beenden, robuste Remigration starten!“"
+  },
+  "handakte_sha256": "c67320a9b9740acb2fae7c137b93badbaa74b4bb18c2187c6d0c2de0ae4b118d",
+  "profiles": [
+    {
+      "slug": "lena-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/lena-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen."
+      },
+      "fields": {
+        "Name": "Lena Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88ffa73fd11d5f8fd811e09c6f024f99ff6f36acdd0910dee4be70fd585a91a3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7412158114",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gunnar Lindemann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 383",
+    "finding_id": "FIND-7412158114",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40877",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00891-7412158114",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 383",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00891.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7412158114",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00891.md",
+    "handakte": "40877",
+    "recovered_actor_label": "Gunnar Lindemann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f1e869e077a0d0133951ddafc7cfa68e5de2f60bc29aeb156451eba038e655ed",
+    "proof_block_sha256": "ddfe710ab926e87461d2221f45b384572f76c0f71ee19f4d69e48b832a3d00b5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00891.md",
+  "proof_excerpt": "Handakte 40877 In der Sache gegen Gunnar Lindemann wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die linksgrünen Fanatiker im Berliner Senat haben offenbar jedes Augenmaß verloren. Mit ihren Aufnahmeexzessen zerstören sie jede Möglichkeit für ein friedliches Zusammenleben in unserer Stadt. Am Ende dieses Amoklaufes wird es nur Verlierer geben.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 383",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40877.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40877 | Gunnar Lindemann",
+    "description": "Gunnar Lindemann sagte: „Die linksgrünen Fanatiker im Berliner Senat haben offenbar jedes Augenmaß verloren. Mit ihren A...“",
+    "url": "https://afd-verbot.de/beweise/40877",
+    "og:title": "AfD-Akten: Beweis #40877 | Gunnar Lindemann",
+    "og:description": "Gunnar Lindemann sagte: „Die linksgrünen Fanatiker im Berliner Senat haben offenbar jedes Augenmaß verloren. Mit ihren A...“"
+  },
+  "handakte_sha256": "8479641cbc78c8e48588c391b766224c9cef020fbac1e3f8817146433b9eec0b",
+  "profiles": [
+    {
+      "slug": "gunnar-lindemann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen.",
+        "url": "https://afd-verbot.de/personen/gunnar-lindemann",
+        "og:title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen."
+      },
+      "fields": {
+        "Name": "Gunnar Lindemann",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5db46221b4fbf04a56470fbc49eb7f5bb83285e843b3b7397a5610d2daeae80b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 383,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 92,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0383.txt",
+      "image_path": null,
+      "text_sha256": "31231c78f08dab4319bbe882358544a31e97066578625604738122e9a879374e",
+      "image_sha256": "9165004de3c1cad0b49ca8646cd825b24633112babcd90a3921037d2090e1839",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6367c1d1e3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dubravko Mandic",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6367c1d1e3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72054",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Von der NPD unterscheiden wir uns vornehmlich durch unser bürgerliches Unterstützer-Umfeld, nicht so sehr durch Inhalte.",
+    "originaltext_auszug": "Von der NPD unterscheiden wir uns vornehmlich durch unser bürgerliches Unterstützer-Umfeld, nicht so sehr durch Inhalte.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02926-6367c1d1e3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02926.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6367c1d1e3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02926.md",
+    "handakte": "72054",
+    "recovered_actor_label": "Dubravko Mandic",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "März 2014",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "ac0ac5b408e4f40fdd76d08c9b6751d19fe93dc62a9c87aba2f099562badca21",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02926.md",
+  "proof_excerpt": "Handakte 72054 In der Sache gegen Dubravko Mandic wird in diesem Zusammenhang der Verdacht erhoben, am/im März 2014 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Von der NPD unterscheiden wir uns vornehmlich durch unser bürgerliches Unterstützer-Umfeld, nicht so sehr durch Inhalte.” Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72054.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72054 | Dubravko Mandic",
+    "description": "Dubravko Mandic sagte: „Von der NPD unterscheiden wir uns vornehmlich durch unser bürgerliches Unterstützer-Umfeld, nic...“",
+    "url": "https://afd-verbot.de/beweise/72054",
+    "og:title": "AfD-Akten: Beweis #72054 | Dubravko Mandic",
+    "og:description": "Dubravko Mandic sagte: „Von der NPD unterscheiden wir uns vornehmlich durch unser bürgerliches Unterstützer-Umfeld, nic...“"
+  },
+  "handakte_sha256": "518b193621e96c40a5bbf2af406fccd10b19f6f51032b6989a11ddd631f3a607",
+  "profiles": [
+    {
+      "slug": "dubravko-mandic",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen.",
+        "url": "https://afd-verbot.de/personen/dubravko-mandic",
+        "og:title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen."
+      },
+      "fields": {
+        "Name": "Dubravko Mandic",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9ef828cb5b2f81c9f3da057a2cd476277eea7884b11b5fd3efadc0022647b8a8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

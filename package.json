@@ -14,6 +14,7 @@
     "validate:schemas": "node scripts/validate-schemas.mjs",
     "codebooks:check": "node scripts/build-codebooks.mjs --check",
     "codebooks:migrate": "node scripts/migrate-codebooks.mjs",
+    "attribution:resolve": "node scripts/apply-attribution-resolutions.mjs",
     "release:source-master": "node scripts/build-source-master-release.mjs"
   },
   "devDependencies": {

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c27451e35d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 66",
+    "finding_id": "FIND-c27451e35d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75013",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime und Verstoß gegen Grund- und Menschenrechte",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00152-c27451e35d",
+    "source_medium": "OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 66",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00152.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00152.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte",
+      "local_proof_sha256": "a088dbc9a163195e3ee84302c187ee80821800977763c317c7c8a7e2e7dda0c8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=83",
+      "catalog_page": 83,
+      "catalog_row_sha256": "530fac7342eeb257ce6b8552dc705d8b029852303f7293eacfde808336af25f5",
+      "catalog_quote_sha256": "a088dbc9a163195e3ee84302c187ee80821800977763c317c7c8a7e2e7dda0c8",
+      "proof_url": "https://afd-verbot.de/beweise/75013",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c27451e35d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00152.md",
+    "handakte": "75013",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "ba25ce40f3007444fca7c41067f1be849f6367852c500318f301965a9ab2eebd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00152.md",
+  "proof_excerpt": "Handakte 75013 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte. Beweisstück Laut Höcke stehen die „Auflösung der Parallelgesellschaften sowie die Remigrationsprogramme, die natürlich De-Islamisierungsprogramme inkludieren“ auf der Tagesordnung. Quelle: OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 66",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75013.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75013 | Björn Höcke",
+    "description": "Björn Höcke sagte: Laut Höcke stehen die „Auflösung der Parallelgesellschaften sowie die Remigrationsprogramme, die...“",
+    "url": "https://afd-verbot.de/beweise/75013",
+    "og:title": "AfD-Akten: Beweis #75013 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: Laut Höcke stehen die „Auflösung der Parallelgesellschaften sowie die Remigrationsprogramme, die...“"
+  },
+  "handakte_sha256": "cb2158ccfb7cf9839830a2ba8a702ec8ef0a0cf0f69eef34e4522c23e842bf69",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

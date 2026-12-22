@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9b26ab83e9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9b26ab83e9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70982",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02735-9b26ab83e9",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02735.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9b26ab83e9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02735.md",
+    "handakte": "70982",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.01.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5d787af546946fd7884088064809744de55c1e9de840dc945443020bd977261d",
+    "proof_block_sha256": "bcf834e56bf16982d59211e0198c46d2b59cdd44fbd1faee17511a6763a64a03",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02735.md",
+  "proof_excerpt": "Handakte 70982 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.01.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wer das HALT an unserer Grenze nicht akzeptiert, der ist ein Angreifer. Und gegen Angriffe müssen wir uns verteidigen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70982.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70982 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „Wer das HALT an unserer Grenze nicht akzeptiert, der ist ein Angreifer. Und gegen Angriffe müsse...“",
+    "url": "https://afd-verbot.de/beweise/70982",
+    "og:title": "AfD-Akten: Beweis #70982 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „Wer das HALT an unserer Grenze nicht akzeptiert, der ist ein Angreifer. Und gegen Angriffe müsse...“"
+  },
+  "handakte_sha256": "f311a4750f7eac88e80767b35adbf4e6dde6bf8a2d4f2648cae525d5a4b84858",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

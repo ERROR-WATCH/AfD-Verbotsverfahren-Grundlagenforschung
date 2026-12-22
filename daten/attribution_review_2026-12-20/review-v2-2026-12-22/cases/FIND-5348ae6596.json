@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5348ae6596",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5348ae6596",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70993",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03508-5348ae6596",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03508.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5348ae6596",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03508.md",
+    "handakte": "70993",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5210d6130e08d6a62761b17d9e70e50948f81c0e04200526bf28be551c3c18cf",
+    "proof_block_sha256": "3359cb4057eba5dbe988420f9d35eaa5eedfb568bef12e096f58e98c38531a5b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03508.md",
+  "proof_excerpt": "Handakte 70993 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Wr müssen alle der Islam-Lobby die Stirn bieten. Die Islamisierung unseres Landes schreitet so schnell voran, nicht, weil die so stark sind, sondern weil wir so schwach sind.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70993.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70993 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „Wr müssen alle der Islam-Lobby die Stirn bieten. Die Islamisierung unseres Landes schreitet so s...“",
+    "url": "https://afd-verbot.de/beweise/70993",
+    "og:title": "AfD-Akten: Beweis #70993 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „Wr müssen alle der Islam-Lobby die Stirn bieten. Die Islamisierung unseres Landes schreitet so s...“"
+  },
+  "handakte_sha256": "315469296125a6e8bf866c2d4c0f2fe7c516f76ba6f0a01d1777bbb52a1f181a",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-0e6a948bd3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0e6a948bd3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46837",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01993-0e6a948bd3",
+    "source_medium": "Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01993.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0e6a948bd3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01993.md",
+    "handakte": "46837",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.06.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "69025c5ddea8b000221118c6508d8c6f68c8b66ef1517dfc9509377a55624e05",
+    "proof_block_sha256": "2f47cbcc998e8698e29f1ac4b8abe5a04d3a4c696829d6a66951744c6af93bd2",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01993.md",
+  "proof_excerpt": "Handakte 46837 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.06.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen. Beweisstück „Und obwohl wir uns Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächlich bereichern wollen, nicht verschließen, sagen wir doch ganz klar, dass jede Politik darauf ausgerichtet sein muss, dass das deutsche Volk in diesem Lande immer die Mehrheit stellt.“ Quelle: Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46837.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46837 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Und obwohl wir uns Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächl...“",
+    "url": "https://afd-verbot.de/beweise/46837",
+    "og:title": "AfD-Akten: Beweis #46837 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Und obwohl wir uns Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächl...“"
+  },
+  "handakte_sha256": "e278e72ec2b7f68452d7db49f7158025831a97ca2574c4a2dc60d2f54be64bc1",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 98.27,
+      "matched_text": "obwohl wir unseren Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächlich bereichern wollen, nicht verschließen, sagen wir doch ganz klar, dass jede Politik darauf ausgerichtet sein muss, dass das deutsche Volk in diesem Lande immer die Mehrheit stellt",
+      "context": "aßgeblichen Zeitpunkt, nämlich im November 2018, aufgelöst worden ist.\n\n\n306\nSchließlich bekennen sich auch weitere exponierte Repräsentanten der JA ausdrücklich zu einem völkisch-ethnischen Volksverständnis. So sprach etwa der damalige Vorsitzende des Bremer Landesverbandes Teske in einer Twitter-Nachricht unter dem Hashtag „Remigration“ vom 15. Februar 2017, der „große Austausch“ sei Wirklichkeit (Belegsammlung I, Bl. 3950, 4246).\n\n\n307\nDer damalige hessische Landesvorsitzende der JA und Abgeordnete der Fraktion der Klägerin Nolte sprach am 10. Juni 2017 auf seiner Facebook-Seite, dass die „Altparteien [...] nichts weniger als die Abschaffung unserer Nation“ betrieben (Belegsammlung I Bl. 3886). In einer Rede am 19. Juni 2017 legte er einen ethnischen Volksbegriff zugrunde:\n\n\n308\n„Man will uns anerziehen, dass Nationalität, Geschlecht und sexuelle Orientierung selbst wählbare Beliebigkeiten seien, sodass sie sich wie ein Kleidungsstil nach Trends und den Erwartungen anderer richten könnten. Es ist kein Volk von Natur aus schlicht, auch das Deutsche nicht.[...] und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns gefragt, ob wir in einem Vielvölkerstaat aufgehen wollen, und doch zahlen wir jeden Tag die Zeche für diesen Irrsinn. Dass wir zu uns selbst und unserer Kultur und unserer Nation stehen, ist erste Voraussetzung dafür, Einwanderer überhaupt erfolgreich integrieren zu können. Es ist richtig, zu sagen, dass wir nach etwas Natürlichem und ganz und gar Gesundem streben, wenn wir die deutsche Identität entkrampfen wollen. Aber das wäre noch zu kurz gegriffen. Dass wir uns unserer Identität, unseres Volkes und unseres kulturellen Erbes bewusst sind, ist unabdingbare Grundlage für einen lebensfähigen deutschen Staat.[...] und obwohl wir unseren Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächlich bereichern wollen, nicht verschließen, sagen wir doch ganz klar, dass jede Politik darauf ausgerichtet sein muss, dass das deutsche Volk in diesem Lande immer die Mehrheit stellt.“ (Gutachten I, S. 256 f., Belegsammlung I Bl. 3887-3889).\n\n\n309\nEr stellt klar, dass in seinen Augen zwischen Migranten und Deutschen ein unüberbrückbarer Unterschied liegt. Wenn er sich dagegen wendet, dass Nationalität, Geschlecht und sexuelle Orientierung selbst wählbare Beliebigkeiten seien, kann dies im Kontext mit den Beispielen Geschlecht und sexuelle Orientierung nur so verstanden werden, dass auch die Nationalität nach seiner Lesart angeboren und unveränderlich ist. Ausländern ist damit der Zugang zum deutschen Volk verwehrt.\n\n\n310\nDa damalige Landesvorsitzende in Sachsen der JA, Matthias Scholz, prangerte auf einer Kundgebung der JA am 24. März 2018 in Dresden Einwanderung als „Multikulti-Kriminalität“ an:\n\n\n311\n„Doch die Multikulti-Kriminalität ist nur ein Symptom, ein Symptom einer falschen Ideologie der Selbstaufgabe. Die Auswüchse der 68er haben unter dem Schleier der Gleichberechtigung ihren krankhaften Geist der Gleichmacherei Stück für Stück in den Geist unseres Volkes gesät. Dem Volk wird quasi von klein auf eingetrichtert, dass es gar nicht existiert. Unsere geliebte Kultur, mit all unserer Tradition und Werten soll belanglos und schlecht gemacht werden. Mit Gendermüll und Deutschlandhass soll mit aller Gewalt unsere Identität zermürbt werden. Doch wir wehren uns gegen den feuchten Traum von Claudia Roth, unser Volk gegen eine Horde von identitätsleeren Konsumenten auszutauschen.“ (Gutachten I, S. 264, Belegsammlung I Bl. 3930).\n\n\n312\nEinwanderer werden vom Redner als „identitätslose Konsumenten“ herabgewürdigt, die offenbar nicht zum Volk gehören, sondern dieses „austauschen“.\n\n\n313\nGegen jede Form der Zuwanderung sprach sich in einem Facebook-Eintrag vom 5. Juli 2018 der damalige Vorsitzende des Landesverbandes Sachsen der JA aus:\n\n\n314\n„Sprachpol",
+      "dossier_pinpoint": "Rede, Videomitschnitt auf Youtube vom 21.10.2017, Kanal: HerrTeutates"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

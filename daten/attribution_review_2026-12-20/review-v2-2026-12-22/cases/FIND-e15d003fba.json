@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-e15d003fba",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e15d003fba",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97418",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03203-e15d003fba",
+    "source_medium": "Buch: Marcus Bensmann/Correctiv, Niemand kann sagen, er hätte es nicht gewusst. Die ungeheuerlichen Pläne der",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03203.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03203.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen",
+      "local_proof_sha256": "aee063aa4aed1687445ac8386a37f148bba98a9ba265c58f15dad4e600fe1ca8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=558",
+      "catalog_page": 558,
+      "catalog_row_sha256": "35f41db3c719c6e8637b04a11a09936d253ca072b73830dbf39e4de717ce7456",
+      "catalog_quote_sha256": "aee063aa4aed1687445ac8386a37f148bba98a9ba265c58f15dad4e600fe1ca8",
+      "proof_url": "https://afd-verbot.de/beweise/97418",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e15d003fba",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03203.md",
+    "handakte": "97418",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "6db2b55f44cfc3dd9726627e935481293fc1b93167c837a33d9dac32d788821e",
+    "proof_block_sha256": "3f362ec82cd7e4eeb60b93c6832b885c481d7608356fe369c18b717903029e9b",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03203.md",
+  "proof_excerpt": "Handakte 97418 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Wer ethnische Afrikaner und Afghanen in die Regierung nimmt, macht die Regierung auch kulturell afrikanischer und afghanischer.“ Quelle: Buch: Marcus Bensmann/Correctiv, Niemand kann sagen, er hätte es nicht gewusst. Die ungeheuerlichen Pläne der AfD, S. 125",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97418.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97418 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Wer ethnische Afrikaner und Afghanen in die Regierung nimmt, macht die Regierung auch kulturell a...“",
+    "url": "https://afd-verbot.de/beweise/97418",
+    "og:title": "AfD-Akten: Beweis #97418 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Wer ethnische Afrikaner und Afghanen in die Regierung nimmt, macht die Regierung auch kulturell a...“"
+  },
+  "handakte_sha256": "88bc8aeac9477d05bffef7fd929a10e6a9de9ba38fad82df3d6ecb09f6cbbe1e",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 116,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 25,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0116.txt",
+      "image_path": null,
+      "text_sha256": "d67281b026232ca1f5be0711e344922e65da347baee021bdcc181345c2acfadd",
+      "image_sha256": "2345b8b4426f463f93c5483aee7e741c77126632c273e07dbbb24f9b41843dba",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 89.91,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

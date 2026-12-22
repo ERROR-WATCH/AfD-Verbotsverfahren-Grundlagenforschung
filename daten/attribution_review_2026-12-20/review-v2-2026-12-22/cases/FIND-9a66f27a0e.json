@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9a66f27a0e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Wild",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9a66f27a0e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30213",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00122-9a66f27a0e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00122.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9a66f27a0e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00122.md",
+    "handakte": "30213",
+    "recovered_actor_label": "Andreas Wild",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.01.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "748f4530b1880c7753f7340fed03c2c2073d98ebadcac5650db1b77c4f6b961a",
+    "proof_block_sha256": "3eb702c76f1bccfca5e0b14a79da918d3eca6b59e1b36c83dcaa35f2f7c419f2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00122.md",
+  "proof_excerpt": "Handakte 30213 In der Sache gegen Andreas Wild wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.01.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat. Beweisstück „Wir können sehr wohl unser Land schützen, dafür müssen wir allerdings unsere Grenzen sichern und sehr viele, die noch nicht so lange hier leben und sehr viele, die schon etwas länger hier leben, aber gleichwohl unsere Werte und unser Land verachten, aus unserem Land weisen. Wir brauchen entschlossene Männer, die bereit sind, für unsere Werte, unsere Menschen und unser Land mit Worten und Taten zu kämpfen. Auch angesichts der Gefahr für Leib und Leben. Polizei und Bundeswehr sind vor migrantischer Einflußnahme weitgehend zu schützen. Letztendlich ist aber jeder Bürger zur Verteidigung unseres Landes aufgerufen. Ich bin dabei.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30213.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30213 | Andreas Wild",
+    "description": "Andreas Wild sagte: „Wir können sehr wohl unser Land schützen, dafür müssen wir allerdings unsere Grenzen sichern ...“",
+    "url": "https://afd-verbot.de/beweise/30213",
+    "og:title": "AfD-Akten: Beweis #30213 | Andreas Wild",
+    "og:description": "Andreas Wild sagte: „Wir können sehr wohl unser Land schützen, dafür müssen wir allerdings unsere Grenzen sichern ...“"
+  },
+  "handakte_sha256": "3e37e156e1508753b447e63bc7a302d1142a586cf8f5799fedd5bbe61c5ce0b5",
+  "profiles": [
+    {
+      "slug": "andreas-wild",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-wild",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen."
+      },
+      "fields": {
+        "Name": "Andreas Wild",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e50ada85fccbde53c16155efa6ac55ee0031329932b08c9dbd6100c4305db826",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

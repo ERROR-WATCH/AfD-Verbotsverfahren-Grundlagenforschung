@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6550a75601",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6550a75601",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76256",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02931-6550a75601",
+    "source_medium": "Rede bei einer Kundgebung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02931.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6550a75601",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02931.md",
+    "handakte": "76256",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cac799bbf3c948c2b43a2cc1419a976d73f3428634df431d1bf1c4fa3dbb448c",
+    "proof_block_sha256": "b593d0baadbcf28ff9e243a24fd78d255a3b02ef2a769b6706be7969c3e063da",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02931.md",
+  "proof_excerpt": "Handakte 76256 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wir haben einen Fachkräftemangel, weil wir die guten Leute aus dem Land vertreiben, um Schmarotzer ins Land zu holen und die plündern unsere Sozialkassen aus.“ Quelle: Rede bei einer Kundgebung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76256.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76256 | Enrico Komning",
+    "description": "Enrico Komning sagte: „Wir haben einen Fachkräftemangel, weil wir die guten Leute aus dem Land vertreiben, um Schmarotz...“",
+    "url": "https://afd-verbot.de/beweise/76256",
+    "og:title": "AfD-Akten: Beweis #76256 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: „Wir haben einen Fachkräftemangel, weil wir die guten Leute aus dem Land vertreiben, um Schmarotz...“"
+  },
+  "handakte_sha256": "70b893d48ef5729d3899c2506e50a0b05412706dfa80a7923fe6829c29ff1933",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

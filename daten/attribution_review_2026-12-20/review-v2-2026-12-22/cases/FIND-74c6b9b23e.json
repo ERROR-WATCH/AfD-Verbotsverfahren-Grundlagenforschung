@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-74c6b9b23e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-74c6b9b23e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74188",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Anschlag auf das friedliche Miteinander der Völker",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03196-74c6b9b23e",
+    "source_medium": "Artikel auf Euronews.com vom 05.02.2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03196.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03196.md",
+      "local_preamble_categories": "Anschlag auf das friedliche Miteinander der Völker",
+      "local_proof_sha256": "ea5eb49474901af036d7b2478c32de80c5ccd8b41a8d27c62826e1ea4c8e816e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=557",
+      "catalog_page": 557,
+      "catalog_row_sha256": "2d83e7097ab43d94a32988b04ed8f8e26ffe1db7dd2fdbbf4ed31ab2472bfb34",
+      "catalog_quote_sha256": "ea5eb49474901af036d7b2478c32de80c5ccd8b41a8d27c62826e1ea4c8e816e",
+      "proof_url": "https://afd-verbot.de/beweise/74188",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-74c6b9b23e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03196.md",
+    "handakte": "74188",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "4affea2b772ce2071b3bba9b8d9a9c5800521ed755287a43091a8b37e4a24aa4",
+    "proof_block_sha256": "95606c6516cedcd6d2488fb36d51e9d72b516b97b9dfba6a3a3afd87be2d488a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03196.md",
+  "proof_excerpt": "Handakte 74188 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Anschlag auf das friedliche Miteinander der Völker. Beweisstück „Die Krim ist nicht von den Russen besetzt, sie ist jetzt wieder Teil von Russland, weil die Leute Teil von Russland sein wollen. Die meisten Leute, die wir getroffen haben, sind glücklich, wieder daheim in Russland zu sein. Das Problem sind die Sanktionen, die den Leuten das Leben erschweren.“ Quelle: Artikel auf Euronews.com vom 05.02.2018 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74188.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74188 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Die Krim ist nicht von den Russen besetzt, sie ist jetzt wieder Teil von Russland, weil die Leute...“",
+    "url": "https://afd-verbot.de/beweise/74188",
+    "og:title": "AfD-Akten: Beweis #74188 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Die Krim ist nicht von den Russen besetzt, sie ist jetzt wieder Teil von Russland, weil die Leute...“"
+  },
+  "handakte_sha256": "d781a119e6d0e359b63a30b65d64d2adf54fa6f65ca6d61175e15c3fdba7fc1c",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

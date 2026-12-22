@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-edb39367e1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 78",
+    "finding_id": "FIND-edb39367e1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60191",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02427-edb39367e1",
+    "source_medium": "OVG NRW, Urteil vom 13.05.2024, S. 78",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02427.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02427.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "c6a4b2675169c7e8789b06dc47904be13aa69b8feb7d1e99238d229906bc1bf7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=368",
+      "catalog_page": 368,
+      "catalog_row_sha256": "2dbd26799de3eb795af504a1d3c8a15e979f1cc1e3075f65f7feff4c67cdf5f4",
+      "catalog_quote_sha256": "c6a4b2675169c7e8789b06dc47904be13aa69b8feb7d1e99238d229906bc1bf7",
+      "proof_url": "https://afd-verbot.de/beweise/60191",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-edb39367e1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02427.md",
+    "handakte": "60191",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "95d8a31d009115246e1c9f9bc5ddb0769391f49674be5fc3030b424e316b4817",
+    "proof_block_sha256": "1a6e4546c1d612fd687c0153ba4ceebacc7204f1f1c1663928479f33d7056040",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02427.md",
+  "proof_excerpt": "Handakte 60191 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Einwanderung aus Afrika und dem Orient = Messerstraftaten = Tote und Verletzte = Angst im öffentlichen Raum.“ Quelle: OVG NRW, Urteil vom 13.05.2024, S. 78",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60191.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60191 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Einwanderung aus Afrika und dem Orient = Messerstraftaten = Tote und Verletzte = Angst im öffent...“",
+    "url": "https://afd-verbot.de/beweise/60191",
+    "og:title": "AfD-Akten: Beweis #60191 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Einwanderung aus Afrika und dem Orient = Messerstraftaten = Tote und Verletzte = Angst im öffent...“"
+  },
+  "handakte_sha256": "e0742302d03c41aa7c340d15af8a76fbce8be8c6ea76a20f8acef0fbe931ca0e",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 294,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 3,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0294.txt",
+      "image_path": null,
+      "text_sha256": "885d3124fb41dec5bab38fc41424a47cb67fde2e69440e91b7e9de8d8122534d",
+      "image_sha256": "e023f60b1405bd5570ed2ea2be0203d9125ee36ec9dc5970efff0b0cb88bd161",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 90.91,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

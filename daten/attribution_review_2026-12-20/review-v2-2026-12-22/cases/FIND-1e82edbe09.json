@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-1e82edbe09",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1e82edbe09",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59631",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01000-1e82edbe09",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01000.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1e82edbe09",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01000.md",
+    "handakte": "59631",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/13/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d04ad5ba2f7d184d217c7339fdc5448c71d85951d7bf2dd83f6c2e6c234697d1",
+    "proof_block_sha256": "fb9d25ba423022f9a07a4ab7b125984425e27be831effcdc390fb7514ef8fdaa",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01000.md",
+  "proof_excerpt": "Handakte 59631 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/13/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Allen 'System-Pfuschern' der 'Neuen Sozialistischen Einheitspartei Deutschlands', NSED und des politökonomisch-medialen Machtkartells sei lächelnd gesagt: 'Ihr erlebt gerade Euer blaues Wunder.' Und — Euch zur Erinnerung: Blau ist die Farbe der 'Alternative für Deutschland' “ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59631.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59631 | Martin Renner",
+    "description": "Martin Renner sagte: „Allen 'System-Pfuschern' der 'Neuen Sozialistischen Einheitspartei Deutschlands', NSED und des po...“",
+    "url": "https://afd-verbot.de/beweise/59631",
+    "og:title": "AfD-Akten: Beweis #59631 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Allen 'System-Pfuschern' der 'Neuen Sozialistischen Einheitspartei Deutschlands', NSED und des po...“"
+  },
+  "handakte_sha256": "128783aaec7dec119e13b75d4bd840a4949f7400b409e5fc7d7b7b2490e07831",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 958,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 59,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0958.txt",
+      "image_path": null,
+      "text_sha256": "ef72a4c2b69c636b0637959c37999a3e9aaeef44a3dd0b3391e823763e56081e",
+      "image_sha256": "4ad9198bed94e6594f10e204b07d4b71820fa6a76b4a3a53a3032a2e443a86c3",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 84.51,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 957,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 58,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0957.txt",
+      "image_path": null,
+      "text_sha256": "9c431d1a13a70a5c1d2411a1f9501dc236dedca78af5e0abb7b0ff97b5d2cae8",
+      "image_sha256": "626cbdeb262cfac81285ffff509029c324b9dfa8df352d0e30c9db80bf68ebef",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

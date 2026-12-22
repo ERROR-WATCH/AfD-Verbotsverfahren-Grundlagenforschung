@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-5bfedc4186",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 259",
+    "finding_id": "FIND-5bfedc4186",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53687",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01242-5bfedc4186",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 259",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01242.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5bfedc4186",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01242.md",
+    "handakte": "53687",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fd12194f99501ec7362eacf0be155cedb1314f695a459e821ee42d0b324e0862",
+    "proof_block_sha256": "64f76c6c0cf17ed9cceb84a5e67d74f9c1f2d87d3b27a88ea7f5bd68e9e2f22f",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01242.md",
+  "proof_excerpt": "Handakte 53687 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Und worauf sich das auswirkt, natürlich auf die Sozialstatistiken, [...] auch auf die polizeiliche Kriminalstatistik, denn sind diese Leute einmal eingebürgert, dann tauchen sie als ausländische Staatsbürger gar nicht mehr auf. Obwohl genau diese Leute aus dem afghanischen, irakischen, syrischen Kontext eine hohe Kriminalitätsbelastung aufweisen. Ein Vielfaches von einem deutschen Staatsbürger im Übrigen. Dadurch wird auch die Kriminalstatistik verfälscht.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 259",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53687.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53687 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Und worauf sich das auswirkt, natürlich auf die Sozialstatistiken, [...] auch auf die polizeilic...“",
+    "url": "https://afd-verbot.de/beweise/53687",
+    "og:title": "AfD-Akten: Beweis #53687 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Und worauf sich das auswirkt, natürlich auf die Sozialstatistiken, [...] auch auf die polizeilic...“"
+  },
+  "handakte_sha256": "58c8e8265beff289f0bbf3f6dfe14b46be9d6f8357b47b27102e8318f32236be",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 259,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 68,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0259.txt",
+      "image_path": null,
+      "text_sha256": "e53caba184438cee7ecf27d9491c114812e74564eac8998f2ef359ae94aad4b3",
+      "image_sha256": "9c766a6e1c1c5a86f0a123ae55ad94c90aea0f5273f73d25e8f09c3bf07ab4ae",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 258,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 67,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0258.txt",
+      "image_path": null,
+      "text_sha256": "cf7c0091db82c4cf255c0f66bfe7e9b409deae177373bf77283c5f15c07bb096",
+      "image_sha256": "de4dbef9644c41aae2cbf7f0f8b4bc3803b9ddf7fd13fa394e6d3279bd06cdc5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

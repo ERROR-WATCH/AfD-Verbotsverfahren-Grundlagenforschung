@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b1444bafd0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b1444bafd0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34187",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02739-b1444bafd0",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02739.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b1444bafd0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02739.md",
+    "handakte": "34187",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e082e805a6c9f7b7938891f4c0e7c9b4c9065398054c2070a22b8732e3806c2e",
+    "proof_block_sha256": "f739083cc2e1199911b83dfc4ff0c55f0a07bbf6f58706c246af37127312496c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02739.md",
+  "proof_excerpt": "Handakte 34187 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden. Beweisstück „Linksextremisten und Rechtsextremisten sind siamesische Zwillinge, und es gibt zwischen ihnen eine ganz große Klammer, nämlich ihren gemeinsamen Hass auf Israel und ihr Antisemitismus. Dieser Antisemismus ist kein Randphänomen gewaltbereiter Extremisten. Er kommt aus der Mitte der linksliberalen Milieus, aus linksliberalen Leitmedien und aus dem linken Kulturbetrieb. Die vergiften das gesellschaftliche Klima. Das ist der Boden, auf dem Terror wächst.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34187.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34187 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „Linksextremisten und Rechtsextremisten sind siamesische Zwillinge, und es gibt zwischen ihnen ein...“",
+    "url": "https://afd-verbot.de/beweise/34187",
+    "og:title": "AfD-Akten: Beweis #34187 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „Linksextremisten und Rechtsextremisten sind siamesische Zwillinge, und es gibt zwischen ihnen ein...“"
+  },
+  "handakte_sha256": "7111e520063063b63f727154b94e11d6eedc0bc8c46ce641e1ff305df700f1f8",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

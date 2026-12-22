@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0c950c36b7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 369",
+    "finding_id": "FIND-0c950c36b7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39396",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01043-0c950c36b7",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 369",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01043.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0c950c36b7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01043.md",
+    "handakte": "39396",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "56303ea0a375525d00dc3a16ffbe61ee034c4a67b98c3c6f1f0f2a3328e9fd87",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01043.md",
+  "proof_excerpt": "Handakte 39396 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „#Lampedusa. Es ist eine Invasion. Und anstatt Europa zu verteidigen, planen unsere Politker die Weiterleitung. vor allem nach Deutschland. Quelle: Verfassungsschutz-Gutachten April 2025, S. 369",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39396.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39396 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „#Lampedusa. Es ist eine Invasion. Und anstatt Europa zu verteidigen, planen unsere Politker die W...“",
+    "url": "https://afd-verbot.de/beweise/39396",
+    "og:title": "AfD-Akten: Beweis #39396 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „#Lampedusa. Es ist eine Invasion. Und anstatt Europa zu verteidigen, planen unsere Politker die W...“"
+  },
+  "handakte_sha256": "5e1ce30c5001385d7c0e600cad59f7045e9e5b34ffdd1d06bc640570bca2b248",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 369,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 78,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0369.txt",
+      "image_path": null,
+      "text_sha256": "a6d0529677b695e2daeb2463f60a0a2a29b2993705d4f5839033eee764f24890",
+      "image_sha256": "0e9bb258ff380a65f4a7b813d689598cce4faf87a4d76746681b7f6acde95f7d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1b4176ff5e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde / Minderheitenfeindlichkeit",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde / Minderheitenfeindlichkeit",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1b4176ff5e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94653",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Grünen hingegen wollen an der totalen Zerstörung Deutschlands durch Massenmigration festhalten. Spätestens heute weiß jeder, für welchen Wahnsinn diese Partei steht!",
+    "originaltext_auszug": "Die Grünen hingegen wollen an der totalen Zerstörung Deutschlands durch Massenmigration festhalten. Spätestens heute weiß jeder, für welchen Wahnsinn diese Partei steht!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01083-1b4176ff5e",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01083.md",
+    "thema": "Menschenwürde / Minderheitenfeindlichkeit",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1b4176ff5e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01083.md",
+    "handakte": "94653",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/26/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6de1aa5562b42494b65f198ca16c33ddbc49a673564cec8d7885ab4e8f255f26",
+    "proof_block_sha256": "4eaae8f87ec4518027554dc769d4de402f3094175038cf491f7bbc2db02561a4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01083.md",
+  "proof_excerpt": "Handakte 94653 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/26/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Grünen hingegen wollen an der totalen Zerstörung Deutschlands durch Massenmigration festhalten. Spätestens heute weiß jeder, für welchen Wahnsinn diese Partei steht!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94653.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94653 | René Springer",
+    "description": "René Springer sagte: „Die Grünen hingegen wollen an der totalen Zerstörung Deutschlands durch Massenmigration festhal...“",
+    "url": "https://afd-verbot.de/beweise/94653",
+    "og:title": "AfD-Akten: Beweis #94653 | René Springer",
+    "og:description": "René Springer sagte: „Die Grünen hingegen wollen an der totalen Zerstörung Deutschlands durch Massenmigration festhal...“"
+  },
+  "handakte_sha256": "84c7bcf767653555e3128edb8d4fdab66aafc12ddccf586c9e21e9d4fa3a79ef",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

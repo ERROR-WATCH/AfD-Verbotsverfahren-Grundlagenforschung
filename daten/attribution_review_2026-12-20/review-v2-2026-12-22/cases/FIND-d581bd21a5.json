@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d581bd21a5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 359",
+    "finding_id": "FIND-d581bd21a5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58070",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00214-d581bd21a5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 359",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00214.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d581bd21a5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00214.md",
+    "handakte": "58070",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ebe7eeab497ce9ae79911d1955f145048275dc9a55dc5ecaee0a01e0d93b8ff9",
+    "proof_block_sha256": "79bdf0205b198e3921b0e5cf9d09f0c41f22e9e6c2cbfdef50855c9d7a07386c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00214.md",
+  "proof_excerpt": "Handakte 58070 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Zahl der Sozialmigranten, die in das gelobte Land Deutschland strömen, ist in den letzten Monaten sprunghaft angestiegen. [...] Hinzu kommen noch rund 1 Millionen Flüchtlinge aus der Ukraine, von denen viele echten Schutz suchen, einige aber leider aktiven Sozialtourismus betreiben und sich am Selbstbedienungsladen der Bundesrepublik bereichern [...] Während Millionen Deutsche in diesem Winter vermutlich frieren müssen, werden die Migranten wieder von der Bundesregierung voll versorgt. Deshalb machen sich täglich tausende kulturfremde Menschen über den Balkan auf den Weg in die Bundesrepublik. [...] Die Grenzen müssen endlich dichtgemacht werden, unser Grenzschutz muss massiv verstärkt werden. [...] Wir müssen von einem Sozialparadies für Nicht-Schutzbedürftige zu einer Asylwüste werden — Festung Europa!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 359",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58070.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58070 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Die Zahl der Sozialmigranten, die in das gelobte Land Deutschland strömen, ist in den letzten Mo...“",
+    "url": "https://afd-verbot.de/beweise/58070",
+    "og:title": "AfD-Akten: Beweis #58070 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Die Zahl der Sozialmigranten, die in das gelobte Land Deutschland strömen, ist in den letzten Mo...“"
+  },
+  "handakte_sha256": "68b61caed6a2e3aac00b4a2f0ce2604a5c32231f53489899adc22228ccb91eb3",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 359,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 68,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0359.txt",
+      "image_path": null,
+      "text_sha256": "5f3f351dfb775d29fc6a3de7ea876d42f59e990588408672e0d9cc87f2cfcdd0",
+      "image_sha256": "9ba3eb58a8669713705c63f405bfe892b75e91c01f673d154306dd8838d56187",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

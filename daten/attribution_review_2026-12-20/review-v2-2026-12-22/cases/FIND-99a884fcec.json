@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-99a884fcec",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-99a884fcec",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41714",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03603-99a884fcec",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03603.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-99a884fcec",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03603.md",
+    "handakte": "41714",
+    "recovered_actor_label": "Sachsen-Anhalt Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2021",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5208e4bb50446fa01c3ed55e1e968d74632ed79304c6ad9bf9d5fd4604f247c1",
+    "proof_block_sha256": "78e68358296ecd0ca74ce08036d228acd15282354e340af399da850f83f735e9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03603.md",
+  "proof_excerpt": "Handakte 41714 In der Sache gegen Sachsen-Anhalt Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück „Wir sind, wie unsere Haushaltsanträge gezeigt haben, gewillt, auch massive Einschnitte zu vertreten. Wir wollen die Förderung des 'Impuls- Festvals' für neue Musik komplett streichen und die Landesförderung für die Theater mindestens halbieren. Eine Agitation gegen das eigene Volk muss nicht durch den Staat, der aus diesem Volk besteht, finanziert werden. In dieser Hinsicht wie auch in weiteren Punkten der kulturpolitischen Ausrichtung ist uns die kulturpolitische Wende, die Ungarn unter Viktor Orban vollzieht, Vorbild und Inspiration.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41714.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41714 | Sachsen-Anhalt Landesvorstand",
+    "description": "Sachsen-Anhalt Landesvorstand sagte: „Wir sind, wie unsere Haushaltsanträge gezeigt haben, gewillt, auch massive Einschnitte zu vertre...“",
+    "url": "https://afd-verbot.de/beweise/41714",
+    "og:title": "AfD-Akten: Beweis #41714 | Sachsen-Anhalt Landesvorstand",
+    "og:description": "Sachsen-Anhalt Landesvorstand sagte: „Wir sind, wie unsere Haushaltsanträge gezeigt haben, gewillt, auch massive Einschnitte zu vertre...“"
+  },
+  "handakte_sha256": "57a929c2454e95b0285200970efd597740f83c7efceb01564d27ee96eedafe2f",
+  "profiles": [
+    {
+      "slug": "sachsen-anhalt-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/sachsen-anhalt-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Sachsen-Anhalt Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7ac1947d050625f9145b610aaddd2c0f4903cd5962a9508128d3e9d7bec68643",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

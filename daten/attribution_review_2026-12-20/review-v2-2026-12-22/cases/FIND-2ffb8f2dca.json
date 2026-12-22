@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2ffb8f2dca",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2ffb8f2dca",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99277",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Mit der Übergriffigkeit des sogenannten Verfassungsschutzes als Regierungsbehörde hat sich dieser endgültig ins Abseits gestellt. [...] Eine derart irre gewordene Behörde kann man nicht mehr reformieren, sondern nur noch abschaffen.",
+    "originaltext_auszug": "Mit der Übergriffigkeit des sogenannten Verfassungsschutzes als Regierungsbehörde hat sich dieser endgültig ins Abseits gestellt. [...] Eine derart irre gewordene Behörde kann man nicht mehr reformieren, sondern nur noch abschaffen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00327-2ffb8f2dca",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00327.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2ffb8f2dca",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00327.md",
+    "handakte": "99277",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b9f79ae252e5fdb5368ea65ce96cc0afb5d8fb561664b9a04fb9f2a62052a440",
+    "proof_block_sha256": "f523eb90a2cc88a624692d8fea34ed622b2dcd43bf0f9a693850c60496da0696",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00327.md",
+  "proof_excerpt": "Handakte 99277 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Mit der Übergriffigkeit des sogenannten Verfassungsschutzes als Regierungsbehörde hat sich dieser endgültig ins Abseits gestellt. [...] Eine derart irre gewordene Behörde kann man nicht mehr reformieren, sondern nur noch abschaffen.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99277.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99277 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Mit der Übergriffigkeit des sogenannten Verfassungsschutzes als Regierungsbehörde hat sich dies...“",
+    "url": "https://afd-verbot.de/beweise/99277",
+    "og:title": "AfD-Akten: Beweis #99277 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Mit der Übergriffigkeit des sogenannten Verfassungsschutzes als Regierungsbehörde hat sich dies...“"
+  },
+  "handakte_sha256": "434fd63c0a0c4259be4d4f83e3a35b3e56026cda57be8c715e98ab9aa42aee4e",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

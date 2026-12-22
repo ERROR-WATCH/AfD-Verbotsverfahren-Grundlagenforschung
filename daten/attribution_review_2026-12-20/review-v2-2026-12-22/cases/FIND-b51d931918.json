@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b51d931918",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "David Eckert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b51d931918",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82741",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02909-b51d931918",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02909.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02909.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "0ef711a3caf5d18da58a85e53fcb9309546be5a84c2cc0fe9bc6060180d9af4b",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=446",
+      "catalog_page": 446,
+      "catalog_row_sha256": "5f6b25ebb7486f75372ce33e8fde82054c99fbd9d876d952325459e94c59993f",
+      "catalog_quote_sha256": "0ef711a3caf5d18da58a85e53fcb9309546be5a84c2cc0fe9bc6060180d9af4b",
+      "proof_url": "https://afd-verbot.de/beweise/82741",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b51d931918",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02909.md",
+    "handakte": "82741",
+    "recovered_actor_label": "David Eckert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d5884065ffae74ef81e87c0246fd6a639623bde1abc3ca2cb671fc0b98ad0acf",
+    "proof_block_sha256": "f52d8a6ec5322b4a227311f69de6134190c4a58491b0f67cde46efa396eb86a8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02909.md",
+  "proof_excerpt": "Handakte 82741 In der Sache gegen David Eckert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wann ist Deutschland bunt genug? Was für Menschen hat SPD Union FDP DieGrünen DieLinke nur in unser Land gelassen? Sie haben den Krieg auf unsere Straßen geholt, Terroristen in unsere Nachbarschaft geschmuggelt. Genug ist genug: deswegen AfD !!!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82741.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82741 | David Eckert",
+    "description": "David Eckert sagte: „Wann ist Deutschland bunt genug? Was für Menschen hat SPD Union FDP DieGrünen DieLinke nur in u...“",
+    "url": "https://afd-verbot.de/beweise/82741",
+    "og:title": "AfD-Akten: Beweis #82741 | David Eckert",
+    "og:description": "David Eckert sagte: „Wann ist Deutschland bunt genug? Was für Menschen hat SPD Union FDP DieGrünen DieLinke nur in u...“"
+  },
+  "handakte_sha256": "7a6835b1fda58ff8e986e39907703bf2441c5f1c671259e323dfd4dbaf2cff10",
+  "profiles": [
+    {
+      "slug": "david-eckert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen David Eckert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen.",
+        "url": "https://afd-verbot.de/personen/david-eckert",
+        "og:title": "AfD-Verbot: Beweise gegen David Eckert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen."
+      },
+      "fields": {
+        "Name": "David Eckert",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bbd7d6888b072bf5fdcd6801d3d8bf310468240369e397da613e6bbf20b81fb7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

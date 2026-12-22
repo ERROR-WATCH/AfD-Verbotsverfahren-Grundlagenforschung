@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1f08a9e698",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1f08a9e698",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30661",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01353-1f08a9e698",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01353.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1f08a9e698",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01353.md",
+    "handakte": "30661",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bbdda275eb0b7e6505857d9c34d309dcda5a544fb82b39ca88a370046911066a",
+    "proof_block_sha256": "a8bd68c4b9fa81b08973f986eb2dba0570a9a1eb06692f2e5606401904823d4f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01353.md",
+  "proof_excerpt": "Handakte 30661 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „** MERKEL endlich vor Gericht ** Leute, wir werden sowas von ver… dummt und das mit einer Dreistigkeit. Das ist eine Verhöhnung des ganzen Volkes ! Bitte – tut mir den einzigen Gefallen und wählt diese Verräter und Versager endlich ab.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30661.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30661 | Christina Baum",
+    "description": "Christina Baum sagte: „** MERKEL endlich vor Gericht ** Leute, wir werden sowas von ver…dummt und das mit einer Dreist...“",
+    "url": "https://afd-verbot.de/beweise/30661",
+    "og:title": "AfD-Akten: Beweis #30661 | Christina Baum",
+    "og:description": "Christina Baum sagte: „** MERKEL endlich vor Gericht ** Leute, wir werden sowas von ver…dummt und das mit einer Dreist...“"
+  },
+  "handakte_sha256": "e11d2119ccfe2c10a0650504c3b6c51429e2fc2d9816a4a8f833ea8356ab4c25",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

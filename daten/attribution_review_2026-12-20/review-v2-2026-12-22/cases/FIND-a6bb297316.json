@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a6bb297316",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Keuter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a6bb297316",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75638",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01718-a6bb297316",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01718.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a6bb297316",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01718.md",
+    "handakte": "75638",
+    "recovered_actor_label": "Stefan Keuter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b21491fd771603d104520232ba39841bd99d76f18558e785c785a0d059cc3724",
+    "proof_block_sha256": "d6751141864500341634f52a76b86a253837781bf7e5e67b8eb5934f0705d972",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01718.md",
+  "proof_excerpt": "Handakte 75638 In der Sache gegen Stefan Keuter wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „In vielen Mainstream-Medien ist dieses Egebnis als großer Kampf gegen Rechts gefeiert worden. Der Kanzlerin ist noch zugejubelt worden für ihre klaren Worte. Ich finde, [das ist] eine Katastrophe, und ich sage ihnen ganz ehrlich, ich fange an, den Faschismus in der deutschen Geschichte zu verstehen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75638.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75638 | Stefan Keuter",
+    "description": "Stefan Keuter sagte: „In vielen Mainstream-Medien ist dieses Egebnis als großer Kampf gegen Rechts gefeiert worden. De...“",
+    "url": "https://afd-verbot.de/beweise/75638",
+    "og:title": "AfD-Akten: Beweis #75638 | Stefan Keuter",
+    "og:description": "Stefan Keuter sagte: „In vielen Mainstream-Medien ist dieses Egebnis als großer Kampf gegen Rechts gefeiert worden. De...“"
+  },
+  "handakte_sha256": "0e43ae9578bf130aee3143dc3f9477841e1e6a59ea53aec5f99e993ccb4771ad",
+  "profiles": [
+    {
+      "slug": "stefan-keuter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Keuter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Keuter belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-keuter",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Keuter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Keuter belegen."
+      },
+      "fields": {
+        "Name": "Stefan Keuter",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "606e015804f1ebdbf87d7305516f02152958504874a42ef2acf672dd9430cd74",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

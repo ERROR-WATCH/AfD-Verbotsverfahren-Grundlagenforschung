@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8887a9843d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8887a9843d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33219",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Glorifizierung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00767-8887a9843d",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00767.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Glorifizierung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8887a9843d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00767.md",
+    "handakte": "33219",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.07.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "f47b2d9e2ed52667f50d528bed1451f14124b3a8435c2747229809c05d7d4265",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00767.md",
+  "proof_excerpt": "Handakte 33219 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.07.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Glorifizierung der NS-Verbrechen. Beweisstück Teilte in einem internen AfD-Chat ein Foto der Leibstandarte SS Adolf Hitler mit der Aufschrift „Ein schwarzer Block ist nicht grundsätzlich scheiße“. Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33219.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33219 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: Teilte in einem internen AfD-Chat ein Foto der Leibstandarte SS Adolf Hitler mit der Aufschrift „E...“",
+    "url": "https://afd-verbot.de/beweise/33219",
+    "og:title": "AfD-Akten: Beweis #33219 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: Teilte in einem internen AfD-Chat ein Foto der Leibstandarte SS Adolf Hitler mit der Aufschrift „E...“"
+  },
+  "handakte_sha256": "f00de13fa5dbdad4cd46a90ee92d52cdae9af0fe9569abe844811928bdcc7cf9",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

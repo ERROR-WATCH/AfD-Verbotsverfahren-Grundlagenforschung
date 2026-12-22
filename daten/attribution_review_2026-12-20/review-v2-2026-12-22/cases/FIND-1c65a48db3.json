@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1c65a48db3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1c65a48db3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50647",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01977-1c65a48db3",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01977.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1c65a48db3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01977.md",
+    "handakte": "50647",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b56c7f4dc16b1ccb1927e627c75083470b87f2005d228652bbfb3a21d20a27e5",
+    "proof_block_sha256": "f16169ab6f94b8114cabcb0f4b483370d81ad960d0ee7e172f8e0654541f7c57",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01977.md",
+  "proof_excerpt": "Handakte 50647 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen. Beweisstück „Fakt ist, dass der Migrationspakt, Grenzöffnung, unterlassene Abschiebungen, erleichterte Einbürgerungen allesamt Maßnahmen darstellen, die einem einzigen politischen Ziel entsprechen; nämlich die niedrigen Geburtenraten Deutschlands nicht mit einer besseren Familienpolitik zu korrigieren, sondern mit Migranten aufzustocken und zu diesem Zweck die Identität unseres Landes zu verändern.“ Quelle: X.com",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50647.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50647 | René Springer",
+    "description": "René Springer sagte: „Fakt ist, dass der Migrationspakt, Grenzöffnung, unterlassene Abschiebungen, erleichterte Einbü...“",
+    "url": "https://afd-verbot.de/beweise/50647",
+    "og:title": "AfD-Akten: Beweis #50647 | René Springer",
+    "og:description": "René Springer sagte: „Fakt ist, dass der Migrationspakt, Grenzöffnung, unterlassene Abschiebungen, erleichterte Einbü...“"
+  },
+  "handakte_sha256": "3e5319594007db647f6618940fdb53595ea5fc39941d64c9c3d593ead2f30bbd",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

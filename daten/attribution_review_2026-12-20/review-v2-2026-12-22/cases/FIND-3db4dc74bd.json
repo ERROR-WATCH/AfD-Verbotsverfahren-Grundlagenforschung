@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3db4dc74bd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 236",
+    "finding_id": "FIND-3db4dc74bd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21076",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00426-3db4dc74bd",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 236",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00426.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3db4dc74bd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00426.md",
+    "handakte": "21076",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "805a6d82e89cfcd718e7918b9e1aa9154e0380b1630c7a6996d520fa370bca4e",
+    "proof_block_sha256": "8864cce6cdd98f9fb6d4d7ebe5acc15c5180374fa2214ee36982fa68656c59a7",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00426.md",
+  "proof_excerpt": "Handakte 21076 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der deutsche Untertan, ausgedünnt ausgeplündert, entrechtet und verhöhnt, malocht doch gerne bald bis 80, um seine ewigliche historische Schuld in ewiger Sippenhaft zu sühnen und unsere über zig sichere Länder ins Sozialstaatsparadies Illegal eingereisten Säulenheiligen des Deutschland zersetzenden Kartells zu alimentieren. [...] Diese Kultur- und Staatszersetzer an der Macht setzen aber in ihrer Umsiedlungspolitik noch einen drauf, die sie als Lakaien umzusetzen haben, nämlich die Aufnahme von ganz Kalkutta. möglicherweise damit der Souverän bald Arabisch spricht, Moslem ist und sich einen neuen Staat im Siedngsgebiet für die Dritte Welt aufbauen kann und die Souveränität und Identität es deutschen Volkes historisch ad acta legt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 236",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21076.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21076 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Der deutsche Untertan, ausgedünnt ausgeplündert, entrechtet und verhöhnt, malocht doch gerne b...“",
+    "url": "https://afd-verbot.de/beweise/21076",
+    "og:title": "AfD-Akten: Beweis #21076 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Der deutsche Untertan, ausgedünnt ausgeplündert, entrechtet und verhöhnt, malocht doch gerne b...“"
+  },
+  "handakte_sha256": "60cdbdcb40ae189ed380051d7e95d693ff292d20136c5c316df52007ee72a744",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 236,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 45,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0236.txt",
+      "image_path": null,
+      "text_sha256": "db1458b40f2559a1c741c3625dd2031e52d7bedf85b3b336c2486ce7a11a5adb",
+      "image_sha256": "9692192c2e52a5c8dc863cde7510308c11d061e8951042a6e71b68278219aa8d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

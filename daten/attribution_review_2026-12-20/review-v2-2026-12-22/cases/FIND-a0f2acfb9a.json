@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a0f2acfb9a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Scholz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a0f2acfb9a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75039",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00092-a0f2acfb9a",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00092.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a0f2acfb9a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00092.md",
+    "handakte": "75039",
+    "recovered_actor_label": "Matthias Scholz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9b1f7b2d20b2c3916648524ebc821bb0f6d97e6f707b7433cbdfc02167b8b101",
+    "proof_block_sha256": "93f1cba47d5cbd111e101eb6ba0acbdd3fb059ceb844cc66b37450e8ffcd1196",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00092.md",
+  "proof_excerpt": "Handakte 75039 In der Sache gegen Matthias Scholz wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust, Rechtsextremismus. Beweisstück „Die Medien werden immer lachhafter. Nun ist Vogelschiss eine Verharmlosung. Natürlich sind die widerlichen Taten des NS-Regimes auf gut deutsch Scheiße. Gauland, die gesamte AfD + JA und auch ich wollen nie wieder solche Zeiten erleben. Im Vergleich zu 2.000 Jahren deutscher Geschichte ist das aber ein Vogelschiss. Wir müssen unser Geschichtsbild endlich wieder auf die gesamte Geschichte ausweiten und nicht nur auf die 12 dunkelsten Jahre. #Schuldkultbeenden #Vogelschiss #Gauland #Bundeskongress #JungeAlternative.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75039.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75039 | Matthias Scholz",
+    "description": "Matthias Scholz sagte: „Die Medien werden immer lachhafter. Nun ist Vogelschiss eine Verharmlosung. Natürlich sind die w...“",
+    "url": "https://afd-verbot.de/beweise/75039",
+    "og:title": "AfD-Akten: Beweis #75039 | Matthias Scholz",
+    "og:description": "Matthias Scholz sagte: „Die Medien werden immer lachhafter. Nun ist Vogelschiss eine Verharmlosung. Natürlich sind die w...“"
+  },
+  "handakte_sha256": "80941de0d0b18b26c5d20af10c83af1ddd7d2949cbd6ff2a80a20c65ecc49734",
+  "profiles": [
+    {
+      "slug": "matthias-scholz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Scholz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Scholz belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-scholz",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Scholz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Scholz belegen."
+      },
+      "fields": {
+        "Name": "Matthias Scholz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8c4a57d94b69ab3fb10e5551428dc9893cb995a692d843aaeabaec4eb47285a5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

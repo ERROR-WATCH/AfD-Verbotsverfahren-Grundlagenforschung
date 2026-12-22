@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f6621bb8cf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Maier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f6621bb8cf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36791",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03587-f6621bb8cf",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03587.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f6621bb8cf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03587.md",
+    "handakte": "36791",
+    "recovered_actor_label": "Jens Maier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c5efd87e298a4d99769732321e548b8de1b2d946c0234af1326db62351bb05f7",
+    "proof_block_sha256": "2c3238f427152f4daf91dd9de1b3787ab43499fd3656e9f6e980a04dd9706daa",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03587.md",
+  "proof_excerpt": "Handakte 36791 In der Sache gegen Jens Maier wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Und ich bin sicher, dass diese Entscheidung des Bundesvorstands vor keinem Gericht Bestand haben wird. Und dann ist Andreas Kalbitz wieder da, liebe Freunde, und dann gehen wir unseren erfolgreichen Weg weiter.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36791.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36791 | Jens Maier",
+    "description": "Jens Maier sagte: „Und ich bin sicher, dass diese Entscheidung des Bundesvorstands vor keinem Gericht Bestand haben ...“",
+    "url": "https://afd-verbot.de/beweise/36791",
+    "og:title": "AfD-Akten: Beweis #36791 | Jens Maier",
+    "og:description": "Jens Maier sagte: „Und ich bin sicher, dass diese Entscheidung des Bundesvorstands vor keinem Gericht Bestand haben ...“"
+  },
+  "handakte_sha256": "b28dbd380d9ced3cbdda667175f0a387d372a2fada8ed828afe889ad52bc0933",
+  "profiles": [
+    {
+      "slug": "jens-maier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen.",
+        "url": "https://afd-verbot.de/personen/jens-maier",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen."
+      },
+      "fields": {
+        "Name": "Jens Maier",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9da09497fc8860d33c3167a48b16a85a820c5d0f337280e306c70210e0cef6b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

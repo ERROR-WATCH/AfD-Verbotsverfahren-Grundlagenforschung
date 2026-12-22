@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-17e05d1201",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Wippel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-17e05d1201",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56211",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03523-17e05d1201",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03523.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-17e05d1201",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03523.md",
+    "handakte": "56211",
+    "recovered_actor_label": "Sebastian Wippel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "940a837b9dada764472bf3e036a8c063542718868747c1582e27b5d1954dc378",
+    "proof_block_sha256": "469aeb57426f1c3e18a109666f9efe970a592f137156214b8ea6ccee15373c51",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03523.md",
+  "proof_excerpt": "Handakte 56211 In der Sache gegen Sebastian Wippel wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot. Beweisstück „Grund ist jedoch auch der Abschiebeleitfaden, der auch weiterhin eine Vielzahl unnötiger Hindernisse bei Abschiebungen aufbaut – so etwa auch, dass abschiebepflichtige Familien auf Antrag gemeinsam abgeschoben werden müssen. Hier gibt es einiges an Potential zum Nachbessern, um diese stetig wachsende Zahl endlich sinken zu lassen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56211.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56211 | Sebastian Wippel",
+    "description": "Sebastian Wippel sagte: „Grund ist jedoch auch der Abschiebeleitfaden, der auch weiterhin eine Vielzahl unnötiger Hindern...“",
+    "url": "https://afd-verbot.de/beweise/56211",
+    "og:title": "AfD-Akten: Beweis #56211 | Sebastian Wippel",
+    "og:description": "Sebastian Wippel sagte: „Grund ist jedoch auch der Abschiebeleitfaden, der auch weiterhin eine Vielzahl unnötiger Hindern...“"
+  },
+  "handakte_sha256": "4e02d46f5f1f421755c9fe99b839e40418fda7cb680b43bd254e950bead2727d",
+  "profiles": [
+    {
+      "slug": "sebastian-wippel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-wippel",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Wippel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a5f20d4753bd4006da48beca365fc870c0e315907e9d1d2e6aaadd88e7cb9736",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9823c81301",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Bessin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9823c81301",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91616",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02781-9823c81301",
+    "source_medium": "Rede bei einer Kundgebung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02781.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9823c81301",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02781.md",
+    "handakte": "91616",
+    "recovered_actor_label": "Birgit Bessin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2168c8101dfe5f756883eb51dfa74c9849692dd3bafe0d494227d147659b34e7",
+    "proof_block_sha256": "1ff8b10693634d47557f972508e7144bed537332c02acd4cc3d43e10544b74c0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02781.md",
+  "proof_excerpt": "Handakte 91616 In der Sache gegen Birgit Bessin wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen. Beweisstück „Von allen Einreisenden ohne Aufenthaltstitel sind Bargeld, Geldkarten, Kreditkarten und Wertgegenstände einzuziehen und erst mit der Vollziehung der Abschiebung wieder auszuhändigen. Und die Kosten der Unterbringung und Zurückführung sind auch von ihnen zu tragen.“ Quelle: Rede bei einer Kundgebung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91616.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91616 | Birgit Bessin",
+    "description": "Birgit Bessin sagte: „Von allen Einreisenden ohne Aufenthaltstitel sind Bargeld, Geldkarten, Kreditkarten und Wertgegen...“",
+    "url": "https://afd-verbot.de/beweise/91616",
+    "og:title": "AfD-Akten: Beweis #91616 | Birgit Bessin",
+    "og:description": "Birgit Bessin sagte: „Von allen Einreisenden ohne Aufenthaltstitel sind Bargeld, Geldkarten, Kreditkarten und Wertgegen...“"
+  },
+  "handakte_sha256": "bca34786500041d5a893e9a7596a43897f396b7edddacdd3aa6c02cf25c32ed6",
+  "profiles": [
+    {
+      "slug": "birgit-bessin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-bessin",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen."
+      },
+      "fields": {
+        "Name": "Birgit Bessin",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8627d9fd082bbd2db2bb4f6f1a7b1a502b3bb28bef01999daa7b12070467de66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

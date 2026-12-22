@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e70b1c1d01",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e70b1c1d01",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93989",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03395-e70b1c1d01",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03395.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e70b1c1d01",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03395.md",
+    "handakte": "93989",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Januar 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "646812af834a3a17acc5b5a14e2077e0992d7a216fef19dd5bbeb863b000132a",
+    "proof_block_sha256": "cf4128addf56d2fce0226069aaa9b0c851479557643e9efbfc066e6a6444ffac",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03395.md",
+  "proof_excerpt": "Handakte 93989 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im Januar 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit. Beweisstück „Wir sehe die Gefahr, dass durch gezielte ideologiebasierte Bundeszuwendungen Abhängigkeiten entstehen, die wir im Bereich der Kunst und der Kultur nicht haben wollen. Über die Jahre wird so ein angepasstes, politische korrektes Justemilieu entstehen, dessen nachhaltiges wirtschaftliches Überleben von den richtigen politisch- adminstrativen Kontakten und den dargebrachten Fördertöpfen des Bundes abhängig ist. Das aber braucht niemand.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93989.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93989 | Martin Renner",
+    "description": "Martin Renner sagte: „Wir sehe die Gefahr, dass durch gezielte ideologiebasierte Bundeszuwendungen Abhängigkeiten ents...“",
+    "url": "https://afd-verbot.de/beweise/93989",
+    "og:title": "AfD-Akten: Beweis #93989 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Wir sehe die Gefahr, dass durch gezielte ideologiebasierte Bundeszuwendungen Abhängigkeiten ents...“"
+  },
+  "handakte_sha256": "32a1260d0e82c159e069f89689da30c3d07e9cbb1d877d65f535e62141d79f9e",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

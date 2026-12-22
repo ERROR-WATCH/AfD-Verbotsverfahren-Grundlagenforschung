@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-db2eba57de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-db2eba57de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "51210",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00435-db2eba57de",
+    "source_medium": "Interview in la Repubblica",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00435.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-db2eba57de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00435.md",
+    "handakte": "51210",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d2162001c2cc1ca1fa9ac9ca7589f2945000a11d5ad76f44cb549d113f172eff",
+    "proof_block_sha256": "13360150d910963dc0d4486ca4f0b99ef908772b23b5f08b0ae61a1a3595fcf9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00435.md",
+  "proof_excerpt": "Handakte 51210 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen. Beweisstück „Sie werden in jeder Familie einen finden, der Unsinn gemacht hat. Ich weiß, dass gerade bei den 900.000 Leuten, die am Ende in der SS waren, waren auch viele einfache Bauern dabei. Aber ich werde jetzt nicht sagen, wenn jemand von 900.000 Soldaten am Ende die falsche Uniform getragen hat, dass er automatisch deshalb zum Kriminellen wird. So weit gehe ich nicht.“ Quelle: Interview in la Repubblica Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/51210.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #51210 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Sie werden in jeder Familie einen finden, der Unsinn gemacht hat. Ich weiß, dass gerade bei den ...“",
+    "url": "https://afd-verbot.de/beweise/51210",
+    "og:title": "AfD-Akten: Beweis #51210 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Sie werden in jeder Familie einen finden, der Unsinn gemacht hat. Ich weiß, dass gerade bei den ...“"
+  },
+  "handakte_sha256": "f13828d481a4e07d36b3c926ca58f954f9ffaca9b5a2fee87968f3204c526fd2",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

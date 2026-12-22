@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-095cfd5e09",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Uwe Schulz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-095cfd5e09",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62997",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01954-095cfd5e09",
+    "source_medium": "Facebook, interne Gruppe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01954.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-095cfd5e09",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01954.md",
+    "handakte": "62997",
+    "recovered_actor_label": "Uwe Schulz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "55b5d60be3d261e8c21107bc2e351570e5edd7df758dce6f8d84742d2f3fa52c",
+    "proof_block_sha256": "bbdc7d6568b2ab5a9d6a79ce0ef7f04a82935d40cae56fe1fad7aa30d18deb90",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01954.md",
+  "proof_excerpt": "Handakte 62997 In der Sache gegen Uwe Schulz wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Tja, auch wenn es Schlafmichel noch nicht wahrhaben will, wir sind im Krieg. Sogar im heimeligen Südtirol .... Der Kampf gegen die mitteleuropäisch-indigene Gesellschaft ist im Gange.“ Quelle: Facebook, interne Gruppe",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62997.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62997 | Uwe Schulz",
+    "description": "Uwe Schulz sagte: „Tja, auch wenn es Schlafmichel noch nicht wahrhaben will, wir sind im Krieg. Sogar im heimeligen ...“",
+    "url": "https://afd-verbot.de/beweise/62997",
+    "og:title": "AfD-Akten: Beweis #62997 | Uwe Schulz",
+    "og:description": "Uwe Schulz sagte: „Tja, auch wenn es Schlafmichel noch nicht wahrhaben will, wir sind im Krieg. Sogar im heimeligen ...“"
+  },
+  "handakte_sha256": "cf0d1ab1dae858f7c0e758ad045f17cf437ea10059746ebbdf7992aaf58951d1",
+  "profiles": [
+    {
+      "slug": "uwe-schulz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Uwe Schulz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Schulz belegen.",
+        "url": "https://afd-verbot.de/personen/uwe-schulz",
+        "og:title": "AfD-Verbot: Beweise gegen Uwe Schulz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Schulz belegen."
+      },
+      "fields": {
+        "Name": "Uwe Schulz",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bf24afd4a205c33b0b025234c99f432d52fd30e1d8b2c83ba4426237e9ee506e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

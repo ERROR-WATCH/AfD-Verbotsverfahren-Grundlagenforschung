@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7f6ed4b674",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7f6ed4b674",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90477",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00131-7f6ed4b674",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00131.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7f6ed4b674",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00131.md",
+    "handakte": "90477",
+    "recovered_actor_label": "Thomas Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.08.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "325621551db439c00b2ad5841fb21f1efeb107f59f413a38a04382551d5638e6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00131.md",
+  "proof_excerpt": "Handakte 90477 In der Sache gegen Thomas Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.08.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Über Geflüchtete, die über das Mittelmeer nach Europa kommen: „Loch nei und gut isch.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90477.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90477 | Thomas Schmidt",
+    "description": "Thomas Schmidt sagte: Über Geflüchtete, die über das Mittelmeer nach Europa kommen: „Loch nei und gut isch.“",
+    "url": "https://afd-verbot.de/beweise/90477",
+    "og:title": "AfD-Akten: Beweis #90477 | Thomas Schmidt",
+    "og:description": "Thomas Schmidt sagte: Über Geflüchtete, die über das Mittelmeer nach Europa kommen: „Loch nei und gut isch.“"
+  },
+  "handakte_sha256": "9d8442c0e092293319621573996ab162e2472628d0c4f9ec350505f48c9292f8",
+  "profiles": [
+    {
+      "slug": "thomas-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Thomas Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5bb9a6f7a49254cf70396e3b05c85c4f95b0913fe01c89211561ea362e2d844b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

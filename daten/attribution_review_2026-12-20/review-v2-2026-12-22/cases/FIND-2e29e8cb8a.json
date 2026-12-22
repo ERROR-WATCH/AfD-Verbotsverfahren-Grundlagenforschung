@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2e29e8cb8a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2e29e8cb8a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55315",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01056-2e29e8cb8a",
+    "source_medium": "YouTube-Kanal: Deutschland Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01056.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2e29e8cb8a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01056.md",
+    "handakte": "55315",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2d85f61153080e9dce7ca50f318b2a4f08c51d1b1e9ce96372cb2f63f17e8620",
+    "proof_block_sha256": "32cb80861a301e7bc8686d9bb90b54aab09d3f19334878252881f738d1ea48e9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01056.md",
+  "proof_excerpt": "Handakte 55315 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Schlimmer als es das Holzpferd für Troja je war, ist der Migrationskult für Deutschland. Und es hilft erfahrungsgemäß auch nicht, wenn man alle Täter und Integrationswilligen mit der deutschen Staatsbürgerschaft bewirft. Klar, das bereinigt zwar die Kriminalstatistiken, aber die Problematik blebt natürlich bestehen. [...] Ich persönlich verachte diese 'Deutschland-verrecke-Ideologie', die hinter dem steht, und ich verachte eine Regierung, die genau nach dieser Ideologie zum Schaden des deutschen Volkes, entgegen ihres Amtseide handelt.“ Quelle: YouTube-Kanal: Deutschland Kurier",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55315.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55315 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Schlimmer als es das Holzpferd für Troja je war, ist der Migrationskult für Deutschland. Und es...“",
+    "url": "https://afd-verbot.de/beweise/55315",
+    "og:title": "AfD-Akten: Beweis #55315 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Schlimmer als es das Holzpferd für Troja je war, ist der Migrationskult für Deutschland. Und es...“"
+  },
+  "handakte_sha256": "03aa85859963c3f6cc5febb0074d8cc6d1439142ae754d803b4792426c919afb",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

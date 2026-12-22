@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3cd389e20b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Volker Richter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3cd389e20b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23783",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03139-3cd389e20b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03139.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3cd389e20b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03139.md",
+    "handakte": "23783",
+    "recovered_actor_label": "Volker Richter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/4/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "25b147398391350f66472360f84c75eed3a708b09bcba425fdaa91d48cbdc55f",
+    "proof_block_sha256": "0f74297ab86c5725e78ef220e0f62e04b9eddbe8ddaa98e809564627b5c49109",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03139.md",
+  "proof_excerpt": "Handakte 23783 In der Sache gegen Volker Richter wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/4/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Sie haben Schützenhilfe von der vierten Macht im Staat, welche sich nicht als freie und unabhängige Journalisten begreifen, sondern ihre persönliche politische Meinung in einer Form des Erziehungsjournalismus zu Tage bringen, die jeder Beschreibung spottet.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23783.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23783 | Volker Richter",
+    "description": "Volker Richter sagte: „Sie haben Schützenhilfe von der vierten Macht im Staat, welche sich nicht als freie und unabhän...“",
+    "url": "https://afd-verbot.de/beweise/23783",
+    "og:title": "AfD-Akten: Beweis #23783 | Volker Richter",
+    "og:description": "Volker Richter sagte: „Sie haben Schützenhilfe von der vierten Macht im Staat, welche sich nicht als freie und unabhän...“"
+  },
+  "handakte_sha256": "da676d308d15e812cebb78757a01937ee87e804dd9504ff134dbc642fe417d30",
+  "profiles": [
+    {
+      "slug": "volker-richter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Volker Richter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Volker Richter belegen.",
+        "url": "https://afd-verbot.de/personen/volker-richter",
+        "og:title": "AfD-Verbot: Beweise gegen Volker Richter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Volker Richter belegen."
+      },
+      "fields": {
+        "Name": "Volker Richter",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "562a750b8bb2ad16218a32821bb812ab337abfe9c7e13fcf7f5b2866e3aaa768",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

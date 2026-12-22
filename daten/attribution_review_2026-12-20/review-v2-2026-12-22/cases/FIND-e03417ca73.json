@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e03417ca73",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e03417ca73",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58049",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01703-e03417ca73",
+    "source_medium": "Yotube, Kanal: Gottfied Curio",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01703.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e03417ca73",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01703.md",
+    "handakte": "58049",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d889eea2b7eeee3cff72794d9cfb9b58c121817ddb88c52c2f749732acaa3556",
+    "proof_block_sha256": "f025d954fe59d07ab551143ce0e1778ef80fe483dfe2f709fee10841290052fb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01703.md",
+  "proof_excerpt": "Handakte 58049 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Wieder will Steinmeier die an sich schon der deutschen Bevölkerung willkürlich implementierten Kriegsschuldgefühle benutzen als aktiven politischen Zwangshebel und Moralknebel für eine Herrschaft des europäischen Auslands, Brüssel über Deutschland, eine beispiellose parteipolitische Instrumentalisierung des verbrecherischen Krieges und seiner grausamen Folgen.“ Quelle: Yotube, Kanal: Gottfied Curio",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58049.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58049 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Wieder will Steinmeier die an sich schon der deutschen Bevölkerung willkürlich implementierten ...“",
+    "url": "https://afd-verbot.de/beweise/58049",
+    "og:title": "AfD-Akten: Beweis #58049 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Wieder will Steinmeier die an sich schon der deutschen Bevölkerung willkürlich implementierten ...“"
+  },
+  "handakte_sha256": "85b40a660782d1a3503cc1cac19276353bbebd429591783bab5dbcdc8333e887",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

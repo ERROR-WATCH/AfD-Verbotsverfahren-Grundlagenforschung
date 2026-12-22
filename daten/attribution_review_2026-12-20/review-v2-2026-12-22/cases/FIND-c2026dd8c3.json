@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c2026dd8c3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roman Reusch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c2026dd8c3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22897",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02357-c2026dd8c3",
+    "source_medium": "Interview auf Spiegel online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02357.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c2026dd8c3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02357.md",
+    "handakte": "22897",
+    "recovered_actor_label": "Roman Reusch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.05.2007",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6b38b469a564a36ee2d3daf87cfad428abd591ddbda6f7b8f4241cd6b658f944",
+    "proof_block_sha256": "c7db85ee3e41660f223fa4931b668c50a4eeb288c2e0ba439af409b0625c4ada",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02357.md",
+  "proof_excerpt": "Handakte 22897 In der Sache gegen Roman Reusch wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.05.2007 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „...doch wir sollten alles tun, um diese Kriminalität von hier wieder zu entfernen.“ Quelle: Interview auf Spiegel online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22897.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22897 | Roman Reusch",
+    "description": "Roman Reusch sagte: „...doch wir sollten alles tun, um diese Kriminalität von hier wieder zu entfernen.“",
+    "url": "https://afd-verbot.de/beweise/22897",
+    "og:title": "AfD-Akten: Beweis #22897 | Roman Reusch",
+    "og:description": "Roman Reusch sagte: „...doch wir sollten alles tun, um diese Kriminalität von hier wieder zu entfernen.“"
+  },
+  "handakte_sha256": "c41a31ab54f5e9cd71a71cf9ae474cddc96e40d17809ecb638aba9dff5900376",
+  "profiles": [
+    {
+      "slug": "roman-reusch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen.",
+        "url": "https://afd-verbot.de/personen/roman-reusch",
+        "og:title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen."
+      },
+      "fields": {
+        "Name": "Roman Reusch",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3a1302ec83475ae0b4076651b8cc8ffa2b4ff4603b4ef21fe31c6b345e3647d6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

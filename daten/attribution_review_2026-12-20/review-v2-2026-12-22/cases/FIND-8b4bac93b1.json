@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8b4bac93b1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dieter Görnert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8b4bac93b1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80982",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00650-8b4bac93b1",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00650.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8b4bac93b1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00650.md",
+    "handakte": "80982",
+    "recovered_actor_label": "Dieter Görnert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.05.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3d2b6cd7e97608f88ee1f8989301006f2f34d1ebed0fd446b18937b35833458b",
+    "proof_block_sha256": "6370490874b0ecae9cb0fdb9a6ef420b98e6358241332af954700314fba01f38",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00650.md",
+  "proof_excerpt": "Handakte 80982 In der Sache gegen Dieter Görnert wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.05.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Am besten das Pack zurück nach Afrika prügeln.“ Quelle: Twitter Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80982.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80982 | Dieter Görnert",
+    "description": "Dieter Görnert sagte: „Am besten das Pack zurück nach Afrika prügeln.“",
+    "url": "https://afd-verbot.de/beweise/80982",
+    "og:title": "AfD-Akten: Beweis #80982 | Dieter Görnert",
+    "og:description": "Dieter Görnert sagte: „Am besten das Pack zurück nach Afrika prügeln.“"
+  },
+  "handakte_sha256": "b79e8b37088500de8ce0179944bf319ae8a549319e865a338e313a9aef7845f4",
+  "profiles": [
+    {
+      "slug": "dieter-goernert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dieter Görnert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Görnert belegen.",
+        "url": "https://afd-verbot.de/personen/dieter-goernert",
+        "og:title": "AfD-Verbot: Beweise gegen Dieter Görnert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Görnert belegen."
+      },
+      "fields": {
+        "Name": "Dieter Görnert",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "4a9a1d10d071e27b5b3724ea916a9a2d467843be4a1dcf844808cd3a184c5996",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

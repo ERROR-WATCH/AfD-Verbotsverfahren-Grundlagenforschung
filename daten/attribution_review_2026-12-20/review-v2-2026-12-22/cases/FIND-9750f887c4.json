@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9750f887c4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hansjörg Müller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 397",
+    "finding_id": "FIND-9750f887c4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99579",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus und Verschweigen der Menschheitsverbrechen des Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00396-9750f887c4",
+    "source_medium": "Scheindemokratie S.397",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00396.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00396.md",
+      "local_preamble_categories": "Rechtsextremismus, Verschweigen der Menschheitsverbrechen des Nationalsozialismus",
+      "local_proof_sha256": "a90b21e5d8d3e9f9263c58d1cf330e358b11778b12aec406525afba997573eb7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=26",
+      "catalog_page": 26,
+      "catalog_row_sha256": "3d6e6e24c764d7dd48424ff35e36f0ed5ea9c0cbbb18de0f721a98ad8cfde4e3",
+      "catalog_quote_sha256": "a90b21e5d8d3e9f9263c58d1cf330e358b11778b12aec406525afba997573eb7",
+      "proof_url": "https://afd-verbot.de/beweise/99579",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9750f887c4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00396.md",
+    "handakte": "99579",
+    "recovered_actor_label": "Hansjörg Müller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ecbfb72af28a138fa315092696a5c3f084d8106814684b17af4f0de97671477a",
+    "proof_block_sha256": "554840508ead81146b54f992c08accb197841a38e3e3515297c521f06bb3d3bf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00396.md",
+  "proof_excerpt": "Handakte 99579 In der Sache gegen Hansjörg Müller wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verschweigen der Menschheitsverbrechen des Nationalsozialismus. Beweisstück „Um die staatliche Souveränität wieder erlangen zu können, müssen wir auch die geschichtliche Souveränität wieder erlangen. Anstelle von Auslassungen, Verdrehungen und Lügen der Weltkriegssieger muss in unseren Geschichtsbüchern endlich die Wahrheit stehen.“ Quelle: Scheindemokratie S.397",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99579.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99579 | Hansjörg Müller",
+    "description": "Hansjörg Müller sagte: „Um die staatliche Souveränität wieder erlangen zu können, müssen wir auch die geschichtliche ...“",
+    "url": "https://afd-verbot.de/beweise/99579",
+    "og:title": "AfD-Akten: Beweis #99579 | Hansjörg Müller",
+    "og:description": "Hansjörg Müller sagte: „Um die staatliche Souveränität wieder erlangen zu können, müssen wir auch die geschichtliche ...“"
+  },
+  "handakte_sha256": "2d9d09df2a787b6f5254276044062b96d7edbffcabea202194f8cb7a7f245513",
+  "profiles": [
+    {
+      "slug": "hansjoerg-mueller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen.",
+        "url": "https://afd-verbot.de/personen/hansjoerg-mueller",
+        "og:title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen."
+      },
+      "fields": {
+        "Name": "Hansjörg Müller",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "42629fac7dd4822502c6a46ab93d4c9de7483ea5b5116cc6c79bcd968d291668",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a606f852aa",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jürgen Nugel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a606f852aa",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91280",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime und Verstoß gegen die ungestörte Religionsausübung",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02037-a606f852aa",
+    "source_medium": "Resolution: Kein Ruf des Muezins in unseren Städten, Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02037.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02037.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung",
+      "local_proof_sha256": "ebad7854db778f7c1c3832b4acb99c92496f35bb7b606c8cbf757a8299dc349f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=286",
+      "catalog_page": 286,
+      "catalog_row_sha256": "0825010e0da60407ff4d303a281aaac63703f16e71a687eb9e59777a614de28c",
+      "catalog_quote_sha256": "ebad7854db778f7c1c3832b4acb99c92496f35bb7b606c8cbf757a8299dc349f",
+      "proof_url": "https://afd-verbot.de/beweise/91280",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a606f852aa",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02037.md",
+    "handakte": "91280",
+    "recovered_actor_label": "Jürgen Nugel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "dcca6e16991623b0d7361a07cffac53b7ea235a1a970fe014d89753f6cfa02ec",
+    "proof_block_sha256": "6baab7304eb688647208ca83a1a85f20338414904a78060c1ceb2c43fe58ff88",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02037.md",
+  "proof_excerpt": "Handakte 91280 In der Sache gegen Jürgen Nugel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntnis des Islam nicht nur die Überlegenheit der eigenen Religion zum Ausdruck bringt, nämlich 'Gott (=Allah) ist am größten', sondern seit Jahren zum Schlachtruf des Djihad geworden ist, der Europa mit verheerenden Terroranschlägen heimgesucht hat. [...] Umso mehr muss diese Forderung als Machtdemonstration und Vereinnahmung des öffentlichen Raumes durch den politischen Islam betrachtet werden, die den gesellschaftlichen Frieden stört. [...] Die AfD hingegen macht sich für eine deutsche Leitkultur stark, die den abendländischen Charakter unseres Landes bewahrt, und erneuert deshalb auf dem Bundesparteitag ihren Wahlspruch: Der Islam gehört nicht zu Deutschland! […] Der Bundesparteitag fordert die politisch Verantwortlichen aller Ebenen auf, [...] die rechtlichen Grundlagen für ein Verbot des Rufes des Muezzins im öffentlichen Raum mittels Lautsprecher zu schaffen, und sich zur christlich-abendländischen Prägung Deutschlands und zur deutschen Leitkultur zu bekennen.“ Quelle: Resolution: Kein Ruf des Muezins in unseren Städten, Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91280.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91280 | Jürgen Nugel",
+    "description": "Jürgen Nugel sagte: „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntn...“",
+    "url": "https://afd-verbot.de/beweise/91280",
+    "og:title": "AfD-Akten: Beweis #91280 | Jürgen Nugel",
+    "og:description": "Jürgen Nugel sagte: „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntn...“"
+  },
+  "handakte_sha256": "a070e6ba84212197635fb5889e04c94764744cb1bb0ccd49ebf50e5737262648",
+  "profiles": [
+    {
+      "slug": "juergen-nugel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jürgen Nugel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Nugel belegen.",
+        "url": "https://afd-verbot.de/personen/juergen-nugel",
+        "og:title": "AfD-Verbot: Beweise gegen Jürgen Nugel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Nugel belegen."
+      },
+      "fields": {
+        "Name": "Jürgen Nugel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2838429aafceb88efd890cf30084e67a8483a816e922f1deb5add83865ae9d8e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

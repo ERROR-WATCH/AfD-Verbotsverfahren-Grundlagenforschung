@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f5d3b9f439",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f5d3b9f439",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40533",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00679-f5d3b9f439",
+    "source_medium": "Rede beim Kyffhäusertreffen, Videomitschnitt auf Youtube vom 11.07.2018, Kanal: Der Flügel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00679.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f5d3b9f439",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00679.md",
+    "handakte": "40533",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cf012745eb64c210d602542af78faea1b8d0bf31fc128969e7b071508a5c5257",
+    "proof_block_sha256": "60b8ff7fc93834b02c9807d13f93f86a12bb23ed0a49adaa2dc2fc5f85057d1b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00679.md",
+  "proof_excerpt": "Handakte 40533 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Die deutsche Identität ist allumfassend. Und deshalb gar nicht erschöpfend definierbar und feststellbar. Das heißt nicht, dass es sie nicht gibt. Es ist eher so, dass alles, was es für uns gibt, alles, was wir mit unseren deutschen Augen sehen, deutsch ist. Jeder unserer Gedanken, jedes unserer Worte, unsere gesamte Weltsicht ist deutsch. Wie wir da definieren, also eingrenzen, was deutsch ist? Es gibt ein deutsches Verständnis von Familie, eine deutsche Art sich zu kleiden. Es gibt eine deutsche Art zu arbeiten, eine deutsche Art zu kochen, ein deutsche Art zu bauen, eine deutsche Art zu musizieren und diese Art unterscheidet sich von allen anderen Völkern. […] Unser, unser Deutschsein ist, so würde ich sagen wollen, ein besonderes Licht, das unsere gesamte deutsche Welt einhüllt. Es ist mit einem ur-deutschen Begriff: unsere Weltanschauung. […] Dieses Deutsch-Sein, dieses Selbst-Sein und dieses Frei-Sein zeigen sich darin, dass wir uns als Deutsche frei versammeln, dass wir uns zu einer großen Gemeinschaft bekennen, dass wir unseren Lebenswillen als Volk bekunden und nichts anders tun wir heute auf Burgscheidung [= Tagungsort].“ Quelle: Rede beim Kyffhäusertreffen, Videomitschnitt auf Youtube vom 11.07.2018, Kanal: Der Flügel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40533.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40533 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Die deutsche Identität ist allumfassend. Und deshalb gar nicht erschöpfend definierbar und fest...“",
+    "url": "https://afd-verbot.de/beweise/40533",
+    "og:title": "AfD-Akten: Beweis #40533 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Die deutsche Identität ist allumfassend. Und deshalb gar nicht erschöpfend definierbar und fest...“"
+  },
+  "handakte_sha256": "2e9714d3699b893c02e20f7e7489530a158c399771a36df441cbf621799adb24",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

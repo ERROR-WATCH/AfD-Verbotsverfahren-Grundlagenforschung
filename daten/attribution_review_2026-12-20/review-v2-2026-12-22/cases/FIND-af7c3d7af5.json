@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-af7c3d7af5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 210",
+    "finding_id": "FIND-af7c3d7af5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61194",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01011-af7c3d7af5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 210",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01011.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-af7c3d7af5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01011.md",
+    "handakte": "61194",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c1b75fe388a207ec4b7a54576b254775448c5a1fae6f3f8d603afccf85ac88cb",
+    "proof_block_sha256": "7cd05dc0c0b7a6eee94c15bcaf1fe52f6ebfde963cf8ee1af86e62c929a9b2ea",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01011.md",
+  "proof_excerpt": "Handakte 61194 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Grüne: Forcieren Ersetzungsmigration. ÖRR: Leugnet Ersetzungsmigration. VS: Verbietet Kritik an Ersetzungsmigration. Ersetzungsmigration: Findet statt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 210",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61194.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61194 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Grüne: Forcieren Ersetzungsmigration. ÖRR: Leugnet Ersetzungsmigration. VS: Verbietet Kritik an...“",
+    "url": "https://afd-verbot.de/beweise/61194",
+    "og:title": "AfD-Akten: Beweis #61194 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Grüne: Forcieren Ersetzungsmigration. ÖRR: Leugnet Ersetzungsmigration. VS: Verbietet Kritik an...“"
+  },
+  "handakte_sha256": "98391fb1678c35c94d61aa91e8d0298aa0d86d0dc64dc5343224790187bf2424",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 210,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 19,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0210.txt",
+      "image_path": null,
+      "text_sha256": "83529a148cacafcb18df69d7d9f2c6e6ee1389b48f1ee2086958f02dadfabbf1",
+      "image_sha256": "a8cef45dd9f991a75a84b14fdc4dfd382d8fd928cd44117c9784225ddea875b8",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

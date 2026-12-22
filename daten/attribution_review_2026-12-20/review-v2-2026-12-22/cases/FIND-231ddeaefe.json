@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-231ddeaefe",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hess",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-231ddeaefe",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74463",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02122-231ddeaefe",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02122.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02122.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "0ba46319e92ba8aff36c588a8561e872be2cc00e24ef844a29411e15e1d19e8d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=294",
+      "catalog_page": 294,
+      "catalog_row_sha256": "0b02a3d413c94b78bec6ef4b45bbc4238749be0e68be84a06578e1b94e0210d5",
+      "catalog_quote_sha256": "0ba46319e92ba8aff36c588a8561e872be2cc00e24ef844a29411e15e1d19e8d",
+      "proof_url": "https://afd-verbot.de/beweise/74463",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-231ddeaefe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02122.md",
+    "handakte": "74463",
+    "recovered_actor_label": "Martin Hess",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "546f5bbeea5c2ffdde04fb3ef636987a6a4a55b123e92ee9e77799022cfb0e2a",
+    "proof_block_sha256": "db4d265906a0f3372f2d354b38503474abd62cc813110480b650263fc114a6e9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02122.md",
+  "proof_excerpt": "Handakte 74463 In der Sache gegen Martin Hess wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime. Beweisstück „Derart sozialisierte Personen können Sie nicht mit Waffenverbotszonen beikommen. Da hilft nur eines: Sofort abschieben und am besten gar nicht erst in unserer Land lassen! Wir brauchen keine Waffen- und Messerverbotszonen. Wir brauchen endlich eine Kurskorrektur in der Migrationspolitik.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74463.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74463 | Martin Hess",
+    "description": "Martin Hess sagte: „Derart sozialisierte Personen können Sie nicht mit Waffenverbotszonen beikommen. Da hilft nur ei...“",
+    "url": "https://afd-verbot.de/beweise/74463",
+    "og:title": "AfD-Akten: Beweis #74463 | Martin Hess",
+    "og:description": "Martin Hess sagte: „Derart sozialisierte Personen können Sie nicht mit Waffenverbotszonen beikommen. Da hilft nur ei...“"
+  },
+  "handakte_sha256": "484b7afd3002c67b6133cc168cd5fabaad472cb9e1c306981f184e5057aac10a",
+  "profiles": [
+    {
+      "slug": "martin-hess",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hess",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen."
+      },
+      "fields": {
+        "Name": "Martin Hess",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8bfdd26fc788a0aaeb0648256d55a329cfdfe8e09f43a2140d7dfd439d894c20",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

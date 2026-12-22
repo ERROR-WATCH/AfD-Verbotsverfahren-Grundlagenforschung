@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1256ca44d0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Thom",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1256ca44d0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65793",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00765-1256ca44d0",
+    "source_medium": "Website: Verband-BRG",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00765.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00765.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "ca0903ea419ecedd15986654a53652b614589319de875e4788e25f3dbcad59ac",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=73",
+      "catalog_page": 73,
+      "catalog_row_sha256": "d90f1018c65db8d8bc9e74a8b6388cc1d027ec98bfcce94d91bb4109d7db3a76",
+      "catalog_quote_sha256": "ca0903ea419ecedd15986654a53652b614589319de875e4788e25f3dbcad59ac",
+      "proof_url": "https://afd-verbot.de/beweise/65793",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1256ca44d0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00765.md",
+    "handakte": "65793",
+    "recovered_actor_label": "Sebastian Thom",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "8721d6752b8ca6d4e5eb0d860223ac961708dfbf38232bbab0e69c4a0844375c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00765.md",
+  "proof_excerpt": "Handakte 65793 In der Sache gegen Sebastian Thom wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Wurde wegen Morddrohungen, Sachbeschädigungen und Sozialbetrug verurteilt. Quelle: Website: Verband-BRG Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65793.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65793 | Sebastian Thom",
+    "description": "Sebastian Thom sagte: Wurde wegen Morddrohungen, Sachbeschädigungen und Sozialbetrug verurteilt.",
+    "url": "https://afd-verbot.de/beweise/65793",
+    "og:title": "AfD-Akten: Beweis #65793 | Sebastian Thom",
+    "og:description": "Sebastian Thom sagte: Wurde wegen Morddrohungen, Sachbeschädigungen und Sozialbetrug verurteilt."
+  },
+  "handakte_sha256": "ddd331ab702289ae6ccfebabc67bd6eaf6c158a057d09ccca2f45119691413aa",
+  "profiles": [
+    {
+      "slug": "sebastian-thom",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Thom",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Thom belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-thom",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Thom",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Thom belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Thom",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b84dec62b976450fea512afe7c903bd6eaaa7122dd10ef220ea224ae49b2824e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

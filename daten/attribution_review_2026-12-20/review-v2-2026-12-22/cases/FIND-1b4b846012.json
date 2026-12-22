@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1b4b846012",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Götz Frömming",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1b4b846012",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59384",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02974-1b4b846012",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02974.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02974.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "1d895ddf558fa050d21457ac14e32d6c0b2b4115da848b9973bf8f3544c858cd",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=453",
+      "catalog_page": 453,
+      "catalog_row_sha256": "64397075c18be177432c9baaa12fb4cec0edb4e54aafe66dba0cd22e2fa1dd40",
+      "catalog_quote_sha256": "1d895ddf558fa050d21457ac14e32d6c0b2b4115da848b9973bf8f3544c858cd",
+      "proof_url": "https://afd-verbot.de/beweise/59384",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1b4b846012",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02974.md",
+    "handakte": "59384",
+    "recovered_actor_label": "Götz Frömming",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0b4ef2fabe6b0b305e46a357b06d7ef79770a40f4c10ac668fd62591e6d2dc56",
+    "proof_block_sha256": "346894902cfca06cf9e86a86bf06ff320e4daf0cc9494611dcca662cc6039269",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02974.md",
+  "proof_excerpt": "Handakte 59384 In der Sache gegen Götz Frömming wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Der beste Schutz für jüdisches Leben wäre es, keine Antisemiten mehr ins Land zu lassen und alle herauszuwerfen, die keinen deutschen Pass haben, meine Damen und Herren. [...] Was bedeutet 'kein Fuß breit', wenn migrantische Judenhasser Hand in Hand mit der Antifa durch unsere Städte ziehen? Wann soll 'nie wieder' sein, wenn nicht heute, meine Damen und Herren?“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59384.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59384 | Götz Frömming",
+    "description": "Götz Frömming sagte: „Der beste Schutz für jüdisches Leben wäre es, keine Antisemiten mehr ins Land zu lassen und al...“",
+    "url": "https://afd-verbot.de/beweise/59384",
+    "og:title": "AfD-Akten: Beweis #59384 | Götz Frömming",
+    "og:description": "Götz Frömming sagte: „Der beste Schutz für jüdisches Leben wäre es, keine Antisemiten mehr ins Land zu lassen und al...“"
+  },
+  "handakte_sha256": "12d2ba1cafe3ca304aa531cef0c46fd66a685d708a239c81d445c84b2291f715",
+  "profiles": [
+    {
+      "slug": "goetz-froemming",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen.",
+        "url": "https://afd-verbot.de/personen/goetz-froemming",
+        "og:title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen."
+      },
+      "fields": {
+        "Name": "Götz Frömming",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f37cbe4fc0aa1c818da25d2275d5e86a0ce25f366daef542eae9d2fa455893b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

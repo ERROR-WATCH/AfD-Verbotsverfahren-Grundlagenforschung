@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1c757a0824",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1c757a0824",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "11424",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03354-1c757a0824",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03354.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03354.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "0b2f1ba58ab463f6d57a825d2af922ae19a14919932c78b94a9019f3f7b734d8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=537",
+      "catalog_page": 537,
+      "catalog_row_sha256": "0c495d227d7eed70ec0ea193090a24fdf5c9d4b51079c7c093ab25f9fd57f7bd",
+      "catalog_quote_sha256": "0b2f1ba58ab463f6d57a825d2af922ae19a14919932c78b94a9019f3f7b734d8",
+      "proof_url": "https://afd-verbot.de/beweise/11424",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1c757a0824",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03354.md",
+    "handakte": "11424",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "83c6394f54a5d06e96e749b78738461ed4bd8137106cd4fdb98ab5f486c157a6",
+    "proof_block_sha256": "36f562a218acafcc763e175c2653cab64b68a67c592080fa68f296bdc0434071",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03354.md",
+  "proof_excerpt": "Handakte 11424 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Ganz nebenbei: Polygamie ist nicht nur ungesetzlich, sie ist auch unsozial. Der Neubürger holt seine Zweit- und Drittfrau nach, der Altbürger darf sich zur Finanzierung einen Zweit- und Drittjob suchen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/11424.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #11424 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Ganz nebenbei: Polygamie ist nicht nur ungesetzlich, sie ist auch unsozial. Der Neubürger holt s...“",
+    "url": "https://afd-verbot.de/beweise/11424",
+    "og:title": "AfD-Akten: Beweis #11424 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Ganz nebenbei: Polygamie ist nicht nur ungesetzlich, sie ist auch unsozial. Der Neubürger holt s...“"
+  },
+  "handakte_sha256": "17ea05b4e53bf3c01d38b0c217c344587119601f0f26b2e49c6e6eb1774f4f95",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

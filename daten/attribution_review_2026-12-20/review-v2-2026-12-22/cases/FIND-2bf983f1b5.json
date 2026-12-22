@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-2bf983f1b5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Laatsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 604",
+    "finding_id": "FIND-2bf983f1b5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21970",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02618-2bf983f1b5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 604",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02618.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2bf983f1b5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02618.md",
+    "handakte": "21970",
+    "recovered_actor_label": "Harald Laatsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/13/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3f212768399c8ce68148d6f3b90c0f9f23b2c30b61698b6b068778bf27feff6a",
+    "proof_block_sha256": "d06b8099bab4add9e6d90c2a7fada6741a99d5f561ab3290180f282fae5764f4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02618.md",
+  "proof_excerpt": "Handakte 21970 In der Sache gegen Harald Laatsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/13/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Faeser träumt von Wiederaufbau des Totalitarismus. [...] #DeutscheDemokratischeRepublikförderGesetz getarnt als #Demokratiefördergesetz“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 604",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21970.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21970 | Harald Laatsch",
+    "description": "Harald Laatsch sagte: „Faeser träumt von Wiederaufbau des Totalitarismus. [...] #DeutscheDemokratischeRepublikförderGe...“",
+    "url": "https://afd-verbot.de/beweise/21970",
+    "og:title": "AfD-Akten: Beweis #21970 | Harald Laatsch",
+    "og:description": "Harald Laatsch sagte: „Faeser träumt von Wiederaufbau des Totalitarismus. [...] #DeutscheDemokratischeRepublikförderGe...“"
+  },
+  "handakte_sha256": "f239a221ed2e5e8ebec6e781a18af3f59b85ea907d9d1f9176cde92cc099f814",
+  "profiles": [
+    {
+      "slug": "harald-laatsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen.",
+        "url": "https://afd-verbot.de/personen/harald-laatsch",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen."
+      },
+      "fields": {
+        "Name": "Harald Laatsch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b52e7b484394674bb6c7ea17b8d5b1f728809633d8f9afd2f340703dc265127",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 604,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 5,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0604.txt",
+      "image_path": null,
+      "text_sha256": "8cebba40b2d9c4959aa79c58dd606341262bf2f45541d52087bbe2ad900c9da8",
+      "image_sha256": "087078bb0f3f32bc5987a9d4922b5eeadbaedecd01df48d2f2def34a54535859",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 603,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 4,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0603.txt",
+      "image_path": null,
+      "text_sha256": "7bf03c881fcd01f253f9bc41e6d5458ac489a8a3ae7a32dbaf5478ac39238ad0",
+      "image_sha256": "d243c7701ba2598d28eadc81a2de3082492e26bc19b89289fc0f1de52c9d4813",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

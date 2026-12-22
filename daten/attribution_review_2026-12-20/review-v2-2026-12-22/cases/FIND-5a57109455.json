@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-5a57109455",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5a57109455",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23879",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02085-5a57109455",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02085.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02085.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien",
+      "local_proof_sha256": "8741e572bb43edcde23295ce3873b88918b555d21a96dc979626fe3056707860",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=290",
+      "catalog_page": 290,
+      "catalog_row_sha256": "47da56c90aa652b19912b83b74c5f0c17ed317d6477909782644fa0532ecc8c8",
+      "catalog_quote_sha256": "8741e572bb43edcde23295ce3873b88918b555d21a96dc979626fe3056707860",
+      "proof_url": "https://afd-verbot.de/beweise/23879",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5a57109455",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02085.md",
+    "handakte": "23879",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "955337745853c30b7cdc38ede005d1e2f6b5623213f46ba2ee76b8c18734ed65",
+    "proof_block_sha256": "04153790da62b7f700cb49028f9a46ff8778ef561041b7f615b346cdadf658cd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02085.md",
+  "proof_excerpt": "Handakte 23879 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien. Beweisstück „Die wenigen Straftaten halbirrer Extremisten greift man begierig auf, um die Gefahr des Rechtsextremismus maßlos aufzubauschen und in beispieloser Weise vor allem gegen unsere Rechtsstaatspartei, die AfD, zu hetzen. [...] Nicht die AfD sät Hass in Deutschland, wie Sie behaupten. Wir geben dem gerechten Zorn im Land einen zivilen, einen parlamentarischen Ausdruck.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23879.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23879 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Die wenigen Straftaten halbirrer Extremisten greift man begierig auf, um die Gefahr des Rechtsext...“",
+    "url": "https://afd-verbot.de/beweise/23879",
+    "og:title": "AfD-Akten: Beweis #23879 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Die wenigen Straftaten halbirrer Extremisten greift man begierig auf, um die Gefahr des Rechtsext...“"
+  },
+  "handakte_sha256": "ca9412687a09c22bb032c7f8c10a727dc7fea41493d7cf256e8ee2a9750a6941",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

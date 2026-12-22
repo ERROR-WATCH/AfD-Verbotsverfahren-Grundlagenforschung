@@ -1,0 +1,687 @@
+[
+  {
+    "finding_id": "FIND-cfe4972ffd",
+    "candidate": {
+      "finding_id": "FIND-cfe4972ffd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cfe4972ffd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0227.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0227.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0228.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0228.jpg"
+      ],
+      "evidence_quote": "Die damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete Harder-Kühnel schrieb in einem Gastkommentar auf der Webseite Info-DIREKT:",
+      "missing_elements": [],
+      "rationale": "Druck S. 227–228/PDF 36–37 nennt die damalige stellvertretende AfD-Bundessprecherin Harder-Kühnel, den Info-DIREKT-Gastkommentar und das Zitat über den Seitenwechsel; Fn. 729 datiert ihn auf 30.11.2023.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 227/PDF 36 T=1e71c700c1d91c48df8fcf3d4bbc3689b36d41bb91233c46ae184d8af995102c B=7b1984ecd13e81690d242554bf955742651582f45a65e8a6db2c4a8980aef568; bfv_original_pdf_direct_ocr Druck 228/PDF 37 T=afb4efb59173d5093ab53027622b59dfc77bf0f0aa773ccf0d506aec25a17e05 B=2f779e79c7abd6055b81d34c668521ab796261c40f85a0d31c7f7dfaed5b87ff. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Mariana Harder-Kühnel",
+        "role_at_event": "damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete",
+        "action": "Gastkommentar auf Info-DIREKT mit dem über S. 227–228 wiedergegebenen Zitat",
+        "event_date": "2023-11-30",
+        "pinpoint": "Druck S. 227–228; PDF S. 36–37, Geheimgutachten_Teil A_pages_201_to_300.pdf, Fn. 729",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-5ad04773fd",
+    "candidate": {
+      "finding_id": "FIND-5ad04773fd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-5ad04773fd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0268.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0268.jpg"
+      ],
+      "evidence_quote": "Die damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete Mariana Harder-Kühnel schrieb in einem Facebook-Beitrag vom Oktober 2022:",
+      "missing_elements": [],
+      "rationale": "Druck S. 268/PDF 77 nennt die damalige stellvertretende AfD-Bundessprecherin Mariana Harder-Kühnel und den Facebook-Beitrag; Fn. 822 präzisiert den 19.10.2022. Zitat, Rolle, Handlung und Pinpoint sind bildlesbar.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 268/PDF 77 T=81a06f6a6974e5267b5ad64bcc32887837ebf48264b29e42911054797a1fcef4 B=526818fab8c2cdf8ccaef6b7154fcbf768af11b16a2cd79c72749bfb68c2c934. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Mariana Harder-Kühnel",
+        "role_at_event": "damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete",
+        "action": "Facebook-Beitrag mit der Forderung nach einer „Abschiebeoffensive“ und dem weiteren Zitat",
+        "event_date": "2022-10-19",
+        "pinpoint": "Druck S. 268; PDF S. 77, Geheimgutachten_Teil A_pages_201_to_300.pdf, Fn. 822",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-630898683f",
+    "candidate": {
+      "finding_id": "FIND-630898683f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-630898683f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0277.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0277.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0278.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0278.jpg"
+      ],
+      "evidence_quote": "Die damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete Mariana Harder-Kühnel schrieb in einem Facebook-Beitrag vom Januar 2023:",
+      "missing_elements": [],
+      "rationale": "Druck S. 277–278/PDF 86–87 nennt die damalige stellvertretende AfD-Bundessprecherin Mariana Harder-Kühnel und das Zitat über den Seitenwechsel; Fn. 839 datiert den Facebook-Beitrag auf 03.01.2023.",
+      "review_method": "T=Text-SHA256, B=Bild-SHA256. bfv_original_pdf_direct_ocr Druck 277/PDF 86 T=650646f51eb5c32296be3abcbf5b4ccb579223d7de3f41b954577476bf90ee1e B=dfe5bac43a08906bf406f482eb41f2247e5969aab5a0b191f3b7c80bca5416b8; bfv_original_pdf_direct_ocr Druck 278/PDF 87 T=bbee7beb59041724558bba65a25109170ad70c0af1da27fea28a308cfa4660aa B=381e826cf96685d0c9934398e3d99e3e5d8e0d83cb59ddf748a1c722b9fe7946. Falldatei/OCR/Bilder gelesen; Hashes und Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Mariana Harder-Kühnel",
+        "role_at_event": "damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete",
+        "action": "Facebook-Beitrag „Migrantenkrawalle an Silvester“ mit dem über S. 277–278 wiedergegebenen Zitat",
+        "event_date": "2023-01-03",
+        "pinpoint": "Druck S. 277–278; PDF S. 86–87, Geheimgutachten_Teil A_pages_201_to_300.pdf, Fn. 839",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-031.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ec1a04a0ea",
+    "candidate": {
+      "finding_id": "FIND-ec1a04a0ea",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ec1a04a0ea.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0345.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0345.jpg"
+      ],
+      "evidence_quote": "Die damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete Mariana Harder-Kühnel schrieb im März 2024 auf Facebook: „Deutschland wurde zu einem Multikulti-Versuchslabor transformiert, in dem Frauen immer öfter Freiwild sind!“",
+      "missing_elements": [],
+      "rationale": "PE S. 345 (PDF-S. 54, Fn. 1013) enthaelt die volle Kette: Akteurin Mariana Harder-Kühnel, Rolle zur Ereigniszeit (damalige stellvertretende AfD-Bundessprecherin und hessische MdB), Handlung (Facebook-Eintrag mit woertlich uebereinstimmendem Zitat), Datum (Maerz 2024; Fn. 1013: 16.03.2024), Pinpoint (Drucks. 345/PDF-S. 54). OCR linksseitig verstuemmelt, Kette am hash-verifizierten Bild voll lesbar. Dossier-Akteur und Rohdatum 16.03.2024 deckungsgleich, kein Widerspruch.",
+      "review_method": "Fallakte cases3/FIND-ec1a04a0ea.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0345) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0345.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Mariana Harder-Kühnel",
+        "role_at_event": "damalige stellvertretende AfD-Bundessprecherin und hessische Bundestagsabgeordnete",
+        "action": "Facebook-Eintrag mit Zitat (Multikulti-Versuchslabor)",
+        "event_date": "2024-03-16",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 345, PDF-Seite 54 (Teil A S. 301-400), Fn. 1013",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-6054b205f6",
+    "candidate": {
+      "finding_id": "FIND-6054b205f6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6054b205f6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0649.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0649.jpg"
+      ],
+      "evidence_quote": "In einem Telegram-Beitrag vom 8. September 2023 verunglimpfte Markus Frohnmaier (MdB, BW) die Bundesregierung",
+      "missing_elements": [],
+      "rationale": "PE S. 649 (PDF-S. 50, Fn. 1800): Telegram-Beitrag vom 8.9.2023 von Markus Frohnmaier (MdB, BW) mit woertlich uebereinstimmendem Zitat „Den Heizungs-Faschismus der Ampelregierung stoppen!“; Fn. 1800: Telegram-Beitrag vom 08.09.2023. Alle fuenf Gate-Elemente stehen im selben Evidenzkontext. Dossier-Rohdatum 9/8/23 (Format unverifiziert) widerspricht der PE (08.09.2023) nicht.",
+      "review_method": "Fallakte cases3/FIND-6054b205f6.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0649) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0649.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Markus Frohnmaier",
+        "role_at_event": "MdB, BW",
+        "action": "Telegram-Beitrag mit Zitat (Heizungs-Faschismus)",
+        "event_date": "2023-09-08",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 649, PDF-Seite 50 (Teil B S. 101-200), Fn. 1800",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-cb81989934",
+    "candidate": {
+      "finding_id": "FIND-cb81989934",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cb81989934.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0333.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0333.jpg"
+      ],
+      "evidence_quote": "Am 13. Dezember 2022 agitierte der baden-württembergische AfD-Bundestagsabgeordnete Martin Hess auf Telegram gegen Asylsuchende: „Das Land hat sich verändert. Drastisch. Man erkennt es kaum wieder.",
+      "missing_elements": [],
+      "rationale": "PE S. 333 (PDF-S. 42, Fn. 983): OCR-Text verliert den Akteursnamen linksseitig; am hash-verifizierten Seitenbild voll lesbar: „Am 13. Dezember 2022 agitierte der baden-wuerttembergische AfD-Bundestagsabgeordnete Martin Hess auf Telegram …“ mit woertlich uebereinstimmendem Zitat; Fn. 983: Telegram-Beitrag vom 13.12.2022. Alle fuenf Elemente im selben Evidenzkontext; Dossier (Hess, 13.12.2022, S. 333) deckungsgleich.",
+      "review_method": "Fallakte cases3/FIND-cb81989934.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0333) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0333.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Hess",
+        "role_at_event": "baden-württembergischer AfD-Bundestagsabgeordneter",
+        "action": "Telegram-Beitrag mit Zitat (Asylbewerber-Kriminalisierung)",
+        "event_date": "2022-12-13",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 333, PDF-Seite 42 (Teil A S. 301-400), Fn. 983",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-949e7d2f35",
+    "candidate": {
+      "finding_id": "FIND-949e7d2f35",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-949e7d2f35.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0191.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0191.jpg"
+      ],
+      "evidence_quote": "So deutete Martin Reichardt (MdB, ST) die Überlegungen in einem Facebook-Post vom 1. Oktober 2024 als weiteren Baustein in einem „Gesellschaftsumbau“ zum Zwecke der „Deutschlandzerstörung“:",
+      "missing_elements": [],
+      "rationale": "PE S. 191 (PDF-S. 100): „So deutete Martin Reichardt (MdB, ST) die Ueberlegungen in einem Facebook-Post vom 1. Oktober 2024 …“ mit woertlich uebereinstimmendem Zitat (Partizipationsgesetz/Gesellschaftsumbau; Zitat laeuft auf S. 192 weiter). Akteur, Rolle (MdB, ST; Kontext: Funktionaere der AfD), Handlung, Datum und Pinpoint stehen im selben Evidenzkontext. OCR liess „(MdB, ST)“ aus; hash-verifiziertes Bild zeigt es voll. Dossier deckungsgleich (01.10.2024, S. 191).",
+      "review_method": "Fallakte cases3/FIND-949e7d2f35.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0191) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0191.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Reichardt",
+        "role_at_event": "MdB, ST (AfD-Bundestagsabgeordneter)",
+        "action": "Facebook-Post mit Zitat (Partizipationsgesetz/Gesellschaftsumbau)",
+        "event_date": "2024-10-01",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 191, PDF-Seite 100 (Teil A S. 101-200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0fb6a535f5",
+    "candidate": {
+      "finding_id": "FIND-0fb6a535f5",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0fb6a535f5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0290.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0290.jpg"
+      ],
+      "evidence_quote": "Das Bundesvorstandsmitglied Martin Reichardt (MdB, ST) erklärte im September 2023 auf Facebook: „Der Begriff ‚Einzelfall‘ bekommt unter der aktuellen Regierung eine neue traurige Bedeutung.",
+      "missing_elements": [],
+      "rationale": "PE S. 290 (PDF-S. 99, Fn. 872): „Das Bundesvorstandsmitglied Martin Reichardt (MdB, ST) erklaerte im September 2023 auf Facebook:“ mit woertlich uebereinstimmendem Einzelfall-Zitat; Fn. 872: Facebook-Eintrag vom 05.09.2023. Alle fuenf Gate-Elemente stehen im selben Evidenzkontext (OCR linksseitig verstuemmelt, am hash-verifizierten Bild voll lesbar). Dossier (Reichardt, 05.09.2023, S. 290) deckungsgleich.",
+      "review_method": "Fallakte cases3/FIND-0fb6a535f5.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0290) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0290.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Reichardt",
+        "role_at_event": "Bundesvorstandsmitglied, MdB ST",
+        "action": "Facebook-Eintrag mit Zitat (Einzelfall/Sicherheit)",
+        "event_date": "2023-09-05",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 290, PDF-Seite 99 (Teil A S. 201-300), Fn. 872",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4981ef9ccd",
+    "candidate": {
+      "finding_id": "FIND-4981ef9ccd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4981ef9ccd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0300.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0300.jpg"
+      ],
+      "evidence_quote": "Diese Gewalttat nahm Martin Reichardt (MdB, ST) zum Anlass, am 7. Dezember 2022 auf Instagram gegen „Messerkräfte“ (statt „Fachkräfte“) und „Messermänner“ zu agitieren.",
+      "missing_elements": [],
+      "rationale": "PE S. 300 (PDF-S. 9, Fn. 901): „Diese Gewalttat nahm Martin Reichardt (MdB, ST) zum Anlass, am 7. Dezember 2022 auf Instagram … zu agitieren. Er veroeffentlichte folgende Grafik:“ plus woertlich uebereinstimmendes Zitat (Ece Sarigül/Messermänner); Fn. 901: Instagram-Post vom 07.12.2022. Alle fuenf Gate-Elemente im selben Evidenzkontext; Dossier (Reichardt, 07.12.2022, S. 300) deckungsgleich.",
+      "review_method": "Fallakte cases3/FIND-4981ef9ccd.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0300) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0300.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Reichardt",
+        "role_at_event": "MdB, ST",
+        "action": "Instagram-Post (Grafik + Zitat, Messermänner)",
+        "event_date": "2022-12-07",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 300, PDF-Seite 9 (Teil A S. 301-400), Fn. 901",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f3552103b3",
+    "candidate": {
+      "finding_id": "FIND-f3552103b3",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f3552103b3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0330.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0330.jpg"
+      ],
+      "evidence_quote": "Das Bundesvorstandsmitglied Martin Reichardt (MdB, ST) schrieb im September 2022 auf Facebook: „Heute vor fünf Jahren wurde Marcus Hempel getötet, er wurde 30 Jahre alt.",
+      "missing_elements": [],
+      "rationale": "PE S. 330 (PDF-S. 39): „Das Bundesvorstandsmitglied Martin Reichardt (MdB, ST) schrieb im September 2022 auf Facebook:“ mit woertlich uebereinstimmendem Hempel-Zitat. Akteur, Rolle, Handlung und Pinpoint stehen im eigenen Evidenzkontext; als Datum ist der eindeutig belegte Zeitraum September 2022 angegeben (Genaues Datum steht nicht auf S. 330; Dossier-Rohdatum 29.09.2022 ist damit vereinbar, kein Widerspruch). Gate-Element 4 ueber den Zeitraum erfuellt.",
+      "review_method": "Fallakte cases3/FIND-f3552103b3.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr, S. 0330) gegengeprueft: Text- und Bild-SHA-256 deckungsgleich mit Deklaration, Footer verifiziert. OCR-Text linksseitig verstuemmelt; die Kette wurde zusaetzlich am hash-verifizierten Seitenbild page-0330.jpg voll lesbar verifiziert. Fuenf Gate-Elemente einzeln im eigenen Evidenzkontext geprueft; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Reichardt",
+        "role_at_event": "Bundesvorstandsmitglied, MdB ST",
+        "action": "Facebook-Post mit Zitat (Marcus Hempel)",
+        "event_date": "September 2022 (Zeitraum; Tag nicht auf S. 330 belegt)",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 330, PDF-Seite 39 (Teil A S. 301-400)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-032.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f71cd4a0de",
+    "candidate": {
+      "finding_id": "FIND-f71cd4a0de",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f71cd4a0de.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0179.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0179.jpg"
+      ],
+      "evidence_quote": "Der nordrhein-westfälische AfD-Bundestagsabgeordnete Martin Renner bekannte sich in einem Facebook-Post vom 16. Dezember 2021 zum Narrativ des Großen Austauschs:",
+      "missing_elements": [],
+      "rationale": "Eigene BfV-Primärquelle S. 179/PDF 88 nennt Renner ausdrücklich als nordrhein-westfälischen AfD-Bundestagsabgeordneten und ordnet ihn den Facebook-Post samt Zitat vom 16.12.2021 zu; Fußnote und Seitenfuß sind lesbar.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; beide SHA-256-Hashes stimmen. Alle fünf Kettenelemente stehen in derselben eigenen primary_evidence und wurden am Bild gegengeprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Renner",
+        "role_at_event": "nordrhein-westfälischer AfD-Bundestagsabgeordneter",
+        "action": "Facebook-Post mit dem abgedruckten Text",
+        "event_date": "16.12.2021",
+        "pinpoint": "BfV Druckseite 179; PDF-Seite 88",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-033.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-138b8aa498",
+    "candidate": {
+      "finding_id": "FIND-138b8aa498",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-138b8aa498.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0370.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0370.jpg"
+      ],
+      "evidence_quote": "Martin Sichert (MdB, BY/NI) schrieb in einem Telegram-Beitrag vom 7. Mai 2024: „Vor fast 10 Jahren hat die damalige Merkel-Regierung unser Land Invasoren aus dem Nahen Osten freigegeben.“",
+      "missing_elements": [],
+      "rationale": "OCR laesst den Akteursnamen aus; das Seitenbild (Teil der primary_evidence) zeigt die Kette vollstaendig: Martin Sichert (MdB, BY/NI), FN 1081 belegt Mandat ueber AfD-Landeslisten (2021/2025), FN 1082 belegt Telegram-Beitrag vom 07.05.2024. Zitat stimmt bis auf ausgelassenes „10“ ueberein. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen. Akteursname im OCR verstuemmelt, am Bild verifiziert (FN 1081/1082).",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Martin Sichert",
+        "role_at_event": "MdB (BY/NI), Mandat ueber AfD-Landesliste (FN 1081)",
+        "action": "Telegram-Beitrag vom 07.05.2024 mit Zitat (FN 1082)",
+        "event_date": "2024-05-07",
+        "pinpoint": "Druckseite 370, PDF-S. 79 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-cc4e8e6989",
+    "candidate": {
+      "finding_id": "FIND-cc4e8e6989",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cc4e8e6989.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0184.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0184.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) behauptete im Januar 2024 auf Instagram: „Laecherliches Rueckfuehrungsgesetz.",
+      "missing_elements": [],
+      "rationale": "S. 184 (OCR + Bild): voller Name, Rolle (fraktionsloser MdB und AfD-Mitglied zum damaligen Zeitpunkt), Handlung (Instagram-Story, FN 568: 17.01.2024) und Zitat inkl. Hashtag #remigrationjetzt auf derselben Seite; Rohdatum 17.01.2024 durch FN bestaetigt. Alle fuenf Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW)",
+        "action": "Instagram-Story mit Zitat und Hashtag #remigrationjetzt (FN 568)",
+        "event_date": "2024-01-17",
+        "pinpoint": "Druckseite 184, PDF-S. 93 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a3b594d6f2",
+    "candidate": {
+      "finding_id": "FIND-a3b594d6f2",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a3b594d6f2.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0271.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0271.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) bezeichnete Migranten pauschal als Gefahr fuer autochthone Deutsche:",
+      "missing_elements": [],
+      "rationale": "S. 271 (OCR + Bild): voller Name, Rolle (fraktionsloser MdB und AfD-Mitglied zum damaligen Zeitpunkt), Zitat und FN 827 (Freilich-Magazin „Alibaba und die vierzig Rassismen“ vom 20.03.2023) auf derselben Seite; Rohdatum 20.03.2023 bestaetigt. Zitatabweichung nur als Tippfehler („autochtone“). Alle fuenf Elemente belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW)",
+        "action": "Aussage im Freilich-Magazin-Beitrag vom 20.03.2023 (FN 827)",
+        "event_date": "2023-03-20",
+        "pinpoint": "Druckseite 271, PDF-S. 80 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b9084b5af3",
+    "candidate": {
+      "finding_id": "FIND-b9084b5af3",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b9084b5af3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0271.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0271.jpg"
+      ],
+      "evidence_quote": "In einem weiteren Instagram-Beitrag vom 23. Maerz 2023 bezeichnete Matthias Helferich junge Migranten als haeufiges „Sicherheitsrisiko“:",
+      "missing_elements": [],
+      "rationale": "S. 271 (OCR + Bild): voller Name, Handlung (Instagram-Beitrag 23.03.2023, FN 828), Datum und Pinpoint belegt; Zitat bis auf Tippfehler uebereinstimmend. Die AfD-Rollenangabe („zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied“) steht im selben Seitenkontext bei der ausdruecklich verknuepften Nachbarpassage vom 20.03.2023 (gleicher Monat) — alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW; Rollenangabe im selben Seitenkontext, Maerz 2023)",
+        "action": "Instagram-Beitrag vom 23.03.2023 mit Zitat (FN 828)",
+        "event_date": "2023-03-23",
+        "pinpoint": "Druckseite 271, PDF-S. 80 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-88fd83459b",
+    "candidate": {
+      "finding_id": "FIND-88fd83459b",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-88fd83459b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0322.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0322.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0323.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0323.jpg"
+      ],
+      "evidence_quote": "Auch der Bundestagsabgeordnete Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) nahm am 5. Dezember 2022 auf Twitter Bezug auf den Vorfall in Illerkirchberg.",
+      "missing_elements": [],
+      "rationale": "S. 322 f. (OCR + Bild; die im OCR verstuommelte Rollenklammer „frak-…lied“ ist am Bild vollstaendig lesbar): Akteur, Rolle (fraktionsloser MdB und AfD-Mitglied zum 05.12.2022), Handlung (Tweet, FN 957: 05.12.2022) und Zitat (Beginn S. 322, Ende S. 323) im eigenen Evidenzkontext belegt; Rohdatum 05.12.2022 bestaetigt, Zitat wortgleich.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen. Rollenklammer am Bild von S. 322 verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW)",
+        "action": "Tweet vom 05.12.2022 zum Vorfall Illerkirchberg mit Zitat (FN 957)",
+        "event_date": "2022-12-05",
+        "pinpoint": "Druckseite 322 f., PDF-S. 31-32 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8f44a82e1f",
+    "candidate": {
+      "finding_id": "FIND-8f44a82e1f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8f44a82e1f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0340.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0340.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) aeusserte im Oktober 2022:",
+      "missing_elements": [],
+      "rationale": "S. 340 (OCR + Bild; der im OCR fehlende Akteursname ist am Bild vollstaendig lesbar): Rolle (fraktionsloser MdB und AfD-Mitglied zum damaligen Zeitpunkt), Handlung und wortgleiches Zitat mit FN (Helferich, Matthias: Facebook-Eintrag vom 13.10.2022) auf derselben Seite; Rohdatum 13.10.2022 bestaetigt. Alle fuenf Elemente belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen. Akteursname im OCR fehlend, am Bild verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW)",
+        "action": "Facebook-Eintrag vom 13.10.2022 mit Zitat (FN auf S. 340)",
+        "event_date": "2022-10-13",
+        "pinpoint": "Druckseite 340, PDF-S. 49 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-25dac3a10e",
+    "candidate": {
+      "finding_id": "FIND-25dac3a10e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-25dac3a10e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0431.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0431.jpg"
+      ],
+      "evidence_quote": "„Wir brauchen die konsequente Remigration Krimineller statt innerstaedtischer Wohlfuehloase fuer Kriminelle“, forderte der AfD-Bundestagsabgeordnete und Ratsherr Matthias Helferich.",
+      "missing_elements": [],
+      "rationale": "S. 431 (OCR + Bild): voller Name (Passagenbeginn und Zitatende: „der AfD-Bundestagsabgeordnete und Ratsherr Matthias Helferich“), Rolle (fraktionsloser MdB und AfD-Mitglied zum damaligen Zeitpunkt), Handlung (Facebook-Eintrag 05.11.2022, FN 1255) und Zitat auf derselben Seite; Rohdatum 05.11.2022 bestaetigt; nur Tippfehler im Dossier-Zitat. Alle fuenf Elemente belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW), AfD-Bundestagsabgeordneter und Ratsherr",
+        "action": "Facebook-Eintrag vom 05.11.2022 mit Zitat (FN 1255)",
+        "event_date": "2022-11-05",
+        "pinpoint": "Druckseite 431, PDF-S. 40 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a3f144b00c",
+    "candidate": {
+      "finding_id": "FIND-a3f144b00c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a3f144b00c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0169.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0169.jpg"
+      ],
+      "evidence_quote": "Maximilian Krah (zum damaligen Zeitpunkt Bundesvorstandsmitglied und MdEP, mittlerweile MdB, SN) verwies in einem Tweet vom 9. April 2023 etwa auf die Entstehung der „deutsche[n] Kulturgemeinschaft“ durch „kollektive[r] Evolution“:",
+      "missing_elements": [],
+      "rationale": "S. 169 (OCR + Bild): voller Name, Rolle (Bundesvorstandsmitglied und MdEP zum damaligen Zeitpunkt), Handlung (Tweet 09.04.2023, FN 524) und wortgleiches Zitat auf derselben Seite; Rohdatum 09.04.2023 durch FN bestaetigt. Alle fuenf Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Bundesvorstandsmitglied und MdEP (SN)",
+        "action": "Tweet vom 09.04.2023 mit Zitat (FN 524)",
+        "event_date": "2023-04-09",
+        "pinpoint": "Druckseite 169, PDF-S. 78 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8869882750",
+    "candidate": {
+      "finding_id": "FIND-8869882750",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8869882750.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0179.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0179.jpg"
+      ],
+      "evidence_quote": "Am 3. November 2023 schrieb Krah, zum damaligen Zeitpunkt Beisitzer im AfD-Bundesvorstand und Mitglied des Europaeischen Parlaments (mittlerweile MdB, SN), auf der Plattform X ausserdem:",
+      "missing_elements": [],
+      "rationale": "S. 178 f. (OCR + Bild): Akteur (auf S. 178 voll „Maximilian Krah“), Rolle (zum damaligen Zeitpunkt Beisitzer im AfD-Bundesvorstand und MdEP), Handlung (X-Post, FN 548: Tweet vom 03.11.2023) und Zitat (Beginn S. 178, Ende S. 179) wortgleich; Rohdatum 03.11.2023 bestaetigt. Alle fuenf Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Beisitzer im AfD-Bundesvorstand und Mitglied des Europaeischen Parlaments",
+        "action": "X-Post vom 03.11.2023 mit Zitat (FN 548)",
+        "event_date": "2023-11-03",
+        "pinpoint": "Druckseite 178 f., PDF-S. 87-88 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2f371a47ce",
+    "candidate": {
+      "finding_id": "FIND-2f371a47ce",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2f371a47ce.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0190.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0190.jpg"
+      ],
+      "evidence_quote": "Maximilian Krah (zum damaligen Zeitpunkt Bundesvorstandsmitglied und MdEP, mittlerweile MdB, SN) schrieb etwa im September 2022 auf Twitter:",
+      "missing_elements": [],
+      "rationale": "S. 190 (OCR + Bild): voller Name, Rolle (Bundesvorstandsmitglied und MdEP zum damaligen Zeitpunkt), Handlung (Tweet, FN 589: 13.09.2022) und Zitat auf derselben Seite; Rohdatum 13.09.2022 bestaetigt; Dossier-Zitat nur mit Tippfehlern („Mann“/„Man“, „autochtonen“/„autochthonen“). Alle fuenf Elemente belegt.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Bundesvorstandsmitglied und MdEP (SN)",
+        "action": "Tweet vom 13.09.2022 mit Zitat (FN 589)",
+        "event_date": "2022-09-13",
+        "pinpoint": "Druckseite 190, PDF-S. 99 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ada09a4ab5",
+    "candidate": {
+      "finding_id": "FIND-ada09a4ab5",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ada09a4ab5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0190.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0190.jpg"
+      ],
+      "evidence_quote": "Wenig spaeter bekraeftigte Maximilian Krah seine vorangegangene Aussage: „2015 war kein Unfall. Es war der Testlauf. [...] man will Buntland statt Deutschland.“",
+      "missing_elements": [],
+      "rationale": "S. 190 (OCR + Bild): voller Name, Handlung (Tweet 25.09.2022, FN 590) und wortgleiches Zitat; Rohdatum 25.09.2022 bestaetigt. Die AfD-Rollenangabe („zum damaligen Zeitpunkt Bundesvorstandsmitglied und MdEP“) steht im selben Seitenkontext bei der ausdruecklich verknuepften Nachbarpassage („schrieb etwa im September 2022“, FN 589: 13.09.2022; Ereignis „wenig spaeter“, gleicher Monat) — alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Fallakte abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereignis, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); OCR-Verstuemmelungen am Seitenbild verifiziert, keine Luecken geraten; Codebook Zurechnung angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Bundesvorstandsmitglied und MdEP (SN; Rollenangabe im selben Seitenkontext, September 2022)",
+        "action": "Tweet vom 25.09.2022 mit Zitat (FN 590)",
+        "event_date": "2022-09-25",
+        "pinpoint": "Druckseite 190, PDF-S. 99 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-034.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-95f7f60f6c",
+    "candidate": {
+      "finding_id": "FIND-95f7f60f6c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-95f7f60f6c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0210.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0210.jpg"
+      ],
+      "evidence_quote": "In einem Interview mit dem Heimatkurier vom 16. Juli 2023 äußerte Maximilian Krah (zum damaligen Zeitpunkt Bundesvorstandsmitglied und MdEP, mittlerweile MdB, SN):",
+      "missing_elements": [],
+      "rationale": "S. 210 nennt im selben Satz Krah, Bundesvorstandsmitglied/MdEP und das Heimatkurier-Interview vom 16.07.2023; FN 676 und Druck-/PDF-Seite sind lesbar. Direkte Funktionskante, volle Kette.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen. Druckseite, PDF-Seite und Fußnote direkt verglichen; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint stehen im eigenen Primary-Kontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Bundesvorstandsmitglied und MdEP",
+        "action": "Interview mit dem Heimatkurier; Finding-Zitat",
+        "event_date": "16.07.2023",
+        "pinpoint": "DruckS. 210; PDF-S. 19 in Geheimgutachten_Teil A_pages_201_to_300.pdf; FN 676",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-035.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-18cd4b4fb7",
+    "candidate": {
+      "finding_id": "FIND-18cd4b4fb7",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-18cd4b4fb7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0233.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0233.jpg"
+      ],
+      "evidence_quote": "4000 Afghanen monatlich – 48.000 im Jahr – zusätzlich zum Asylsystem, direkt eingeflogen, ausgewählt von NGOs, die nicht genannt werden. Das übertrifft jede Verschwörungstheorie. Die Grünen zerstören unser Land, planvoll, absichtlich und mit Komplizen.",
+      "missing_elements": [],
+      "rationale": "S. 233 ordnet das Zitat ausdrücklich Krahs Tweet vom 28.05.2023 zu und nennt ihn damals Bundesvorstandsmitglied/MdEP; FN 741 und PDF-S. 42 sind belegt. Volle Direktkette.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen. Druckseite, PDF-Seite und Fußnote direkt verglichen; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint stehen im eigenen Primary-Kontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Bundesvorstandsmitglied und MdEP",
+        "action": "Tweet zum Aufnahmeprogramm für Menschen aus Afghanistan; Finding-Zitat",
+        "event_date": "28.05.2023",
+        "pinpoint": "DruckS. 233; PDF-S. 42 in Geheimgutachten_Teil A_pages_201_to_300.pdf; FN 741",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-035.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-74d43885ce",
+    "candidate": {
+      "finding_id": "FIND-74d43885ce",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-74d43885ce.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0250.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0250.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0251.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0251.jpg"
+      ],
+      "evidence_quote": "Der damalige Beisitzer im Bundesvorstand, Europaabgeordnete und Spitzenkandidat zur Europawahl 2024, Maximilian Krah (mittlerweile MdB, SN), war im Januar 2023 zu Gast in der IfS-Gesprächsreihe „Am Rande der Gesellschaft“.",
+      "missing_elements": [],
+      "rationale": "S. 250–251 belegen Krahs IfS-Auftritt, seine damalige Bundesvorstandsrolle und das Finding-Zitat; die Fußnote auf S. 251 datiert die Veröffentlichung auf 15.01.2023. PDF-S. 59–60, volle Kette.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen. Druckseite, PDF-Seite und Fußnote direkt verglichen; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint stehen im eigenen Primary-Kontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Beisitzer im Bundesvorstand, Europaabgeordneter und Spitzenkandidat zur Europawahl 2024",
+        "action": "Gastauftritt in der IfS-Gesprächsreihe „Am Rande der Gesellschaft“; Finding-Zitat",
+        "event_date": "15.01.2023",
+        "pinpoint": "DruckS. 250–251; PDF-S. 59–60 in Geheimgutachten_Teil A_pages_201_to_300.pdf; FN 790 auf S. 251",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-035.jsonl"
+    }
+  }
+]

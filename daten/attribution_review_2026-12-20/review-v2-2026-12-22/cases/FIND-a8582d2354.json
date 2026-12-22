@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a8582d2354",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marcel Grauf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a8582d2354",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60229",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00713-a8582d2354",
+    "source_medium": "Artikel in: Kontext Wochenzeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00713.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a8582d2354",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00713.md",
+    "handakte": "60229",
+    "recovered_actor_label": "Marcel Grauf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.05.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "689866d3f027f6f834cb0013c12ec40268a19c0e6a0e4ebdab2f0dc479ebce20",
+    "proof_block_sha256": "29784bac6d0b27cbdbb941c04a1f9945665469db3df671b84b11ffcc738c1533",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00713.md",
+  "proof_excerpt": "Handakte 60229 In der Sache gegen Marcel Grauf wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.05.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtsextremismus. Beweisstück „Dass sie generell eher zu untermenschlichem Verhalten neigen, liegt schon an der Rasse.“ Quelle: Artikel in: Kontext Wochenzeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60229.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60229 | Marcel Grauf",
+    "description": "Marcel Grauf sagte: „Dass sie generell eher zu untermenschlichem Verhalten neigen, liegt schon an der Rasse.“",
+    "url": "https://afd-verbot.de/beweise/60229",
+    "og:title": "AfD-Akten: Beweis #60229 | Marcel Grauf",
+    "og:description": "Marcel Grauf sagte: „Dass sie generell eher zu untermenschlichem Verhalten neigen, liegt schon an der Rasse.“"
+  },
+  "handakte_sha256": "27c6aad386101f6320d29c69bcbb09234f96ef2ed4d13c2b481d76dfa21f3d5c",
+  "profiles": [
+    {
+      "slug": "marcel-grauf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen.",
+        "url": "https://afd-verbot.de/personen/marcel-grauf",
+        "og:title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen."
+      },
+      "fields": {
+        "Name": "Marcel Grauf",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5199fbaf6acb2721e6fa3d5b8faca0be37e0362bb22a24abeb91dac37d1d2d4c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-328cf93e17",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tino Chrupalla",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-328cf93e17",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42540",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02311-328cf93e17",
+    "source_medium": "Artikel in: Frankfurter Neue Presse",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02311.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02311.md",
+      "local_preamble_categories": "Angriff auf die Kunstfreiheit",
+      "local_proof_sha256": "474fc0d5e98a02363c5df9c89fb5022f908e2c7d6a12df48441054a0f41ccdc8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=313",
+      "catalog_page": 313,
+      "catalog_row_sha256": "d7431dae6f20deea904251e537822625e728bc5c08384f150f7fdcb8c96738cb",
+      "catalog_quote_sha256": "474fc0d5e98a02363c5df9c89fb5022f908e2c7d6a12df48441054a0f41ccdc8",
+      "proof_url": "https://afd-verbot.de/beweise/42540",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-328cf93e17",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02311.md",
+    "handakte": "42540",
+    "recovered_actor_label": "Tino Chrupalla",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "996c35c8d4bb9057c5055ba236465361ce3917992403d3ccb223060e210222d2",
+    "proof_block_sha256": "5752698b91cfbce4f2df2d305d21b456de45e0fe3e009033dcc5d24e7fa4f67b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02311.md",
+  "proof_excerpt": "Handakte 42540 In der Sache gegen Tino Chrupalla wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück „Schwarze Liste für unseriöse Pressevertreter! [...] Hintergrundinformationen über als Journalisten getarnte Zersetzungsagenten sind natürlich immer willkommen.“ Quelle: Artikel in: Frankfurter Neue Presse Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42540.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42540 | Tino Chrupalla",
+    "description": "Tino Chrupalla sagte: „Schwarze Liste für unseriöse Pressevertreter! [...] Hintergrundinformationen über als Journali...“",
+    "url": "https://afd-verbot.de/beweise/42540",
+    "og:title": "AfD-Akten: Beweis #42540 | Tino Chrupalla",
+    "og:description": "Tino Chrupalla sagte: „Schwarze Liste für unseriöse Pressevertreter! [...] Hintergrundinformationen über als Journali...“"
+  },
+  "handakte_sha256": "28d6dda94eec9f7f91560926e2970331216cbd11b0c862811eccbb22add6ad96",
+  "profiles": [
+    {
+      "slug": "tino-chrupalla",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen.",
+        "url": "https://afd-verbot.de/personen/tino-chrupalla",
+        "og:title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen."
+      },
+      "fields": {
+        "Name": "Tino Chrupalla",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "00a43f080a2fbc0d8e2b212b8155277218e731e1e5580e62d5d97dc0b4b1f215",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

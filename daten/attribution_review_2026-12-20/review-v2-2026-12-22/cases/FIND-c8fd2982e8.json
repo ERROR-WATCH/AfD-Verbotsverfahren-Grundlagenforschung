@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c8fd2982e8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Anne Cyron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c8fd2982e8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68523",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01944-c8fd2982e8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01944.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c8fd2982e8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01944.md",
+    "handakte": "68523",
+    "recovered_actor_label": "Anne Cyron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5d96228e7e7c4f62e7dd25559b8508c877e0caa1157c90ccfd7abf87991d4d20",
+    "proof_block_sha256": "79d91c37af44f9b1497837be432ce61427960119128e211c8bc470a990674891",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01944.md",
+  "proof_excerpt": "Handakte 68523 In der Sache gegen Anne Cyron wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Mit Befremden schaut man Richtung Schweden, denn Deutschland ist leider auf dem besten Weg, sich ebenfalls solchen Verhältnissen zu unterwerfen. Aufgrund der ungeregelten und ungezügelten Migration haben wir ebenfalls mit Clan-Kriminalität zu kämpfen, wenn auch (noch!) nicht in diesem Ausmaß. Während in Deutschland eine stärker organisierte Kriminalität mit klaren Hierarchien herrscht, führt in Schweden eine Art Anarchie zu unorganisierter Kriminalität. Junge Menschen schließen sich Banden aus persönlichen Gründen an und wechseln häufig zwischen ihnen. Warum sollte das nicht auch Kriminellen hierzulande früher oder später einfallen? Die Hamas- Sympathisanten zeigen ebenso wie die Silvesterkrawalle, wie weit sich viele als über dem Rechtsstaat stehend definieren.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68523.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68523 | Anne Cyron",
+    "description": "Anne Cyron sagte: „Mit Befremden schaut man Richtung Schweden, denn Deutschland ist leider auf dem besten Weg, sich ...“",
+    "url": "https://afd-verbot.de/beweise/68523",
+    "og:title": "AfD-Akten: Beweis #68523 | Anne Cyron",
+    "og:description": "Anne Cyron sagte: „Mit Befremden schaut man Richtung Schweden, denn Deutschland ist leider auf dem besten Weg, sich ...“"
+  },
+  "handakte_sha256": "dd323568b9b31ea66e8dded89232eb04e127cafa8042db28838354b727efff21",
+  "profiles": [
+    {
+      "slug": "anne-cyron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen.",
+        "url": "https://afd-verbot.de/personen/anne-cyron",
+        "og:title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen."
+      },
+      "fields": {
+        "Name": "Anne Cyron",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "828efb9fcb307d6f04235b5d5f90a9c40a894ff84ff821512606c845bb77db61",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-ab0dc76d3c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 445",
+    "finding_id": "FIND-ab0dc76d3c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83589",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01375-ab0dc76d3c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 445",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01375.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ab0dc76d3c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01375.md",
+    "handakte": "83589",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "976422c0295bed97efc6b3b26eaba7e4e23bd6e4899b3ed00ef9fae3d59aff85",
+    "proof_block_sha256": "949c9909d664789a25efb3fe4238c5c25a24319dffb780920a66251da7ec9cc6",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01375.md",
+  "proof_excerpt": "Handakte 83589 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wir haben durch diese Massenmigration diese Menschen jetzt hier bei uns, auf unseren Straßen, in unseren Häusern. Und für mich war immer klar, dass das zu Konflikten führen wird eines Tages. Es sind einfach verschiedene Kulturen, es sind verschiedene Religionen, die aufeinandertreffen. Und das kann auf die Dauer meiner Meinung nach nicht gut gehen. [...] Und wir haben ja schon wirklich ganz speziell seit 2015, so viele Tote auf unseren Straßen. [...] Und wir sehen das eigentlich jeden Tag, lesen wir von irgendwelchen Messeangriffen, von irgendwelchen mindestens auch Raubüberfällen, aber eben auch von Tötungsdelikten. Also, wenn ich daran denke, dass das wirklich irgendwie dazu führen sollte, jetzt dieser Konflikt, dass noch mehr Muslime in unser Land kommen, also dann wird mir wirklich angst und bange, ganz speziell als Frau.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 445",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83589.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83589 | Christina Baum",
+    "description": "Christina Baum sagte: „Wir haben durch diese Massenmigration diese Menschen jetzt hier bei uns, auf unseren Straßen, in...“",
+    "url": "https://afd-verbot.de/beweise/83589",
+    "og:title": "AfD-Akten: Beweis #83589 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Wir haben durch diese Massenmigration diese Menschen jetzt hier bei uns, auf unseren Straßen, in...“"
+  },
+  "handakte_sha256": "b08f20c8e8aba4d34752821441d2c9bbde35f5ff5ada3cc7ec597ea7dfb6fd91",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 445,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 54,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0445.txt",
+      "image_path": null,
+      "text_sha256": "a94f18e075329ac01dc3d2a40f4b4629125fcf4c5624d392422c8179f0133934",
+      "image_sha256": "434a33e43b119bf63067ea1c340ad42ecd911b4e7b4654423188140192017faa",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 444,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 53,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0444.txt",
+      "image_path": null,
+      "text_sha256": "f5f936c31baf06a6e1224342b24ccba6dc78e431783c712321ff87f43ed5d625",
+      "image_sha256": "5a9a3158cad27959fc8a47d6eabd1b635f32dc6c4e076e3870f1eb1eac804379",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

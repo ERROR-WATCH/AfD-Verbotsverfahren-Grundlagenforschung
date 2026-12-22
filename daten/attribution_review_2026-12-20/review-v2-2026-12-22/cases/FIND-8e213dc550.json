@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8e213dc550",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Sell",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8e213dc550",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18036",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03194-8e213dc550",
+    "source_medium": "Radiointerview vom 30.05.2024 auf inforadio.de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03194.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03194.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "6e6dd8e91fe3cd52830be1b18421cf398af0daf4a5f22b957644d01d9e7183a1",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=557",
+      "catalog_page": 557,
+      "catalog_row_sha256": "d783c4c4e21af4e060ab824f05f8983d913f1a58eb6b635c2ee190bd5c069ac0",
+      "catalog_quote_sha256": "6e6dd8e91fe3cd52830be1b18421cf398af0daf4a5f22b957644d01d9e7183a1",
+      "proof_url": "https://afd-verbot.de/beweise/18036",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8e213dc550",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03194.md",
+    "handakte": "18036",
+    "recovered_actor_label": "Alexander Sell",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "30b09262c07efd89458038b64c659ada7a1405f8dc86e103ce8d7360b28812f1",
+    "proof_block_sha256": "6b8414ae50acd348c9d8829f3b4b560322e892933c54a98eb3acbcca236f17af",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03194.md",
+  "proof_excerpt": "Handakte 18036 In der Sache gegen Alexander Sell wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Da treffen Kulturen aufeinander, die in dieser Form eben nicht kompatibel sind, oder beziehungsweise wo ich mir wünschen würde, dass die Zuwanderer sich mehr anpassen würden an unsere Gebräuche und Sitten.“ Quelle: Radiointerview vom 30.05.2024 auf inforadio.de",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18036.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18036 | Alexander Sell",
+    "description": "Alexander Sell sagte: „Da treffen Kulturen aufeinander, die in dieser Form eben nicht kompatibel sind, oder beziehungswe...“",
+    "url": "https://afd-verbot.de/beweise/18036",
+    "og:title": "AfD-Akten: Beweis #18036 | Alexander Sell",
+    "og:description": "Alexander Sell sagte: „Da treffen Kulturen aufeinander, die in dieser Form eben nicht kompatibel sind, oder beziehungswe...“"
+  },
+  "handakte_sha256": "7fcf18f1c25456f825cc64bc823ea195830f3fa78a015b010f949615025a3e79",
+  "profiles": [
+    {
+      "slug": "alexander-sell",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-sell",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen."
+      },
+      "fields": {
+        "Name": "Alexander Sell",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Voristzender der Europapartei Europa der Souveränen Nationen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "85dd091fa521fe8e2d14698d8dcededdb1dd55d7e35c09b9abb895a378471130",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

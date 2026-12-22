@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5ac210a1d3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5ac210a1d3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55679",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02547-5ac210a1d3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02547.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5ac210a1d3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02547.md",
+    "handakte": "55679",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9be1c2d981d73fad66d1cb46064d76ad0296cf91a8f4a50da068a80d5531124e",
+    "proof_block_sha256": "65b61b7bc4f47b6ec901b82f5c692af82338b0babd864f3c896b869cf8b9c19e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02547.md",
+  "proof_excerpt": "Handakte 55679 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Was bekommen die jugendlichen Invasoren eigentlich an Jugendstrafe, die einen islamistischen Terroranschlag auf einen Weihnachtsmarkt in NRW geplant haben? Delfintherapie oder Stuhlkreispädagogik? Ist das also das bunte, vielfältig kriminelle und vollkommen verwahrloste Deutschland, das Sie wollen, werte Mitbürger? Kann ich mir kaum vorstellen, dass das die berühmten ‘Einzelfälle‘ waren, aber die Bundesregierung gießt ja weiterhin Öl ins Feuer und holt die Hassprediger und Scharia-Richter der Taliban, nirgends sonst kann man wohl schneller die herrschende Kultur und das gesamte Land zersetzen als dieses Land mit seiner gebückten Haltung und der ewiglich gepriesenen Schuld, die zu einer Abschaffungszwangsneurose mutiert zu sein scheint.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55679.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55679 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Was bekommen die jugendlichen Invasoren eigentlich an Jugendstrafe, die einen islamistischen Terr...“",
+    "url": "https://afd-verbot.de/beweise/55679",
+    "og:title": "AfD-Akten: Beweis #55679 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Was bekommen die jugendlichen Invasoren eigentlich an Jugendstrafe, die einen islamistischen Terr...“"
+  },
+  "handakte_sha256": "3830b115e6a86d88bf9ea83fb1e4de80a60f6b1d946e4ea1ff39bf80d8acd75f",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

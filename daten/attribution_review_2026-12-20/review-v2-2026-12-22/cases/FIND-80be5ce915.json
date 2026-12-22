@@ -1,0 +1,141 @@
+{
+  "finding_id": "FIND-80be5ce915",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Anne Cyron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-80be5ce915",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79823",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Entmachtung des Parlaments, Angriff auf den Staat und Bedrohung der Zivilgesellschaft",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00588-80be5ce915",
+    "source_medium": "Telegram-Gruppe: Alternative Nachrichtengruppe Bayern, Artikel in: Merkur Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00588.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00588.md",
+      "local_preamble_categories": "Entmachtung des Parlaments, Angriff auf den Staat, Bedrohung der Zivilgesellschaft",
+      "local_proof_sha256": "cd0e9cb8e83b2de717303a3c69d782bcc20581676949d9aefbeb28393eddd582",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=56",
+      "catalog_page": 56,
+      "catalog_row_sha256": "7044d836d269a306fcfd20139dd567bae0437034e6e27b3a5f02f1b1ae5aee03",
+      "catalog_quote_sha256": "cd0e9cb8e83b2de717303a3c69d782bcc20581676949d9aefbeb28393eddd582",
+      "proof_url": "https://afd-verbot.de/beweise/79823",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-80be5ce915",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00588.md",
+    "handakte": "79823",
+    "recovered_actor_label": "Anne Cyron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "b91e33642af126097f9790e288e8404ffee9cdfef0d307fd87ccf060d98e55fe",
+    "proof_block_sha256": "47b5c7b2ca246b05a0d5d6c5d4779e9eca7653f7f097a8c1a367c757134c4a31",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00588.md",
+  "proof_excerpt": "Handakte 79823 In der Sache gegen Anne Cyron wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Entmachtung des Parlaments, Angriff auf den Staat, Bedrohung der Zivilgesellschaft. Beweisstück „Denke, dass wir ohne Bürgerkrieg aus dieser Nummer nicht mehr rauskommen werden.“ Quelle: Telegram-Gruppe: Alternative Nachrichtengruppe Bayern, Artikel in: Merkur Online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79823.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79823 | Anne Cyron",
+    "description": "Anne Cyron sagte: „Denke, dass wir ohne Bürgerkrieg aus dieser Nummer nicht mehr rauskommen werden.“",
+    "url": "https://afd-verbot.de/beweise/79823",
+    "og:title": "AfD-Akten: Beweis #79823 | Anne Cyron",
+    "og:description": "Anne Cyron sagte: „Denke, dass wir ohne Bürgerkrieg aus dieser Nummer nicht mehr rauskommen werden.“"
+  },
+  "handakte_sha256": "fed7ccb512a22fbb4647a7ced644a417b51ba08018ce2eb5f755199d9ce2e9f8",
+  "profiles": [
+    {
+      "slug": "anne-cyron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen.",
+        "url": "https://afd-verbot.de/personen/anne-cyron",
+        "og:title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen."
+      },
+      "fields": {
+        "Name": "Anne Cyron",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "828efb9fcb307d6f04235b5d5f90a9c40a894ff84ff821512606c845bb77db61",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 665,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 66,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0665.txt",
+      "image_path": null,
+      "text_sha256": "b5e271a264378976f7d986c95cdd88a2b3bde34cd0e99b8a03a604657de4629d",
+      "image_sha256": "6592f25f8078ef7229885ef4db648a51f31dac34ab1babb3dbf84f54bf357ca4",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 100.0,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 664,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 65,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0664.txt",
+      "image_path": null,
+      "text_sha256": "8c074bef2baa855449f0c0078b3b565f31988cb50e4dabd0e326ac6310585a4e",
+      "image_sha256": "e91dd2f66160405a9d751cc45a39e6ca2726f25fc3b35c0ea35a2e573e7362d5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

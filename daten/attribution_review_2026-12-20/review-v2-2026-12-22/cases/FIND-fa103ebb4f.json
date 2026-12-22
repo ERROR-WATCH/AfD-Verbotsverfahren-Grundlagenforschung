@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fa103ebb4f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fa103ebb4f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43210",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01855-fa103ebb4f",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01855.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fa103ebb4f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01855.md",
+    "handakte": "43210",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4d677342519b45d74b6d9bc606f003bcb095c72fd6fd8e36c2a0d98940f78bed",
+    "proof_block_sha256": "049726789e34d935a119ff93234133777fa1a8363905076ab3559f3f835c2be9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01855.md",
+  "proof_excerpt": "Handakte 43210 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Es ist nach Sarrazin eine ‘Feindliche Übernahme‘! Wer davor die Augen verschließt, wird sich bald in einer anderen Gesellschaft wiederfinden!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43210.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43210 | Enrico Komning",
+    "description": "Enrico Komning sagte: „Es ist nach Sarrazin eine ‘Feindliche Übernahme‘! Wer davor die Augen verschließt, wird sic...“",
+    "url": "https://afd-verbot.de/beweise/43210",
+    "og:title": "AfD-Akten: Beweis #43210 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: „Es ist nach Sarrazin eine ‘Feindliche Übernahme‘! Wer davor die Augen verschließt, wird sic...“"
+  },
+  "handakte_sha256": "45215b4015da7435b1e2ac9fd55f6cc0e114eba4fe7f2f3d9ba5f3f030ca1efd",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

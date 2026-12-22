@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-bf2bc555fc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gunnar Lindemann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 608",
+    "finding_id": "FIND-bf2bc555fc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19694",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03224-bf2bc555fc",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 608",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03224.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bf2bc555fc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03224.md",
+    "handakte": "19694",
+    "recovered_actor_label": "Gunnar Lindemann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/13/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5c1c13a9a8b687d1d7771f03652524898576473a738f601748fe5c1cb4a2df85",
+    "proof_block_sha256": "365060d5fae68880bf5a0de4fdc0b401d261ff2dfd43113336e740a9e7307efb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03224.md",
+  "proof_excerpt": "Handakte 19694 In der Sache gegen Gunnar Lindemann wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/13/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Deutschland auf dem Weg in die linksgrüne Diktatur.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 608",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19694.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19694 | Gunnar Lindemann",
+    "description": "Gunnar Lindemann sagte: „Deutschland auf dem Weg in die linksgrüne Diktatur.“",
+    "url": "https://afd-verbot.de/beweise/19694",
+    "og:title": "AfD-Akten: Beweis #19694 | Gunnar Lindemann",
+    "og:description": "Gunnar Lindemann sagte: „Deutschland auf dem Weg in die linksgrüne Diktatur.“"
+  },
+  "handakte_sha256": "093756a259438d1ca01fcf7aece3f9992177f6bec1af6eaf5125ef001b956b8d",
+  "profiles": [
+    {
+      "slug": "gunnar-lindemann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen.",
+        "url": "https://afd-verbot.de/personen/gunnar-lindemann",
+        "og:title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen."
+      },
+      "fields": {
+        "Name": "Gunnar Lindemann",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5db46221b4fbf04a56470fbc49eb7f5bb83285e843b3b7397a5610d2daeae80b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 608,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 9,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0608.txt",
+      "image_path": null,
+      "text_sha256": "4313f34891dedff9b7f2d46f4270f55fea0d39df30155e2cfe74e42da98c3759",
+      "image_sha256": "f1bfccf5520d1e8f1751f37d785b19d30a46fe3ebc2852f9c502f8092334ddc4",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 607,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 8,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0607.txt",
+      "image_path": null,
+      "text_sha256": "1001f9724b621a3b01002e5bc50e39754f834545ec8deda79844e070909148f5",
+      "image_sha256": "41ff888797fc0f69ecc333c8621cd85f4ae5ca9564df573b53fb86af66a6bf8d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

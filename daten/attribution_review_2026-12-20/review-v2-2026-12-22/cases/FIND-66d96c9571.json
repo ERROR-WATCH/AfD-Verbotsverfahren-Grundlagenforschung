@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-66d96c9571",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-66d96c9571",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90849",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Eine Marionette der Grünen bekommt meine Stimme nicht. CDU, CSU, SPD, Grüne und Linke delegitimieren durch ihr Verhalten die parlamentarische Demokratie. Warum? Weil sie ihnen auf dem Weg zu einem autokratisch-sozialistischen Überwachungsstaat im Weg ist. [...] Denn wenn die Leistungsbereiten alle aus dem Land vertrieben werden durch Steuern und Abgaben und ihre sozialen Netzwerke zerstört sind, dann gibt es niemanden, der die Macht von Politikern mit Allmachtsphantasien stören kann.",
+    "originaltext_auszug": "Eine Marionette der Grünen bekommt meine Stimme nicht. CDU, CSU, SPD, Grüne und Linke delegitimieren durch ihr Verhalten die parlamentarische Demokratie. Warum? Weil sie ihnen auf dem Weg zu einem autokratisch-sozialistischen Überwachungsstaat im Weg ist. [...] Denn wenn die Leistungsbereiten alle aus dem Land vertrieben werden durch Steuern und Abgaben und ihre sozialen Netzwerke zerstört sind, dann gibt es niemanden, der die Macht von Politikern mit Allmachtsphantasien stören kann.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01009-66d96c9571",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01009.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-66d96c9571",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01009.md",
+    "handakte": "90849",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/22/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "75a5bb040d571ac2209e152600641b31ddbf5ef8a162801abea27240c2ef1104",
+    "proof_block_sha256": "7ef5ff6d99df07b00009001daa74481487fa345cde4ba09aeceffc135affb8fe",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01009.md",
+  "proof_excerpt": "Handakte 90849 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/22/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Eine Marionette der Grünen bekommt meine Stimme nicht. CDU, CSU, SPD, Grüne und Linke delegitimieren durch ihr Verhalten die parlamentarische Demokratie. Warum? Weil sie ihnen auf dem Weg zu einem autokratisch-sozialistischen Überwachungsstaat im Weg ist. [...] Denn wenn die Leistungsbereiten alle aus dem Land vertrieben werden durch Steuern und Abgaben und ihre sozialen Netzwerke zerstört sind, dann gibt es niemanden, der die Macht von Politikern mit Allmachtsphantasien stören kann.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90849.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90849 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Eine Marionette der Grünen bekommt meine Stimme nicht. CDU, CSU, SPD, Grüne und Linke delegitim...“",
+    "url": "https://afd-verbot.de/beweise/90849",
+    "og:title": "AfD-Akten: Beweis #90849 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Eine Marionette der Grünen bekommt meine Stimme nicht. CDU, CSU, SPD, Grüne und Linke delegitim...“"
+  },
+  "handakte_sha256": "d5dd40ee6348dd3f486dc773019c7e37097070b1e7d992061b2689fe4500d355",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

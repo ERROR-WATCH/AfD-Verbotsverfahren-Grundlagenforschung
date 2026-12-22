@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-31bbbb8fff",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-31bbbb8fff",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74470",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02164-31bbbb8fff",
+    "source_medium": "Artikel in: Deuschland Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02164.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-31bbbb8fff",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02164.md",
+    "handakte": "74470",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.10.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7e02a9cdae87675eda80af2f31e787d2aad874115d1b84d9ae1ca0125ab3cad4",
+    "proof_block_sha256": "03c14067142602ea3aa3dbaa6b82169b7de13ac31febf606459b9428644e4270",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02164.md",
+  "proof_excerpt": "Handakte 74470 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.10.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Umvolkung bezeichnet ein Regierungshandeln, das eine grundlegende Veränderung der ethnischen Zusammensetzung der Bevölkerung eines bestimmten Gebietes bewirkt. […] Umvolkung klingt hart, unschön, unangenehm. Umvolkung klingt wie Messerattacken, Vergewaltigungen und Islamisierung. 'Es klingt wie' staatliches Verständnis für Gewalttäter und politische Diskriminierung des dagegen gerichteten Protests. Umvolkung klingt also wie die Realität in Merkels Deutschland. Genau deshalb soll der Begriff tabuisiert werden. Weil er die Wahrheit ausdrückt.“ Quelle: Artikel in: Deuschland Kurier",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74470.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74470 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Umvolkung bezeichnet ein Regierungshandeln, das eine grundlegende Veränderung der ethnischen Zus...“",
+    "url": "https://afd-verbot.de/beweise/74470",
+    "og:title": "AfD-Akten: Beweis #74470 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Umvolkung bezeichnet ein Regierungshandeln, das eine grundlegende Veränderung der ethnischen Zus...“"
+  },
+  "handakte_sha256": "614da8e1ea94853a06196b450c79e3a7b53d2ac894b493a76e7325b5bbc4fbf6",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

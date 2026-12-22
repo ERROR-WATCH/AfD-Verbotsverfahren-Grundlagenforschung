@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-49e55104bf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dennis Hohloch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-49e55104bf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84412",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02369-49e55104bf",
+    "source_medium": "Rede, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02369.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-49e55104bf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02369.md",
+    "handakte": "84412",
+    "recovered_actor_label": "Dennis Hohloch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "39a58d8d928c0870cb8d2e24180dea8fd74167c8c847925aacab22ee4812e683",
+    "proof_block_sha256": "8de770027328b6dc2f31430ba99f2fdb2b872d8be1d503eb1c883e0471884e24",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02369.md",
+  "proof_excerpt": "Handakte 84412 In der Sache gegen Dennis Hohloch wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Und diese Situation ist es, die Antrieb für uns ist, dieses Land wieder vom Kopf auf die Füße zu stellen, liebe Freunde. Nie wieder sollen Kindern oder Frauen von Ausländern, illegalen Einwanderern in unser Land missbraucht, geschlagen oder getötet werden.“ Quelle: Rede, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84412.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84412 | Dennis Hohloch",
+    "description": "Dennis Hohloch sagte: „Und diese Situation ist es, die Antrieb für uns ist, dieses Land wieder vom Kopf auf die Füße ...“",
+    "url": "https://afd-verbot.de/beweise/84412",
+    "og:title": "AfD-Akten: Beweis #84412 | Dennis Hohloch",
+    "og:description": "Dennis Hohloch sagte: „Und diese Situation ist es, die Antrieb für uns ist, dieses Land wieder vom Kopf auf die Füße ...“"
+  },
+  "handakte_sha256": "298b69a25b276077f892674738c95f98236ee8841768fdd25a27db7a55115cfe",
+  "profiles": [
+    {
+      "slug": "dennis-hohloch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dennis Hohloch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dennis Hohloch belegen.",
+        "url": "https://afd-verbot.de/personen/dennis-hohloch",
+        "og:title": "AfD-Verbot: Beweise gegen Dennis Hohloch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dennis Hohloch belegen."
+      },
+      "fields": {
+        "Name": "Dennis Hohloch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "004b9402c12ce7e48b6ef74d9448f16967960c536f97a97779fc8852a6cb438a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

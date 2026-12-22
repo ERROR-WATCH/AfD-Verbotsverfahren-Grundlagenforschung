@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8ac865ea65",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 398",
+    "finding_id": "FIND-8ac865ea65",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "37827",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00163-8ac865ea65",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 398",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00163.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8ac865ea65",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00163.md",
+    "handakte": "37827",
+    "recovered_actor_label": "Baden-Württemberg Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.09.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "28056b29c77a68ddf2ac11d32bf61d215c273dd733807084fcfa645d80251deb",
+    "proof_block_sha256": "7a050964254e3f4a31045efd752fa4309abbdd5bee1547405dcc095f5ee648b3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00163.md",
+  "proof_excerpt": "Handakte 37827 In der Sache gegen Baden-Württemberg Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.09.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Du liebst deine Heimat. Du liebst Deutschland. Hier bist du zu Haus. Aber Deutschland hat sich verändert. Es ist fremder geworden. An manchen Orten fühlt es sich gar nicht mehr nach zu Hause an. Dort, wo kein Deutsch mehr gesprochen wird und fremde Kulturen längst dominieren. Doch diese Entwicklung ist keinesfalls alternativios. Die Lösung heißt Remigration.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 398",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/37827.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #37827 | Baden-Württemberg Landesvorstand",
+    "description": "Baden-Württemberg Landesvorstand sagte: „Du liebst deine Heimat. Du liebst Deutschland. Hier bist du zu Haus. Aber Deutschland hat sich ve...“",
+    "url": "https://afd-verbot.de/beweise/37827",
+    "og:title": "AfD-Akten: Beweis #37827 | Baden-Württemberg Landesvorstand",
+    "og:description": "Baden-Württemberg Landesvorstand sagte: „Du liebst deine Heimat. Du liebst Deutschland. Hier bist du zu Haus. Aber Deutschland hat sich ve...“"
+  },
+  "handakte_sha256": "6437e521c797e35e2416e7d5160b701071fb61fbceb89f369149b6c05280a57d",
+  "profiles": [
+    {
+      "slug": "baden-wuerttemberg-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/baden-wuerttemberg-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Baden-Württemberg Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1764794a4f167d99680ea27c565a9eb6c4cb63f013fdddcdea458759726f23f3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 398,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 7,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0398.txt",
+      "image_path": null,
+      "text_sha256": "3d8d24f8c5644889503a29c812f0b9337cad131bf19a119bd90b3540d46c4270",
+      "image_sha256": "1e5f45a20c0e843e7134d017521d655c76612cfec7ead5ac5c8e49e21e6eb3b6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

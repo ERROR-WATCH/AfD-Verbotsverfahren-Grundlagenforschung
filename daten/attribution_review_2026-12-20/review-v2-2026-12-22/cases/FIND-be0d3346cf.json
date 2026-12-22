@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-be0d3346cf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-be0d3346cf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62754",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02403-be0d3346cf",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02403.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-be0d3346cf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02403.md",
+    "handakte": "62754",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c7a4f9ed109c323c2439862dabf61fd3885d39e644200521b6758f98ccd6a2f4",
+    "proof_block_sha256": "0e7c78d619c7bdf8ee762c213ba21ccf6fcb86d8312a9dc3cb22ca0293981ec9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02403.md",
+  "proof_excerpt": "Handakte 62754 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Zum Jahresstart gibt es von uns für jeden, der unsere AfD Cottbus mit einer Spende von mindestens 10,00 € unterstützt einen exklusiven Wandkalender für das Jahr 2024. Der Kalender zeigt die schönsten Abflieger und bringt mit witzigen Sprüchen jeden Freund einer konsequenten Remigrationspolitik zum Schmunzeln.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62754.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62754 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Zum Jahresstart gibt es von uns für jeden, der unsere AfD Cottbus mit einer Spende von mindesten...“",
+    "url": "https://afd-verbot.de/beweise/62754",
+    "og:title": "AfD-Akten: Beweis #62754 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Zum Jahresstart gibt es von uns für jeden, der unsere AfD Cottbus mit einer Spende von mindesten...“"
+  },
+  "handakte_sha256": "ddaa13861481d9c2996368881a14e23063e086749d8fb39600a0d46bcfb8bb97",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

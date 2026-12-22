@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-988a44ffb1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kristin Brinker",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-988a44ffb1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80798",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00702-988a44ffb1",
+    "source_medium": "Artikel in: Blauer Bote",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00702.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-988a44ffb1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00702.md",
+    "handakte": "80798",
+    "recovered_actor_label": "Kristin Brinker",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Herbst 2023",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ef598f7fb90bb4c23e4d6f5122c2c1fe28b0ae632b3a9c817189c0ba4578f471",
+    "proof_block_sha256": "04412e00bb2d23fe990196f8200bcd0855a9f4feb799603c8a082174e44e54ef",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00702.md",
+  "proof_excerpt": "Handakte 80798 In der Sache gegen Kristin Brinker wird in diesem Zusammenhang der Verdacht erhoben, am/im Herbst 2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen. Beweisstück „Die Bürgerrechte garantieren u. a. Versammlungs-, Vereinigungs- und Berufsfreiheit. Diese Rechte dürfen nicht leichtfertig und mehr oder weniger voraussetzungslos an immer mehr Menschen vergeben werden. Vielmehr setzt die Verleihung der Staatsbürgerschaft eine ehrliche Identifikation mit den Werten unseres Landes und seiner Kultur voraus.“ Quelle: Artikel in: Blauer Bote",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80798.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80798 | Kristin Brinker",
+    "description": "Kristin Brinker sagte: „Die Bürgerrechte garantieren u. a. Versammlungs-, Vereinigungs- und Berufsfreiheit. Diese Rechte...“",
+    "url": "https://afd-verbot.de/beweise/80798",
+    "og:title": "AfD-Akten: Beweis #80798 | Kristin Brinker",
+    "og:description": "Kristin Brinker sagte: „Die Bürgerrechte garantieren u. a. Versammlungs-, Vereinigungs- und Berufsfreiheit. Diese Rechte...“"
+  },
+  "handakte_sha256": "8ed5a6bb3f85f3476fc911ad14147126fd9430d3b33ef853d4ba8815c848027c",
+  "profiles": [
+    {
+      "slug": "kristin-brinker",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kristin Brinker",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kristin Brinker belegen.",
+        "url": "https://afd-verbot.de/personen/kristin-brinker",
+        "og:title": "AfD-Verbot: Beweise gegen Kristin Brinker",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kristin Brinker belegen."
+      },
+      "fields": {
+        "Name": "Kristin Brinker",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzende eines Landesverbands (Berlin)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "653171de37a79cf19369aad5c4ad43d6d3a761d25d2dcff52803cb2a257fce47",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

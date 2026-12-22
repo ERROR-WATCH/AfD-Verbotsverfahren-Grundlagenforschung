@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cae066d575",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tino Chrupalla",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 553",
+    "finding_id": "FIND-cae066d575",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20769",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03257-cae066d575",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 553",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03257.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cae066d575",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03257.md",
+    "handakte": "20769",
+    "recovered_actor_label": "Tino Chrupalla",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/16/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c62c0798f334b79d57a62ad16e63903bcb73943a986b18f5a89a18b471027d06",
+    "proof_block_sha256": "9a5cdb65ebed2f37210e051700ca10fa73c56e941287dce5583373a1fc54596a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03257.md",
+  "proof_excerpt": "Handakte 20769 In der Sache gegen Tino Chrupalla wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/16/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Aber aktuell sehen wir, wer sind die Vasallen? Das ist Baerbock, das ist Merz, das ist Röttgen. Das sind die Vasallen Amerikas, die munter weitermachen und das wird uns ins Verderben führen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 553",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20769.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20769 | Tino Chrupalla",
+    "description": "Tino Chrupalla sagte: „Aber aktuell sehen wir, wer sind die Vasallen? Das ist Baerbock, das ist Merz, das ist Röttgen. ...“",
+    "url": "https://afd-verbot.de/beweise/20769",
+    "og:title": "AfD-Akten: Beweis #20769 | Tino Chrupalla",
+    "og:description": "Tino Chrupalla sagte: „Aber aktuell sehen wir, wer sind die Vasallen? Das ist Baerbock, das ist Merz, das ist Röttgen. ...“"
+  },
+  "handakte_sha256": "521ea55d54cd20982681f95a2b586331b1110d60873d6972956c5cf8d1f94f13",
+  "profiles": [
+    {
+      "slug": "tino-chrupalla",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen.",
+        "url": "https://afd-verbot.de/personen/tino-chrupalla",
+        "og:title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen."
+      },
+      "fields": {
+        "Name": "Tino Chrupalla",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "00a43f080a2fbc0d8e2b212b8155277218e731e1e5580e62d5d97dc0b4b1f215",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 553,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 54,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0553.txt",
+      "image_path": null,
+      "text_sha256": "85bbe02720465807145b42b2f700b96cc5c08f704c7248257735a6ec701eb319",
+      "image_sha256": "dcc7bd1ede866d533815f0f63c7e16c99a6099f7b7c61b0e88a00d5eeb51fd56",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

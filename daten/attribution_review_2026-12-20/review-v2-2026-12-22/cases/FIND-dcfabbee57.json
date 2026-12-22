@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-dcfabbee57",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Udo Stein",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-dcfabbee57",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58333",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03520-dcfabbee57",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03520.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dcfabbee57",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03520.md",
+    "handakte": "58333",
+    "recovered_actor_label": "Udo Stein",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0251486d57dfc1e95621997e8c5aab1e8e844416284a73641572633190c39668",
+    "proof_block_sha256": "b60635fd7f76efd6b57a3a565797024bdab7471a4e8379a35c21bf2d6b6ab355",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03520.md",
+  "proof_excerpt": "Handakte 58333 In der Sache gegen Udo Stein wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Der Teufel braucht der Diener vier: Dummheit [Baerbock], Bosheit [Habeck], Macht [Scholz] und Gier [Lindner]“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58333.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58333 | Udo Stein",
+    "description": "Udo Stein sagte: „Der Teufel braucht der Diener vier: Dummheit [Baerbock], Bosheit [Habeck], Macht [Scholz] und Gie...“",
+    "url": "https://afd-verbot.de/beweise/58333",
+    "og:title": "AfD-Akten: Beweis #58333 | Udo Stein",
+    "og:description": "Udo Stein sagte: „Der Teufel braucht der Diener vier: Dummheit [Baerbock], Bosheit [Habeck], Macht [Scholz] und Gie...“"
+  },
+  "handakte_sha256": "8403f6dee263f28253fdd5840f23bb740a1c0fc3a4aeb1322b94fc835abe272e",
+  "profiles": [
+    {
+      "slug": "udo-stein",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Udo Stein",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Stein belegen.",
+        "url": "https://afd-verbot.de/personen/udo-stein",
+        "og:title": "AfD-Verbot: Beweise gegen Udo Stein",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Stein belegen."
+      },
+      "fields": {
+        "Name": "Udo Stein",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c12245b2bd4b47c490591470e50129ae8a79d2127d5f983100d2863d7bcfbed6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

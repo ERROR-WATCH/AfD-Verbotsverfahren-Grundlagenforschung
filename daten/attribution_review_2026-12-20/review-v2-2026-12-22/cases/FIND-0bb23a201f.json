@@ -1,0 +1,123 @@
+{
+  "finding_id": "FIND-0bb23a201f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 321",
+    "finding_id": "FIND-0bb23a201f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26876",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00157-0bb23a201f",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 321 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00157.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0bb23a201f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00157.md",
+    "handakte": "26876",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "d26ab243ffa3aab3f1d2beeed43e57faea83e98a7129679799a08e35242ce175",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00157.md",
+  "proof_excerpt": "Handakte 26876 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Silvester-Krawallnacht mit bürgerkriegsähnlichen Zuständen und staatlichem Kontrollverlust insbesondere in Berlin hat schonungslos die tiefe Verachtung bestimmter Migrantenmilieus gegenüber unserem Staat offengelegt. [...] Von den allein in Berlin festgenommenen 145 Gewalttätern waren laut Polizei 100 Ausländer, rund die Hälfte davon Afghanen und Syrer. Viele der 45 deutschen Staatsbürger dürftn zudem einen Migrationshintergrund haben. Diese Zahlen machen nicht nur die Folgen einer verantwortungslosen Politik der offenen Grenzen deutlich, sondern auch das Scheitern der Integrationspolitik. Unsere Art zu leben, ist in Gefahr. Unkontrollierte Masseneinwanderung importiert Gewalt, Kriminalität und destabilisiert die Aufnahmegesellschaft. Unser Rechtsstaat, unsere Art zu leben und unsere Werte sind ernsthaft in Gefahr und es wird allerhöchste Zeit, die Dinge jenseits politisch korrekter Sprach- und Denkverbote beim Namen zu nennen: Das realitätsfremde Experiment eines ideologiegetriebenen Multikulturalismus ist gescheitert.'' Quelle: Verfassungsschutz-Gutachten April 2025, S. 321 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26876.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26876 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Die Silvester-Krawallnacht mit bürgerkriegsähnlichen Zuständen und staatlichem Kontrollverlust...“",
+    "url": "https://afd-verbot.de/beweise/26876",
+    "og:title": "AfD-Akten: Beweis #26876 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Die Silvester-Krawallnacht mit bürgerkriegsähnlichen Zuständen und staatlichem Kontrollverlust...“"
+  },
+  "handakte_sha256": "4389e8f1ac51788f77e5deaec3c36c11920e4bcc8d5bfead921b83f3d0472a28",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 321,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 30,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0321.txt",
+      "image_path": null,
+      "text_sha256": "ee9883e6bbd795fabc991ed742a9e6aa63106eff210b8a2aeeb3d4fd546ed622",
+      "image_sha256": "5f2314b88bf3c549a4dc287d5443759440ba4d1047bad1db73dc1fbc92120b24",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 322,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 31,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0322.txt",
+      "image_path": null,
+      "text_sha256": "24c06e9471e6b5a773eebe8ec0ed86e78e98d9f7eb064f4415297880ea6c48d7",
+      "image_sha256": "30ad83a6a166ff3f156d64b00c7658bc9fc252607e6b2f19417e1e16b2461a44",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

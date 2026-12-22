@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d25512c70d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Kalbitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d25512c70d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40812",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00583-d25512c70d",
+    "source_medium": "Youtube, Kanal: Rederei FM",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00583.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d25512c70d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00583.md",
+    "handakte": "40812",
+    "recovered_actor_label": "Andreas Kalbitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "28525654a7314c682c99437219c5d02b29e4620c6373eddb391c5d6f16961824",
+    "proof_block_sha256": "4b0fa1c0ad356978098c1334cdbfa7885ccdfca1e06733ea2f80d833aff94be8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00583.md",
+  "proof_excerpt": "Handakte 40812 In der Sache gegen Andreas Kalbitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Wir werden auf den Gräbern tanzen.“ Quelle: Youtube, Kanal: Rederei FM",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40812.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40812 | Andreas Kalbitz",
+    "description": "Andreas Kalbitz sagte: „Wir werden auf den Gräbern tanzen.“",
+    "url": "https://afd-verbot.de/beweise/40812",
+    "og:title": "AfD-Akten: Beweis #40812 | Andreas Kalbitz",
+    "og:description": "Andreas Kalbitz sagte: „Wir werden auf den Gräbern tanzen.“"
+  },
+  "handakte_sha256": "327fc6202e20474552de229721fe09b25245bf92f7d201cab0f1b46736498a0b",
+  "profiles": [
+    {
+      "slug": "andreas-kalbitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-kalbitz",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen."
+      },
+      "fields": {
+        "Name": "Andreas Kalbitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5c0de99fcc94d1e71e9447eb00e79673c228161107a333aaed714429f7e4e551",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

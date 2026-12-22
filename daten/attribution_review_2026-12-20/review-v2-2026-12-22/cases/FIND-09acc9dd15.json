@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-09acc9dd15",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiko Heßenkemper",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-09acc9dd15",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19467",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit, Angriff auf den Staat.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00685-09acc9dd15",
+    "source_medium": "Website: Correctiv",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00685.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit, Angriff auf den Staat.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-09acc9dd15",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00685.md",
+    "handakte": "19467",
+    "recovered_actor_label": "Heiko Heßenkemper",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "3145e50b4d731b219a200792e89357c0d05b1bcf9707b2a955b70741676986ba",
+    "proof_block_sha256": "db134073a8fcd6a8e0e38dfddc9e3f4adc0e179d42da174ab5a4f7caf9360969",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00685.md",
+  "proof_excerpt": "Handakte 19467 In der Sache gegen Heiko Heßenkemper wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit, Angriff auf den Staat. Beweisstück „Wir müssen die Printmedien und den öffentlich-rechtlichen Propagandaapparat angreifen und abschaffen.“ Quelle: Website: Correctiv Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19467.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19467 | Heiko Heßenkemper",
+    "description": "Heiko Heßenkemper sagte: „Wir müssen die Printmedien und den öffentlich-rechtlichen Propagandaapparat angreifen und absch...“",
+    "url": "https://afd-verbot.de/beweise/19467",
+    "og:title": "AfD-Akten: Beweis #19467 | Heiko Heßenkemper",
+    "og:description": "Heiko Heßenkemper sagte: „Wir müssen die Printmedien und den öffentlich-rechtlichen Propagandaapparat angreifen und absch...“"
+  },
+  "handakte_sha256": "67724b31b1251c24f4939659513cf60189149d3fbc22ca54d4dfa1557a96df3f",
+  "profiles": [
+    {
+      "slug": "heiko-hessenkemper",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen.",
+        "url": "https://afd-verbot.de/personen/heiko-hessenkemper",
+        "og:title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen."
+      },
+      "fields": {
+        "Name": "Heiko Heßenkemper",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundetag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b83426c2e4df56de8fcdc4ea817bac11632f5e13a0ce5b5db06133b3f4310f02",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

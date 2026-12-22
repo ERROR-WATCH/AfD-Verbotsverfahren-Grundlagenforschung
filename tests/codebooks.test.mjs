@@ -75,6 +75,12 @@ test('Null ist nur mit unresolved-Detail zulaessig', () => {
   }), true, JSON.stringify(validateFinding.errors));
 });
 
+test('Reviewed-Abschluss ist vom technischen unresolved-Status getrennt', () => {
+  const detail = { original: 'alt', source_field: 'afd_zurechnung', mapping_status: 'reviewed', reason: 'Fallbezogen geprueft' };
+  assert.equal(validateFinding({ ...baseFinding, afd_zurechnung: 'unklar', afd_zurechnung_detail: detail }), true, JSON.stringify(validateFinding.errors));
+  assert.equal(validateFinding({ ...baseFinding, afd_zurechnung: null, afd_zurechnung_detail: detail }), false);
+});
+
 test('Quelleninventar trennt A–F-Quellenstaerke und A–E-Beweisklasse', () => {
   assert.equal(validateSource({ ...baseSource, beweisstärke: 'F', beweisklasse: 'A' }), true);
   assert.equal(validateSource({ ...baseSource, beweisstärke: 'A/B' }), false);

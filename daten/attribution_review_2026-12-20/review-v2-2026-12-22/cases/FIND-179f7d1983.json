@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-179f7d1983",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-179f7d1983",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42701",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01276-179f7d1983",
+    "source_medium": "YouTube-Kanal: Der blaue Kanal",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01276.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-179f7d1983",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01276.md",
+    "handakte": "42701",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "28340f2803775dac511ce506aa58add8fb675e20e4fa47190c9bd7b0a7a4fc7c",
+    "proof_block_sha256": "094a6fb3c34b4d259106a0b812a1ff7c484bdae9a260a5eea063c14f1fd5bc2f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01276.md",
+  "proof_excerpt": "Handakte 42701 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Seine Heimat, liebe Freunde, verliert man nicht nur durch Flucht und Vertreibung, seine Heimat verliert man auch dadurch, dass man zur Minderheit im eigenen Land wird. [...] Wenn ich durch unsere Städte gehe, denn denke ich immer: das, was ich hier sehe, müsste ich eigentlich mit dem Begriff Umvolkung beschreiben können, aber Umvolkung darf ich nicht sagen. [...] Umvolkung darf man nicht mehr sagen, aber replacement migration [...], darf man sagen und das kann man vielleicht auch ins Deutsche übersetzen. [...] Wir Deutschen sollen ersetzt werden, liebe Freunde, und das dürfen wir nicht zulassen.“ Quelle: YouTube-Kanal: Der blaue Kanal",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42701.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42701 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Seine Heimat, liebe Freunde, verliert man nicht nur durch Flucht und Vertreibung, seine Heimat ve...“",
+    "url": "https://afd-verbot.de/beweise/42701",
+    "og:title": "AfD-Akten: Beweis #42701 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Seine Heimat, liebe Freunde, verliert man nicht nur durch Flucht und Vertreibung, seine Heimat ve...“"
+  },
+  "handakte_sha256": "6191f82f408baee99d4f87c5d7a3337846e5db2a981bee1bec9bb68fa5241f5a",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

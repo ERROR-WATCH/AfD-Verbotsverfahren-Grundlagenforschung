@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3b68c22cd5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3b68c22cd5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47761",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Alleine an den Punkten, die man über mich im 'Gutachten 'des 'Verfassungsschutzes' findet, kann man sehen, was passiert, wenn man woken Spießbürgern und Bürokraten Stasi-Vollmachten gibt. Höchste Zeit, diesen Laden abzuschaffen! Er ist die größte Gefahr für unsere Freiheit!",
+    "originaltext_auszug": "Alleine an den Punkten, die man über mich im 'Gutachten 'des 'Verfassungsschutzes' findet, kann man sehen, was passiert, wenn man woken Spießbürgern und Bürokraten Stasi-Vollmachten gibt. Höchste Zeit, diesen Laden abzuschaffen! Er ist die größte Gefahr für unsere Freiheit!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01123-3b68c22cd5",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01123.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3b68c22cd5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01123.md",
+    "handakte": "47761",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/14/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "644533e88ede57b951a5257920da00c066f81fcc6cc1137371e713b195b6c27c",
+    "proof_block_sha256": "7b078d54fea00b477f0586dd3230ddd90748a9d48337f7015d31e34c3e4b5d15",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01123.md",
+  "proof_excerpt": "Handakte 47761 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/14/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Alleine an den Punkten, die man über mich im 'Gutachten 'des 'Verfassungsschutzes' findet, kann man sehen, was passiert, wenn man woken Spießbürgern und Bürokraten Stasi-Vollmachten gibt. Höchste Zeit, diesen Laden abzuschaffen! Er ist die größte Gefahr für unsere Freiheit!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47761.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47761 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „Alleine an den Punkten, die man über mich im 'Gutachten 'des 'Verfassungsschutzes' findet, kann ...“",
+    "url": "https://afd-verbot.de/beweise/47761",
+    "og:title": "AfD-Akten: Beweis #47761 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „Alleine an den Punkten, die man über mich im 'Gutachten 'des 'Verfassungsschutzes' findet, kann ...“"
+  },
+  "handakte_sha256": "174acfe4c69f79a29891a833442429f6cb5db2c7756e2661b57466cdf00ba557",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5029f019bd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Norbert Kleinwächter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5029f019bd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61216",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02482-5029f019bd",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02482.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5029f019bd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02482.md",
+    "handakte": "61216",
+    "recovered_actor_label": "Norbert Kleinwächter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "83ad0bcaced1b41f75b29c55d777974bc5590731fc7ce7669aa743d09e541458",
+    "proof_block_sha256": "14d5c06e78d659e7f9620e949e6979aa1ec45a1dac66fe8983957df8b1e411d1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02482.md",
+  "proof_excerpt": "Handakte 61216 In der Sache gegen Norbert Kleinwächter wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Genau deswegen dürfen wir Sozialleistungen für Ausländer eben nicht systematisieren, sondern müssen sie begrenzen, soweit das nur geht.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61216.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61216 | Norbert Kleinwächter",
+    "description": "Norbert Kleinwächter sagte: „Genau deswegen dürfen wir Sozialleistungen für Ausländer eben nicht systematisieren, sondern m...“",
+    "url": "https://afd-verbot.de/beweise/61216",
+    "og:title": "AfD-Akten: Beweis #61216 | Norbert Kleinwächter",
+    "og:description": "Norbert Kleinwächter sagte: „Genau deswegen dürfen wir Sozialleistungen für Ausländer eben nicht systematisieren, sondern m...“"
+  },
+  "handakte_sha256": "6b4fa787afabc8374895150673ea9dd8ac56ed74facfb9b271cb688efcf806a1",
+  "profiles": [
+    {
+      "slug": "norbert-kleinwaechter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Norbert Kleinwächter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Norbert Kleinwächter belegen.",
+        "url": "https://afd-verbot.de/personen/norbert-kleinwaechter",
+        "og:title": "AfD-Verbot: Beweise gegen Norbert Kleinwächter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Norbert Kleinwächter belegen."
+      },
+      "fields": {
+        "Name": "Norbert Kleinwächter",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7fb4e52f13d31c4288e40d47ff1898fb1af89eab0e88dd5fd4bf1fa598877bb4",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

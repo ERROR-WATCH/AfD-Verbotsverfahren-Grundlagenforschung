@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-b95d0c0108",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b95d0c0108",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82592",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00617-b95d0c0108",
+    "source_medium": "Rede bei Bürgerversammlung mit Björn Höcke, Martin Reichardt und Robert Farle, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00617.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b95d0c0108",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00617.md",
+    "handakte": "82592",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.01.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0f20ad3f6866528c9cdc8cfa002afe1980f0b65315d51a83d08f50a9ac9b1f17",
+    "proof_block_sha256": "3d4208325c24973ac0458113ae5801691d1089e2e9a69e7391f2470b3376faa9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00617.md",
+  "proof_excerpt": "Handakte 82592 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.01.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unseren Wertvorstellungen, mit unserer Art zu leben, tatsächlich unvereinbar. Der Islam, der hat eine Heimat. Das ist der Orient und meinetwegen Schwarzafrika, aber seine Heimat heißt nicht Sachsen-Anhalt, Deutschland und Europa!“ Quelle: Rede bei Bürgerversammlung mit Björn Höcke, Martin Reichardt und Robert Farle, Videomitschnitt auf Youtube vom 23.01.2018, Kanal: ______________ [sic!]",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82592.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82592 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unsere...“",
+    "url": "https://afd-verbot.de/beweise/82592",
+    "og:title": "AfD-Akten: Beweis #82592 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unsere...“"
+  },
+  "handakte_sha256": "2d9c9d1de52f037828dcc7938f97507fa31132ddba02c782d72394332cccd493",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 99.62,
+      "matched_text": "Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unseren Wertvorstellungen, mit unserer Art. zu leben, tatsächlich unvereinbar. Der Islam, er hat eine Heimat. Das ist der Orient und meinetwegen Schwarzafrika, aber seine Heimat heißt nicht Sachsen-Anhalt, Deutschland und Europa!“ (Be",
+      "context": "ert wird.\n\n\n703\nDer Flügel teilte am 10. Januar 2018 aus seiner Facebook-Seite eine zuvor von Höcke veröffentlichte Grafik mit der Forderung „Kein Asyl für Muslime in Deutschland!“ (BA 1, B41 in dem Verfahren 13 K 207/20).\n\n\n704\nDer Flügel beabsichtigt folglich, die Zuerkennung eines Asylstatus von der Religionszugehörigkeit abhängig zu machen. Damit wird der Wesenskern des Asylrechts, politisch - auch aufgrund ihrer Religion - Verfolgten Zuflucht zu gewähren, konterkariert. Auch folgt daraus eine Diskriminierung der Asylsuchenden muslimischen Glaubens. Dies verstößt erkennbar gegen Art. 4 Abs. 1 GG und das Diskriminierungsverbot als Ausprägung des Menschenwürdegrundsatzes des Art. 1 Abs. 1 GG.\n\n\n705\nDie Rechtfertigung der Klägerin, das Grundrecht auf Asyl sei nicht von der Ewigkeitsgarantie des Art. 79 Abs. 3 GG erfasst und könne daher auch vollständig aufgehoben werden, ändert vorliegend nichts an der Beurteilung der konkreten Ausgestaltung. Die Ausgestaltung dergestalt, dass das Asylrecht und damit der Schutz vor politischer Verfolgung allein aufgrund der Glaubenszugehörigkeit des Verfolgten ausgeschlossen sein soll, verstößt gegen Art. 1 Abs. 1 (und Art. 3 Abs. 3 Satz 1 und Art. 4 Abs. 1) GG.\n\n\n706\nNach dem Verständnis von Höcke hat der Islam seinen Raum und Platz ausschließlich außerhalb Europas. Er bezeichnet den Islam als „Besatzungsmacht“ und nicht mit Demokratie, Rechtsstaat und Volkssouveränität für vereinbar:\n\n\n707\n„Der Islam hat einen Raum und hat einen Platz auf dieser Welt und ich und wir wollen dem Islam diesen Platz und diesen Raum und diesen Ort und diese Heimat nicht streitig machen. Aber wir verwehren dem Islam als Okkupationsmacht, als Besatzungsmacht den Zutritt nach Europa und nach Deutschland.“ Belegsammlung I Bl. 1563, 1572, 14. Mai 2018)\n\n\n708\n„Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unseren Wertvorstellungen, mit unserer Art. zu leben, tatsächlich unvereinbar. Der Islam, er hat eine Heimat. Das ist der Orient und meinetwegen Schwarzafrika, aber seine Heimat heißt nicht Sachsen-Anhalt, Deutschland und Europa!“ (Belegsammlung I Bl. 5012, 5016 f., 23. Januar 2018)\n\n\n709\n„Also auch schon strukturell, auch mit seinem Geist ist der Islam nicht mit dem demokratischen Rechtsstaat kompatibel. [...] und nichts anderes ist der Islam -, [der] mit Demokratie, Rechtsstaat Volkssouveränität nichts am Hut hat [...]“ (Belegsammlung I Bl. 5004, 5007 f., 3. November 2016)\n\n\n710\nHöcke äußerte am 4. Mai 2019:\n\n\n711\n„...dass ich der festen Überzeugung bin, dass der Islam nicht rechtsstaatskompatibel ist.“ (Belegsammlung II Bl. 1947, 1954)\n\n\n712\nAls Ziel gibt Höcke die De-Islamisierung aus, also den Ausschluss aller dem Islam angehörenden Bürgerinnen und Bürger:\n\n\n713\n„Das, was wir jetzt noch nicht durchsetzen können, weil wir jetzt noch nicht die Macht haben, aber wir werden die Macht bekommen und dann werden wir das durchsetzen ... dann werden wir das durchsetzen, was notwendig ist, damit wir auch in Zukunft noch euer ... unser freies Leben leben können. Dann werden wir nämlich die Direktive ausgegeben, dass am Bosporus mit den drei ‚großen M‘, das heißt Mohammed, Muezzin und Minarett Schluss ist, liebe Freunde. [...] Wir müssen die De-Islamisierung Deutschlands und Europas vorbereiten.“ (Belegsammlung I Bl. 5012, 5016 f., 23. Januar 2018)\n\n\n714\nDas Gebot weltanschaulich-religiöser Neutralität verbietet dem Staat allerdings die Privilegierung bestimmter Bekenntnisse ebenso wie die Ausgrenzung anders Gläubiger. Einzelne Religionen dürfen gegenüber anderen weder bevorzugt noch benachteiligt werden,\n\n\n715\nBVerfG, Beschluss vom 22. Oktober 2014 - 2 BvR 661/12 -, juris Rn. 86.\n\n\n716\nDer Staat ist daher nicht befugt, Programme (welcher Art. auch immer) aufzulegen, die die Ausreise von Anhängern bestimmter Religionen zum Ziel haben.\n\n\n717\nTillschneider erkennt den Islam zwar als Religion an, meint aber, d",
+      "dossier_pinpoint": "Rede bei Bürgerversammlung mit Björn Höcke, Martin Reichardt und Robert Farle, Videomitschnitt auf Youtube"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

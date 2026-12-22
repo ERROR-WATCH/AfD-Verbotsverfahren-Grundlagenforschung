@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0904adc2fb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dieter Neuendorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0904adc2fb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19438",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03444-0904adc2fb",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03444.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0904adc2fb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03444.md",
+    "handakte": "19438",
+    "recovered_actor_label": "Dieter Neuendorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Oktober 2017",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "5b7119c99e1b2d51c090241e597a082538b12b19ab503cba1ba72ba44dc1e201",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03444.md",
+  "proof_excerpt": "Handakte 19438 In der Sache gegen Dieter Neuendorf wird in diesem Zusammenhang der Verdacht erhoben, am/im Oktober 2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden. Beweisstück Stellte den Antrag, die Subventionen des Friedrichstadtpalastes zu kürzen: „Wir wollen dem Haus nicht komplett die Gelder streichen. Doch mittels eines qualifizierten Sperrvermerks in Höhe von 12,6 Prozent der Mittel für die Jahre 2018 und 2019 möchte die AfD dem Intendanten Zeit geben, sein Demokratieverständnis zu überdenken.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19438.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19438 | Dieter Neuendorf",
+    "description": "Dieter Neuendorf sagte: Stellte den Antrag, die Subventionen des Friedrichstadtpalastes zu kürzen: „Wir wollen dem Haus n...“",
+    "url": "https://afd-verbot.de/beweise/19438",
+    "og:title": "AfD-Akten: Beweis #19438 | Dieter Neuendorf",
+    "og:description": "Dieter Neuendorf sagte: Stellte den Antrag, die Subventionen des Friedrichstadtpalastes zu kürzen: „Wir wollen dem Haus n...“"
+  },
+  "handakte_sha256": "117b936f6cd5ea98f109ce830f01561b243086f5560d8eb4940892b640b334e3",
+  "profiles": [
+    {
+      "slug": "dieter-neuendorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dieter Neuendorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Neuendorf belegen.",
+        "url": "https://afd-verbot.de/personen/dieter-neuendorf",
+        "og:title": "AfD-Verbot: Beweise gegen Dieter Neuendorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Neuendorf belegen."
+      },
+      "fields": {
+        "Name": "Dieter Neuendorf",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f2eeb2551f0bc8472bb0f11c462fa54433a339d6bc9ffdfe018e77c9260aa652",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

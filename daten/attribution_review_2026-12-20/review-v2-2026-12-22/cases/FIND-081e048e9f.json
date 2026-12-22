@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-081e048e9f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 84",
+    "finding_id": "FIND-081e048e9f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12923",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Leugnung der Legitimität der Verfassung oder des politischen Systems",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02334-081e048e9f",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 84-85",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02334.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02334.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems",
+      "local_proof_sha256": "16a6539c35342e556a47270d4147a7e2545f339aea0be74a5599b2ba9cf205f7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=359",
+      "catalog_page": 359,
+      "catalog_row_sha256": "0f648b6078eab401fe84d5e2658010ea336b5b99c2370466aa60a5566d6f4ef5",
+      "catalog_quote_sha256": "16a6539c35342e556a47270d4147a7e2545f339aea0be74a5599b2ba9cf205f7",
+      "proof_url": "https://afd-verbot.de/beweise/12923",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-081e048e9f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02334.md",
+    "handakte": "12923",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "71b8c85f539af34cf355e5dd440f85a6f100739f572f0a1c9a6c3b24b8d3193b",
+    "proof_block_sha256": "5d4e90f09baff7bef08d5e2fa2189f1e85a7904dee47e5ddaf74fa5d309f591b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02334.md",
+  "proof_excerpt": "Handakte 12923 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Ein Regime, das Menschen zu Hause einsperrt, zum Tragen einer Maske zwingt, persönliche Kontakte verbietet und sie dazu nötigt, sich ein nicht erprobtes Serum zu injizieren, das obendrein die von Herstellern und Behörden in Aussicht gestellten Effekte nicht zeitigt, aber zu massiven Gesundheitsschäden führt, entspricht nicht dem Menschsein. Es ist ein lebensfeindliches Regime, das den Menschen entfremdet: vom gesunden Leben , von den anderen, von sich selbst.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 84-85",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12923.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12923 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Ein Regime, das Menschen zu Hause einsperrt, zum Tragen einer Maske zwingt, persönliche Kontakte...“",
+    "url": "https://afd-verbot.de/beweise/12923",
+    "og:title": "AfD-Akten: Beweis #12923 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Ein Regime, das Menschen zu Hause einsperrt, zum Tragen einer Maske zwingt, persönliche Kontakte...“"
+  },
+  "handakte_sha256": "308e347379089d43199f7a73c48aa0f8e87590168c434ecf359687143441e49e",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

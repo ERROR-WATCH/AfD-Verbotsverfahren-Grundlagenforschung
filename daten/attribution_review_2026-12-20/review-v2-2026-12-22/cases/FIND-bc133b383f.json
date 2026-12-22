@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-bc133b383f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bc133b383f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90166",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01486-bc133b383f",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01486.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Homophobie, Transphobie, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bc133b383f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01486.md",
+    "handakte": "90166",
+    "recovered_actor_label": "Niedersachsen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2019",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "227533ed9779d53872d3b20d286d4a36fa892e1f0a22520db69a81e666a8475b",
+    "proof_block_sha256": "19b4a795b0329b58f2ca8bac2c65b622c4b5da11b39eee81b4091bf00ae8c5b4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01486.md",
+  "proof_excerpt": "Handakte 90166 In der Sache gegen Niedersachsen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden. Beweisstück „Mit uns gibt es keine Unterstützung mehr für: verfassungsfeindliche Organisationen und Gruppen, Islamverbände, Gender Mainstreaming und sexuelle Vielfalt, Anti-Kapitalismus-Projekte, die Förderung illegaler Einwanderung, die Verhöhnung der Opfer von Straftaten durch 'Täter- Opfer-Ausgleich' etc., Werbung für die Legalisierung des Drogenmissbrauchs, Klimaschutzpropaganda.“ Quelle: Landtagswahlprogramm",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90166.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90166 | Niedersachsen Landesvorstand",
+    "description": "Niedersachsen Landesvorstand sagte: „Mit uns gibt es keine Unterstützung mehr für: verfassungsfeindliche Organisationen und Gruppen,...“",
+    "url": "https://afd-verbot.de/beweise/90166",
+    "og:title": "AfD-Akten: Beweis #90166 | Niedersachsen Landesvorstand",
+    "og:description": "Niedersachsen Landesvorstand sagte: „Mit uns gibt es keine Unterstützung mehr für: verfassungsfeindliche Organisationen und Gruppen,...“"
+  },
+  "handakte_sha256": "cfde45f987d1c8eb6e77c674252d2b2907f0974a77284be490ea7b134db42255",
+  "profiles": [
+    {
+      "slug": "niedersachsen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/niedersachsen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Niedersachsen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa31904f80ee4e8a3d67e42090c6304860ade8eb693452347153e1c6f545f262",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

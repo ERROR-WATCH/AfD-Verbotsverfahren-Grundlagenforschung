@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3e5ada0405",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Weyel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3e5ada0405",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "11032",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03009-3e5ada0405",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03009.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03009.md",
+      "local_preamble_categories": "Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "b77967b74c3a810de5dd95afe159fb9cc62c92f95dfd54750c00fc9fb4bd1ba0",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=456",
+      "catalog_page": 456,
+      "catalog_row_sha256": "7e4fce373fc9d97ba56cbcd6f36d191a6838748e1019994d11c5c561ef17ccee",
+      "catalog_quote_sha256": "b77967b74c3a810de5dd95afe159fb9cc62c92f95dfd54750c00fc9fb4bd1ba0",
+      "proof_url": "https://afd-verbot.de/beweise/11032",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3e5ada0405",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03009.md",
+    "handakte": "11032",
+    "recovered_actor_label": "Harald Weyel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c63ab3577d64a6ff76803f2a235eb21c073b7556adb3f7edfe6e98df529d361e",
+    "proof_block_sha256": "4190d980f53b60f3e659681ea812e08d287f64f1066f7db709a51a4a46cde1ca",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03009.md",
+  "proof_excerpt": "Handakte 11032 In der Sache gegen Harald Weyel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen. Beweisstück „Flucht in den verantwortungslosen und verschleiernden Pseudomultilateralismus. Nichts anderes ist das ganze Gemurkse mit EU, NATO und UNO. Ein ubiquitärer Menschenrechtsuniversalismus wird dabei bemüht, wenn es passt.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/11032.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #11032 | Harald Weyel",
+    "description": "Harald Weyel sagte: „Flucht in den verantwortungslosen und verschleiernden Pseudomultilateralismus. Nichts anderes ist...“",
+    "url": "https://afd-verbot.de/beweise/11032",
+    "og:title": "AfD-Akten: Beweis #11032 | Harald Weyel",
+    "og:description": "Harald Weyel sagte: „Flucht in den verantwortungslosen und verschleiernden Pseudomultilateralismus. Nichts anderes ist...“"
+  },
+  "handakte_sha256": "5a7f0c850c92f3a77d2b81ec08935d91020ddbbfde7ae1ea22098c4e3098ff17",
+  "profiles": [
+    {
+      "slug": "harald-weyel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen.",
+        "url": "https://afd-verbot.de/personen/harald-weyel",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen."
+      },
+      "fields": {
+        "Name": "Harald Weyel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "02c2c362c2a6df38868ade994da1732cd8768286dad64e76e4700323e0575dab",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

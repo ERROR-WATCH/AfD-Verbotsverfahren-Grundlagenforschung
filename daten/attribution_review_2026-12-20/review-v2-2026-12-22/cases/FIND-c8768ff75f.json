@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c8768ff75f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c8768ff75f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85267",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen und Verstoß gegen Grund- und Menschenrechte",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00729-c8768ff75f",
+    "source_medium": "Artikel in: Deutschland-Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00729.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00729.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte",
+      "local_proof_sha256": "1acdc149fabe40ece6166c5a67fc4f5871acad1152b90e3aa1850cc2a726ef7e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=70",
+      "catalog_page": 70,
+      "catalog_row_sha256": "513c50884283b320524838febb14c496be55fad681d2e105e0d40d4a5094cc07",
+      "catalog_quote_sha256": "1acdc149fabe40ece6166c5a67fc4f5871acad1152b90e3aa1850cc2a726ef7e",
+      "proof_url": "https://afd-verbot.de/beweise/85267",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c8768ff75f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00729.md",
+    "handakte": "85267",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "091e5ebe0b4928b35375acff8c523355975ed37c65a3a55352f0d850e50f7689",
+    "proof_block_sha256": "7b4861515d0c2d8963685ae223b4c8a4fdd94659a1ff8b7ea6501ec431206a73",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00729.md",
+  "proof_excerpt": "Handakte 85267 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir erleben wie die Einwanderung fortschreitet und Schritt für Schritt die Mehrheit der jungen Leute eben gar nicht mehr kulturelle Deutsche sind. Es ist eine Ersetzungsmigration. Und wenn wir nicht aufpassen und schleunigst die Schleusen wieder schließen, wird es kein Deutschland mehr geben, wie wir es kennen.“ Quelle: Artikel in: Deutschland-Kurier Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85267.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85267 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Wir erleben wie die Einwanderung fortschreitet und Schritt für Schritt die Mehrheit der jungen L...“",
+    "url": "https://afd-verbot.de/beweise/85267",
+    "og:title": "AfD-Akten: Beweis #85267 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Wir erleben wie die Einwanderung fortschreitet und Schritt für Schritt die Mehrheit der jungen L...“"
+  },
+  "handakte_sha256": "6f381d3c7e44c4eb66dbab1be286287b579170ee54a60f53bc86d97a5f9b24c8",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

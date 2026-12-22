@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-dcd3ceacc2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kay Gottschalk",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-dcd3ceacc2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36862",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01802-dcd3ceacc2",
+    "source_medium": "Interview mit Deutschlandfunk",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01802.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dcd3ceacc2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01802.md",
+    "handakte": "36862",
+    "recovered_actor_label": "Kay Gottschalk",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9b66b2505541985ff2bfcac3d45543fbf05c853fa650f825d183fe8e3ab5a8de",
+    "proof_block_sha256": "f8f6d31da10c17b938313acb2588f87d29f0086a5a059f6cdb133b2f68b49f00",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01802.md",
+  "proof_excerpt": "Handakte 36862 In der Sache gegen Kay Gottschalk wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Es gibt, würde ich sagen, und da bin ich bei Björn Höcke, einen Großteil der Menschen, die sich unter dem Logo des Flügels versammelt haben, das sind fantastische, großartige Leute, die ich aus dem eigenen Leben kenne. Die kenne ich aus dem Bundestag in der Zusammenarbeit. [...] Hier geht es um den ‘Flügel‘ [...], und da kenne ich einen Großteil der Menschen, wenn es denn 7.000 sind, als konstitutive, verlässliche, gute und auch fachlich sehr fundierte Gesprächspartner. Und die will und, ich glaube, jeder, jeder von uns in der Partei behalten. [...] Ich hoffe, alle konstitutiven Kräfte, die es im Flügel gibt – und davon kenne ich viele und mit denen arbeite ich in Nordrhein-Westfalen wie auch auf Bundesebene vernünftig und gut zusammen –, die sollen und müssen weiter integraler Bestandteil unserer Partei sein. [...] Wir haben ja auch gerade eine Krise, die wir durchlaufen, und da müssen wir uns alle auch einbringen, konstruktiv, und da brauchen wir auch jeden Mann und jede Frau vom Flügel.“ Quelle: Interview mit Deutschlandfunk",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36862.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36862 | Kay Gottschalk",
+    "description": "Kay Gottschalk sagte: „Es gibt, würde ich sagen, und da bin ich bei Björn Höcke, einen Großteil der Menschen, die si...“",
+    "url": "https://afd-verbot.de/beweise/36862",
+    "og:title": "AfD-Akten: Beweis #36862 | Kay Gottschalk",
+    "og:description": "Kay Gottschalk sagte: „Es gibt, würde ich sagen, und da bin ich bei Björn Höcke, einen Großteil der Menschen, die si...“"
+  },
+  "handakte_sha256": "dbf91e59b20be834777de4260b8c3f8fc422a6141a6e2dd369925180335e4e48",
+  "profiles": [
+    {
+      "slug": "kay-gottschalk",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kay Gottschalk",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay Gottschalk belegen.",
+        "url": "https://afd-verbot.de/personen/kay-gottschalk",
+        "og:title": "AfD-Verbot: Beweise gegen Kay Gottschalk",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay Gottschalk belegen."
+      },
+      "fields": {
+        "Name": "Kay Gottschalk",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "04371711a9569a22de3b4345e4d107339e6eb4f423055f70004173dd9d67f88c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

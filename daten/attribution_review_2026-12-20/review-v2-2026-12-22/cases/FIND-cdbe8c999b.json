@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-cdbe8c999b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-cdbe8c999b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32466",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03129-cdbe8c999b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03129.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cdbe8c999b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03129.md",
+    "handakte": "32466",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8e47015de5102264c0c4edb6ff5142d67895063b306aa2b5aaa2d84eb12d988a",
+    "proof_block_sha256": "e5472ed2cbe4b9bcdde1f157852a40aafd7dc2aaf4de7fddeb72f3fbd3331d95",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03129.md",
+  "proof_excerpt": "Handakte 32466 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Die üblichen antideutschen Altparteien, die unser Land überfremdet haben, den deutschen Sozialstaat an den Rest der Welt verschenken, unsere Heimat bewusst deindustrialisieren und gen Failed-State transformieren, sehen nun eben keine anderen Mittel mehr, die nach Umfragen stärkste Kraft in Deutschland, unsere AfD, zu diskreditieren. [...] Alle aufgeklärten Bürger wissen bescheid, dass die Kartellparteien und ihre Funktionäre größte Angst vor der Aufklärung der Corona-Zeit und der illegalen Massenmigration haben. Die Frage ist nur, wie lange verfängt das konstruierte Schreckgespenst des politmedialen Kartells?“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32466.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32466 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Die üblichen antideutschen Altparteien, die unser Land überfremdet haben, den deutschen Sozials...“",
+    "url": "https://afd-verbot.de/beweise/32466",
+    "og:title": "AfD-Akten: Beweis #32466 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Die üblichen antideutschen Altparteien, die unser Land überfremdet haben, den deutschen Sozials...“"
+  },
+  "handakte_sha256": "7811047bb6daf3ee5b61da8d09e6703ee4acf8c59de329817bb258212c8a3d3b",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

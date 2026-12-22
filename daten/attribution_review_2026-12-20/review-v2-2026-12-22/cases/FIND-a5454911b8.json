@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a5454911b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a5454911b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81083",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02556-a5454911b8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02556.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a5454911b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02556.md",
+    "handakte": "81083",
+    "recovered_actor_label": "Nordrhein-Westfalen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.10.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3365b3e930753cad3f90014c63a1930ae5e6a1cd794cf22420cba25739e6e386",
+    "proof_block_sha256": "3d8a4aec2d7175722e82f7a793f14113b310401a18ff4c8f7f53fdeef4c2477d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02556.md",
+  "proof_excerpt": "Handakte 81083 In der Sache gegen Nordrhein-Westfalen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.10.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Wehren wir uns dagegen! Unsere Heimat ist keine frei verfügbare Siedlungsregion für Menschen aus Afrika und Nahost!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81083.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81083 | Nordrhein-Westfalen Landesvorstand",
+    "description": "Nordrhein-Westfalen Landesvorstand sagte: „Wehren wir uns dagegen! Unsere Heimat ist keine frei verfügbare Siedlungsregion für Menschen au...“",
+    "url": "https://afd-verbot.de/beweise/81083",
+    "og:title": "AfD-Akten: Beweis #81083 | Nordrhein-Westfalen Landesvorstand",
+    "og:description": "Nordrhein-Westfalen Landesvorstand sagte: „Wehren wir uns dagegen! Unsere Heimat ist keine frei verfügbare Siedlungsregion für Menschen au...“"
+  },
+  "handakte_sha256": "589cc7124a9d1507979f7b383d4aa3cada75c28e2b0c1220bd6e29b6a866b1ba",
+  "profiles": [
+    {
+      "slug": "nordrhein-westfalen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/nordrhein-westfalen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Nordrhein-Westfalen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b76e1646cda5a61a8b1f022177e5cbae785093b1c3a0cd1653852bc1ce84a43",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

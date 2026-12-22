@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7d5b64c1a1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Emil Sänze",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 149",
+    "finding_id": "FIND-7d5b64c1a1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39525",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00212-7d5b64c1a1",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 149",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00212.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7d5b64c1a1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00212.md",
+    "handakte": "39525",
+    "recovered_actor_label": "Emil Sänze",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.10.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9244ed9ae90ef1c192486b387f697170c69d9906b8f4587357c60d64776906f8",
+    "proof_block_sha256": "e5566811270b9908fdf2fba46056657069435b440bdbaf304346252ccf0a404e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00212.md",
+  "proof_excerpt": "Handakte 39525 In der Sache gegen Emil Sänze wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.10.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust. Beweisstück „Jedes normale Land kommt mit seiner Geschichte zurecht, bewältigt diese zur Not, aber die Eliten unseres Landes leben davon, dass es kein Verzeihen für ein historisches Ausnahme-versagen geben soll. [...] Sie brauchen schließlich, wo sie die Einheimischen nicht zufriedenstellen können und wollen, ein anderes Klientel, ein anderes Staatsvolk, das sie dann 'deutsch' nennen. Dieses Klientel imaginieren sie dankbar und nach ihrem Bilde formbar. Bis sie - heute schon - merken, dass dieses von den Eliten großzügig adoptierte Volk (während man das eigene, historisch gewachsene Staatsvolk tagtäglich rituell VERSTÖSST, um seinen politischen Wünschen nicht folgen zu müssen) dann doch mit aller Berechtigung seine Identität bewahrt hat [...] Wenn das Grundgesetz sagt, alle Staatsgewalt geht vom Volk aus - dann kann die Staatsgewalt von Ideologen zu ihren Zwecken nur dann autark gehandhabt werden, wenn dieses Staatsvolk zu einem Zustand gebracht wurde, in dem es infolge völliger ethnischer Inhomogenität keine Identität finden, kein politisches Bewußtsein konsolidieren und keinen politischen Willen mehr äußern kann. [...] Dies geschieht de facto durch einen Austausch der Bevölkerung über Zuwanderung und Geburtenraten, so dass eine Politik, die kein Deutschland will, am Ende etwas anderes erhält, das sie vielleicht will und das sie dann Deutschland nennt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 149",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39525.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39525 | Emil Sänze",
+    "description": "Emil Sänze sagte: „Jedes normale Land kommt mit seiner Geschichte zurecht, bewältigt diese zur Not, aber die Eliten...“",
+    "url": "https://afd-verbot.de/beweise/39525",
+    "og:title": "AfD-Akten: Beweis #39525 | Emil Sänze",
+    "og:description": "Emil Sänze sagte: „Jedes normale Land kommt mit seiner Geschichte zurecht, bewältigt diese zur Not, aber die Eliten...“"
+  },
+  "handakte_sha256": "84dcc6ecf9cdf549e751ba01784136aebd9bbff1d12ea3490e87fee960b42859",
+  "profiles": [
+    {
+      "slug": "emil-saenze",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen.",
+        "url": "https://afd-verbot.de/personen/emil-saenze",
+        "og:title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen."
+      },
+      "fields": {
+        "Name": "Emil Sänze",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "efe8d624ed715194c15fc3adeaadf129d3525b99f91f8409b878896df2408eaf",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 149,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 58,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0149.txt",
+      "image_path": null,
+      "text_sha256": "8ba7572cebef72ac8cc0566e586a0b74cfea027791d7aea2e9dd0d499c1d944d",
+      "image_sha256": "7eb2f7f78b3e1e1c027acc703f9d38ed43c3608e55445d5f850faf5c0a41a3af",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

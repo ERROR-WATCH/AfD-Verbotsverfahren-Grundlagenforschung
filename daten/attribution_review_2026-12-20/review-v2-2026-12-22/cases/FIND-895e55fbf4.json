@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-895e55fbf4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-895e55fbf4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53798",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01584-895e55fbf4",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01584.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-895e55fbf4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01584.md",
+    "handakte": "53798",
+    "recovered_actor_label": "Schleswig-Holstein Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2022",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d18eb6a30a8a16d461ef6eea50e2be0585e529924bca127cd29748b0415f82ea",
+    "proof_block_sha256": "1d66f23e4a3bae6640045fb125c848323449ac94aa643785901120669584a85e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01584.md",
+  "proof_excerpt": "Handakte 53798 In der Sache gegen Schleswig-Holstein Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Hinter dem Konzept der 'Bildung für nachhaltige Entwicklung' verbirgt sich ein umfassendes Umerziehungsprogramm, das von UN-Behörden gesteuert wird. Unter dem Deckmantel der Nachhaltigkeit werden auch soziale Umformungen propagiert, die einer globalen Agenda entspringen.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53798.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53798 | Schleswig-Holstein Landesvorstand",
+    "description": "Schleswig-Holstein Landesvorstand sagte: „Hinter dem Konzept der 'Bildung für nachhaltige Entwicklung' verbirgt sich ein umfassendes Umerz...“",
+    "url": "https://afd-verbot.de/beweise/53798",
+    "og:title": "AfD-Akten: Beweis #53798 | Schleswig-Holstein Landesvorstand",
+    "og:description": "Schleswig-Holstein Landesvorstand sagte: „Hinter dem Konzept der 'Bildung für nachhaltige Entwicklung' verbirgt sich ein umfassendes Umerz...“"
+  },
+  "handakte_sha256": "f1cea312e25b66abcab20ebee68fbacaeef69bef53e1ed0e7cc9bf85f7c88e04",
+  "profiles": [
+    {
+      "slug": "schleswig-holstein-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/schleswig-holstein-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Schleswig-Holstein Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "157a328e26c2ea69d5b8ae9f1497618236700e06b7b3d8a35fab1458ffb9a718",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

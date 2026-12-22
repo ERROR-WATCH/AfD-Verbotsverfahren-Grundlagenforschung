@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-392c7a5ccb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-392c7a5ccb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58843",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01984-392c7a5ccb",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01984.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-392c7a5ccb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01984.md",
+    "handakte": "58843",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d1f662391ef115c79fd6bb2da98dabe22ac6a005668f44d7ac9bfeb257b123fe",
+    "proof_block_sha256": "8c670737ba7b03dc0a1fe9ba94f1cda5a0312cc43a6141421e9213de89bb72c5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01984.md",
+  "proof_excerpt": "Handakte 58843 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Demokratiefeindlichkeit. Beweisstück „Die Grundordnung in der Bundesrepublik ist mittlerweile so freiheitlich, wie die DDR demokratisch war.“ Quelle: X.com Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58843.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58843 | René Springer",
+    "description": "René Springer sagte: „Die Grundordnung in der Bundesrepublik ist mittlerweile so freiheitlich, wie die DDR demokratisch...“",
+    "url": "https://afd-verbot.de/beweise/58843",
+    "og:title": "AfD-Akten: Beweis #58843 | René Springer",
+    "og:description": "René Springer sagte: „Die Grundordnung in der Bundesrepublik ist mittlerweile so freiheitlich, wie die DDR demokratisch...“"
+  },
+  "handakte_sha256": "88c7991f203e91b055abe5617ea0ad54cde7fad16f625657163bfb3ee3656400",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

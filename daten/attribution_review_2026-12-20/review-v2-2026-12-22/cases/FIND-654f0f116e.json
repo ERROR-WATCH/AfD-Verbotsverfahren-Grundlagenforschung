@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-654f0f116e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Kalbitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-654f0f116e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29975",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02703-654f0f116e",
+    "source_medium": "Belegsammlung 2, Bl. 2574, 2578, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02703.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-654f0f116e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02703.md",
+    "handakte": "29975",
+    "recovered_actor_label": "Andreas Kalbitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.08.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b17a37033fccfdd5de29ab19ebbee02638aa1b225b84902cad67cbbc9f4e9e6c",
+    "proof_block_sha256": "38b91205d35f3866a9d4a0ed1d9a8665cf25c1dd062e5bd6f6ce42efdb7e1189",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02703.md",
+  "proof_excerpt": "Handakte 29975 In der Sache gegen Andreas Kalbitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.08.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge – nicht alle – aber dass Teile junger muslimischer Männer unsere jungen Frauen und Mädchen für billig verfügbare Schlampen halten, unsere jungen Männer für Aggressionsmülleimer und die Sozialhilfe, die sie bekommen, als Starthilfe für ihre Gangsterkarrieren.“ Quelle: Belegsammlung 2, Bl. 2574, 2578, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29975.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29975 | Andreas Kalbitz",
+    "description": "Andreas Kalbitz sagte: „Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge – nicht alle – aber dass Teile...“",
+    "url": "https://afd-verbot.de/beweise/29975",
+    "og:title": "AfD-Akten: Beweis #29975 | Andreas Kalbitz",
+    "og:description": "Andreas Kalbitz sagte: „Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge – nicht alle – aber dass Teile...“"
+  },
+  "handakte_sha256": "419e00e66ea142a020b7a551f4d214b735926a3c60ff62d2408fdf3a720ab954",
+  "profiles": [
+    {
+      "slug": "andreas-kalbitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-kalbitz",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen."
+      },
+      "fields": {
+        "Name": "Andreas Kalbitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5c0de99fcc94d1e71e9447eb00e79673c228161107a333aaed714429f7e4e551",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge - nicht alle - aber dass Teile junger muslimischer Männer unsere jungen Frauen und Mädchen für billig verfügbare Schlampen halten, unsere jungen Männer für Aggressionsmülleimer und die Sozialhilfe, die sie bekommen, als Starthilfe für ihre Gangsterkarrieren.“ (B",
+      "context": "sagen und bringen zum Ausdruck, dass Flüchtlinge generell gefährlich sind und Straftaten begehen. Die Wortwahl, Diktion und Inhalt sind erkennbar darauf ausgerichtet, Migranten ihre Menschenwürde abzusprechen,\n\n\n687\nso auch VG Berlin, Beschluss vom 28. Mai 2020 - VG 1 L 97.20 ‑, beck-online Rn. 41 f.\n\n\n688\nHöcke beschreibt Migranten durchgehend pauschal als bildungsfern und unqualifiziert:\n\n\n689\n„Und es ist doch, es ist doch völlig egal, ob jetzt in den nächsten vier Jahren 800.000 kommen, ob eine Million kommen oder ob 1,5 Millionen kommen. Es werden dieselben unqualifizierten Armutszuwanderer sein, die man seit zwei Jahren verstärkt und auch schon vorher ins Land gelassen hat. Das sind also Menschen, die unserem Land nichts nützen, sondern die unsere Sozialsysteme auf das Schlimmste belasten.“ (Belegsammlung I Bl. 4924, 4925 f., 28. Januar 2018)\n\n\n690\nFlüchtlinge werden zudem als „Invasoren“ bezeichnet. So sprach Kalbitz auf dem Kyffhäusertreffen 2018:\n\n\n691\n„Jetzt Schluss mit dieser ganzen Masseneinwanderung, kulturfremde Masseninvasion! [...] Wir wollen die gar nicht integrieren, wir wollen die remi-grieren. Masseneinwanderung ist Messereinwanderung“ (Belegsammlung I Bl. 4536, 4539, 23. Juni 2018 sowie Videos Gutachten I DVD 006 Video 809c Zeit 00.11.23 ff.)\n\n\n692\nKalbitz verunglimpfte Migranten im Rahmen einer Wahlkampfrede am 30. August 2019:\n\n\n693\n„Die BKA-Statistik, die Statistik des Bundeskriminalamtes, hat uns ganz klar gezeigt wie sich diese „Einzelfälle“ summieren. Wie bei Sexual- und Gewaltstraftaten der Anteil von kriminellen Handlungen von sogenannten „Flüchtlingen“ gegen Deutsche um 20 % gestiegen ist. Nach diesem Bericht des Bundeskriminalamtes wurden 230 Deutsche von sogenannten „Flüchtlingen“ getötet. Und jeder Einzelne davon ist Merkels Toter. [...] Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge - nicht alle - aber dass Teile junger muslimischer Männer unsere jungen Frauen und Mädchen für billig verfügbare Schlampen halten, unsere jungen Männer für Aggressionsmülleimer und die Sozialhilfe, die sie bekommen, als Starthilfe für ihre Gangsterkarrieren.“ (Belegsammlung II Bl. 2574, 2578)\n\n\n694\nZwar macht Kalbitz dort die Einschränkung, dass er nicht alle Flüchtlinge meint. Er spricht aber nur von „sogenannten Flüchtlingen“ und stellt damit in Frage, dass es sich überhaupt um Flüchtlinge handelt. Auch wird suggeriert, dass ein wesentlicher Teil männlicher Flüchtlinge Sexual- und Gewaltstraftaten begeht.\n\n\n695\nUlbrich stellt mit der Wortschöpfung „Migrantenmesser“ einen pauschalisierenden Zusammenhang zwischen Migranten und gewalttätige Angriffen her:\n\n\n696\n„Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenmesser bereits am Hals hat. Jeder Polizist setzt Tag und Nacht seine Gesundheit und sein Leben aufs Spiel, um uns, die Bürger zu schützen. Ich möchte in diesem Land keinen einzigen verletzten oder gar toten Polizisten mehr beklagen müssen, nur weil sie gegen ein institutionelles Gutmenschentum angehalten werden, auf Deeskalation statt auf Gegenwehr zu setzen.“ (Belegsammlung II Bl. 4993, 4994, 18. Februar 2019)\n\n\n697\nAuch erweckt er mit seiner Äußerung den Eindruck, als gingen Angriffe auf Polizisten allein von Migranten aus. Jedenfalls sieht er allein bei Angriffen von Migranten den Bedarf, eine härtere Gangart einzuschlagen.\n\n\n698\nWeiß forderte in seiner Rede am 1. Mai 2019 die Errichtung eines Bollwerks gegen die „Messerinvasion aus Afrika und im [wohl dem] Nahen Osten“ (Belegsammlung II Bl. 2300, 2304). Auch damit werden Migranten aus diesen Gebieten pauschal als kriminell - und dazu als Invasoren - verunglimpft.\n\n\n699\nDer Flügel verbindet seine ausländerfeindliche Agitation mit der Forderung nach Abschiebungen und „Remigration“. Höcke bekundete in seiner Rede auf dem Kyffhäusertreffen 2018:\n\n\n700\n„Langfristig, liebe Freunde, stehen die Auflösung der Parallelgesellschaften",
+      "dossier_pinpoint": "Belegsammlung 2, Bl. 2574, 2578, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

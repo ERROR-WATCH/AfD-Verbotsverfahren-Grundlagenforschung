@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-13e3218e66",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-13e3218e66",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85122",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03529-13e3218e66",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03529.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-13e3218e66",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03529.md",
+    "handakte": "85122",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5bd37717884480f94801f6a46f065611ed451b730bea3d12df36abcb770aaeb5",
+    "proof_block_sha256": "43b9872713cc9a5c032e4aa77f5e1b51942e38e19b8287e1b8b719c0daae5314",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03529.md",
+  "proof_excerpt": "Handakte 85122 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Trotz der klaren Zeichen, dass die Migrationspolitik der Ampel-Koalition ein katastrophales Fehlurteil war, klammern sie sich an ihre Utopie eines vermeintlichen harmonischen Multikulturalismus. Gewalttätige Übergriffe, Vergewaltigungen und Randale in Freibädern, häufig verübt durch kriminelle Migranten, werden von ihnen beiseitegeschoben oder bagatellisiert.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85122.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85122 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Trotz der klaren Zeichen, dass die Migrationspolitik der Ampel-Koalition ein katastrophales Fehlu...“",
+    "url": "https://afd-verbot.de/beweise/85122",
+    "og:title": "AfD-Akten: Beweis #85122 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Trotz der klaren Zeichen, dass die Migrationspolitik der Ampel-Koalition ein katastrophales Fehlu...“"
+  },
+  "handakte_sha256": "d690ec89f3ae6852682931b02c3d588c6e4be25f55e0a2436635f8e3e3bd9715",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

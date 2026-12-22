@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4d1824f300",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gerhard Welter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4d1824f300",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46539",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02941-4d1824f300",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02941.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4d1824f300",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02941.md",
+    "handakte": "46539",
+    "recovered_actor_label": "Gerhard Welter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2015/2016",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "63a0905fa7e100564fedb3c716e302a69b36cf573dee89dc7ede4056a40f3836",
+    "proof_block_sha256": "d19d8adc77fdb919f48ce64ed4ff753ae79a00f19108142ccebba3f0085100b7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02941.md",
+  "proof_excerpt": "Handakte 46539 In der Sache gegen Gerhard Welter wird in diesem Zusammenhang der Verdacht erhoben, am/im 2015/2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus. Beweisstück „Mir soll es ja Recht sein. Ich werde in meinen Rechten nicht eingeschränkt. Frauen brauchen einen Vormund. Bei Ihnen und ein paar anderen 'Menschen mit Menstruationshintergrund’ kann ich es sogar nachvollziehen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46539.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46539 | Gerhard Welter",
+    "description": "Gerhard Welter sagte: „Mir soll es ja Recht sein. Ich werde in meinen Rechten nicht eingeschränkt. Frauen brauchen eine...“",
+    "url": "https://afd-verbot.de/beweise/46539",
+    "og:title": "AfD-Akten: Beweis #46539 | Gerhard Welter",
+    "og:description": "Gerhard Welter sagte: „Mir soll es ja Recht sein. Ich werde in meinen Rechten nicht eingeschränkt. Frauen brauchen eine...“"
+  },
+  "handakte_sha256": "0d550faebb9a2612e842abb6bfec6120c5d7774fb1a571f011219c83070a6924",
+  "profiles": [
+    {
+      "slug": "gerhard-welter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gerhard Welter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Welter belegen.",
+        "url": "https://afd-verbot.de/personen/gerhard-welter",
+        "og:title": "AfD-Verbot: Beweise gegen Gerhard Welter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Welter belegen."
+      },
+      "fields": {
+        "Name": "Gerhard Welter",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "86d1847a22fbe6f1e2a885dacfcf63118082c1011f53f32d5a19c44137440f8c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

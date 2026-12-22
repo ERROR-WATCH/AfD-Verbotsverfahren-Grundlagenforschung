@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7bf57119a5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 402",
+    "finding_id": "FIND-7bf57119a5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "64167",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03123-7bf57119a5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 402",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03123.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7bf57119a5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03123.md",
+    "handakte": "64167",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.07.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "12589edf8efe9dba6cf547c643b1853d544d83d33fb9b9a4bff926fb59388e6d",
+    "proof_block_sha256": "bddb8b45136869e6c63d0c0a168ed20b7c363c57c52ce9f2cf1b0e2a32d7fa80",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03123.md",
+  "proof_excerpt": "Handakte 64167 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.07.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Wir brauchen dringend eine Abschiebekultur! Wir sind nicht das Sozialamt der Welt. Wir sind nicht der historische Müllhaufen für alle Verbrechen dieser Welt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 402",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/64167.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #64167 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Wir brauchen dringend eine Abschiebekultur! Wir sind nicht das Sozialamt der Welt. Wir sind nicht...“",
+    "url": "https://afd-verbot.de/beweise/64167",
+    "og:title": "AfD-Akten: Beweis #64167 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Wir brauchen dringend eine Abschiebekultur! Wir sind nicht das Sozialamt der Welt. Wir sind nicht...“"
+  },
+  "handakte_sha256": "7a5c1ce43b8fc4ca9830915dcfbc22dfae5f722715e56151e8c5b6f629998c9b",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 402,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 11,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0402.txt",
+      "image_path": null,
+      "text_sha256": "ef36460cf31d114893adeff2bf56fdd0014d465d8881a0e95c91046d4682b849",
+      "image_sha256": "49e8dd24df91d45ea70d3e5e7f9a1f00995e169b8d9e317f05d1ccd859d4e2dc",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

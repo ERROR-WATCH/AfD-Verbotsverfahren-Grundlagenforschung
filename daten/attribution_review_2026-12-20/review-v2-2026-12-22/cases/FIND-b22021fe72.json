@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b22021fe72",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b22021fe72",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80602",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf das Pluralitätsprinzip.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00708-b22021fe72",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00708.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf das Pluralitätsprinzip.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b22021fe72",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00708.md",
+    "handakte": "80602",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c881b89b34e88fd089ec3736659cd313c07eb71cef1f9ec27a5890310236517a",
+    "proof_block_sha256": "93d66059b79adbf6c1c3bc0f486e93cfe11cc7123cf650fd734d7e2655a20cfd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00708.md",
+  "proof_excerpt": "Handakte 80602 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf das Pluralitätsprinzip. Beweisstück „Nur durch einen weitgehenden Austausch der 'Eliten' ist unser schwer geschundenes Deutschland noch zu retten!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80602.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80602 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Nur durch einen weitgehenden Austausch der 'Eliten' ist unser schwer geschundenes Deutschland noc...“",
+    "url": "https://afd-verbot.de/beweise/80602",
+    "og:title": "AfD-Akten: Beweis #80602 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Nur durch einen weitgehenden Austausch der 'Eliten' ist unser schwer geschundenes Deutschland noc...“"
+  },
+  "handakte_sha256": "0bdd800853fb643359a5d78d3a6b646f9a1ba916f80167905b11a16a778a57e1",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

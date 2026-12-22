@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-87dc253586",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-87dc253586",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53009",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02740-87dc253586",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02740.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-87dc253586",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02740.md",
+    "handakte": "53009",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "3d8487cabdd64b7d2a712035e1304c0a0da2584a201d939094ba43089d54235e",
+    "proof_block_sha256": "1c9d8c952a9515027421d4caa45c4076127e57ce6b8cb62c6b4a6d623f562bcc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02740.md",
+  "proof_excerpt": "Handakte 53009 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Das linksliberale Establishment diffamiert den jüdischen Staat, befeuert den Antisemitismus und verharmlost den Islamismus. Der primitive, gewaltbereite Antisemitismus von Rechts- und Linksextremisten ist das hässliche Spiegelbild der linksliberalen Israelfeindschaft und des linksliberalen Antisemitismus.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53009.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53009 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „Das linksliberale Establishment diffamiert den jüdischen Staat, befeuert den Antisemitismus und ...“",
+    "url": "https://afd-verbot.de/beweise/53009",
+    "og:title": "AfD-Akten: Beweis #53009 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „Das linksliberale Establishment diffamiert den jüdischen Staat, befeuert den Antisemitismus und ...“"
+  },
+  "handakte_sha256": "f9a5d14565f3351ec95f18f7c449f84e7e67278c03db975208cced76931c1098",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

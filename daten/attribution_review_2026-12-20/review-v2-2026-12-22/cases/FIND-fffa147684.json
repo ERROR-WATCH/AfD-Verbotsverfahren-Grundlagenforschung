@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-fffa147684",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Beatrix von Storch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 462",
+    "finding_id": "FIND-fffa147684",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26948",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01261-fffa147684",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 462",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01261.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fffa147684",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01261.md",
+    "handakte": "26948",
+    "recovered_actor_label": "Beatrix von Storch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cae57b19d8ddd49b81d649199dcf54e12dafcff8a89170430ab093b4323ad117",
+    "proof_block_sha256": "0f834af8aea4d533abd0604b7c6b2a1461839c96c8ef4a449f6fe945a10bd6c9",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01261.md",
+  "proof_excerpt": "Handakte 26948 In der Sache gegen Beatrix von Storch wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „+++ Massenhafte Einbürgerung von muslimischen Migranten + + + 2022 ließen sich bei uns am häufigsten Syrer einbürgern (über 19.000). Nach Angaben des Statitischen Bundesamtes ließen sich auch noch über 12.000 Türken einbürgern. Das entspricht pro Jahr einer deutschen Kleinstadt, und wenn man dann an den 'Familiennachzug denkt, hat man schon eine neue muslimische Großstadt in Deutschland Jedes Jahr. Viele dieser Personengruppe interessieren vor allem: die deutschen Sozialleistungen. So entstehen, von Rot-Grün gewollt, von der FDP geduldet, immer größere und stärkere Parallelgesellschaften, die mit unserer Demokratie und unserem Rechtsstaat oft aber auch gar nichts zu tun haben wollen. Was das bedeutet, hat man an Silvester gesehen. Wir müssen diese fatale Entwicklung endlich stoppen und rückgängig machen, sonst leben wir bald nicht mehr in der Bundesrepublik Deutschland, sondern in der Islamischen Republik Deutschland.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 462",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26948.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26948 | Beatrix von Storch",
+    "description": "Beatrix von Storch sagte: „+++ Massenhafte Einbürgerung von muslimischen Migranten + + + 2022 ließen sich bei uns am häuf...“",
+    "url": "https://afd-verbot.de/beweise/26948",
+    "og:title": "AfD-Akten: Beweis #26948 | Beatrix von Storch",
+    "og:description": "Beatrix von Storch sagte: „+++ Massenhafte Einbürgerung von muslimischen Migranten + + + 2022 ließen sich bei uns am häuf...“"
+  },
+  "handakte_sha256": "e08f1356863978c4435e03e94925c087d802fcb3327dd3e17a0c867f8e329d67",
+  "profiles": [
+    {
+      "slug": "beatrix-von-storch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen.",
+        "url": "https://afd-verbot.de/personen/beatrix-von-storch",
+        "og:title": "AfD-Verbot: Beweise gegen Beatrix von Storch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Beatrix von Storch belegen."
+      },
+      "fields": {
+        "Name": "Beatrix von Storch",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ea3a7b05c13c8b005ff0ff4f8465a1aebf54dbce70b3816daffa44ff0c9ab7ed",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 462,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 71,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0462.txt",
+      "image_path": null,
+      "text_sha256": "8c22262073f5b5067ff02b342c658906e5804d9588273eee21b9c6d72566dfb5",
+      "image_sha256": "cf1460962fbf8a17359e4a149df3c46f30c5bb63ed42a1eee0192fda4241bea9",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

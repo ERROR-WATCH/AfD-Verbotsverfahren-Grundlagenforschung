@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-68c2a2168e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-68c2a2168e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "17546",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02472-68c2a2168e",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02472.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-68c2a2168e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02472.md",
+    "handakte": "17546",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "580d64a16a782dab556e30d9499f8c931edb6f86ad46301ace11eb4b11799595",
+    "proof_block_sha256": "8c1b456e44d589c0d42266ad94c60d102b81dfd10389995cfc5960ad19e35de6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02472.md",
+  "proof_excerpt": "Handakte 17546 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Meine Damen und Herren, freie demokratische Geister schaffen Innovationen und Fortschritt zum Wohle aller. Ideologisch gefesselte Geister in der Haltungsbox replizieren Stillstand im Schuldkult.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/17546.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #17546 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Meine Damen und Herren, freie demokratische Geister schaffen Innovationen und Fortschritt zum Woh...“",
+    "url": "https://afd-verbot.de/beweise/17546",
+    "og:title": "AfD-Akten: Beweis #17546 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Meine Damen und Herren, freie demokratische Geister schaffen Innovationen und Fortschritt zum Woh...“"
+  },
+  "handakte_sha256": "9a406f203362ed5f96af4c2f49b3c4fb01bf3796d920dba56f13f3435bec3d48",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

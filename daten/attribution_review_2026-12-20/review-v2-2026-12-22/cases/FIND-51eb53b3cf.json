@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-51eb53b3cf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Protschka",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-51eb53b3cf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26506",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00768-51eb53b3cf",
+    "source_medium": "Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00768.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-51eb53b3cf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00768.md",
+    "handakte": "26506",
+    "recovered_actor_label": "Stephan Protschka",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8db9c76df3cbf8c065412ad000cac44d0648d11f0521bfa16f4fae9e99bfd6b5",
+    "proof_block_sha256": "af63b057ded4299ac6a3e2b97eff0725eb7be49d1e913507a1d96e2e89abc7d7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00768.md",
+  "proof_excerpt": "Handakte 26506 In der Sache gegen Stephan Protschka wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust, Rechtsextremismus. Beweisstück „Und wenn sie sich dann als Antifaschismus ausgeben, sollte man den netten Herren vielleicht mal erklären, dass wir in Deutschland noch nie einen Faschismus hatten, sondern hatten zweimal Sozialismus. Wir hatten den braunen und wir hatten den roten Sozialismus.“ Quelle: Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26506.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26506 | Stephan Protschka",
+    "description": "Stephan Protschka sagte: „Und wenn sie sich dann als Antifaschismus ausgeben, sollte man den netten Herren vielleicht mal e...“",
+    "url": "https://afd-verbot.de/beweise/26506",
+    "og:title": "AfD-Akten: Beweis #26506 | Stephan Protschka",
+    "og:description": "Stephan Protschka sagte: „Und wenn sie sich dann als Antifaschismus ausgeben, sollte man den netten Herren vielleicht mal e...“"
+  },
+  "handakte_sha256": "eeece8b70787c8199a331aaf89b04f83c8de222a36849f8ca3e056d08f0c8d72",
+  "profiles": [
+    {
+      "slug": "stephan-protschka",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-protschka",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen."
+      },
+      "fields": {
+        "Name": "Stephan Protschka",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "19bafa8cc805a60d70235a0dd87171d3f7c5149fe19993ed328b728a14c9ffa9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

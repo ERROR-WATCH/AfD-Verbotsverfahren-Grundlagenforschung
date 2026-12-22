@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8c5e66f43c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petr Bystron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8c5e66f43c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82508",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01073-8c5e66f43c",
+    "source_medium": "TikTok",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01073.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8c5e66f43c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01073.md",
+    "handakte": "82508",
+    "recovered_actor_label": "Petr Bystron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/20/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "56c73b6e05c7e104aa34a6cd4ef9584fb3d532b8c36c269cb5aaf68d371caf69",
+    "proof_block_sha256": "366b0e18ae2aaa2d477517648a7f3dc5e91673fddbe7ec7010df39e3998dc799",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01073.md",
+  "proof_excerpt": "Handakte 82508 In der Sache gegen Petr Bystron wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/20/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative. Beweisstück „Diejenigen, die an der Macht sind, missbrauchen den kompletten Apparat. Sie missbrauchen die Geheimdienste, die Polizei. Sie haben Einfluss sogar auf die Gerichte. [...] Der Kanzler lädt regelmäßig die Richter zum Essen ein und die besprechen sich, was kann denn da rauskommen?“ Quelle: TikTok",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82508.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82508 | Petr Bystron",
+    "description": "Petr Bystron sagte: „Diejenigen, die an der Macht sind, missbrauchen den kompletten Apparat. Sie missbrauchen die Gehe...“",
+    "url": "https://afd-verbot.de/beweise/82508",
+    "og:title": "AfD-Akten: Beweis #82508 | Petr Bystron",
+    "og:description": "Petr Bystron sagte: „Diejenigen, die an der Macht sind, missbrauchen den kompletten Apparat. Sie missbrauchen die Gehe...“"
+  },
+  "handakte_sha256": "1e4a4c74c3ac5aa8a768eb447d12c21023940819d9b19d8381df5ead868f1dcd",
+  "profiles": [
+    {
+      "slug": "petr-bystron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen.",
+        "url": "https://afd-verbot.de/personen/petr-bystron",
+        "og:title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen."
+      },
+      "fields": {
+        "Name": "Petr Bystron",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bc692807997c5a5baf0181e13078269a36bbe68d4356d3af88406b0543bff13d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

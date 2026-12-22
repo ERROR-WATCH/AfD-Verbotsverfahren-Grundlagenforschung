@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2dfb39123e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Wald",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2dfb39123e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27607",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01803-2dfb39123e",
+    "source_medium": "Rede, Videomitschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01803.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2dfb39123e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01803.md",
+    "handakte": "27607",
+    "recovered_actor_label": "Daniel Wald",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25-05-2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "323f1907c8f2b2c51cc54fe484370d53a25ae89afc84da5f1c1dcc3a363dd682",
+    "proof_block_sha256": "22f16d8c3918460e22242079f83478164942b3f9b36d4b673ed7e098c7d66bfa",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01803.md",
+  "proof_excerpt": "Handakte 27607 In der Sache gegen Daniel Wald wird in diesem Zusammenhang der Verdacht erhoben, am/im 25-05-2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust. Beweisstück „Und wieder beginnt eine Zeit in Deutschland, wo die Frage danach, auf welcher Liste man steht und auf welcher Liste man nicht steht, über die Freiheit und das Leben eines einzelnen Menschen entscheidet.“ Quelle: Rede, Videomitschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27607.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27607 | Daniel Wald",
+    "description": "Daniel Wald sagte: „Und wieder beginnt eine Zeit in Deutschland, wo die Frage danach, auf welcher Liste man steht und...“",
+    "url": "https://afd-verbot.de/beweise/27607",
+    "og:title": "AfD-Akten: Beweis #27607 | Daniel Wald",
+    "og:description": "Daniel Wald sagte: „Und wieder beginnt eine Zeit in Deutschland, wo die Frage danach, auf welcher Liste man steht und...“"
+  },
+  "handakte_sha256": "8e113e64365ed0d38b47512a530dffd6b9c0b18933a2900a678aa40dce9d41a3",
+  "profiles": [
+    {
+      "slug": "daniel-wald",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Wald",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Wald belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-wald",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Wald",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Wald belegen."
+      },
+      "fields": {
+        "Name": "Daniel Wald",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b1102b95ac71180f2c655f5c712d3546a4ab6c489a6aaabd16b895595c79f531",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8a5bde1143",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marcel Grauf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8a5bde1143",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18885",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00715-8a5bde1143",
+    "source_medium": "Artikel in: Kontext Wochenzeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00715.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8a5bde1143",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00715.md",
+    "handakte": "18885",
+    "recovered_actor_label": "Marcel Grauf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.05.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "193858d1503286d786b1ed3a004f97d0bfe1e392a951d5ac953c81c502ec7fa6",
+    "proof_block_sha256": "9d1568bc3f79c89044e97ed008ade509ad90fd203e1ed7c1ad4f3953b147a891",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00715.md",
+  "proof_excerpt": "Handakte 18885 In der Sache gegen Marcel Grauf wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.05.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ich will erstmal was in der Heimat und mich dort mit der Ausländerplage beschäftigen.“ Quelle: Artikel in: Kontext Wochenzeitung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18885.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18885 | Marcel Grauf",
+    "description": "Marcel Grauf sagte: „Ich will erstmal was in der Heimat und mich dort mit der Ausländerplage beschäftigen.“",
+    "url": "https://afd-verbot.de/beweise/18885",
+    "og:title": "AfD-Akten: Beweis #18885 | Marcel Grauf",
+    "og:description": "Marcel Grauf sagte: „Ich will erstmal was in der Heimat und mich dort mit der Ausländerplage beschäftigen.“"
+  },
+  "handakte_sha256": "dc128dff80f51ef17c197c8289520acb7a43445b51254898427ab69c2e262816",
+  "profiles": [
+    {
+      "slug": "marcel-grauf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen.",
+        "url": "https://afd-verbot.de/personen/marcel-grauf",
+        "og:title": "AfD-Verbot: Beweise gegen Marcel Grauf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcel Grauf belegen."
+      },
+      "fields": {
+        "Name": "Marcel Grauf",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5199fbaf6acb2721e6fa3d5b8faca0be37e0362bb22a24abeb91dac37d1d2d4c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

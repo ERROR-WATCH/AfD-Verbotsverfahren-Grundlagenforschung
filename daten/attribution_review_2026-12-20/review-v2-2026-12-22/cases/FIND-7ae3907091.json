@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7ae3907091",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lena Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7ae3907091",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46699",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03045-7ae3907091",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03045.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7ae3907091",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03045.md",
+    "handakte": "46699",
+    "recovered_actor_label": "Lena Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11/25/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3b403072dc910c5f52145e70be6d95ef1207deea94897bd2d0866dc205662a73",
+    "proof_block_sha256": "964ae53050a7932658e9d94877137b1dc2a882a27615c6825969fc39c267555e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03045.md",
+  "proof_excerpt": "Handakte 46699 In der Sache gegen Lena Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 11/25/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Diese zwei Meldungen stehen repräsentativ für die politische Kultur der deutschen Polit-Elite seit Generationen: Alles für andere, nichts für die eigenen Leute. Von Linkspartei bis CDU -die Kartellparteien können nicht anders und werden für immer ausschließlich antideutsch handeln. Weil die AfD hier eine Ausnahme bildet, werden wir nicht nur politisch, sondern auch geheimdienstlich bekämpft. In ihrer Vorstellung ist es geradezu antisozial, für das eigene Volk einzustehen - ungefähr so, wie ein misshandeltes Kind als erwachsener Mensch aggressiv auf genuine Zuwendung reagiert, weil es Gewalt für eine normale zwischenmenschliche Beziehung hält. Wir müssen die Kartellpolitiker vollständig absetzen. Deswegen: Werdet Mitglied in der AfD, engagiert euch, macht mit bei der Rettung unseres Landes! Jeder wird gebraucht. “ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46699.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46699 | Lena Kotré",
+    "description": "Lena Kotré sagte: „Diese zwei Meldungen stehen repräsentativ für die politische Kultur der deutschen Polit-Elite s...“",
+    "url": "https://afd-verbot.de/beweise/46699",
+    "og:title": "AfD-Akten: Beweis #46699 | Lena Kotré",
+    "og:description": "Lena Kotré sagte: „Diese zwei Meldungen stehen repräsentativ für die politische Kultur der deutschen Polit-Elite s...“"
+  },
+  "handakte_sha256": "6b3a45cc2ef7912b03e850302d9163605cdc61e3a9a4a92ea2aaa35fce8763f8",
+  "profiles": [
+    {
+      "slug": "lena-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/lena-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen."
+      },
+      "fields": {
+        "Name": "Lena Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88ffa73fd11d5f8fd811e09c6f024f99ff6f36acdd0910dee4be70fd585a91a3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

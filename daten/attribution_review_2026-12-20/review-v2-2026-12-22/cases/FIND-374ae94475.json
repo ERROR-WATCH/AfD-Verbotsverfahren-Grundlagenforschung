@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-374ae94475",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-374ae94475",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99671",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02318-374ae94475",
+    "source_medium": "Artikel in: Zeit vom 16.05.2019",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02318.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-374ae94475",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02318.md",
+    "handakte": "99671",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2ccb9de7204d8119529c17946fb87c2101b88abb66dffae24a83555f02ce5a17",
+    "proof_block_sha256": "b2eb641d638f354c8135b0d11328165f368f8622d2a252d115b8d878600eac80",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02318.md",
+  "proof_excerpt": "Handakte 99671 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Aber sie sind die Mehrheit, für die wir Politik machen. Wenn ich in den Raum schaue, ist es nicht bunt und vielfältig. Das ist das Schöne an Freital. Sie sind alle hier deutsch, sächsisch und weiß.“ Quelle: Artikel in: Zeit vom 16.05.2019 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99671.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99671 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Aber sie sind die Mehrheit, für die wir Politik machen. Wenn ich in den Raum schaue, ist es nich...“",
+    "url": "https://afd-verbot.de/beweise/99671",
+    "og:title": "AfD-Akten: Beweis #99671 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Aber sie sind die Mehrheit, für die wir Politik machen. Wenn ich in den Raum schaue, ist es nich...“"
+  },
+  "handakte_sha256": "1edd0064d1d256d069596aa73625b4709bfdaea6f099deca08c154edf1411ec6",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-579030f025",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-579030f025",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "77574",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03325-579030f025",
+    "source_medium": "Belegsammlung 1, Bl. 2154, 2284 f., Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03325.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-579030f025",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03325.md",
+    "handakte": "77574",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d0ce80bfb0b3d53086815ad8117ba4870de16d56fa68859e43d09a797964fcab",
+    "proof_block_sha256": "47bd7b908e205d1164384032f16403b9d2e676d894b9d4157fcce25b822db1ee",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03325.md",
+  "proof_excerpt": "Handakte 77574 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Es gibt wohl keinen Artikel oder Bericht über mich, in dem nicht zwei bis dreimal das Attribut 'völkisch' auftaucht, meist mit der Verbindung 'rassistisch'. Schon diese Wortkombination ist Unfug, denn Völker sind keine Rassen, sondern bestenfalls Legierungen selbiger. Wer den Völkern an den Kragen will, fördert im Grunde den 'Rassismus', denn er verzwergt den Menschen auf sein biologisches Sein. Wir sehen das in den USA: Die 'Weißen' und die 'Schwarzen' setzten sich vor ihrer Amerikanisiserung aus mehreren hochdifferenzierten Völkern mit eigenen Identitäten zusammen. Jetzt sind sie in einer Masse aufgegangen. Diesen Abstieg sollten wir vermeiden und die Völker bewahren. [...] Unabhängig davon halte ich die Bezeichnung 'volksverbunden' oder 'volksfreundlich' für besser.“ Quelle: Belegsammlung 1, Bl. 2154, 2284 f., Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/77574.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #77574 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Es gibt wohl keinen Artikel oder Bericht über mich, in dem nicht zwei bis dreimal das Attribut '...“",
+    "url": "https://afd-verbot.de/beweise/77574",
+    "og:title": "AfD-Akten: Beweis #77574 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Es gibt wohl keinen Artikel oder Bericht über mich, in dem nicht zwei bis dreimal das Attribut '...“"
+  },
+  "handakte_sha256": "84bda15dbffab43ebff7748553a85b333185bc5568b7fe044407df7ea4323571",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Es gibt wohl keinen Artikel oder Bericht über mich, in dem nicht zwei bis dreimal das Attribut ‚völkisch‘ auftaucht, meist mit der Verbindung ‚rassistisch‘. Schon diese Wortkombination ist Unfug, denn Völker sind keine Rassen, sondern bestenfalls Legierungen selbiger. Wer den Völkern an den Kragen will, fördert im Grunde den ‚Rassismus‘, denn er verzwergt den Menschen auf sein biologisches Sein. Wir sehen das in den USA: Die ‚Weißen‘ und die ‚Schwarzen‘ setzten sich vor ihrer Amerikanisiserung aus mehreren hochdifferenzierten Völkern mit eigenen Identitäten zusammen. Jetzt sind sie in einer Masse aufgegangen. Diesen Abstieg sollten wir vermeiden und die Völker bewahren. [...] Unabhängig davon halte ich die Bezeichnung ‚volksverbunden‘ oder ‚volksfreundlich‘ für besser.“ (B",
+      "context": "warz und Weiß“ sei. Im Kontext vieler anderer Aussagen sei immer wieder eine Verharmlosung und Relativierung Hitlers und des Dritten Reiches erfolgt.\n\n\n603\nDiese Aussagen hat die Antragstellerin mit Zitatstellen aus dem Buch Höckes und Presseberichterstattung belegt.\n\n\n604\nDamit hat die Antragstellerin in einem für den Prüfungsumfang im Eilverfahren und angesichts der Kürze der für die Entscheidung des Gerichts verbleibenden Zeit in ausreichendem Umfang glaubhaft gemacht, dass ihr Werturteil nicht aus der Luft gegriffen ist, sondern auf einer überprüfbaren Tatsachengrundlage beruht, dass es hier um eine die Öffentlichkeit wesentlich berührende Frage hinsichtlich eines an prominenter Stelle agierenden Politikers geht und damit die Auseinandersetzung in der Sache, und nicht - auch bei polemischer und überspitzter Kritik - die Diffamierung der Person im Vordergrund steht.\n\n\n605\nVG Meiningen, Beschluss vom 26. September 2019 - 2 E 1194/19 Me -, juris Rn. 17 - 19.\n\n\n606\nAus zahlreichen Äußerungen Höckes folgen Anhaltspunkte für ein völkisch-abstammungsmäßiges Volksverständnis.\n\n\n607\nIn dem Gesprächsband „Nie zweimal in denselben Fluss“ aus dem Juni 2018 führt Höcke die USA als abschreckendes Beispiel einer misslungenen Politik an. Dort hätten sich die „Weißen“ und die „Schwarzen“ vor ihrer Amerikanisierung aus mehreren hochdifferenzierten Völkern mit eigenen Identitäten zusammengesetzt. Jetzt seien sie in einer Masse aufgegangen. Für Höcke stellt dies einen „Abstieg“ dar, der durch Bewahrung der Völker vermieden werden solle. Dies kann bei verständiger Würdigung nur so verstanden werden, dass Menschen allein bezogen auf ihre Ethnie betrachtet werden, sie also nicht die Möglichkeit erhalten sollen, Teil eines (Staats-)Volkes mit eigener Kultur und Identität zu werden.\n\n\n608\n„Es gibt wohl keinen Artikel oder Bericht über mich, in dem nicht zwei bis dreimal das Attribut ‚völkisch‘ auftaucht, meist mit der Verbindung ‚rassistisch‘. Schon diese Wortkombination ist Unfug, denn Völker sind keine Rassen, sondern bestenfalls Legierungen selbiger. Wer den Völkern an den Kragen will, fördert im Grunde den ‚Rassismus‘, denn er verzwergt den Menschen auf sein biologisches Sein. Wir sehen das in den USA: Die ‚Weißen‘ und die ‚Schwarzen‘ setzten sich vor ihrer Amerikanisiserung aus mehreren hochdifferenzierten Völkern mit eigenen Identitäten zusammen. Jetzt sind sie in einer Masse aufgegangen. Diesen Abstieg sollten wir vermeiden und die Völker bewahren. [...] Unabhängig davon halte ich die Bezeichnung ‚volksverbunden‘ oder ‚volksfreundlich‘ für besser.“ (Belegsammlung I Bl. 2154, 2284 f.)\n\n\n609\nNach der Vorstellung Höckes ist die Vermischung verschiedener Völker ein „Abstieg“, den es zu vermeiden gelte. Seine Vorstellung geht folglich dahin, das deutsche Volk in seiner „Reinheit“ zu erhalten, wie es auch an anderer Stelle im Gesprächsband deutlich zum Tragen kommt.\n\n\n610\n„Völker und Kulturen sind in den Augen der Globalisten wertlos und als mögliche mächtige Gegenspieler lästige Störenfriede ihrer bizarren Agenda. Das farbenprächtige Pluriversum ethnisch-kultureller Eigenständigkeiten mit Heimatrecht und Ansiedlungsmonopolen soll abgelöst werden durch eine neuartige Kosmospolis muiltitribaler Gesellschaften mit internationaler Niederlassungsfreiheit. Dieser Prozeß ist schon seit vielen Jahren im Gange, angetrieben von einem antinationalen Netzwerk aus privaten Stiftungen, NGOs und supranationalen Institutionen wie der EU. Das läuft auf eine Art. globale Freihandelszone mit entorteten und zersplitterten Menschengruppen hinaus, die dann umso leichter beherrschbar sind.“ (Gutachten I, S. 384)\n\n\n611\nHöcke schlägt als letzten Ausweg, wenn die Erhaltung eines nach seinen Vorstellungen ethnisch homogenen deutschen Volkes nicht gelingen sollte, den Rückzug autochthoner Deutscher in „ländliche Refugien“ vor, um dort als neue Keimzelle des deutschen Volkes zu überdauern, bis eine „Rückeroberung“ des Landes möglich sei:\n\n\n612\n„Dann haben wir immer noch die strategische Option der ‚gallischen Dörfer‘. Wenn alle Stricke reißen, ziehen wir uns wie einst die tapfer-fröhlichen Gallier in unsere ländlichen Refugien zurück und die neuen Römer, die in den verwahrlosten Städten residieren, können sich an den teutonischen Asterixen und Obelixen die Zähne ausbeißen! Die Re-Tribalisierung im Zuge des multikulturellen Umbaus wird aber so zu ein",
+      "dossier_pinpoint": "Belegsammlung 1, Bl. 2154, 2284 f., Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-25bbaf1411",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Moosdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-25bbaf1411",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22973",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Verbrecher der Kartellparteien sind für die Tat mitverantwortlich. Das moralisierende Wegschauen ist Teil einer Politik, in der Einheimische wie Fischfutter behandelt werden. Sie dürfen zahlen, sollen das Maul halten, wenn sie es nicht tun, schuriegelt man sie. Die kommende Bundestagswahl könnte diesem Irrsinn ein Ende machen, wenn... Ja, wenn die Deutschen endlich aufwachen würden. Stattdessen wieder nur dümmliches Framing.",
+    "originaltext_auszug": "Die Verbrecher der Kartellparteien sind für die Tat mitverantwortlich. Das moralisierende Wegschauen ist Teil einer Politik, in der Einheimische wie Fischfutter behandelt werden. Sie dürfen zahlen, sollen das Maul halten, wenn sie es nicht tun, schuriegelt man sie. Die kommende Bundestagswahl könnte diesem Irrsinn ein Ende machen, wenn... Ja, wenn die Deutschen endlich aufwachen würden. Stattdessen wieder nur dümmliches Framing.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03091-25bbaf1411",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03091.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-25bbaf1411",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03091.md",
+    "handakte": "22973",
+    "recovered_actor_label": "Matthias Moosdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/21/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "73c95cfdef1b5a0d3783c06f1cd01db1ca6d9ea5baadfc0fdfc488851a179618",
+    "proof_block_sha256": "9d02604f8a5c3ef359aa1f85d89c8dc253467828610ace8ab75229388953b19c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03091.md",
+  "proof_excerpt": "Handakte 22973 In der Sache gegen Matthias Moosdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/21/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Verbrecher der Kartellparteien sind für die Tat mitverantwortlich. Das moralisierende Wegschauen ist Teil einer Politik, in der Einheimische wie Fischfutter behandelt werden. Sie dürfen zahlen, sollen das Maul halten, wenn sie es nicht tun, schuriegelt man sie. Die kommende Bundestagswahl könnte diesem Irrsinn ein Ende machen, wenn... Ja, wenn die Deutschen endlich aufwachen würden. Stattdessen wieder nur dümmliches Framing.\" Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22973.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22973 | Matthias Moosdorf",
+    "description": "Matthias Moosdorf sagte: „Die Verbrecher der Kartellparteien sind für die Tat mitverantwortlich. Das moralisierende Wegsch...“",
+    "url": "https://afd-verbot.de/beweise/22973",
+    "og:title": "AfD-Akten: Beweis #22973 | Matthias Moosdorf",
+    "og:description": "Matthias Moosdorf sagte: „Die Verbrecher der Kartellparteien sind für die Tat mitverantwortlich. Das moralisierende Wegsch...“"
+  },
+  "handakte_sha256": "2bf6d65ebbab453c9a254276877e475a0ecde9c44ca8814ca8884a6efd9375ad",
+  "profiles": [
+    {
+      "slug": "matthias-moosdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-moosdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen."
+      },
+      "fields": {
+        "Name": "Matthias Moosdorf",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "109740fed71c4ad5a7ad2532d9e4e0e97a20e005079e874435ba43041cd9dd15",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

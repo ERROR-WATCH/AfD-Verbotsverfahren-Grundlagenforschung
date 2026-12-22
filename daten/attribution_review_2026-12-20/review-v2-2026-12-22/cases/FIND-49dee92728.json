@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-49dee92728",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiko Heßenkemper",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-49dee92728",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19660",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01651-49dee92728",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01651.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-49dee92728",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01651.md",
+    "handakte": "19660",
+    "recovered_actor_label": "Heiko Heßenkemper",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "58b738afab38b2c51a6f23828d9a2cbfa4dd91d0b24d721f9db0f39cb836daa6",
+    "proof_block_sha256": "b96d69da1d23a79fce037f537d94bb2b86f9c6037d9346a2740d9efb57cd9eb2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01651.md",
+  "proof_excerpt": "Handakte 19660 In der Sache gegen Heiko Heßenkemper wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Beginnen wir mal mit dem Kernthema, das diese politisch-medialen Klassen offensichtlich umtreibt. Das Thema Umvolkung. Oh, so ein böses Wort, vom Verfassungsschutz auch überprüft. Es ist natürlich auch ein widerliches Verbrechen aus der Nazizeit, das aber genauso ein Verbrechen heutzutage ist. Der Artikel 6 der Menschenrechtskonvention und Menschenrechtserklärung von 1998 sagt, dass jede Art von Umvolkung ein Verbrechen gegen die Menschenrechte ist und eigentlich ein UN-Tribunal nach sich ziehen müsste.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19660.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19660 | Heiko Heßenkemper",
+    "description": "Heiko Heßenkemper sagte: „Beginnen wir mal mit dem Kernthema, das diese politisch-medialen Klassen offensichtlich umtreibt....“",
+    "url": "https://afd-verbot.de/beweise/19660",
+    "og:title": "AfD-Akten: Beweis #19660 | Heiko Heßenkemper",
+    "og:description": "Heiko Heßenkemper sagte: „Beginnen wir mal mit dem Kernthema, das diese politisch-medialen Klassen offensichtlich umtreibt....“"
+  },
+  "handakte_sha256": "c4121e3561a00c4b63e67315f752366f16a528e7a26dddfe35dfe285ea4173a8",
+  "profiles": [
+    {
+      "slug": "heiko-hessenkemper",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen.",
+        "url": "https://afd-verbot.de/personen/heiko-hessenkemper",
+        "og:title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen."
+      },
+      "fields": {
+        "Name": "Heiko Heßenkemper",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundetag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b83426c2e4df56de8fcdc4ea817bac11632f5e13a0ce5b5db06133b3f4310f02",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

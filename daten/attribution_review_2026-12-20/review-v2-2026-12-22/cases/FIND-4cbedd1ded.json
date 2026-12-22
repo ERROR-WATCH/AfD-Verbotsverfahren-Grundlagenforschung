@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4cbedd1ded",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 194",
+    "finding_id": "FIND-4cbedd1ded",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60578",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03241-4cbedd1ded",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 194",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03241.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4cbedd1ded",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03241.md",
+    "handakte": "60578",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c783711bd355fa74bcfdee756617d0fab16849b46e41cb3b1f421243f7044a47",
+    "proof_block_sha256": "117184d3a6cc790d9edf85e171000fcb0e3bd51b35d07652d80e37a18e7a0d3c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03241.md",
+  "proof_excerpt": "Handakte 60578 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Bis zu 5 Millionen Ausländer können nach dem neuen Ampel- Staatsangehörigkeitsrecht Deutsche werden. Mehrfachstaatsangehörigkeiten möglich. Der Bevölkerungsaustausch ist eine rechte Verschwörungstheorie. [Clown-Emoji]“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 194",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60578.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60578 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Bis zu 5 Millionen Ausländer können nach dem neuen Ampel-Staatsangehörigkeitsrecht Deutsche we...“",
+    "url": "https://afd-verbot.de/beweise/60578",
+    "og:title": "AfD-Akten: Beweis #60578 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Bis zu 5 Millionen Ausländer können nach dem neuen Ampel-Staatsangehörigkeitsrecht Deutsche we...“"
+  },
+  "handakte_sha256": "2d96d10e71232ae4d45a72d94980325e85454397f1ac3270ea70a738af06587e",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 194,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 3,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0194.txt",
+      "image_path": null,
+      "text_sha256": "77785a7df729409a3641b803523937a21404ee7d86cb7d90a44d3403d1e30631",
+      "image_sha256": "caf0d2072a4418f6ee5f18d404e2a00ed442c8f18b96999dbe8bf7dfbe75d95d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

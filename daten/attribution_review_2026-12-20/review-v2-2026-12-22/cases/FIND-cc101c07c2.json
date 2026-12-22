@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cc101c07c2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-cc101c07c2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21645",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Anschlag auf das friedliche Miteinander der Völker und Bedrohung der Zivilgesellschaft",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00442-cc101c07c2",
+    "source_medium": "Artikel auf tagesschau.de vom 17.04.2024",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00442.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00442.md",
+      "local_preamble_categories": "Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Anschlag auf das friedliche Miteinander der Völker, Bedrohung der Zivilgesellschaft",
+      "local_proof_sha256": "098e6cd6a3f8d6650175493557600f0af69deacac2ec6e461295ef3259c976c5",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=127",
+      "catalog_page": 127,
+      "catalog_row_sha256": "3a6492c22af76ec6207047011df996925fe0d87629a7abd8918a094cbfb15497",
+      "catalog_quote_sha256": "098e6cd6a3f8d6650175493557600f0af69deacac2ec6e461295ef3259c976c5",
+      "proof_url": "https://afd-verbot.de/beweise/21645",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cc101c07c2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00442.md",
+    "handakte": "21645",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "a2628d438d979b997a27f453befbea53feb4b6b44b728de4c0b698f043dd6b3b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00442.md",
+  "proof_excerpt": "Handakte 21645 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Aushebelung des Rechtsstaatsprinzips , Angriff auf den Staat, Anschlag auf das friedliche Miteinander der Völker, Bedrohung der Zivilgesellschaft. Beweisstück Steht unter Verdacht, Geld von prorussischen Aktivisten angenommen zu haben und wurde dazu vom FBI verhört. Quelle: Artikel auf tagesschau.de vom 17.04.2024 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21645.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21645 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: Steht unter Verdacht, Geld von prorussischen Aktivisten angenommen zu haben und wurde dazu vom FBI v...“",
+    "url": "https://afd-verbot.de/beweise/21645",
+    "og:title": "AfD-Akten: Beweis #21645 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: Steht unter Verdacht, Geld von prorussischen Aktivisten angenommen zu haben und wurde dazu vom FBI v...“"
+  },
+  "handakte_sha256": "8c3d2ce268df420b5f0186f4b59da6a04cee5ac4c0491909099fbb0ef31c7c1a",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

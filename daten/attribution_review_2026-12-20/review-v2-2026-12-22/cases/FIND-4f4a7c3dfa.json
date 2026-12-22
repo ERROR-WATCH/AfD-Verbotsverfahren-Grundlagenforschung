@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-4f4a7c3dfa",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dominik Kaufner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 929",
+    "finding_id": "FIND-4f4a7c3dfa",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75332",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wir benötigen nicht nur ein Ende der illegalen Migration, sondern vor allem eine großangelegte #Remigration. Millionenfach.",
+    "originaltext_auszug": "Wir benötigen nicht nur ein Ende der illegalen Migration, sondern vor allem eine großangelegte #Remigration. Millionenfach.",
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00485-4f4a7c3dfa",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 929",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00485.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f4a7c3dfa",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00485.md",
+    "handakte": "75332",
+    "recovered_actor_label": "Dominik Kaufner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/14/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b6cd7d9985fa96d9da477b1ad5ca7c1989607492e0294f3ae006a4f07b57ded7",
+    "proof_block_sha256": "3d18320d2cbc562e32d65ce89bc9d1acc363e7ef94617f2606a0904dec76ea63",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00485.md",
+  "proof_excerpt": "Handakte 75332 In der Sache gegen Dominik Kaufner wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/14/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir benötigen nicht nur ein Ende der illegalen Migration, sondern vor allem eine großangelegte #Remigration. Millionenfach.\" Quelle: Verfassungsschutz-Gutachten April 2025, S. 929",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75332.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75332 | Dominik Kaufner",
+    "description": "Dominik Kaufner sagte: „Wir benötigen nicht nur ein Ende der illegalen Migration, sondern vor allem eine großangelegte ...“",
+    "url": "https://afd-verbot.de/beweise/75332",
+    "og:title": "AfD-Akten: Beweis #75332 | Dominik Kaufner",
+    "og:description": "Dominik Kaufner sagte: „Wir benötigen nicht nur ein Ende der illegalen Migration, sondern vor allem eine großangelegte ...“"
+  },
+  "handakte_sha256": "5c1232dfba71ed84336e8b968c13cce361f504c455868a433f54b2816d9f47c0",
+  "profiles": [
+    {
+      "slug": "dominik-kaufner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen.",
+        "url": "https://afd-verbot.de/personen/dominik-kaufner",
+        "og:title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen."
+      },
+      "fields": {
+        "Name": "Dominik Kaufner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d1bd234687caad7c6ee917bb8e6bbe7e501ff46ea444d28ef02907a51821946b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 929,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 30,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0929.txt",
+      "image_path": null,
+      "text_sha256": "b4bf7c8274077040275701149d0c6e48012d675694ba9e5dca3dd3bdd4f2375e",
+      "image_sha256": "85f4352f9822ec1bbdf3521b9886997d4d605862a83c53c54b4b59c5c48b77eb",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 928,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 29,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0928.txt",
+      "image_path": null,
+      "text_sha256": "9509629adfba66635dff0668b6711c267637c2176a6dc2b808b8aadbdabcca31",
+      "image_sha256": "71961ed59919e8a8e5837dd0f838a095cae44ba97ea3307e103dd2222a684130",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

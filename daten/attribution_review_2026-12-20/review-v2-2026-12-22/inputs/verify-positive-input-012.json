@@ -1,0 +1,189 @@
+[
+  {
+    "finding_id": "FIND-14c482ee5a",
+    "candidate": {
+      "finding_id": "FIND-14c482ee5a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-14c482ee5a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0952.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0952.jpg"
+      ],
+      "evidence_quote": "Eskalationsdiplomatie der Kartellparteien",
+      "missing_elements": [],
+      "rationale": "Direkt: S.952 nennt Hannes Gnauck als damaligen JA-Bundesvorsitzenden und AfD-Bundesvorstandsmitglied, datiert den Tweet auf 04.12.2024 und ordnet ihm die zitierte Wendung zu; PDF-Seite 53.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 8fa84b686fc6d5cd52c06bec586b060f502fddea8ed62d3b46755909e7f83d45; Bild d5fadc18e6a5cb542a6daf9338d33af6576584ed510bf40ae5da2d06c1c364ad). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hannes Gnauck",
+        "role_at_event": "Damaliger JA-Bundesvorsitzender; zudem AfD-Bundesvorstandsmitglied und MdB (BB)",
+        "action": "Tweet im Zusammenhang mit dem Ukrainekrieg mit der Wendung 'Eskalationsdiplomatie der Kartellparteien'",
+        "event_date": "04.12.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 952; PDF-Seite 53 (geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-92432b5054",
+    "candidate": {
+      "finding_id": "FIND-92432b5054",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-92432b5054.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0235.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0236.txt"
+      ],
+      "evidence_quote": "ptember 2023 wurde auf der Internetseite der sächsischen AfD-Landtagsfrak-\nne Kolumne von Jörg Urban (MdL SN) veröffentlicht. Darin schrieb dieser: […] Jörg: „Vorsicht, Post aus Sachsen! Die Sonntagkolumne von Jörg“ vom 09.09.2023",
+      "missing_elements": [],
+      "rationale": "Vollstaendig lesbare Kette im eigenen OCR: \"Kolumne von Joerg Urban (MdL SN)\" auf der \"Internetseite der saechsischen AfD-Landtagsfraktion\" (S. 235), das Zitat setzt sich auf S. 236 fort und matcht das Beweisstueck; Fussnote datiert die Kolumne auf den 09.09.2023 (= Rohdatum), Pinpoint S. 235 f./PDF-S. 44 f. Alle fuenf Gate-Elemente lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jörg Urban",
+        "role_at_event": "MdL SN; Kolumnist auf der Internetseite der sächsischen AfD-Landtagsfraktion",
+        "action": "Sonntagskolumne mit Zitat (S. 235 f.)",
+        "event_date": "09.09.2023",
+        "pinpoint": "Druckseite 235 f., PDF-S. 44 f. (Teil A 201-300)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-63def9e68c",
+    "candidate": {
+      "finding_id": "FIND-63def9e68c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-63def9e68c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0186.txt"
+      ],
+      "evidence_quote": "Matthias Helferich (zum dama-\neitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bun-\nsfraktion, NW) knüpfte in einem Beitrag vom Dezember 2022 […] erich, Matthias: Instagram-Story vom 01.12.2022, abgerufen am 02.12.2022.",
+      "missing_elements": [],
+      "rationale": "Vollstaendig lesbare Kette im eigenen OCR (S. 186): \"Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied...)\" - AfD-Rolle zum Ereigniszeitpunkt ausdruecklich lesbar; Handlung \"Beitrag vom Dezember 2022\" mit Zitat, Fussnote \"Instagram-Story vom 01.12.2022\" (= Rohdatum), Pinpoint S. 186/PDF-S. 95. Alle fuenf Elemente lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW)",
+        "action": "Instagram-Story/Beitrag vom Dezember 2022 mit Zitat",
+        "event_date": "01.12.2022",
+        "pinpoint": "Druckseite 186, PDF-S. 95 (Teil A 101-200)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7801c0cc07",
+    "candidate": {
+      "finding_id": "FIND-7801c0cc07",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7801c0cc07.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0571.txt"
+      ],
+      "evidence_quote": "ßerte sich der Bundestagsabgeordnete Rene Springer (BB) in einem Inter-\nem Heimatkurier, das am 12. März 2023 veröffentlicht wurde: […] Ren& Springer (AfD): ‚Wir stellen uns dem antideutschen Block entgegen!",
+      "missing_elements": [],
+      "rationale": "Vollstaendig lesbare Kette im eigenen OCR (S. 571): \"Bundestagsabgeordnete Rene Springer (BB)\" im Interview im Heimatkurier, \"das am 12. Maerz 2023 veroeffentlicht wurde\" (= Rohdatum 3/12/23), Zitat matcht Beweisstueck; Fussnote titelt \"Ren& Springer (AfD)\" - AfD-Bezug lesbar. Pinpoint S. 571/PDF-S. 72. Alle fuenf Elemente lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "René Springer",
+        "role_at_event": "Bundestagsabgeordneter (BB), AfD (Fussnote: \"Ren& Springer (AfD)\")",
+        "action": "Interview im Heimatkurier mit Zitat",
+        "event_date": "12.03.2023",
+        "pinpoint": "Druckseite 571, PDF-S. 72 (Teil B 1-100)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-263c6e0b18",
+    "candidate": {
+      "finding_id": "FIND-263c6e0b18",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-263c6e0b18.json",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-03374.md",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "„Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als Deutschland, um zu erahnen, was auf uns zukommt.“ (Gutachten II, S. 87, 25. Juli 2019)",
+      "missing_elements": [],
+      "rationale": "VG Köln Rn.598–599 belegt Schneider, sein damaliges Flügel-Amt, die Äußerung, den 25.07.2019 und Gutachten II S.87. Derselbe amtliche Volltext weist den Flügel in Rn.3–4 und 87 als Organisation innerhalb der Klägerin/AfD beziehungsweise als deren Teilorganisation aus; damit ist die direkte Organisationskante belegt.",
+      "review_method": "Fallakte, lokales Proof-Excerpt und amtlichen VG-Volltext (SHA-256 mit der Fallakte abgeglichen) geprüft; Kettenelemente und Zitatwortlaut gegen das Positiv-Gate verifiziert. Zusätzlich Flügel-Zuordnung in Rn.3–4 und 87 gelesen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Joachim Schneider",
+        "role_at_event": "damaliger Obmann des Flügels in Schleswig-Holstein; Flügel innerhalb der AfD",
+        "action": "Verwendung des „Umvolkungs“-Vorwurfs im wörtlich zugeordneten Beitrag",
+        "event_date": "2019-07-25",
+        "pinpoint": "VG Köln, 13 K 326/21, Rn.598–599; Gutachten II S.87; Flügel-Zuordnung Rn.3–4, 87",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-101.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f2b7f96986",
+    "candidate": {
+      "finding_id": "FIND-f2b7f96986",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f2b7f96986.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0500.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0500.jpg"
+      ],
+      "evidence_quote": "„In ihrer Rede im Rahmen der Europawahlversammlung der AfD am 29. Juli 2023 verwendete Anderson (HE) das Narrativ an der „Entrechtung aller Völker dieser Erde“ arbeitenden „globalitärer Misanthropen“:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence (BfV-Druckseite 500; Belegbild voll lesbar) enthaelt die ganze Kette im selben Kontext: „In ihrer Rede im Rahmen der Europawahlversammlung der AfD am 29. Juli 2023 verwendete Anderson (HE) …“ (Akteurin, AfD-Parteiorgan, Gliederung HE, Datum), Zitat woertlich mit Fn.-Marker 1407, Fn. 1407: „Anderson, Christine: Rede vom 29.07.2023 … Kanal: AfD TV“. Pinpoint S. 500/PDF-S. 1; Dossier (7/29/23, S. 500) deckungsgleich.",
+      "review_method": "Fallakte gelesen; OCR-Text (SHA256 deckungsgleich mit Fallakte) und Belegbild page-0500.jpg voll lesbar gesichtet; Zuordnungssatz, Zitat und Fn.-Marker 1407 mit Fn.-Text bildseitig verifiziert. Alle fuenf Gate-Elemente im selben Evidenzkontext erfuellt; Codebook: direkt (Parteiorgan/parteieigener Kanal mit Zeitbezug).",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "AfD-Gliederung Hessen (HE); Rednerin auf der Europawahlversammlung der AfD",
+        "action": "Rede auf der Europawahlversammlung der AfD; WHO-/Entrechtung-Zitat woertlich, Fn.-Marker 1407",
+        "event_date": "29.07.2023",
+        "pinpoint": "Druckseite 500 / PDF-Seite 1 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-107.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-463e4e06f5",
+    "candidate": {
+      "finding_id": "FIND-463e4e06f5",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-463e4e06f5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0166.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0166.jpg"
+      ],
+      "evidence_quote": "„Der damalige nordrhein-westfälische AfD-Bundestagsabgeordnete Eugen Schmidt äußerte in einem Facebook-Post:“ Fn. 519: „Schmidt, Eugen: Facebook-Eintrag vom 25.03.2022, abgerufen am 06.04.2022.“",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence (BfV-Druckseite 166; Belegbild voll lesbar) enthaelt die ganze Kette: „Der damalige nordrhein-westfälische AfD-Bundestagsabgeordnete Eugen Schmidt äußerte in einem Facebook-Post“ (Akteur, AfD-Mandatsrolle zum Ereigniszeitpunkt, Handlung), Zitat woertlich, Fn. 519: „Schmidt, Eugen: Facebook-Eintrag vom 25.03.2022“. Pinpoint S. 166/PDF-S. 75; Dossier deckungsgleich. OCR-Randverlust „nalige“ bildseitig als „damalige“ verifiziert.",
+      "review_method": "Fallakte gelesen; OCR-Text (SHA256 deckungsgleich) und Belegbild page-0166.jpg voll lesbar gesichtet; Rollen-Satz und Fn. 519 bildseitig verifiziert (OCR-Randverlust „nalige“ = „damalige“). Alle fuenf Gate-Elemente im selben Evidenzkontext erfuellt; Codebook: direkt (Mandatstraeger mit Zeitbezug).",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Eugen Schmidt",
+        "role_at_event": "damaliger nordrhein-westfälischer AfD-Bundestagsabgeordneter",
+        "action": "Facebook-Post mit Migrations-Zitat (woertlich auf S. 166)",
+        "event_date": "25.03.2022",
+        "pinpoint": "Druckseite 166 / PDF-Seite 75 (Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-107.jsonl"
+    }
+  }
+]

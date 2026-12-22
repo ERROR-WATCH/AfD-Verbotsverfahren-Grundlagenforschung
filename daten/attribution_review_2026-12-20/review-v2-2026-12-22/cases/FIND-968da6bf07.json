@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-968da6bf07",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Michael Klonovsky",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-968da6bf07",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38993",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Sexismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02480-968da6bf07",
+    "source_medium": "Film: Simon Brückner, Eine deutsche Partei, ZDF/3sat Mainz; rbb Potsdam, 2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02480.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Sexismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-968da6bf07",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02480.md",
+    "handakte": "38993",
+    "recovered_actor_label": "Michael Klonovsky",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "a075186967d462dd7be022ae1ea22701f8118b1fa6ae22f5f1418d252cc4ee31",
+    "proof_block_sha256": "40b32e7e63d80c45b352dc319db7438f81d4cf9138aadd505a01b71807f25168",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02480.md",
+  "proof_excerpt": "Handakte 38993 In der Sache gegen Michael Klonovsky wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Sexismus. Beweisstück „Das Postulat der Gleichheit gehört zu den Ideen von 1789, die sich in der gesamten westlichen Welt bis in die letzte Pore der Gesellschaft durchgesetzt haben. Diese Gleichheit nennt sich aktuell Chancengleichheit, oder positive Diskriminierung. Die gesamte Geschichte vor 1789 ist vom exakt gegenteiligen Impuls geschrieben worden. Dem Trieb zu herrschen, sich auszuzeichnen, sich hervorzutun, der Reichere, Erfolgreichere, Stärkere, Klügere, Bessere, der Sieger zu sein. Die Idee der Gleichheit wäre in traditionellen Gesellschaften überhaupt nicht verstanden worden. Man hätte ihre Verkünder für Verrückte gehalten. Weder Homer noch Goethe hätten damit was anfangen können.“ Quelle: Film: Simon Brückner, Eine deutsche Partei, ZDF/3sat Mainz; rbb Potsdam, 2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38993.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38993 | Michael Klonovsky",
+    "description": "Michael Klonovsky sagte: „Das Postulat der Gleichheit gehört zu den Ideen von 1789, die sich in der gesamten westlichen We...“",
+    "url": "https://afd-verbot.de/beweise/38993",
+    "og:title": "AfD-Akten: Beweis #38993 | Michael Klonovsky",
+    "og:description": "Michael Klonovsky sagte: „Das Postulat der Gleichheit gehört zu den Ideen von 1789, die sich in der gesamten westlichen We...“"
+  },
+  "handakte_sha256": "cd3cf05e5b4abde2be0fd5badb67fef58fdaee4d3ffaa5d012f96fdacba2ca63",
+  "profiles": [
+    {
+      "slug": "michael-klonovsky",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen.",
+        "url": "https://afd-verbot.de/personen/michael-klonovsky",
+        "og:title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen."
+      },
+      "fields": {
+        "Name": "Michael Klonovsky",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "167e63db2c6f88006891330d1f06a2c70280c492a76fc6ace3d18b6ff9be6b06",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

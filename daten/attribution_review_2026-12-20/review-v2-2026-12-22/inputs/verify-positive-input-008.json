@@ -1,0 +1,682 @@
+[
+  {
+    "finding_id": "FIND-a3153921c1",
+    "candidate": {
+      "finding_id": "FIND-a3153921c1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a3153921c1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0209.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0209.jpg"
+      ],
+      "evidence_quote": "AfD-Bundesvorstand Christina Baum (BW/ST) warnte in einem Telegram-Beitrag vom Dezember 2022 vor der vermeintlich von Migranten ausgehenden Gefahr für Deutsche",
+      "missing_elements": [],
+      "rationale": "S. 209 (OCR+Bild, Hashes OK): Einleitungssatz nennt Akteurin, Rolle (AfD-Bundesvorstand, BW/ST) und Ereignis (Telegram-Beitrag vom Dezember 2022); das Dossier-Zitat „desaströse #Migrationspolitik von #Politikern…“ wird im selben Beitrag Baum zugeordnet („In ihrem Beitrag beklagt Baum zudem…“); FN 672 datiert den Beitrag auf 20.12.2022 (= Dossier-Rohdatum). Pinpoint Drucks. 209 = PDF-S. 18, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-a3153921c1.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "AfD-Bundesvorstand (BW/ST)",
+        "action": "Telegram-Beitrag mit dem Zitat „desaströse #Migrationspolitik…“, im selben Beitrag Baum zugeordnet",
+        "event_date": "Dezember 2022 (FN 672: Telegram-Beitrag vom 20.12.2022)",
+        "pinpoint": "Drucks. 209, PDF-S. 18 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ccb161876e",
+    "candidate": {
+      "finding_id": "FIND-ccb161876e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ccb161876e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0209.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0209.jpg"
+      ],
+      "evidence_quote": "Sie fordert ferner: „Diese #Ersatzmigration muß ein Ende finden, damit wir in Deutschland wieder in Sicherheit leben können.“",
+      "missing_elements": [],
+      "rationale": "S. 209 (OCR+Bild, Hashes OK): Das Dossier-Zitat „Diese #Ersatzmigration muß ein Ende finden…“ steht wortgleich auf der Seite und traegt direkt FN 672 („Baum, Christina: Telegram-Beitrag vom 20.12.2022, abgerufen am 21.12.2022“ = Dossier-Rohdatum); Akteurin und Rolle (AfD-Bundesvorstand Christina Baum, BW/ST) stehen im Einleitungssatz derselben Seite zum selben Telegram-Beitrag vom Dezember 2022. Pinpoint Drucks. 209 = PDF-S. 18. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-ccb161876e.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "AfD-Bundesvorstand (BW/ST)",
+        "action": "Telegram-Beitrag mit dem Zitat „Diese #Ersatzmigration muß ein Ende finden…“ (FN 672 direkt am Zitat)",
+        "event_date": "20.12.2022 (FN 672; Text: Dezember 2022)",
+        "pinpoint": "Drucks. 209, PDF-S. 18 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8733fcf88c",
+    "candidate": {
+      "finding_id": "FIND-8733fcf88c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8733fcf88c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0239.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0239.jpg"
+      ],
+      "evidence_quote": "Christina Baum, zum damaligen Zeitpunkt Beisitzerin im AfD-Bundesvorstand und Bundestagsabgeordnete, bezeichnete Deutsche in einem Artikel unter dem Titel „Deutschland fällt“ im Dezember 2022 als „aussterbende Rasse“",
+      "missing_elements": [],
+      "rationale": "S. 239 (OCR+Bild, Hashes OK): Akteurin mit expliziter, ereignisbezogener AfD-Rolle („zum damaligen Zeitpunkt Beisitzerin im AfD-Bundesvorstand und Bundestagsabgeordnete“); Handlung Artikel „Deutschland fällt“ mit dem Dossier-Zitat „Die Zahl der indigenen Deutschen sinkt seit Jahren…“ direkt anschließend; Datum Dezember 2022, FN 760: „vom 02.12.2022“ (= Dossier-Rohdatum). Pinpoint Drucks. 239 = PDF-S. 48, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-8733fcf88c.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Beisitzerin im AfD-Bundesvorstand und Bundestagsabgeordnete (zum damaligen Zeitpunkt)",
+        "action": "Artikel „Deutschland fällt“ mit dem Zitat „Die Zahl der indigenen Deutschen sinkt…“",
+        "event_date": "Dezember 2022 (FN 760: 02.12.2022)",
+        "pinpoint": "Drucks. 239, PDF-S. 48 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-6d35063714",
+    "candidate": {
+      "finding_id": "FIND-6d35063714",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6d35063714.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0241.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0241.jpg"
+      ],
+      "evidence_quote": "Christina Baum (MdB, BW/ST und zum damaligen Zeitpunkt Bundesvorstandsmitglied) schrieb im Februar 2024 auf Telegram:",
+      "missing_elements": [],
+      "rationale": "S. 241 (OCR+Bild, Hashes OK): Rolle im Ereignissatz („MdB, BW/ST und zum damaligen Zeitpunkt Bundesvorstandsmitglied“, auf Februar 2024 verankert; AfD-Kontext der Seite u.a. FN 763 „AfD: Facebook-Eintrag…“); Dossier-Zitat „Ich jedenfalls bin KONSERVATIV…“ direkt anschließend zugeordnet; FN 765: „Telegram-Beitrag vom 15.02.2024“ (= Dossier-Rohdatum). Pinpoint Drucks. 241 = PDF-S. 50, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-6d35063714.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "MdB (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied",
+        "action": "Telegram-Beitrag im Februar 2024 mit dem Zitat „Ich jedenfalls bin KONSERVATIV…“ (FN 765)",
+        "event_date": "Februar 2024 (FN 765: 15.02.2024)",
+        "pinpoint": "Drucks. 241, PDF-S. 50 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e2a7cf2728",
+    "candidate": {
+      "finding_id": "FIND-e2a7cf2728",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e2a7cf2728.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0245.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0245.jpg"
+      ],
+      "evidence_quote": "Christina Baum, Bundestagsabgeordnete (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied, schrieb im März 2023 auf Facebook:",
+      "missing_elements": [],
+      "rationale": "S. 245 (OCR+Bild, Hashes OK): Rolle ereignisbezogen im Ereignissatz (März 2023; AfD-Kontext der Seite u.a. „Beisitzer im AfD-Bundesvorstand Marc Jongen“); Dossier-Zitat „Wir, die Deutschen, werden zur Minderheit im eigenen Land…“ direkt anschließend zugeordnet; FN 776: „Facebook-Eintrag vom 20.03.2023“ (= Dossier-Rohdatum). Pinpoint Drucks. 245 = PDF-S. 54, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-e2a7cf2728.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Bundestagsabgeordnete (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied",
+        "action": "Facebook-Eintrag im März 2023 mit dem Zitat „Wir, die Deutschen, werden zur Minderheit…“ (FN 776)",
+        "event_date": "März 2023 (FN 776: 20.03.2023)",
+        "pinpoint": "Drucks. 245, PDF-S. 54 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-073d60d881",
+    "candidate": {
+      "finding_id": "FIND-073d60d881",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-073d60d881.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0401.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0401.jpg"
+      ],
+      "evidence_quote": "Das damalige Bundesvorstandsmitglied Christina Baum (MdB, BW/ST) unterstellte in einem Facebook-Beitrag vom 2. November 2022 der Bundesregierung die gezielte Ersetzung des deutschen Volkes durch Migranten",
+      "missing_elements": [],
+      "rationale": "S. 401 (OCR+Bild, Hashes OK): Rolle ereignisbezogen („das damalige Bundesvorstandsmitglied“, MdB, BW/ST; AfD-Kontext der Seite u.a. „AfD-Kreisverband Böblingen“); Dossier-Zitat „Pulverfass Migration – voll ist voll…“ direkt anschließend zugeordnet; FN 1159: „Facebook-Eintrag vom 02.11.2022, abgerufen am 04.11.2022“. Dossier-Rohdatum 04.11.2022 = Abrufdatum, unverifiziert; Ereignisdatum gemaess FN 1159: 02.11.2022. Pinpoint Drucks. 401 = PDF-S. 10. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-073d60d881.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "damaliges Bundesvorstandsmitglied (MdB, BW/ST)",
+        "action": "Facebook-Beitrag vom 2.11.2022 mit dem Zitat „Pulverfass Migration – voll ist voll…“ (FN 1159)",
+        "event_date": "02.11.2022 (Text + FN 1159; Dossier-Rohdatum 04.11.2022 = Abrufdatum, unverifiziert)",
+        "pinpoint": "Drucks. 401, PDF-S. 10 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ab0dc76d3c",
+    "candidate": {
+      "finding_id": "FIND-ab0dc76d3c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ab0dc76d3c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0445.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0445.jpg"
+      ],
+      "evidence_quote": "In ähnlicher Weise äußerte sich die damalige Beisitzerin im AfD-Bundesvorstand Christina Baum (MdB, BW/ST) im Oktober 2023 in einem Interview mit COMPACT TV:",
+      "missing_elements": [],
+      "rationale": "S. 445 (OCR+Bild, Hashes OK): Akteurin mit expliziter, ereignisbezogener AfD-Rolle („die damalige Beisitzerin im AfD-Bundesvorstand“, MdB, BW/ST); Handlung Interview mit COMPACT TV im Oktober 2023, Dossier-Zitat „Wir haben durch diese Massenmigration…“ direkt anschließend zugeordnet; Datum als eindeutig belegter Zeitraum (Oktober 2023) gemaess Gate-Element 4. Pinpoint Drucks. 445 = PDF-S. 54, Fußzeile verifiziert. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-ab0dc76d3c.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "damalige Beisitzerin im AfD-Bundesvorstand (MdB, BW/ST)",
+        "action": "Interview mit COMPACT TV im Oktober 2023 mit dem Zitat „Wir haben durch diese Massenmigration…“",
+        "event_date": "Oktober 2023 (eindeutig belegter Zeitraum)",
+        "pinpoint": "Drucks. 445, PDF-S. 54 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4ff0060184",
+    "candidate": {
+      "finding_id": "FIND-4ff0060184",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4ff0060184.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0464.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0464.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0465.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0465.jpg"
+      ],
+      "evidence_quote": "Christina Baum (MdB, BW/ST) unterstellte Musliminnen und Muslimen in einem Facebook-Eintrag vom 10. Juli 2024 invasorische Absichten:",
+      "missing_elements": [],
+      "rationale": "S. 464 f. (OCR+Bild, Hashes OK): Rolle (MdB, BW/ST) im Ereignissatz, AfD-Kontext der Seite; Dossier-Zitat „Schluss mit der muslimischen Übernahme – bleibt in Euren Heimatländern! …“ wortgleich ueber den Seitenumbruch 464/465 (beide Seiten eigene Evidenz); FN S. 465: „Baum, Christina: Facebook-Eintrag vom 10.07.2024“ (= Dossier-Rohdatum). Pinpoint Drucks. 464 f. = PDF-S. 73 f., Fußzeilen verifiziert. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-4ff0060184.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "MdB (BW/ST)",
+        "action": "Facebook-Eintrag vom 10.07.2024 mit dem Zitat „Schluss mit der muslimischen Übernahme…“ (Seitenumbruch 464/465)",
+        "event_date": "10.07.2024 (Text S. 464 + FN S. 465)",
+        "pinpoint": "Drucks. 464 f., PDF-S. 73 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-443cf40df4",
+    "candidate": {
+      "finding_id": "FIND-443cf40df4",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-443cf40df4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0473.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0473.jpg"
+      ],
+      "evidence_quote": "Christina Baum, zum damaligen Zeitpunkt AfD-Bundesvorstandsmitglied und Bundestagsabgeordnete (BW/ST) schrieb am 20. März 2023 auf Facebook:",
+      "missing_elements": [],
+      "rationale": "S. 473 (OCR+Bild, Hashes OK): Rolle explizit AfD und ereignisbezogen („zum damaligen Zeitpunkt AfD-Bundesvorstandsmitglied und Bundestagsabgeordnete (BW/ST)“); Dossier-Zitat „Deutschland muss deutsch bleiben. Nach der massenhaften Einwanderung…“ direkt anschließend zugeordnet; Datum 20. März 2023 im Text, FN 1335: „Facebook-Eintrag vom 20.03.2023“ (= Dossier-Rohdatum). Pinpoint Drucks. 473 = PDF-S. 82, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-443cf40df4.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "AfD-Bundesvorstandsmitglied und Bundestagsabgeordnete (BW/ST), zum damaligen Zeitpunkt",
+        "action": "Facebook-Eintrag vom 20.03.2023 mit dem Zitat „Deutschland muss deutsch bleiben…“ (FN 1335)",
+        "event_date": "20.03.2023 (Text + FN 1335)",
+        "pinpoint": "Drucks. 473, PDF-S. 82 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2575b0e269",
+    "candidate": {
+      "finding_id": "FIND-2575b0e269",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2575b0e269.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0475.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0475.jpg"
+      ],
+      "evidence_quote": "Christina Baum (MdB, BW und zum damaligen Zeitpunkt Beisitzerin im AfD-Bundesvorstand) schrieb am 25. April 2024 in ihrem Telegram-Kanal:",
+      "missing_elements": [],
+      "rationale": "S. 475 (OCR+Bild, Hashes OK): Akteursname im OCR links abgeschnitten, am hash-verifizierten Bild voll lesbar („Christina Baum“); Rolle explizit AfD und ereignisbezogen („zum damaligen Zeitpunkt Beisitzerin im AfD-Bundesvorstand“); Dossier-Zitat „Das Ziel ist die Unterwerfung unter den Islam…“ direkt anschließend; FN 1339: „Telegram-Beitrag vom 25.04.2024“ (= Dossier-Rohdatum). Pinpoint Drucks. 475 = PDF-S. 84. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-2575b0e269.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "MdB (BW) und zum damaligen Zeitpunkt Beisitzerin im AfD-Bundesvorstand",
+        "action": "Telegram-Kanal-Beitrag vom 25.04.2024 mit dem Zitat „Das Ziel ist die Unterwerfung unter den Islam…“ (FN 1339)",
+        "event_date": "25.04.2024 (Text + FN 1339)",
+        "pinpoint": "Drucks. 475, PDF-S. 84 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a9e5727532",
+    "candidate": {
+      "finding_id": "FIND-a9e5727532",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a9e5727532.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0620.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0620.jpg"
+      ],
+      "evidence_quote": "Christina Baum (MdB, BW/ST) stellte die COVID-19-Schutzimpfung in einem Facebook-Post als Vergewaltigung des Volkes dar und sah einen planmäßigen Krieg der Regierung gegen das eigene Volk im Gange:",
+      "missing_elements": [],
+      "rationale": "S. 620 (OCR+Bild, Hashes OK; Bild voll lesbar): Rolle (MdB, BW/ST) im Ereignissatz, AfD-Kontext der Seite (u.a. „in der AfD auch Verschwörungstheorien“); Dossier-Zitat „Generalstabsmäßig wird das Deutsche Volk… vergewaltigt…“ direkt anschließend zugeordnet; FN 1716: „Baum, Christina: Facebook-Eintrag vom 27.12.2021“ (= Dossier 12/27/21). Pinpoint Drucks. 620 = PDF-S. 21, Fußzeile verifiziert. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-a9e5727532.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "MdB (BW/ST)",
+        "action": "Facebook-Post mit dem Zitat „Generalstabsmäßig wird das Deutsche Volk…“ (FN 1716)",
+        "event_date": "27.12.2021 (FN 1716)",
+        "pinpoint": "Drucks. 620, PDF-S. 21 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-74ef1c6263",
+    "candidate": {
+      "finding_id": "FIND-74ef1c6263",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-74ef1c6263.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0272.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0272.jpg"
+      ],
+      "evidence_quote": "In einem Tweet vom 23. Januar 2023 stellte die hessische Europaabgeordnete der AfD Christine Anderson folgende These auf:",
+      "missing_elements": [],
+      "rationale": "S. 272 (OCR+Bild, Hashes OK): Rolle explizit („hessische Europaabgeordnete der AfD“) im Ereignissatz; Dossier-Zitat „In #Schweden eskaliert die Bandenkriminalität. Töten oder getötet werden ist das Motto im kriminellen #Migranten-Sumpf…“ direkt anschließend zugeordnet; Datum 23. Januar 2023 im Text, FN 830: „Anderson, Christine: Tweet vom 23.01.2023“ (= Dossier-Rohdatum). Pinpoint Drucks. 272 = PDF-S. 81, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-74ef1c6263.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "hessische Europaabgeordnete der AfD",
+        "action": "Tweet vom 23.01.2023 mit dem Zitat „In #Schweden eskaliert die Bandenkriminalität…“ (FN 830)",
+        "event_date": "23.01.2023 (Text + FN 830)",
+        "pinpoint": "Drucks. 272, PDF-S. 81 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-802b5dc1fb",
+    "candidate": {
+      "finding_id": "FIND-802b5dc1fb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-802b5dc1fb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0342.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0342.jpg"
+      ],
+      "evidence_quote": "Die Europaabgeordnete Christine Anderson (HE) beschrieb in einem Tweet vom 27. Mai 2022 etwa: „Nach Gruppenvergewaltigungen ändert #Spanien das Gesetz:",
+      "missing_elements": [],
+      "rationale": "S. 342 (OCR+Bild, Hashes OK): Rolle (Europaabgeordnete, HE) im Ereignissatz, Absatzkontext explizit AfD („In der AfD finden sich häufig auch Äußerungen…“); Dossier-Zitat wortgleich („…‚Nur Ja heißt Ja‘ – das hält #Migranten wie in #Deutschland sicher nicht auf!“); Datum 27. Mai 2022 im Text, FN 1004: „Anderson, Christine: Tweet vom 27.05.2022“ (= Dossier-Rohdatum). Pinpoint Drucks. 342 = PDF-S. 51, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-802b5dc1fb.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "Europaabgeordnete (HE)",
+        "action": "Tweet vom 27.05.2022 mit dem Zitat „Nach Gruppenvergewaltigungen ändert #Spanien das Gesetz…“ (FN 1004)",
+        "event_date": "27.05.2022 (Text + FN 1004)",
+        "pinpoint": "Drucks. 342, PDF-S. 51 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3ddacd22e9",
+    "candidate": {
+      "finding_id": "FIND-3ddacd22e9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3ddacd22e9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0382.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0382.jpg"
+      ],
+      "evidence_quote": "Christine Anderson (MdEP, HE) schrieb im Januar 2024 auf X von einer Überfremdung Deutschlands, welche ultimativ nicht nur zur Zerstörung des Landes, sondern des gesamten Kontinents führe:",
+      "missing_elements": [],
+      "rationale": "S. 382 (OCR+Bild, Hashes OK): Rolle (MdEP, HE) im Ereignissatz, AfD-Kontext der Seite (Wahlkampfabschluss der AfD Thüringen); Dossier-Zitat „Die #Niederlande sind nicht mehr die Niederlande… aber die #EU handelt nicht.“ direkt anschließend zugeordnet; Datum Januar 2024 im Text, FN 1115: „Anderson, Christine: Tweet vom 19.01.2024“ (= Dossier-Rohdatum). Pinpoint Drucks. 382 = PDF-S. 91, Fußzeile verifiziert. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-3ddacd22e9.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "MdEP (HE)",
+        "action": "X-Post (Tweet) im Januar 2024 mit dem Zitat „Die #Niederlande sind nicht mehr die Niederlande…“ (FN 1115)",
+        "event_date": "Januar 2024 (FN 1115: 19.01.2024)",
+        "pinpoint": "Drucks. 382, PDF-S. 91 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c7d1c8d121",
+    "candidate": {
+      "finding_id": "FIND-c7d1c8d121",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c7d1c8d121.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0946.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0946.jpg"
+      ],
+      "evidence_quote": "In ähnlicher Weise sprach Christine Anderson (MdEP, HE und parlamentarische Geschäftsführerin der ESN-Fraktion) zum Jahresbeginn 2025 auf Facebook von den „globalen“ und „falschen Eliten“:",
+      "missing_elements": [],
+      "rationale": "S. 946 (OCR+Bild, Hashes OK): Rolle im Ereignissatz („MdEP, HE und parlamentarische Geschäftsführerin der ESN-Fraktion“); Dossier-Zitat „Die globalen Eliten werden nicht aufhören… WIR WERDEN GEWINNEN!“ wortgleich (Teilmenge des Posts); FN 2981: „Anderson, Christine: Facebook-Eintrag vom 02.01.2025“ (= Dossier 1/2/25). Pinpoint Drucks. 946 = PDF-S. 47, Fußzeile verifiziert. Alle fuenf Elemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-c7d1c8d121.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "MdEP (HE) und parlamentarische Geschäftsführerin der ESN-Fraktion",
+        "action": "Facebook-Eintrag zum Jahresbeginn 2025 mit dem Zitat „Die globalen Eliten werden nicht aufhören…“ (FN 2981)",
+        "event_date": "02.01.2025 (FN 2981; Text: zum Jahresbeginn 2025)",
+        "pinpoint": "Drucks. 946, PDF-S. 47 (Geheimgutachten_Teil B_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1218e2961b",
+    "candidate": {
+      "finding_id": "FIND-1218e2961b",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1218e2961b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0309.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0309.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0310.txt"
+      ],
+      "evidence_quote": "Enrico Komning, AfD-Bundestagsabgeordneter aus Mecklenburg-Vorpommern und Beisitzer im dortigen AfD-Landesvorstand",
+      "missing_elements": [],
+      "rationale": "Die eigene BfV-Seite nennt Komning ausdrücklich als AfD-Bundestagsabgeordneten und Beisitzer im AfD-Landesvorstand MV. Das AUF1-Gespräch, die Antwort mit dem zitierten Wortlaut und der 30.01.2023 stehen im selben Kontext; Pinpoint ist Druckseite 309/PDF-Seite 18.",
+      "review_method": "Case-Datei, OCR-Text und Seitenbild gelesen; Text-/Bild-SHA-256 gegen die Fallangaben geprüft. OCR-Lücken am Bild kontrolliert; die Kette wurde nur aus der eigenen primary_evidence bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Enrico Komning",
+        "role_at_event": "AfD-Bundestagsabgeordneter aus Mecklenburg-Vorpommern und Beisitzer im dortigen AfD-Landesvorstand",
+        "action": "Gespräch mit dem Internetsender AUF1; Antwort zu Waffenrecht und Silvesternacht mit zitiertem Wortlaut",
+        "event_date": "2023-01-30",
+        "pinpoint": "Druckseite 309; PDF-Seite 18, Geheimgutachten_Teil A_pages_301_to_400.pdf",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-046.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e62e17a8dc",
+    "candidate": {
+      "finding_id": "FIND-e62e17a8dc",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e62e17a8dc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0554.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0554.jpg"
+      ],
+      "evidence_quote": "Auf dem „Deutschlandfest“ der AfD Brandenburg am 3. Oktober 2022 in Nauen (BB) warnte der Bundestagsabgeordnete Enrico Komning (MV) in seinem Redebeitrag",
+      "missing_elements": [],
+      "rationale": "Die Organisationskante ist ereignisspezifisch belegt: Komning hielt einen Redebeitrag auf dem Deutschlandfest der AfD Brandenburg; Fn. 1525 weist den Facebook-Video-Livestream der AfD Brandenburg vom 03.10.2022 nach. Akteur, Rede, Datum und Pinpoint stehen auf Seite 554.",
+      "review_method": "Case-Datei, OCR-Text und Seitenbild gelesen; Text-/Bild-SHA-256 gegen die Fallangaben geprüft. OCR-Lücken am Bild kontrolliert; die Kette wurde nur aus der eigenen primary_evidence bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Enrico Komning",
+        "role_at_event": "Bundestagsabgeordneter (MV) und Redner auf dem Deutschlandfest der AfD Brandenburg",
+        "action": "Redebeitrag auf dem Deutschlandfest; verbreitet über den Facebook-Video-Livestream der AfD Brandenburg",
+        "event_date": "2022-10-03",
+        "pinpoint": "Druckseite 554; PDF-Seite 55, Geheimgutachten_Teil B_pages_1_to_100.pdf, Fn. 1525",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-046.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3d1dd28201",
+    "candidate": {
+      "finding_id": "FIND-3d1dd28201",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3d1dd28201.json",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-01927.md",
+        "/tmp/afd-review/bfv-quote-matches-v2.json",
+        "/tmp/afd-review/vg-quote-matches.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0173.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0173.jpg"
+      ],
+      "evidence_quote": "Der Bundesvorsitzende der Christen in der AfD, Ulrich Oehme, warnte in einem Facebook-Post vom Oktober 2023 vor der „Aufweichung unserer deutschen Kultur und Identität“ und forderte, mittels „Remigration“ die „ethnokulturelle Identität zu schützen und zu bewahren“",
+      "missing_elements": [],
+      "rationale": "BfV-Primaerquelle (Geheimgutachten Teil A, Drucks. 173/PDF-S. 82, Hashes verifiziert, Fusszeile 173) nennt Ulrich Oehme als Bundesvorsitzenden der Christen in der AfD und druckt seinen Facebook-Post vom Oktober 2023 mit dem Finding-Zitat wortgleich ab (Fn. 530). Alle fuenf Gate-Elemente im selben Evidenzkontext; OCR-Txt links abgeschnitten, Seitenbild voll lesbar. Fn.-Jahr \"04.10.202\" im Druck abgeschnitten, Zeitraum Oktober 2023 aus Fliesstext belegt. AfD-Gliederungs-Funktionstraeger: direkt.",
+      "review_method": "Fallakte gelesen; primary_evidence (bfv_original_pdf_direct_ocr) gegen cited-ocr-v2/page-0173.txt/.jpg per sha256 verifiziert. OCR-Txt am linken Rand abgeschnitten, daher Seitenbild inkl. Fussnoten-Crop sichtgeprueft: Rollen-Satz, Zitat, Seitenfuss 173 voll lesbar. Zitat wortgleich mit proof_excerpt; BfV-v2-Match matched (92.04, S. 173, Coverage 11/11); VG nur Fuzzy 54.87. Mapping printed=pdf+91 geprueft (173-91=82). Positiv-Gate erfuellt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Ulrich Oehme",
+        "role_at_event": "Bundesvorsitzender der Christen in der AfD (Angabe im BfV-Gutachten im selben Satz wie der Post vom Oktober 2023)",
+        "action": "Facebook-Post mit Remigrations-Forderung; Zitat wortgleich im Gutachten abgedruckt (Fn. 530, abgerufen am 09.10.2023)",
+        "event_date": "Oktober 2023 (Fn. 530: 04.10.202..., Jahresziffer im Druck abgeschnitten)",
+        "pinpoint": "Drucksache S. 173, PDF-S. 82 in Geheimgutachten_Teil A_pages_101_to_200.pdf (printed = pdf + 91); Text-/Bild-SHA-256 verifiziert",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-056.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1a33e8ce94",
+    "candidate": {
+      "finding_id": "FIND-1a33e8ce94",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1a33e8ce94.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "und es wird auch keine Bevölkerungsexperimente auf deutschem Boden mehr geben. Niemand hat uns gefragt, ob wir in einem Vielvölkerstaat aufgehen wollen, und doch zahlen wir jeden Tag die Zeche für diesen Irrsinn.",
+      "missing_elements": [],
+      "rationale": "VG Köln Rn. 307–308 nennt Nolte als damaligen hessischen JA-Landesvorsitzenden und Abgeordneten der Klägerseite, datiert die Rede auf 19.06.2017 und weist das Zitat mit Gutachten I S. 256 f., Belegsammlung I Bl. 3887–3889 nach. Volle Kette; direkte JA-/AfD-Zurechnung.",
+      "review_method": "Fallakte und amtlichen NRW-Justiz-Volltext gelesen; SHA-256 030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8 stimmt mit der Fallakte überein. Rn. 307–308 auf alle fünf Kettenelemente geprüft; keine Kreuzfall-Evidenz.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Nolte",
+        "role_at_event": "damaliger hessischer Landesvorsitzender der JA und Abgeordneter der Fraktion der Klägerin",
+        "action": "Rede mit ethnischem Volksbegriff und der wörtlich wiedergegebenen Passage zum Bevölkerungs- bzw. Einwanderungsbegriff",
+        "event_date": "2017-06-19",
+        "pinpoint": "VG Köln, 13 K 326/21, Rn. 307–308; Gutachten I, S. 256 f.; Belegsammlung I Bl. 3887–3889",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-058.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0e6a948bd3",
+    "candidate": {
+      "finding_id": "FIND-0e6a948bd3",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0e6a948bd3.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "und obwohl wir unseren Einwanderern, die Deutschland mit echter Leistung und echtem Fleiß, tatsächlich bereichern wollen, nicht verschließen, sagen wir doch ganz klar, dass jede Politik darauf ausgerichtet sein muss, dass das deutsche Volk in diesem Lande immer die Mehrheit stellt.",
+      "missing_elements": [],
+      "rationale": "VG Köln Rn. 307–308 belegt Noltes damalige JA-/Fraktionsrolle, die Rede am 19.06.2017 und Gutachten I S. 256 f./Bl. 3887–3889. „unseren Einwanderern“ statt „uns Einwanderern“ ist eine kleine Wortabweichung; Rede, Datum, Akteur und Pinpoint sind eindeutig übereinstimmend.",
+      "review_method": "Fallakte und amtlichen NRW-Justiz-Volltext gelesen; SHA-256 030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8 stimmt mit der Fallakte überein. Rn. 307–308 auf alle fünf Kettenelemente geprüft; keine Kreuzfall-Evidenz.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Nolte",
+        "role_at_event": "damaliger hessischer Landesvorsitzender der JA und Abgeordneter der Fraktion der Klägerin",
+        "action": "Rede mit ethnischem Volksbegriff und der wörtlich wiedergegebenen Passage zum Bevölkerungs- bzw. Einwanderungsbegriff",
+        "event_date": "2017-06-19",
+        "pinpoint": "VG Köln, 13 K 326/21, Rn. 307–308; Gutachten I, S. 256 f.; Belegsammlung I Bl. 3887–3889",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-058.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f8a8789ebb",
+    "candidate": {
+      "finding_id": "FIND-f8a8789ebb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f8a8789ebb.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Der Berliner Funktionär der JA, Jörg Sobolewski, äußerte sich auf dem Bundeskongress der JA im Februar 2018, bei dem er in das Amt des stellvertretenden Bundesvorsitzenden gewählt wurde:",
+      "missing_elements": [],
+      "rationale": "Direkt: Der amtliche VG-Volltext nennt Sobolewski ausdrücklich als Berliner JA-Funktionär und die Wahl zum stellvertretenden Bundesvorsitzenden auf dem Bundeskongress im Februar 2018. Rn. 323 ordnet ihm die Rede zum Abgrenzungsbeschluss mit Gutachten I, S. 305 zu; alle fünf Kettenglieder stehen im selben Kontext.",
+      "review_method": "Fallakte, Codebook und amtlichen VG-Köln-Volltext gelesen; Text-Hash mit der Fallakte abgeglichen. Rn. 322–323 und Gutachten-Pinpoint elementweise gegen das Positiv-Gate geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jörg Sobolewski",
+        "role_at_event": "Berliner Funktionär der JA; auf dem Bundeskongress im Februar 2018 zum stellvertretenden Bundesvorsitzenden gewählt",
+        "action": "Rede auf dem Bundeskongress der JA zum Abgrenzungsbeschluss gegenüber der Identitären Bewegung; wörtliches Zitat in Rn. 323",
+        "event_date": "Februar 2018 (Bundeskongress der JA)",
+        "pinpoint": "VG Köln, 13 K 326/21, Urteil vom 08.03.2022, Rn. 322–323; Gutachten I, S. 305",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-059.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-80ec56f15b",
+    "candidate": {
+      "finding_id": "FIND-80ec56f15b",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-80ec56f15b.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Da damalige Landesvorsitzende in Sachsen der JA, Matthias Scholz, prangerte auf einer Kundgebung der JA am 24. März 2018 in Dresden Einwanderung als „Multikulti-Kriminalität“ an:",
+      "missing_elements": [],
+      "rationale": "VG Rn. 310–311 belegen Matthias Scholz als damaligen sächsischen JA-Landesvorsitzenden, seine Rede auf einer JA-Kundgebung in Dresden am 24.03.2018 und das Zitat; Pinpoint: Gutachten I, S. 264, Belegsammlung I Bl. 3930. Volle direkte JA-Kette.",
+      "review_method": "Case-JSON und amtlichen VG-Volltext gelesen; TXT-Hash mit primary_evidence abgeglichen; Rn. 310–311 auf Akteur, JA-Rolle, Handlung, Datum und Gutachten-/Blatt-Pinpoint geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Scholz",
+        "role_at_event": "Damals Landesvorsitzender der JA in Sachsen",
+        "action": "Rede auf einer JA-Kundgebung in Dresden; Einwanderung als „Multikulti-Kriminalität“ angeprangert",
+        "event_date": "2018-03-24",
+        "pinpoint": "VG Köln, 13 K 326/21, Urt. v. 08.03.2022, Rn. 310–311; Gutachten I, S. 264, Belegsammlung I Bl. 3930",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-063.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-11e83d62bd",
+    "candidate": {
+      "finding_id": "FIND-11e83d62bd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-11e83d62bd.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Prof. Dr. Ralph Weber, führender Repräsentant des Flügels in Mecklenburg-Vorpommern, verwendete den Begriff des „Großen Austauschs“:\n\n\n588\n„Dies bedeutet [...] eine ebenso deutliche Absage an alle Versuche, unser Volk durch Überfremdung mittels Zuwanderung auszutauschen.",
+      "missing_elements": [],
+      "rationale": "VG Köln nennt Ralph Weber als führenden Repräsentanten des Flügels in Mecklenburg-Vorpommern; Rn. 3–4 verorten den Flügel innerhalb der AfD. Zitat, Facebook-Bezug, 24.04.2017 und Bl. 2627 stehen in Rn. 587–591; die Kette ist vollständig.",
+      "review_method": "official_vg_koeln_full_text; Fallakte und amtlichen VG-Volltext (13 K 326/21) gelesen; Text-SHA-256 030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8 geprüft. Rn. 3–4 sowie 587–591 auf alle fünf Kettenelemente geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Prof. Dr. Ralph Weber",
+        "role_at_event": "Führender Repräsentant des Flügels in Mecklenburg-Vorpommern; Flügel innerhalb der AfD (Rn. 3–4)",
+        "action": "Verwendet den „Großen Austausch“ in einem Facebook-Beitrag und zitiert eine Absage an „Überfremdung mittels Zuwanderung“.",
+        "event_date": "2017-04-24",
+        "pinpoint": "VG Köln, 13 K 326/21, Rn. 587–588; Belegsammlung I Bl. 2627",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-065.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-88f914c8eb",
+    "candidate": {
+      "finding_id": "FIND-88f914c8eb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-88f914c8eb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0189.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0189.jpg"
+      ],
+      "evidence_quote": "Reimond Hoffmann, zum damaligen Zeitpunkt Landesvorstandsmitglied der AfD Baden-Württemberg, forderte eine „Kampagne gegen diesen Einbürgerungswahnsinn, die es krachen lässt“, und warnte:",
+      "missing_elements": [],
+      "rationale": "Das lesbare Seitenbild belegt Reimond Hoffmann als damalsiges AfD-Landesvorstandsmitglied in Baden-Württemberg, die Kampagnenforderung und das Zitat. Fn. 583 datiert den Facebook-Eintrag auf 29.11.2022; Druckseite 189/PDF-Seite 98 liefern den Pinpoint.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; bfv_original_pdf_direct_ocr. SHA-256 Text: 3c60f23d8845dc66435474b1e7b029ec94df2bab2b80a979e18640e1ef2674ea; Bild: 44a6c6e98efd99e1f1208150928647afd6d6c2d30543da07b136c7e0bbb2b872. Bild lesbar; OCR-Ausfälle nicht fortgeschrieben; Druck S. 189/PDF S. 98 und Fn. 583 geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Reimond Hoffmann",
+        "role_at_event": "Zum damaligen Zeitpunkt Landesvorstandsmitglied der AfD Baden-Württemberg",
+        "action": "Fordert auf Facebook eine „Kampagne gegen diesen Einbürgerungswahnsinn“ und warnt vor „Ersetzungsmigration“.",
+        "event_date": "2022-11-29",
+        "pinpoint": "BfV-Gutachten, Druckseite 189; source_pdf_page 98; Fn. 583",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-065.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-bba9597194",
+    "candidate": {
+      "finding_id": "FIND-bba9597194",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-bba9597194.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0222.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0222.jpg",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.html",
+        "/tmp/afd-review/bfv-quote-matches-v2.json",
+        "/tmp/afd-review/vg-quote-matches.json"
+      ],
+      "evidence_quote": "Der sächsische Landtagsabgeordnete Wippel verwendete den „Umvolkungs“-Begriff und sprach am 5. November 2021 von einer „kompletten Änderung der deutschen Bevölkerungsstruktur“:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence traegt die volle Kette: BfV-OCR S. 222 (PDF-S. 31, footer_verified, Hashes verifiziert) nennt Sebastian Wippel als AfD-Landtagsabgeordneten mit Facebook-Beitrag vom 5.11.2021 und vollem Umvolkung-Zitat; Fusszeile bestaetigt Facebook-Eintrag vom 05.11.2021. VG-Koeln-Volltext 13 K 326/21 bestaetigt wortgleich mit Pinpoint Bl. 205 GA. OCR-Randverluste betreffen nur Randwoerter, keine Kettenelemente; keine Widersprueche. Alle fuenf Gate-Elemente im selben Kontext belegt.",
+      "review_method": "cases3-Datei vollstaendig gelesen; primary_evidence[0] (bfv_original_pdf_direct_ocr, S. 222/PDF 31) und [1] (official_vg_koeln_full_text) auf die fuenf Gate-Elemente geprueft; SHA-Hashes gegen cases3-Angaben verifiziert; VG-Passage im amtlichen NRW-Justiz-Volltext gegengelesen (Bl.-205-GA-Pinpoint); Zitatkandidaten-Status in bfv-quote-matches-v2.json (matched, 98,94) und vg-quote-matches.json (99,09) gegengeprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Sebastian Wippel",
+        "role_at_event": "AfD-Landtagsabgeordneter (Sachsen) zum Ereigniszeitpunkt",
+        "action": "Facebook-Beitrag vom 05.11.2021 mit 'Umvolkung'-Zitat (Warnung vor 'kompletter Aenderung der deutschen Bevoelkerungsstruktur')",
+        "event_date": "2021-11-05",
+        "pinpoint": "BfV-Gutachten Teil A, Druckseite 222 = PDF-S. 31 (Geheimgutachten_Teil A_pages_201_to_300.pdf), footer_verified; VG Koeln 13 K 326/21 (8.3.2022), Bl. 205 GA",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-066.jsonl"
+    }
+  }
+]

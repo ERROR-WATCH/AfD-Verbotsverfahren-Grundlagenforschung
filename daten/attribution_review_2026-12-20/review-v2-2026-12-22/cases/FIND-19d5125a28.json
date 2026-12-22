@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-19d5125a28",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Willi Wagner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-19d5125a28",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76111",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01689-19d5125a28",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01689.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-19d5125a28",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01689.md",
+    "handakte": "76111",
+    "recovered_actor_label": "Willi Wagner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "74dc4853a9d05dc4763ae3a995a9a079c1142cae59253d6382b065115b6ac27f",
+    "proof_block_sha256": "56546ddca427bcccf47d8590a5e59c24f4ea3944c8f7c4acc90e759bc9115e73",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01689.md",
+  "proof_excerpt": "Handakte 76111 In der Sache gegen Willi Wagner wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Und nun mache ich eine von unseren Politikern und unseren Medien nicht gewünschte Analyse: Sri Lanka ist wie die USA ein Multi-Kulti- Land, eine heterogene Bevölkerung. In Sri Lanka haben wir 70% Buddhisten, 12,6% Hindus, 9,7% Muslime und 7,4% Christen. 10% Muslime in einem Land sind eine überaus gefährliche Situation! Sie haben nun im Auftrag des Islams Christen ermordet. [...] Wer in einem heterogenen Multi-Kulti-Land wohnt, muss mit allem rechnen. Hier lebt man wirklich gefährlich. Und was machen wir in Deutschland? Wir setzen auf einen heterogenen Multi-Kulti-Staat! Diese Entwicklung muss gestoppt und umgekehrt werden.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76111.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76111 | Willi Wagner",
+    "description": "Willi Wagner sagte: „Und nun mache ich eine von unseren Politikern und unseren Medien nicht gewünschte Analyse: Sri L...“",
+    "url": "https://afd-verbot.de/beweise/76111",
+    "og:title": "AfD-Akten: Beweis #76111 | Willi Wagner",
+    "og:description": "Willi Wagner sagte: „Und nun mache ich eine von unseren Politikern und unseren Medien nicht gewünschte Analyse: Sri L...“"
+  },
+  "handakte_sha256": "a02153e31b269628ddbf05f81c50363f56c2cfacbd365727d9b3d8acb912cd6f",
+  "profiles": [
+    {
+      "slug": "willi-wagner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen.",
+        "url": "https://afd-verbot.de/personen/willi-wagner",
+        "og:title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen."
+      },
+      "fields": {
+        "Name": "Willi Wagner",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b4ec8468a0286a80970c52533e40e28040e512977304f86ea73f638dcc6054d5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

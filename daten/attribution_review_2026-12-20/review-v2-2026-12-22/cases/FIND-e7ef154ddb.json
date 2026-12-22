@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-e7ef154ddb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e7ef154ddb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79389",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02967-e7ef154ddb",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02967.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02967.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "18f5c8374d7192754708caf55c31bba1c6cf871d82b7d1da4995df8c9c1b8863",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=452",
+      "catalog_page": 452,
+      "catalog_row_sha256": "426b869b59b1bd7fe525f1f2221515a37cb60ae0efe0c5d9e7f59c1ca66d9cf4",
+      "catalog_quote_sha256": "18f5c8374d7192754708caf55c31bba1c6cf871d82b7d1da4995df8c9c1b8863",
+      "proof_url": "https://afd-verbot.de/beweise/79389",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e7ef154ddb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02967.md",
+    "handakte": "79389",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "f82b7790024c0c6bb9c82fb07ba049cfd7e19b313a79d22d1eb131efa95a05d5",
+    "proof_block_sha256": "83404158ff95ad8e78353e51df3de41b3a82c73e38d5b0d520b645951f99f99a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02967.md",
+  "proof_excerpt": "Handakte 79389 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die griechische Regierung teilte mit: Die Migranten haben selbst Feuer gelegt; es handele sich um Menschen, die ihr Gastland nicht respektieren. [...] Dieselbe infame Strategie wie bei den Bootsbetrügern vor Libyen: Man macht sich hilflos, um daraus Ansprüche zu erpressen. Was für eine unverschämte Anspruchshaltung - alles seit September 2015! Die Linke gibt den Wirtschaftsmigranten und Asylbehauptern die Losung vor: Wenn dir die erste geschenkte Hütte nicht mehr zusagt, fackle sie ab, dann müssen sie dir was Besseres geben.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79389.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79389 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Die griechische Regierung teilte mit: Die Migranten haben selbst Feuer gelegt; es handele sich um...“",
+    "url": "https://afd-verbot.de/beweise/79389",
+    "og:title": "AfD-Akten: Beweis #79389 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Die griechische Regierung teilte mit: Die Migranten haben selbst Feuer gelegt; es handele sich um...“"
+  },
+  "handakte_sha256": "f13785084205c69a17b2fa07051ea1844db0b34d9f36b86fed5e5b24b8bccbb6",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

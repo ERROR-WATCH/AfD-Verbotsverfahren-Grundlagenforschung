@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-188fd4084e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-188fd4084e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85498",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01866-188fd4084e",
+    "source_medium": "Rede, Videomitschnitt auf Youtube, Kanal: Nicole Höchst",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01866.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-188fd4084e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01866.md",
+    "handakte": "85498",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.03.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "90baad4a32920546b27b94413adfe70210104a3ef2a0c20e7fe2713ae9755b0a",
+    "proof_block_sha256": "890d9d8f88484dbcb1b4783fc5bfa87fbfa8516b54b3896057a65c8579e64c34",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01866.md",
+  "proof_excerpt": "Handakte 85498 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.03.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wir werden weiterhin kommunal gegen den Verschleierungszwang vorgehen. Warum sage ich Zwang? Weil die Damen, die das hier tun und durchboxen wollen, auf Biegen und Brechen eines im Sinn haben: Die, die sich kennzeichnen durch das Kopftuch, kennzeichnen sich als der richtigen Religion zugehörig, dem richtigen Kulturkreis zugehörig, und alle nicht durch Kopftuch Gekennzeichneten sind ergo freigegeben, zum Belästigen, zum Vergewaltigen und zum Töten. Meine sehr verehrten Damen und Herren, und das machen wir nicht mit. Gruppenvergewaltigung, in der Form, hat es früher nicht gegeben, und alle, die lachen und irgendwelche Transparente hochhalten, mögen auch verschont bleiben von solchen Erfahrungen. Denn wenn Sie sich vorstellen, dass 15 vollkommen durchgeknallte, von ihren Hormonen ferngesteuerte Typen, allemal reinstecken müssen, während man wehrlos und bewusstlos auf dem Boden liegt und sich nicht wehren kann. Die dürfen sich mal vergegenwärtigen, dass diese Frauen zukünftig aus der gleichen Öffnung scheißen, pissen und menstruieren, mal abgesehen von den seelischen Schäden, die diese Frauen und Mädchen den Rest ihres Lebens mit sich herumtragen.“ Quelle: Rede, Videomitschnitt auf Youtube, Kanal: Nicole Höchst",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85498.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85498 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Wir werden weiterhin kommunal gegen den Verschleierungszwang vorgehen. Warum sage ich Zwang? Weil...“",
+    "url": "https://afd-verbot.de/beweise/85498",
+    "og:title": "AfD-Akten: Beweis #85498 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Wir werden weiterhin kommunal gegen den Verschleierungszwang vorgehen. Warum sage ich Zwang? Weil...“"
+  },
+  "handakte_sha256": "79244edabfe367b6c529b096dd1f62c3b18fa28747e533c51018e9f4302cd139",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

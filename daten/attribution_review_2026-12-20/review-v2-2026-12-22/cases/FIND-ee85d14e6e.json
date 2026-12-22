@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-ee85d14e6e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Erika Steinbach",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 611",
+    "finding_id": "FIND-ee85d14e6e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85726",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03149-ee85d14e6e",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 611",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03149.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ee85d14e6e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03149.md",
+    "handakte": "85726",
+    "recovered_actor_label": "Erika Steinbach",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/10/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "537245c81fe6285c169c1b2f2f9752185c15a6120238e9b5b78f08441344b67b",
+    "proof_block_sha256": "5c09edc5d4e4c503be890dee409683538e0abd5d2e03af54794334bfdf8d88e9",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03149.md",
+  "proof_excerpt": "Handakte 85726 In der Sache gegen Erika Steinbach wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/10/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück „Deutschland macht sich lächerlich. Das ist das kleinere Übel. Schlimmer ist die Abkehr von den Grundrechten der Menschen. Totalitarismus überrollt uns.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 611",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85726.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85726 | Erika Steinbach",
+    "description": "Erika Steinbach sagte: „Deutschland macht sich lächerlich. Das ist das kleinere Übel. Schlimmer ist die Abkehr von den ...“",
+    "url": "https://afd-verbot.de/beweise/85726",
+    "og:title": "AfD-Akten: Beweis #85726 | Erika Steinbach",
+    "og:description": "Erika Steinbach sagte: „Deutschland macht sich lächerlich. Das ist das kleinere Übel. Schlimmer ist die Abkehr von den ...“"
+  },
+  "handakte_sha256": "204e473856464baf068ac38d15775b61d11a4c8a1e9eb053a92ca58982737966",
+  "profiles": [
+    {
+      "slug": "erika-steinbach",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen.",
+        "url": "https://afd-verbot.de/personen/erika-steinbach",
+        "og:title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen."
+      },
+      "fields": {
+        "Name": "Erika Steinbach",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b9ed9ae8396c74fd1aa15bfcd69248115d6d45975b25f052083067356e134e7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 611,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 12,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0611.txt",
+      "image_path": null,
+      "text_sha256": "d761910354e9f2b6adc7cde75c0a106c4bffbb8e067ba25f93807c7a27240e67",
+      "image_sha256": "0231989736dedb0e035389246583b7fea0d101b41d1723574ff4c3b770891b38",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 610,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 11,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0610.txt",
+      "image_path": null,
+      "text_sha256": "0b1dc2c1e63b86b8dfd27aa64b4e6d7eefa45dc0b60770cd3401fb1d7414a999",
+      "image_sha256": "235a07dac3e80797b285217b36d887fe9bb2297aa1d8e73156b5007a471dea76",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

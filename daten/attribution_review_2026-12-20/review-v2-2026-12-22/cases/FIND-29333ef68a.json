@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-29333ef68a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Joachim Paul",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-29333ef68a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97854",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02005-29333ef68a",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02005.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-29333ef68a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02005.md",
+    "handakte": "97854",
+    "recovered_actor_label": "Joachim Paul",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "051aebbbe1242a0d51a6284804a2e1860bb02e4e2b5ba3bb6e10b884df311778",
+    "proof_block_sha256": "b10b304e5c9cbf39abea2ff1efef4f4ec585a000a49a574d595e0ec8b7ea454d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02005.md",
+  "proof_excerpt": "Handakte 97854 In der Sache gegen Joachim Paul wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Rechtsextremismus. Beweisstück „Daß [der Neonazi-Terrorist Breivik] ein Mörder war, beweist ja nicht, dass er politisch falsch lag.“ Quelle: Twitter Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97854.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97854 | Joachim Paul",
+    "description": "Joachim Paul sagte: „Daß [der Neonazi-Terrorist Breivik] ein Mörder war, beweist ja nicht, dass er politisch falsch ...“",
+    "url": "https://afd-verbot.de/beweise/97854",
+    "og:title": "AfD-Akten: Beweis #97854 | Joachim Paul",
+    "og:description": "Joachim Paul sagte: „Daß [der Neonazi-Terrorist Breivik] ein Mörder war, beweist ja nicht, dass er politisch falsch ...“"
+  },
+  "handakte_sha256": "5093c881621f241c2ae192569e986e1344fe8356ec71f92d5beba5fc11efd663",
+  "profiles": [
+    {
+      "slug": "joachim-paul",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Joachim Paul",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Paul belegen.",
+        "url": "https://afd-verbot.de/personen/joachim-paul",
+        "og:title": "AfD-Verbot: Beweise gegen Joachim Paul",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Paul belegen."
+      },
+      "fields": {
+        "Name": "Joachim Paul",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "111cc9ff942d7f95a8c2707783d66b22b0ed5c77d8298c5c4a005085dc81cfda",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

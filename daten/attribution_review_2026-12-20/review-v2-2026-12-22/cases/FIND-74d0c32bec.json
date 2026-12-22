@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-74d0c32bec",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lars Haise",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-74d0c32bec",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18567",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02062-74d0c32bec",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02062.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-74d0c32bec",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02062.md",
+    "handakte": "18567",
+    "recovered_actor_label": "Lars Haise",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0f843a8ecda2f0925e639ff06abdef003b0fe0362c7c319fab83138d40110be6",
+    "proof_block_sha256": "9d4bf9c1b79d3d3afa4d979879bfa80034a324fa61c9dcfd138beded10a028f7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02062.md",
+  "proof_excerpt": "Handakte 18567 In der Sache gegen Lars Haise wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Für diejenigen Asyltouristen, eingeladen von den grünen Einheitsparteien (CDU, CSU, SPD, FDP, Grüne, Linke), die auf unseren Straßen ihre Sympathien für die islamistisches Terrororganisation Hamas lauthals herausbrüllen und abfeiern, kann es nur eine Konsequenz geben: ABSCHIEBEN!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18567.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18567 | Lars Haise",
+    "description": "Lars Haise sagte: „Für diejenigen Asyltouristen, eingeladen von den grünen Einheitsparteien (CDU, CSU, SPD, FDP, G...“",
+    "url": "https://afd-verbot.de/beweise/18567",
+    "og:title": "AfD-Akten: Beweis #18567 | Lars Haise",
+    "og:description": "Lars Haise sagte: „Für diejenigen Asyltouristen, eingeladen von den grünen Einheitsparteien (CDU, CSU, SPD, FDP, G...“"
+  },
+  "handakte_sha256": "06b99afd62c1f10fc1ef4982da0b0d459012c2a9738288d47e61d7eeb8084bb7",
+  "profiles": [
+    {
+      "slug": "lars-haise",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lars Haise",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Haise belegen.",
+        "url": "https://afd-verbot.de/personen/lars-haise",
+        "og:title": "AfD-Verbot: Beweise gegen Lars Haise",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Haise belegen."
+      },
+      "fields": {
+        "Name": "Lars Haise",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "df8b5b07fa3fd01f5577d114d2713d8033c9412b02e95df4e36b727363459109",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

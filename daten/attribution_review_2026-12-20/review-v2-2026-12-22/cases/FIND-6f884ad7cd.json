@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6f884ad7cd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6f884ad7cd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31497",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02968-6f884ad7cd",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02968.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02968.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "9dbb630c48f5afe2e3db4720ac9739a8256cf3f9904353934ad63613e44eb8b9",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=452",
+      "catalog_page": 452,
+      "catalog_row_sha256": "b74d9038f1a4b0aadde166055c03199aee700ef83a6558c148a7a18ccd295f6c",
+      "catalog_quote_sha256": "9dbb630c48f5afe2e3db4720ac9739a8256cf3f9904353934ad63613e44eb8b9",
+      "proof_url": "https://afd-verbot.de/beweise/31497",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6f884ad7cd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02968.md",
+    "handakte": "31497",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "a00d9e93ae10093800fe75bef14cad4d895dfc3c6777ffdad5e21ea60cb05e88",
+    "proof_block_sha256": "4db1d9ec0cc32d0b4cd50f6c751f8c07dd5850ef7e51dfc4b8ead2c37b792af3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02968.md",
+  "proof_excerpt": "Handakte 31497 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Warum sollte Deutschland Wirtschaftsmigranten und Erpresser auch noch belohnen mit Sozialhilfe und Luxusunterkünften? [...] Und wenn sie dann hier sind, werden dann wieder Asylheime angesteckt, um luxuriöse Unterkünfte zu erzwingen? [...] Was für eine schamlose Lüge, dieser als Flucht verbrämte Sozialtourismus!“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31497.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31497 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Warum sollte Deutschland Wirtschaftsmigranten und Erpresser auch noch belohnen mit Sozialhilfe un...“",
+    "url": "https://afd-verbot.de/beweise/31497",
+    "og:title": "AfD-Akten: Beweis #31497 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Warum sollte Deutschland Wirtschaftsmigranten und Erpresser auch noch belohnen mit Sozialhilfe un...“"
+  },
+  "handakte_sha256": "147f1352924c6891abe2f6baa5074254f132090d7792f1a91e237b96d7914fc4",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

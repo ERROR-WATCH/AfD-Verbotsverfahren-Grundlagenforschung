@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-cf89788434",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jürgen Braun",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-cf89788434",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72633",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02499-cf89788434",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02499.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cf89788434",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02499.md",
+    "handakte": "72633",
+    "recovered_actor_label": "Jürgen Braun",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "136c21d99ecf1c5ffe2327db0422eca2e5b9db321543ebc7a0e60bef15a25895",
+    "proof_block_sha256": "2d78359c0789fead59ecd4909ceeb713ec1c72f986548d09d1dc7acbf7cadbb1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02499.md",
+  "proof_excerpt": "Handakte 72633 In der Sache gegen Jürgen Braun wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „30 Jahre nach dem Völkermord in Ruanda sind wir immer wieder Versuchen begegnet, die dort begangenen Verbrechen als Folge des Kolonialismus umzudeuten. Demnach seien Rassismus und genozidaler Hass den Afrikanern gänzlich fremd und nur durch die Weißen eingeimpft worden.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72633.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72633 | Jürgen Braun",
+    "description": "Jürgen Braun sagte: „30 Jahre nach dem Völkermord in Ruanda sind wir immer wieder Versuchen begegnet, die dort begang...“",
+    "url": "https://afd-verbot.de/beweise/72633",
+    "og:title": "AfD-Akten: Beweis #72633 | Jürgen Braun",
+    "og:description": "Jürgen Braun sagte: „30 Jahre nach dem Völkermord in Ruanda sind wir immer wieder Versuchen begegnet, die dort begang...“"
+  },
+  "handakte_sha256": "c3703681fcc0f11fcde300fff0db6693c69278cd81ed15fd3144e6e01fe83f56",
+  "profiles": [
+    {
+      "slug": "juergen-braun",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen.",
+        "url": "https://afd-verbot.de/personen/juergen-braun",
+        "og:title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen."
+      },
+      "fields": {
+        "Name": "Jürgen Braun",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9a54b066aab3196a1332d0081fec5daca0251d3829ff7f9dc2e9efec47026d0e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

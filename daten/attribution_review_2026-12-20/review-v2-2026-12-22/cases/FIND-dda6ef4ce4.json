@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-dda6ef4ce4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-dda6ef4ce4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27331",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02137-dda6ef4ce4",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02137.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02137.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "a3efb43af308c4814301e04ddb27f1229a329701341b67836c616b1e36eef4f0",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=296",
+      "catalog_page": 296,
+      "catalog_row_sha256": "bc607464424a281950a7c3f7fafeffdcacb65b6c6728d2ec8f83dd1126733b1a",
+      "catalog_quote_sha256": "a3efb43af308c4814301e04ddb27f1229a329701341b67836c616b1e36eef4f0",
+      "proof_url": "https://afd-verbot.de/beweise/27331",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dda6ef4ce4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02137.md",
+    "handakte": "27331",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "98dd928024b856988209c01c2b955aaacad9e6239fd63ece8dc865de7ce12098",
+    "proof_block_sha256": "0c88b0601e9cb8e601d72268c70dfec5e0341ae6dee65a0a8293818785685d83",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02137.md",
+  "proof_excerpt": "Handakte 27331 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der Chef des RKI hat verkündet, dass über die Hälfte der Fälle auf den Intensivstationen Muslime sind. Es sind nicht Migranten das Problem, sondern die Parallelgesellschaften, die mit der deutschen Sprache und deutschen Tugenden nichts anfangen können. Corona beweist einmal mehr: Multikulti ist krachend gescheitert! Das zeigen die Daten des RKI übrigens schon vor dem Lockdown. Im letzten Herbst war bekannt, dass sich Asylbewerberheime mehr als doppelt so viele Menschen anstecken wie in Schulen, Gastronomie und Hotellerie zusammen. Anstatt dass Sie zielgerichtet vorgehen mit Aufklärungskampagnen und die Asylbewerberheime leeren durch konsequente Abschiebung abgelehnter Asylbewerber, gängeln Sie lieber 83 Millionen Menschen und legen das ganze Land still.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27331.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27331 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Der Chef des RKI hat verkündet, dass über die Hälfte der Fälle auf den Intensivstationen Musl...“",
+    "url": "https://afd-verbot.de/beweise/27331",
+    "og:title": "AfD-Akten: Beweis #27331 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Der Chef des RKI hat verkündet, dass über die Hälfte der Fälle auf den Intensivstationen Musl...“"
+  },
+  "handakte_sha256": "3a7a330d8a53251251553368e0c9fe18d9d43adf6b979c1dd467eb3177afff28",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

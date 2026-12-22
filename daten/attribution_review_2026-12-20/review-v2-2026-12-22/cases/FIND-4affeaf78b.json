@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4affeaf78b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Sell",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4affeaf78b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40499",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02485-4affeaf78b",
+    "source_medium": "Rede bei Europawahlversammlung, Videomittschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02485.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4affeaf78b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02485.md",
+    "handakte": "40499",
+    "recovered_actor_label": "Alexander Sell",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5dccf854c2f5ad3fe34d41716bf5b559f1e1bd5d0b596ebbced6a997694aa48c",
+    "proof_block_sha256": "da77315377418a829611cdf4364bd6f12f17aace47acae1b5277339574f3231a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02485.md",
+  "proof_excerpt": "Handakte 40499 In der Sache gegen Alexander Sell wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die Leittragenden der Masseneinwanderung nach Europa sind die Menschen, die mit diesen Barbaren Tür an Tür leben müssen, also diejenigen, die nicht einfach wegziehen können oder wollen.“ Quelle: Rede bei Europawahlversammlung, Videomittschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40499.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40499 | Alexander Sell",
+    "description": "Alexander Sell sagte: „Die Leittragenden der Masseneinwanderung nach Europa sind die Menschen, die mit diesen Barbaren T...“",
+    "url": "https://afd-verbot.de/beweise/40499",
+    "og:title": "AfD-Akten: Beweis #40499 | Alexander Sell",
+    "og:description": "Alexander Sell sagte: „Die Leittragenden der Masseneinwanderung nach Europa sind die Menschen, die mit diesen Barbaren T...“"
+  },
+  "handakte_sha256": "6fe0d3a4067e19e5dbbe4a7bab62352897d419c38a4603007298b82e27bf7052",
+  "profiles": [
+    {
+      "slug": "alexander-sell",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-sell",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen."
+      },
+      "fields": {
+        "Name": "Alexander Sell",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Voristzender der Europapartei Europa der Souveränen Nationen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "85dd091fa521fe8e2d14698d8dcededdb1dd55d7e35c09b9abb895a378471130",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

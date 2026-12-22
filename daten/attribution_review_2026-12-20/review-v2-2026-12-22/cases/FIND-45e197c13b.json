@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-45e197c13b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Siegbert Droese",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 369",
+    "finding_id": "FIND-45e197c13b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94246",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01107-45e197c13b",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 369",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01107.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-45e197c13b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01107.md",
+    "handakte": "94246",
+    "recovered_actor_label": "Siegbert Droese",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7019a94712e772fe9c6b3e83cdaf77748c04259e3290ee4aa628fadb303d022e",
+    "proof_block_sha256": "f45987ac2987ad532c7d55bee8300e625b2cb95d6d832e565fa6de2e45f9db79",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01107.md",
+  "proof_excerpt": "Handakte 94246 In der Sache gegen Siegbert Droese wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „D-Day unserer Tage. Es ist eine Invasion und das Tag für Tag und Nacht für Nacht. Wer etwas anderes sagt verkennt den Ernst der Lage oder ist ein Scharlatan.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 369",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94246.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94246 | Siegbert Droese",
+    "description": "Siegbert Droese sagte: „D-Day unserer Tage. Es ist eine Invasion und das Tag für Tag und Nacht für Nacht. Wer etwas and...“",
+    "url": "https://afd-verbot.de/beweise/94246",
+    "og:title": "AfD-Akten: Beweis #94246 | Siegbert Droese",
+    "og:description": "Siegbert Droese sagte: „D-Day unserer Tage. Es ist eine Invasion und das Tag für Tag und Nacht für Nacht. Wer etwas and...“"
+  },
+  "handakte_sha256": "27a0e1b93be57d2bac88d0603d15be35a90ae16806ae26db2ffb99db3001538d",
+  "profiles": [
+    {
+      "slug": "siegbert-droese",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen.",
+        "url": "https://afd-verbot.de/personen/siegbert-droese",
+        "og:title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen."
+      },
+      "fields": {
+        "Name": "Siegbert Droese",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Sachsen)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bb2b91e28c0c404406530bc372fe4323e0bbe1c46d4f16b048680d665207799f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 369,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 78,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0369.txt",
+      "image_path": null,
+      "text_sha256": "a6d0529677b695e2daeb2463f60a0a2a29b2993705d4f5839033eee764f24890",
+      "image_sha256": "0e9bb258ff380a65f4a7b813d689598cce4faf87a4d76746681b7f6acde95f7d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

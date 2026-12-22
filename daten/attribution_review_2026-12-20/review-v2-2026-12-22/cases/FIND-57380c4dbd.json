@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-57380c4dbd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Scheil",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-57380c4dbd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78779",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00110-57380c4dbd",
+    "source_medium": "Artikel in: Sezession",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00110.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-57380c4dbd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00110.md",
+    "handakte": "78779",
+    "recovered_actor_label": "Stefan Scheil",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6046eaf9b4c72febbc26e833be8547afc6a8ef0cb340d8e58cc0d1aab44f093b",
+    "proof_block_sha256": "2aa31ae0a592a69a7ac637fdb809a56cd8cb062a73e5f8ba3e1b7c25f8dbafea",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00110.md",
+  "proof_excerpt": "Handakte 78779 In der Sache gegen Stefan Scheil wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „‘Gen-Tests‘, mit deren Hilfe man seine ethnisch-rassische Herkunft analysieren lassen kann, erfreuen sich vor allem im angeblichen ‘Schmelztiegel‘ USA großer Beliebtheit; allein die Tatsache, daß dergleichen möglich ist, widerlegt schlagend die weitverbreitete ideologische Lüge, Rasse sein nur ‘ein soziales Konstrukt.‘ [...] In der Tat ist die phänotypische Identität von Weißen aufgrund ihrer eher rezessiven Gene weitaus ‘labiler‘ als jene praktisch aller anderen Rassen; hätte Heidi Klum ausschließlich mit Seal Kinder gezeugt, wäre die genetische Möglichkeit ‘Heidi Klum‘ in ihrer Stammbaumlinie komplett ausgelöscht worden (Boris Becker scheint dagegen wahre Wotansdonnergene zu besitzen, die komplett weiße Kinder mit afrikanischen Gesichtszügen hervorbringen können). [...] New York ist so etwas wie der Prototyp des ‘Babylon‘ der kommenden Weltzivilisation, die sich manche Globalisten erträumen. Im menschenüberfluteten Manhatten bietet sich einem häufig ein Straßenbild, in dem unter Massen von Schwarzen, Braunen, Gelben kein einziger Weißer zu erblicken ist.“ Quelle: Artikel in: Sezession",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78779.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78779 | Stefan Scheil",
+    "description": "Stefan Scheil sagte: „‘Gen-Tests‘, mit deren Hilfe man seine ethnisch-rassische Herkunft analysieren lassen kann, e...“",
+    "url": "https://afd-verbot.de/beweise/78779",
+    "og:title": "AfD-Akten: Beweis #78779 | Stefan Scheil",
+    "og:description": "Stefan Scheil sagte: „‘Gen-Tests‘, mit deren Hilfe man seine ethnisch-rassische Herkunft analysieren lassen kann, e...“"
+  },
+  "handakte_sha256": "0b58d967c27116c34fbb2abb65da1bc86db2e82364462385d57cfa278b608e8d",
+  "profiles": [
+    {
+      "slug": "stefan-scheil",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Scheil",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Scheil belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-scheil",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Scheil",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Scheil belegen."
+      },
+      "fields": {
+        "Name": "Stefan Scheil",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c2af445939c44dfcaf8d24d87772a552c4a00069eddb072999a8c96b2e92a26c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

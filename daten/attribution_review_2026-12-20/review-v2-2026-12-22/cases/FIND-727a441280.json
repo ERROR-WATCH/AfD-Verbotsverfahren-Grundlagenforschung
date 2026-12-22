@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-727a441280",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jonas Dünzel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-727a441280",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73611",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01150-727a441280",
+    "source_medium": "TikTok-Kanal: jonas.duenzel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01150.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-727a441280",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01150.md",
+    "handakte": "73611",
+    "recovered_actor_label": "Jonas Dünzel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/23/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "ebeea45c2ad7aae854bfcc8d7b238d52d2bdd52aa09ca0a3d139b8dae5a299d4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01150.md",
+  "proof_excerpt": "Handakte 73611 In der Sache gegen Jonas Dünzel wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/23/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Hauptherkunftsländer sind nämlich Syrien, Tunesien, Libyen und Afghanistan. Also Männer, die überhaupt nicht mehr hier sein dürfen. Und jetzt stellt euch mal vor, wie unser Land in zehn Jahren aussieht, wenn die Politiker der Altparteien mit der Migrationspolitik genau so weitermachen. Dann hast du wirklich täglich in jedem noch so kleinem Ort irgendwo einen Messerangriff und die innere Sicherheit ist völlig weg. Quelle: TikTok-Kanal: jonas.duenzel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73611.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73611 | Jonas Dünzel",
+    "description": "Jonas Dünzel sagte: „Hauptherkunftsländer sind nämlich Syrien, Tunesien, Libyen und Afghanistan. Also Männer, die �...“",
+    "url": "https://afd-verbot.de/beweise/73611",
+    "og:title": "AfD-Akten: Beweis #73611 | Jonas Dünzel",
+    "og:description": "Jonas Dünzel sagte: „Hauptherkunftsländer sind nämlich Syrien, Tunesien, Libyen und Afghanistan. Also Männer, die �...“"
+  },
+  "handakte_sha256": "8360327d33b9e851976e663a1f6774b8c99b275081b57e4569c352b14dc2cd80",
+  "profiles": [
+    {
+      "slug": "jonas-duenzel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jonas Dünzel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jonas Dünzel belegen.",
+        "url": "https://afd-verbot.de/personen/jonas-duenzel",
+        "og:title": "AfD-Verbot: Beweise gegen Jonas Dünzel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jonas Dünzel belegen."
+      },
+      "fields": {
+        "Name": "Jonas Dünzel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5965bd77b0b3033be9990d683c0992cd5db9240c3d088a0592df08d9276ebba8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

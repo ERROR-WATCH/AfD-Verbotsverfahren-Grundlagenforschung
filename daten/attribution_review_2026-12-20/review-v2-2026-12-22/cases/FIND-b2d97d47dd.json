@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b2d97d47dd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b2d97d47dd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "10501",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Jetzt wollen die Politschranzen der 'Neuen Sozialistischen Einheitspartei Deutschlands (NSED)' also wieder einmal mit dem Instrument des 'SONDERVERMÖGENS' ihre allzeit gutmenschliche Haltung zum Ausdruck bringen.",
+    "originaltext_auszug": "Jetzt wollen die Politschranzen der 'Neuen Sozialistischen Einheitspartei Deutschlands (NSED)' also wieder einmal mit dem Instrument des 'SONDERVERMÖGENS' ihre allzeit gutmenschliche Haltung zum Ausdruck bringen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01006-b2d97d47dd",
+    "source_medium": "Gettr",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01006.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b2d97d47dd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01006.md",
+    "handakte": "10501",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/1/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c34f8b1bdd0ef23e0373a74cf7c54d4a369e877bf050a5d9ada4e5d59a7591bf",
+    "proof_block_sha256": "45ef3413bd998ee9de1fe120edf09f864c48fa0c76d60ec57ba51d2bab8bf3dc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01006.md",
+  "proof_excerpt": "Handakte 10501 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/1/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Jetzt wollen die Politschranzen der 'Neuen Sozialistischen Einheitspartei Deutschlands (NSED)' also wieder einmal mit dem Instrument des 'SONDERVERMÖGENS' ihre allzeit gutmenschliche Haltung zum Ausdruck bringen.\" Quelle: Gettr",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/10501.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #10501 | Martin Renner",
+    "description": "Martin Renner sagte: „Jetzt wollen die Politschranzen der 'Neuen Sozialistischen Einheitspartei Deutschlands (NSED)' al...“",
+    "url": "https://afd-verbot.de/beweise/10501",
+    "og:title": "AfD-Akten: Beweis #10501 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Jetzt wollen die Politschranzen der 'Neuen Sozialistischen Einheitspartei Deutschlands (NSED)' al...“"
+  },
+  "handakte_sha256": "716baa8c7c84e4a83dbad34342f59a8c11d5359609554798ddcac398ee3abc36",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

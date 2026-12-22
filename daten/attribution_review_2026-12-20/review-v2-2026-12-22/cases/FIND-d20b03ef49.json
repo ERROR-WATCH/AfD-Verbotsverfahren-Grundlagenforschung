@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d20b03ef49",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 74",
+    "finding_id": "FIND-d20b03ef49",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36284",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01330-d20b03ef49",
+    "source_medium": "Buch: Nie zweimal in denselben Fluß S. 74",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01330.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d20b03ef49",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01330.md",
+    "handakte": "36284",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c0a680339c391a1a34565bf9bb6d5bae07c6e3932ed3507da20b3211b01c60a1",
+    "proof_block_sha256": "2a8c5eaff5ffa9b1678bddbfb309dbabab465f71d11e036d75463de0e5d7f64c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01330.md",
+  "proof_excerpt": "Handakte 36284 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir sollten uns daher immer und auschließlich auf den positiven Kern des Patriotismus besinnen: Die liebevolle Verbundenheit. In diesem Fall zum eigenen Land und Volk.“ Quelle: Buch: Nie zweimal in denselben Fluß S. 74",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36284.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36284 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Wir sollten uns daher immer und auschließlich auf den positiven Kern des Patriotismus besinnen: ...“",
+    "url": "https://afd-verbot.de/beweise/36284",
+    "og:title": "AfD-Akten: Beweis #36284 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Wir sollten uns daher immer und auschließlich auf den positiven Kern des Patriotismus besinnen: ...“"
+  },
+  "handakte_sha256": "4b9419d073e35608130b4378b2c4089d08654fdf856f4c21a894268d55e2ba08",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

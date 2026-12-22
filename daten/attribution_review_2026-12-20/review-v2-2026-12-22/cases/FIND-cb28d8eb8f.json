@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-cb28d8eb8f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Norbert Kleinwächter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Ethnischer Volksbegriff / Remigration",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Ethnischer Volksbegriff / Remigration",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-cb28d8eb8f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97174",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wir wollen keinen Bevölkerungsaustausch, Sawsan! Die #SPD- Politikerin Sawsan Chebli hetzt ihre muslimischen Anhänger zur Übernahme Deutschlands auf: 'Demographie wird Fakten schaffen.' Die #Regierung schweigt. Ich nicht",
+    "originaltext_auszug": "Wir wollen keinen Bevölkerungsaustausch, Sawsan! Die #SPD- Politikerin Sawsan Chebli hetzt ihre muslimischen Anhänger zur Übernahme Deutschlands auf: 'Demographie wird Fakten schaffen.' Die #Regierung schweigt. Ich nicht",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01070-cb28d8eb8f",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01070.md",
+    "thema": "Ethnischer Volksbegriff / Remigration",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cb28d8eb8f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01070.md",
+    "handakte": "97174",
+    "recovered_actor_label": "Norbert Kleinwächter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/21/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "407c3c3e71c165fa7d796e2fc1218b8ad6b29329d6ada34063a59751e87f9053",
+    "proof_block_sha256": "277a974ea4021c15ab59ff110546c831e9f4be9a58ac1781f0ccab6558c3be21",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01070.md",
+  "proof_excerpt": "Handakte 97174 In der Sache gegen Norbert Kleinwächter wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/21/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir wollen keinen Bevölkerungsaustausch, Sawsan! Die #SPD- Politikerin Sawsan Chebli hetzt ihre muslimischen Anhänger zur Übernahme Deutschlands auf: 'Demographie wird Fakten schaffen.' Die #Regierung schweigt. Ich nicht\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97174.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97174 | Norbert Kleinwächter",
+    "description": "Norbert Kleinwächter sagte: „Wir wollen keinen Bevölkerungsaustausch, Sawsan! Die #SPD-Politikerin Sawsan Chebli hetzt ihre m...“",
+    "url": "https://afd-verbot.de/beweise/97174",
+    "og:title": "AfD-Akten: Beweis #97174 | Norbert Kleinwächter",
+    "og:description": "Norbert Kleinwächter sagte: „Wir wollen keinen Bevölkerungsaustausch, Sawsan! Die #SPD-Politikerin Sawsan Chebli hetzt ihre m...“"
+  },
+  "handakte_sha256": "d1399020296c72f1fd8efb34f66a5c781d004f5b5a6b2b93278d8ff186e0fc9e",
+  "profiles": [
+    {
+      "slug": "norbert-kleinwaechter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Norbert Kleinwächter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Norbert Kleinwächter belegen.",
+        "url": "https://afd-verbot.de/personen/norbert-kleinwaechter",
+        "og:title": "AfD-Verbot: Beweise gegen Norbert Kleinwächter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Norbert Kleinwächter belegen."
+      },
+      "fields": {
+        "Name": "Norbert Kleinwächter",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7fb4e52f13d31c4288e40d47ff1898fb1af89eab0e88dd5fd4bf1fa598877bb4",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

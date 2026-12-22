@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5284b76f46",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Laatsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5284b76f46",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41531",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02628-5284b76f46",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02628.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5284b76f46",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02628.md",
+    "handakte": "41531",
+    "recovered_actor_label": "Harald Laatsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/13/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "93beb6b7826c191c8e2bef9bd21ad4855e3722eb5f3feb1e1dd7a80e2b2b53dd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02628.md",
+  "proof_excerpt": "Handakte 41531 In der Sache gegen Harald Laatsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/13/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück Repost: „Putin considers NATO a terrorist organization. Is he correct?“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41531.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41531 | Harald Laatsch",
+    "description": "Harald Laatsch sagte: Repost: „Putin considers NATO a terrorist organization. Is he correct?“",
+    "url": "https://afd-verbot.de/beweise/41531",
+    "og:title": "AfD-Akten: Beweis #41531 | Harald Laatsch",
+    "og:description": "Harald Laatsch sagte: Repost: „Putin considers NATO a terrorist organization. Is he correct?“"
+  },
+  "handakte_sha256": "58d9a9c304e9190c7d00d4b6499a0e9a28d1a9003052f16481141f45295ae5ff",
+  "profiles": [
+    {
+      "slug": "harald-laatsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen.",
+        "url": "https://afd-verbot.de/personen/harald-laatsch",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen."
+      },
+      "fields": {
+        "Name": "Harald Laatsch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b52e7b484394674bb6c7ea17b8d5b1f728809633d8f9afd2f340703dc265127",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

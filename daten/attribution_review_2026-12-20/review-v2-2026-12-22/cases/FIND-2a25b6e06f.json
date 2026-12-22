@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2a25b6e06f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Götz Frömming",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2a25b6e06f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16387",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03357-2a25b6e06f",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03357.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2a25b6e06f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03357.md",
+    "handakte": "16387",
+    "recovered_actor_label": "Götz Frömming",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Januar 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ae8d381094c2ae86710f8a795e7ab88fe2d46fd21be4d7989f56d435fd9a936c",
+    "proof_block_sha256": "235dc97f51985cd0c1fdeab215223bfa5e8e09016cf5aa99ce4b0b78cec35bde",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03357.md",
+  "proof_excerpt": "Handakte 16387 In der Sache gegen Götz Frömming wird in diesem Zusammenhang der Verdacht erhoben, am/im Januar 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück „Es geht Ihnen vorrangig doch gar nicht um die Bewahrung der bestehenden, über Jahrhunderte gewachsenen dörflich-ländlichen Kultur, sondern um die Befriedigung der Interessen einer ganz bestimmten Klientel, die Kultur aus den urbanen Räumen aufs Land quasi exportieren soll. [...] Wir als AfD-Fraktion lehnen es ab, unter dem Vorwand der Kulturförderung die Menschen in den ländlichen Räumen umerziehen zu wollen.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16387.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16387 | Götz Frömming",
+    "description": "Götz Frömming sagte: „Es geht Ihnen vorrangig doch gar nicht um die Bewahrung der bestehenden, über Jahrhunderte gewac...“",
+    "url": "https://afd-verbot.de/beweise/16387",
+    "og:title": "AfD-Akten: Beweis #16387 | Götz Frömming",
+    "og:description": "Götz Frömming sagte: „Es geht Ihnen vorrangig doch gar nicht um die Bewahrung der bestehenden, über Jahrhunderte gewac...“"
+  },
+  "handakte_sha256": "77c1d96dd42eb3059ff0c89697c6f40fe612be37d3224902d4c3a4d3e9524ee4",
+  "profiles": [
+    {
+      "slug": "goetz-froemming",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen.",
+        "url": "https://afd-verbot.de/personen/goetz-froemming",
+        "og:title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen."
+      },
+      "fields": {
+        "Name": "Götz Frömming",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f37cbe4fc0aa1c818da25d2275d5e86a0ce25f366daef542eae9d2fa455893b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

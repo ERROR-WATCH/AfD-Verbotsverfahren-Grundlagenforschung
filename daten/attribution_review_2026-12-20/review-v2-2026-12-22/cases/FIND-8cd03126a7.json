@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8cd03126a7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Corinna Herold",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8cd03126a7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26480",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Antisemitismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01840-8cd03126a7",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01840.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Antisemitismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8cd03126a7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01840.md",
+    "handakte": "26480",
+    "recovered_actor_label": "Corinna Herold",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c29082c3aa565e7924c77bfa241259ffc66426719c13482be63cc256db2d3c3e",
+    "proof_block_sha256": "861fdd79febed70e8342030bcb1b33cd1dbbfc3282808fbc85fe17b94bee226f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01840.md",
+  "proof_excerpt": "Handakte 26480 In der Sache gegen Corinna Herold wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Antisemitismus. Beweisstück „Im Fernsehen und in der Presse sieht man Bilder aus Griechenland. Diese zeigen leidende dreijährige Kinder, die traurigen Gesichts in die Kamera weinen, um die deutsche Bevölkerung aufnahmebereit zu machen. Inzwischen wurde ja mehrmals bestätigt, dass selbst diese Bilder gestellt sind. Aber das will ein Großteil der Bevölkerung nicht wissen. Und wenn man es sagt, dann kommt ‘Correctiv‘ – eine von George Soros finanzierte Wahrheitsinitiative, die nur die eigene Ideologie kennt. Und dann wird zensiert und gelöscht.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26480.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26480 | Corinna Herold",
+    "description": "Corinna Herold sagte: „Im Fernsehen und in der Presse sieht man Bilder aus Griechenland. Diese zeigen leidende dreijähr...“",
+    "url": "https://afd-verbot.de/beweise/26480",
+    "og:title": "AfD-Akten: Beweis #26480 | Corinna Herold",
+    "og:description": "Corinna Herold sagte: „Im Fernsehen und in der Presse sieht man Bilder aus Griechenland. Diese zeigen leidende dreijähr...“"
+  },
+  "handakte_sha256": "24bd30b84f60816636b452c91caf4c8b2603bc0a391fe5288c9bf18928fc54b5",
+  "profiles": [
+    {
+      "slug": "corinna-herold",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Corinna Herold",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Corinna Herold belegen.",
+        "url": "https://afd-verbot.de/personen/corinna-herold",
+        "og:title": "AfD-Verbot: Beweise gegen Corinna Herold",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Corinna Herold belegen."
+      },
+      "fields": {
+        "Name": "Corinna Herold",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d77e6f24546f6a1aa8306e9c12bd05eef34ce7c9154c6558218265894226c1a5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

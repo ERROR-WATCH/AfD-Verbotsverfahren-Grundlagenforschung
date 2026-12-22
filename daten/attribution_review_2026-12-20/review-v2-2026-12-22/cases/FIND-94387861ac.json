@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-94387861ac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 414",
+    "finding_id": "FIND-94387861ac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94883",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00215-94387861ac",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 414",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00215.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-94387861ac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00215.md",
+    "handakte": "94883",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.03.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f7ec31d64df044db51d1efb69afe7e451e0906f4adfff6d8b9cac1d036fede63",
+    "proof_block_sha256": "3afb441dc0aee15d6c376c15d659aeae197c6920169e863dafc5e8d033aac2ce",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00215.md",
+  "proof_excerpt": "Handakte 94883 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.03.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Gute Idee aus #Frankreich: Der französische Präsidentschaftskandidat Eric #Zemmour hat die Bildung eines Ministeriums für Remigration vorgeschlagen, welches jährlich rund 100.000 'unerwünschter Ausländer' abschieben soll. #Zemmour sagte, dass er die französische Identität durch den ungebremsten Bevölkerungsaustausch bedroht sieht und diesen deshalb sofort stoppen will. Ich übe scharfe Kritik an Zemmour. Frankreich sollte nicht 100.000, sondern 150.000 illegale Migranten pro Jahr abschieben! [...] Auch hierzulande leben Hunderttausende Migranten, die nicht zu unserer Kultur passen und den Sozialstaat massiv belasten. Die deutsche Identität ist durch die Masseneinwanderung massiv bedroht. [...] Wir wünschen unseren Freunden in Frankreich bei den anstehenden Wahlen viel Erfolg und hoffen, dass auch bei uns mehr Menschen beginnen, die alles zerstörende Migrationspolitik zu hinterfragen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 414",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94883.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94883 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Gute Idee aus #Frankreich: Der französische Präsidentschaftskandidat Eric #Zemmour hat die Bild...“",
+    "url": "https://afd-verbot.de/beweise/94883",
+    "og:title": "AfD-Akten: Beweis #94883 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Gute Idee aus #Frankreich: Der französische Präsidentschaftskandidat Eric #Zemmour hat die Bild...“"
+  },
+  "handakte_sha256": "1b9c02ec158fa40d2722c6ce1fe814fbd12077afadc72331e5b82c54ce568a10",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 414,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 23,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0414.txt",
+      "image_path": null,
+      "text_sha256": "77b5291812eca0eb0f7a48364b0c932a0f7163655984f27c7b84393a48534898",
+      "image_sha256": "97dfe2923c6187638b41013e54494d3848d0e74daa638dea48b755066c93abcb",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-54b2f12a15",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ronald Gläser",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-54b2f12a15",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14493",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01662-54b2f12a15",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01662.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-54b2f12a15",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01662.md",
+    "handakte": "14493",
+    "recovered_actor_label": "Ronald Gläser",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.06.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6914961f3ca2a137d07af281ca709821545a51bd2917f8d3f61acc42f945ebfe",
+    "proof_block_sha256": "db5a3704ee10cf315161e66faf8eba0457c98d11f68de8d031a3cdebba6a2b02",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01662.md",
+  "proof_excerpt": "Handakte 14493 In der Sache gegen Ronald Gläser wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.06.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Die Obrigkeit will gezielt Migranten aus anderen Erdteilen hier auf dem Land ansiedeln, um die sterbende einheimische Bevölkerung zu ersetzen?“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14493.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14493 | Ronald Gläser",
+    "description": "Ronald Gläser sagte: „Die Obrigkeit will gezielt Migranten aus anderen Erdteilen hier auf dem Land ansiedeln, um die st...“",
+    "url": "https://afd-verbot.de/beweise/14493",
+    "og:title": "AfD-Akten: Beweis #14493 | Ronald Gläser",
+    "og:description": "Ronald Gläser sagte: „Die Obrigkeit will gezielt Migranten aus anderen Erdteilen hier auf dem Land ansiedeln, um die st...“"
+  },
+  "handakte_sha256": "cfe685301f90ed96e92e91eefb30e656d13bec00fc1623027985be68eb4d591f",
+  "profiles": [
+    {
+      "slug": "ronald-glaeser",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ronald Gläser",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ronald Gläser belegen.",
+        "url": "https://afd-verbot.de/personen/ronald-glaeser",
+        "og:title": "AfD-Verbot: Beweise gegen Ronald Gläser",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ronald Gläser belegen."
+      },
+      "fields": {
+        "Name": "Ronald Gläser",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "60231606154bade619b145ee4137ce668e1c7707d1eeacf99ab48f8678120445",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-990a040ba6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Galau",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-990a040ba6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84464",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00825-990a040ba6",
+    "source_medium": "Rede bei einer Kundgebung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00825.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-990a040ba6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00825.md",
+    "handakte": "84464",
+    "recovered_actor_label": "Andreas Galau",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b0391c90ccbda0ca9778ec92a50276961c5b86bf333641d06f928471f29a59df",
+    "proof_block_sha256": "aa7324f10150656112079ce097b24c5256b1d3fa57926a781404bc4cd1a4dd46",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00825.md",
+  "proof_excerpt": "Handakte 84464 In der Sache gegen Andreas Galau wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Erster Schritt muss sein, alle Vertragsstaaten der Genfer Flüchtlingskonvention und der Europäischen Menschenrechtskonvention zu einer rechtlichen Auslegungsvereinbarung zu drängen.“ Quelle: Rede bei einer Kundgebung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84464.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84464 | Andreas Galau",
+    "description": "Andreas Galau sagte: „Erster Schritt muss sein, alle Vertragsstaaten der Genfer Flüchtlingskonvention und der Europäi...“",
+    "url": "https://afd-verbot.de/beweise/84464",
+    "og:title": "AfD-Akten: Beweis #84464 | Andreas Galau",
+    "og:description": "Andreas Galau sagte: „Erster Schritt muss sein, alle Vertragsstaaten der Genfer Flüchtlingskonvention und der Europäi...“"
+  },
+  "handakte_sha256": "6642dcf41834162ae2420815c6284a88169843e362c5b4bbbaddc7d2e624bb45",
+  "profiles": [
+    {
+      "slug": "andreas-galau",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Galau",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Galau belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-galau",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Galau",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Galau belegen."
+      },
+      "fields": {
+        "Name": "Andreas Galau",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ccfd081b0d95ac4a805f675ea90850bbaa84be5e0b0a80d7ad3e31f3b9164d07",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

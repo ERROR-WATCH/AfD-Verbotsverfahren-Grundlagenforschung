@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3dafce9f69",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3dafce9f69",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98513",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03171-3dafce9f69",
+    "source_medium": "Interview auf Tagesschau.de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03171.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3dafce9f69",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03171.md",
+    "handakte": "98513",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e3b7e127f4d52d699a3b77ef0e35dff5f090b331049119565a0f9c04b43cbc61",
+    "proof_block_sha256": "a57b7dd23ee12837da46ded86e3af2d864d9e2c250e3657c4b2d98f4c8cbaba6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03171.md",
+  "proof_excerpt": "Handakte 98513 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative. Beweisstück „[Der Verfassungsschutz] betreibt natürlich eine Politik, die der Konkurrenz von uns nützen soll. Das ist doch völlig klar.“ Quelle: Interview auf Tagesschau.de",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98513.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98513 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „[Der Verfassungsschutz] betreibt natürlich eine Politik, die der Konkurrenz von uns nützen soll...“",
+    "url": "https://afd-verbot.de/beweise/98513",
+    "og:title": "AfD-Akten: Beweis #98513 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „[Der Verfassungsschutz] betreibt natürlich eine Politik, die der Konkurrenz von uns nützen soll...“"
+  },
+  "handakte_sha256": "e28238748bb914a36ea4a7aeae8c71b53e689e721c5d65434be5ef08847a530c",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

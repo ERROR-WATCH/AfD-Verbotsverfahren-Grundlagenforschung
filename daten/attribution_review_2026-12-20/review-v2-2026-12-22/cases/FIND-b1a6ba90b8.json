@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b1a6ba90b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christine Anderson",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b1a6ba90b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48025",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01390-b1a6ba90b8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01390.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b1a6ba90b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01390.md",
+    "handakte": "48025",
+    "recovered_actor_label": "Christine Anderson",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10/3/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b3d466dc936f29dd1a5995cb4ee4fa976fea6d2caf3109c64282ae2b5744a831",
+    "proof_block_sha256": "7d038f3bf56745bbf1ad9a8cadd725dc744243b47f35ccdc8a6950dce3c379bd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01390.md",
+  "proof_excerpt": "Handakte 48025 In der Sache gegen Christine Anderson wird in diesem Zusammenhang der Verdacht erhoben, am/im 10/3/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden. Beweisstück „Und so stehen sie heute wieder einträchtig beieinander - die charakterlosen und selbstverliebten Vertreter unserer Altparteien - und feiern den 34. Jahrestag unserer Wiedervereinigung, während sie gleichzeitig dabei sind, mit denselben Methoden und Zielsetzungen von damals, eine neue DDR 2.0 entstehen zu lassen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48025.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48025 | Christine Anderson",
+    "description": "Christine Anderson sagte: „Und so stehen sie heute wieder einträchtig beieinander - die charakterlosen und selbstverliebten...“",
+    "url": "https://afd-verbot.de/beweise/48025",
+    "og:title": "AfD-Akten: Beweis #48025 | Christine Anderson",
+    "og:description": "Christine Anderson sagte: „Und so stehen sie heute wieder einträchtig beieinander - die charakterlosen und selbstverliebten...“"
+  },
+  "handakte_sha256": "8de7d18a76d2e6f734c4d1ade9a1997ef8896c92fe5216f9bcc2b184bc580fab",
+  "profiles": [
+    {
+      "slug": "christine-anderson",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen.",
+        "url": "https://afd-verbot.de/personen/christine-anderson",
+        "og:title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen."
+      },
+      "fields": {
+        "Name": "Christine Anderson",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "28c5ac75e16a21dab13f34c3996213b18992599c54f335e968930f9f7d10907e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

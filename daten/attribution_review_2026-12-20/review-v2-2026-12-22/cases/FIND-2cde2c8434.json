@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2cde2c8434",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lena Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2cde2c8434",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55230",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Das sind keine Einzelfälle! Diese Morde passieren systematisch und werden immer häufiger, bis wir endlich die Remigration durchsetzen und unser Land wieder unter Kontrolle bekommen. Selbst der Anschlag von Magdeburg ist mittlerweile aus den Medien und den Köpfen verschwunden — so häufig töten Migranten in Deutschland! Die beiden Toten von heute gehen auf das Konto von CDU, SPD, Grünen und FDP.",
+    "originaltext_auszug": "Das sind keine Einzelfälle! Diese Morde passieren systematisch und werden immer häufiger, bis wir endlich die Remigration durchsetzen und unser Land wieder unter Kontrolle bekommen. Selbst der Anschlag von Magdeburg ist mittlerweile aus den Medien und den Köpfen verschwunden — so häufig töten Migranten in Deutschland! Die beiden Toten von heute gehen auf das Konto von CDU, SPD, Grünen und FDP.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00356-2cde2c8434",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00356.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2cde2c8434",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00356.md",
+    "handakte": "55230",
+    "recovered_actor_label": "Lena Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/22/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "dc83b88ddb0d068cc941a6f45671e329efa52f24d3b6cdbd9e87e594159d737c",
+    "proof_block_sha256": "442cee37c935dd699187928ed6650909b8d1aa6ae941176f54e31345ec22db8b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00356.md",
+  "proof_excerpt": "Handakte 55230 In der Sache gegen Lena Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/22/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Das sind keine Einzelfälle! Diese Morde passieren systematisch und werden immer häufiger, bis wir endlich die Remigration durchsetzen und unser Land wieder unter Kontrolle bekommen. Selbst der Anschlag von Magdeburg ist mittlerweile aus den Medien und den Köpfen verschwunden — so häufig töten Migranten in Deutschland! Die beiden Toten von heute gehen auf das Konto von CDU, SPD, Grünen und FDP.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55230.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55230 | Lena Kotré",
+    "description": "Lena Kotré sagte: „Das sind keine Einzelfälle! Diese Morde passieren systematisch und werden immer häufiger, bis w...“",
+    "url": "https://afd-verbot.de/beweise/55230",
+    "og:title": "AfD-Akten: Beweis #55230 | Lena Kotré",
+    "og:description": "Lena Kotré sagte: „Das sind keine Einzelfälle! Diese Morde passieren systematisch und werden immer häufiger, bis w...“"
+  },
+  "handakte_sha256": "1dba4c9775bbeea346518f0655a00f127f26dc67a3acc48847c6334cdbf64ed7",
+  "profiles": [
+    {
+      "slug": "lena-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/lena-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Lena Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lena Kotré belegen."
+      },
+      "fields": {
+        "Name": "Lena Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88ffa73fd11d5f8fd811e09c6f024f99ff6f36acdd0910dee4be70fd585a91a3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

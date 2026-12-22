@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9135f15c5e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hansjörg Müller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 84",
+    "finding_id": "FIND-9135f15c5e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84001",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03084-9135f15c5e",
+    "source_medium": "Scheindemokratie S.84",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03084.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03084.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "fac8c6f748775f9573f816d8e1437a52fada9dde31a8516015b46f96744e4f54",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=190",
+      "catalog_page": 190,
+      "catalog_row_sha256": "e3ee5f34667f6ed0c433672e2f458fc07671c81c6c3ab599ad33479535a55555",
+      "catalog_quote_sha256": "fac8c6f748775f9573f816d8e1437a52fada9dde31a8516015b46f96744e4f54",
+      "proof_url": "https://afd-verbot.de/beweise/84001",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9135f15c5e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03084.md",
+    "handakte": "84001",
+    "recovered_actor_label": "Hansjörg Müller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e397acfa4f1171fd9a2f4cef481749314b1ff37d02816e55d93e06c5d0d2b818",
+    "proof_block_sha256": "981459d03071dedeaf7b59d3e37598dc225f61cfc89a6da63aa85879f1d666ec",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03084.md",
+  "proof_excerpt": "Handakte 84001 In der Sache gegen Hansjörg Müller wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Im direkten, persönlichen Gespräch vermittelte [Höcke] insgesamt den Eindruck, für das schmutzige Politikgeschäft zu anständig zu sein.“ Quelle: Scheindemokratie S.84",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84001.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84001 | Hansjörg Müller",
+    "description": "Hansjörg Müller sagte: „Im direkten, persönlichen Gespräch vermittelte [Höcke] insgesamt den Eindruck, für das schmut...“",
+    "url": "https://afd-verbot.de/beweise/84001",
+    "og:title": "AfD-Akten: Beweis #84001 | Hansjörg Müller",
+    "og:description": "Hansjörg Müller sagte: „Im direkten, persönlichen Gespräch vermittelte [Höcke] insgesamt den Eindruck, für das schmut...“"
+  },
+  "handakte_sha256": "7089c549f996f4280e3e92748f5a02ffcac8cf6b5fa6c1455281fbd1ea5eafcb",
+  "profiles": [
+    {
+      "slug": "hansjoerg-mueller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen.",
+        "url": "https://afd-verbot.de/personen/hansjoerg-mueller",
+        "og:title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen."
+      },
+      "fields": {
+        "Name": "Hansjörg Müller",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "42629fac7dd4822502c6a46ab93d4c9de7483ea5b5116cc6c79bcd968d291668",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

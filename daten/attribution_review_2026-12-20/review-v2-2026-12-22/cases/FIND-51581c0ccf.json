@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-51581c0ccf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Scheermesser",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-51581c0ccf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15148",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03454-51581c0ccf",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03454.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-51581c0ccf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03454.md",
+    "handakte": "15148",
+    "recovered_actor_label": "Frank Scheermesser",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "14ffa2008907c1dc6bda3f4320df293f4b46a6a8a651d9e1bbde9d01311be840",
+    "proof_block_sha256": "7f1ccd8bf872b2b3f0e87324c4dc3bc4dcdcb9ee13d47e1ba5d037a5b34e3958",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03454.md",
+  "proof_excerpt": "Handakte 15148 In der Sache gegen Frank Scheermesser wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der Stadt Berlin fehlen bald 900 Mio. Euro Steuergeld. Also weniger Mittel für Kitas, Infrastruktur, Polizei, Sportstätten, usw. Aber für das Alimentieren von Abboud, der mit seinen 3 Frauen und 13 Kindern Deutscher werden will (obwohl hier in absehbarer Zeit weder Arbeit noch Steuern zu erwarten sind), ist immer Geld da...“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15148.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15148 | Frank Scheermesser",
+    "description": "Frank Scheermesser sagte: „Der Stadt Berlin fehlen bald 900 Mio. Euro Steuergeld. Also weniger Mittel für Kitas, Infrastruk...“",
+    "url": "https://afd-verbot.de/beweise/15148",
+    "og:title": "AfD-Akten: Beweis #15148 | Frank Scheermesser",
+    "og:description": "Frank Scheermesser sagte: „Der Stadt Berlin fehlen bald 900 Mio. Euro Steuergeld. Also weniger Mittel für Kitas, Infrastruk...“"
+  },
+  "handakte_sha256": "4806e0672d8bad205bf59b0438bc4bf1f9fb68cd43c8ef78cc78991b35aecac5",
+  "profiles": [
+    {
+      "slug": "frank-scheermesser",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Scheermesser",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Scheermesser belegen.",
+        "url": "https://afd-verbot.de/personen/frank-scheermesser",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Scheermesser",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Scheermesser belegen."
+      },
+      "fields": {
+        "Name": "Frank Scheermesser",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d023dc415fa59ae1bd6364c9119ca69ebcc78cc15fc1c59250498ff9d3f3e270",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-732680fb53",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 213",
+    "finding_id": "FIND-732680fb53",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20268",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03073-732680fb53",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 213",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03073.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-732680fb53",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03073.md",
+    "handakte": "20268",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.11.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "76887bb10d6465c53ebec2f5673ae7dcff09ff150f648a3f5474a446a7041ec9",
+    "proof_block_sha256": "5b45e1f9c554053ccfdc791f9502c457fe8c6a52ca64478b2f6d80a4aef1ff7f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03073.md",
+  "proof_excerpt": "Handakte 20268 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.11.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die Bundesregierung forciert seit Jahren die von UN und EU geplante Ersetzungsmigration ('Resettlement/Replacement-Migration'). Mit weltweit einzigartigen Sozialleistungen hat sie einen Asylansturm ausgelöst der inzwischen den von 2015 übertrifft. [...] Das Staatsvolk darf nicht ersetzt werden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 213",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20268.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20268 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die...“",
+    "url": "https://afd-verbot.de/beweise/20268",
+    "og:title": "AfD-Akten: Beweis #20268 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die...“"
+  },
+  "handakte_sha256": "f3122b2504e81f082f257712fff2e7fe315e49b4eb1eddb932114880c8b67eba",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 213,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 22,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0213.txt",
+      "image_path": null,
+      "text_sha256": "5cc1e33e785680cab039321c10cd43cb75406f231a46ba3cc0b4926ad82c047d",
+      "image_sha256": "65426f8b89a37302569848702058caa2c2438f74c0fd9c979a347c307f8b5bf6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-eabf3dd457",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ulrich Siegmund",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eabf3dd457",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "25121",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01965-eabf3dd457",
+    "source_medium": "Rede im Landtag, Transkript",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01965.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01965.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "7dacdefc1fa7ad2e53a9c7821e51b56c2887246bcaa2c1a04a8a62ab5347ebfa",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=262",
+      "catalog_page": 262,
+      "catalog_row_sha256": "809f8f7f72f2efdefd96aca6b1ea8a784e121679a6ff059e1748310565c1014b",
+      "catalog_quote_sha256": "7dacdefc1fa7ad2e53a9c7821e51b56c2887246bcaa2c1a04a8a62ab5347ebfa",
+      "proof_url": "https://afd-verbot.de/beweise/25121",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eabf3dd457",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01965.md",
+    "handakte": "25121",
+    "recovered_actor_label": "Ulrich Siegmund",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d8dfe8f71a93d56f44317a63752b0febf24ba39c10e2e4e6fadc2ab78ab229f1",
+    "proof_block_sha256": "d91c8b0f9a3c777f41d9185f5b4038455b792569ada4c1ffd1ad0800d4714f71",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01965.md",
+  "proof_excerpt": "Handakte 25121 In der Sache gegen Ulrich Siegmund wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Jahrhundertelang waren wir ein Volk, das auf eine Geschichte blickte, auf eine Kultur und auch auf eine gemeinsame Zukunft. Bis zum Ende des Zweiten Weltkrieges war das jedenfalls der Fall.“ Quelle: Rede im Landtag, Transkript Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/25121.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #25121 | Ulrich Siegmund",
+    "description": "Ulrich Siegmund sagte: „Jahrhundertelang waren wir ein Volk, das auf eine Geschichte blickte, auf eine Kultur und auch au...“",
+    "url": "https://afd-verbot.de/beweise/25121",
+    "og:title": "AfD-Akten: Beweis #25121 | Ulrich Siegmund",
+    "og:description": "Ulrich Siegmund sagte: „Jahrhundertelang waren wir ein Volk, das auf eine Geschichte blickte, auf eine Kultur und auch au...“"
+  },
+  "handakte_sha256": "9f17ef546ff538caa91488258a175ee7950a410aa13e2e0150228e118b3e3cd5",
+  "profiles": [
+    {
+      "slug": "ulrich-siegmund",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen.",
+        "url": "https://afd-verbot.de/personen/ulrich-siegmund",
+        "og:title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen."
+      },
+      "fields": {
+        "Name": "Ulrich Siegmund",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ac63251f10b4fd32df838aa337f935f9f2cbcac6e63c7b7d53a251bef94d35fc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

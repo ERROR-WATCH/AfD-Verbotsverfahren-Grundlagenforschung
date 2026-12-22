@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-470c5e1232",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-470c5e1232",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34495",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01860-470c5e1232",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01860.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-470c5e1232",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01860.md",
+    "handakte": "34495",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "96fb9007a8d5b9c2e721d92a042dc6dcefde1ce4a08d1300cfbc8805bc05c979",
+    "proof_block_sha256": "b12641502317033b5ec96ff8176c733c67dc8f649691cd93a6f5fd156f842dca",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01860.md",
+  "proof_excerpt": "Handakte 34495 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Landnahme in Frankreich: Neue Studie zu französischen Kleinstädten schockiert: Im Sammelband, ‘Die eroberten Territorien des Islam‘ wird anhand zahlreicher Feldstudien aufgezeigt, wie es radikalen Muslimen in den letzten 20 Jahren erfolgreich gelungen ist, Einwanderungsviertel in Frankreich gezielt zu unterwandern und unter ihre Kontrolle zu bringen. Im Jahr 2020 ist dieser Transformationsprozess bereits nahezu abgeschlossen. [...] Die Ergebnisse sind erschreckend, wie zu erwarten: Weiße Franzosen würden in französichen Vorstädten als Eindringlinge wahrgenommen, es dominiert ein traditionell-salafistischer Islam, der in seiner Rückwärtsgewandtheit seinen Pendants im Nahen- und Mittleren Osten in nichts nachsteht, zusätzlich aber enorme, gesellschaftliche Sprengkraft entfaltet, da er Tür an Tür mit einer mehrheitlich weißen, laizistischen Mehrheitsbevölkerung haust. Einen modernen Euro-Islam, wie er in Deutschland gerne herbeifantasiert wird, sucht man vergebens. [...] Die Zustände drohen auch in Deutschland, wenn wir nicht gegensteuern. Frankreich und Schweden können als Blaupausen für die deutsche Zukunft verstanden werden, wenn Politik und Medien weiter realitätsfremd agieren.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34495.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34495 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Landnahme in Frankreich: Neue Studie zu französischen Kleinstädten schockiert: Im Sammelband, �...“",
+    "url": "https://afd-verbot.de/beweise/34495",
+    "og:title": "AfD-Akten: Beweis #34495 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Landnahme in Frankreich: Neue Studie zu französischen Kleinstädten schockiert: Im Sammelband, �...“"
+  },
+  "handakte_sha256": "60985b5f208de4ddbcbd0d710fb21bb134cf7bb2f70a97c9f652eb4b3097188e",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

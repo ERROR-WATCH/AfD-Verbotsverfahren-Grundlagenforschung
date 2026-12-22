@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8eed300966",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petr Bystron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8eed300966",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98065",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02214-8eed300966",
+    "source_medium": "Artikel in: Tag24",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02214.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8eed300966",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02214.md",
+    "handakte": "98065",
+    "recovered_actor_label": "Petr Bystron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.12.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2105a22bc42ff3d5912cf725fd06b8abb9c37c7aa5294880bde3f14b9f91f1a3",
+    "proof_block_sha256": "05a5f23fdfc33f26435a8fb2b26f9b09dd53f74fa6c0cdd2ee90c7367619155f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02214.md",
+  "proof_excerpt": "Handakte 98065 In der Sache gegen Petr Bystron wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.12.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Sexismus. Beweisstück „Es gibt Frauen, die sollten lieber an einer Stange tanzen, als Politik machen.“ Quelle: Artikel in: Tag24 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98065.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98065 | Petr Bystron",
+    "description": "Petr Bystron sagte: „Es gibt Frauen, die sollten lieber an einer Stange tanzen, als Politik machen.“",
+    "url": "https://afd-verbot.de/beweise/98065",
+    "og:title": "AfD-Akten: Beweis #98065 | Petr Bystron",
+    "og:description": "Petr Bystron sagte: „Es gibt Frauen, die sollten lieber an einer Stange tanzen, als Politik machen.“"
+  },
+  "handakte_sha256": "e8f06c5b79a08d807b3c2e4ee08218c9c1b95965a71c702dcce55c57a44b2c74",
+  "profiles": [
+    {
+      "slug": "petr-bystron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen.",
+        "url": "https://afd-verbot.de/personen/petr-bystron",
+        "og:title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen."
+      },
+      "fields": {
+        "Name": "Petr Bystron",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bc692807997c5a5baf0181e13078269a36bbe68d4356d3af88406b0543bff13d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

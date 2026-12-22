@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-da9d6b32ba",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Guido Reil",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-da9d6b32ba",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91487",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02977-da9d6b32ba",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02977.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-da9d6b32ba",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02977.md",
+    "handakte": "91487",
+    "recovered_actor_label": "Guido Reil",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.20.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1b0ca2b8eb06cb4edcd905bf61a3d331dc8ab28dab6effb0ba244c65e931d792",
+    "proof_block_sha256": "bbfd4736d5899e54c4beefdac835ee6568d040079e2059274042b302d956c3fe",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02977.md",
+  "proof_excerpt": "Handakte 91487 In der Sache gegen Guido Reil wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.20.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden. Beweisstück „Schaut auf Italiens Küsten - Hunderte Migrantenschiffe! Und was macht Berlin? Schwimmt im moralischen Größenwahn und wirft unser hart verdientes Geld für linksradikale Seenotschlepper raus. In unseren Städten herrscht Chaos, aber Berlin lockt weiter Armutsmigranten mit dicken Sozialleistungen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91487.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91487 | Guido Reil ",
+    "description": "Guido Reil  sagte: „Schaut auf Italiens Küsten - Hunderte Migrantenschiffe! Und was macht Berlin? Schwimmt im morali...“",
+    "url": "https://afd-verbot.de/beweise/91487",
+    "og:title": "AfD-Akten: Beweis #91487 | Guido Reil ",
+    "og:description": "Guido Reil  sagte: „Schaut auf Italiens Küsten - Hunderte Migrantenschiffe! Und was macht Berlin? Schwimmt im morali...“"
+  },
+  "handakte_sha256": "96646807591110080879aa4768ffa430323a36a3f8abd3619c63ff7f653c3260",
+  "profiles": [
+    {
+      "slug": "guido-reil",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen.",
+        "url": "https://afd-verbot.de/personen/guido-reil",
+        "og:title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen."
+      },
+      "fields": {
+        "Name": "Guido Reil",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4a520c62685070cba0b61c9e1b28b33ce1f5ba4840803eb7a4524e6582a630ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

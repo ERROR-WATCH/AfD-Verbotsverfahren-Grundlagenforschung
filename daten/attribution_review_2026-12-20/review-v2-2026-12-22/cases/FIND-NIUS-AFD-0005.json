@@ -1,0 +1,57 @@
+{
+  "finding_id": "FIND-NIUS-AFD-0005",
+  "row": {
+    "finding_id": "FIND-NIUS-AFD-0005",
+    "finding_level": "aggregate",
+    "granularity": "source_route",
+    "thema": "NIUS als Gutachten-Veröffentlichungsroute",
+    "unterthema": "BfV-AfD-Gutachten über NIUS-Asset-URL in lokaler Rechtsanalyse referenziert",
+    "art_21_element": "Beweisqualität / Statusachsen",
+    "bverfg_prueffeld": "Quelle -> Originalfassung -> Gerichtsdossier",
+    "akteur": "NIUS / BfV-Gutachtenroute",
+    "akteursebene": "Medienroute",
+    "afd_zurechnung": null,
+    "beweisstufe": "B",
+    "pruefstatus": "geprueft",
+    "source_id": "SRC-UNTERSUCHUNG-BFV-GUTACHTEN-UND-AFD-PARTEIVERBOT-cfd91bede6",
+    "source_path": "dokumente/hauptquellen/untersuchung-bfv-gutachten-und-afd-parteiverbot.pdf",
+    "source_medium": "Rechtsanalyse mit NIUS-Asset-URL in Fußnote",
+    "quellenart": "Analyse / Quellenroute",
+    "original_url": "https://api.nius.de/api/assets/office-hr/64a7c9da-6a9a-409e-9141-16ed0e1e9d80/gutachten-bfv-afd4.pdf?version=0",
+    "exact_fundstelle": "Fußnote 1; lokaler Markdown-Abschnitt um Zeile 140",
+    "relevanzbegruendung": "Belegt eine Veröffentlichungs-/Zugänglichkeitsroute des BfV-Gutachtens; materielle Beweiswirkung liegt beim Gutachten und amtlich/gerichtlich gesicherten Fassungen.",
+    "kommentar": "BELEGT_UND_VERDRAHTET.",
+    "rechtsstatus": "Quellenroute, keine eigene Parteizurechnung",
+    "verbotsgrund_ids": [
+      "VG-06",
+      "VG-10"
+    ],
+    "beweistufe": "B",
+    "afd_zurechnung_detail": {
+      "original": "kontextzahl_keine_afd_tat",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Fachliche Kontextgrenze bleibt zusaetzlich als afd_zurechnung_grenze erhalten; die fachliche Zurechnungskategorie wird nicht geraten.",
+      "added": false,
+      "derived_from": null
+    },
+    "afd_zurechnung_grenze": "keine_automatische_afd_tatzurechnung"
+  },
+  "overlay": {
+    "prior_attribution_review_status": "unresolved",
+    "attribution_review_status": "reviewed_unklar",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "dokumente/hauptquellen/untersuchung-bfv-gutachten-und-afd-parteiverbot.pdf",
+  "proof_excerpt": "RECHTSWISSENSCHAFTLICHE UNTERSUCHUNG der Bedeutung des Gutachtens des Bundesamtes für Verfassungsschutz über die Einstufung der „Alternative für Deutschland“ als gesichert rechtsextremistisch für ein mögliches gegen die Partei gerichtetes Verbotsverfahren Univ.-Prof. Dr. iur. Markus Ogorek, LL.M. (Berkeley), Att. at Law (NY) Direktor des Instituts für Öffentliches Recht und Verwaltungslehre Universität zu Köln, Albertus-Magnus-Platz, 50923 Köln verwaltungslehre.uni-koeln.de Köln, 15. August 2025 Gliederung A. Sachverhalt ............................................................................................................................... 1 B. Rechtliche Würdigung ............................................................................................................... 2 I. Funktion des Verfassungsschutzes .......................................................................................... 2 II. Klassifizierung von Zielobjekten durch den Verfassungsschutz .............................................. 3 1. Einstufungspraxis des BfV .................................................................................................... 3 a) Tatsächliche Anhaltspunkte als Ausgangspunkt ............................................................... 3 b) Verfassungsschutzrechtliche Einstufungskategorien........................................................ 3 2. Öffentlichkeitsarbeit des BfV ................................................................................................. 5 3. Bedeutung und Funktion der Einstufungsgutachten ............................................................ 6 4. Bestrebungen gegen die freiheitliche demokratische Grundordnung .................................. 7 III. Parteiverbot als Ausdruck der wehrhaften Demokratie ........................................................ 8 IV. Rechtliche Maßstäbe im Vergleich: Parteiverbotsverfahren und AfD-Gutachten ................ 9 1. Begriff der freiheitlichen demokratischen Grundordnung ..................................................... 9 a) Grundgesetzliches Begriffsverständnis ............................................................................. 9 aa) Erstmalige Begriffsbestimmung und Fortentwicklung ................................................. 9 bb) Konzentration auf zentrale Grundprinzipien im NPD II-Urteil ................................... 10 (1) Menschenwürde ..................................................................................................... 10 (a) Ethnischer Volksbegriff ...................................................................................... 11 (b) Fremden- und Minderheitenfeindlichkeit ........................................................... 14 (c) Muslim- und Islamfeindlichkeit ........................................................................... 14 (d) Antisemitismus ................................................................................................... 15 (e) Nationalsozialismus ........................................................................................... 15 (2) Demokratie- und Rechtsstaatsprinzip.................................................................... 15 b) Begriffsverständnis im AfD-Gutachten ............................................................................ 16 aa) Orientierung an neuerer Rechtsprechung des BVerfG ............................................. 16 bb) Ethnischer Volksbegriff .............................................................................................. 17 cc) Weitere Einzelmaßstäbe ............................................................................................ 18 2. „Beseitigung“ oder „Beeinträchtigung“ ................................................................................ 18 a) Grundgesetzlicher Maßstab ............................................................................................ 18 b) Vergleichbarer Maßstab im AfD-Gutachten .................................................................... 19 3. Ziele der Partei oder Verhalten ihrer Anhänger .................................................................. 19 a) Grundgesetzlicher Maßstab ............................................................................................ 20 b) Vergleichbarer Maßstab im AfD-Gutachten .................................................................... 21 4. „Darauf Ausgehen“ .................................................................",
+  "handakte_path": null,
+  "handakte_meta": {},
+  "handakte_sha256": null,
+  "profiles": [],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

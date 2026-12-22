@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3f197ba655",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3f197ba655",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29256",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02960-3f197ba655",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02960.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02960.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtsextremismus",
+      "local_proof_sha256": "5e8acea8cf6bc32bf1db85eefb351a6e92030e9080b79a20f6752905b6e064ce",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=451",
+      "catalog_page": 451,
+      "catalog_row_sha256": "fed6665d1dca83205ea5a3eb2103147390afc21c84d026cf9259432380a5eb29",
+      "catalog_quote_sha256": "5e8acea8cf6bc32bf1db85eefb351a6e92030e9080b79a20f6752905b6e064ce",
+      "proof_url": "https://afd-verbot.de/beweise/29256",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3f197ba655",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02960.md",
+    "handakte": "29256",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "261a0e2854f2df30b32cda973e2cd7fc75af0d7268c63a8060bc1b601e409f7e",
+    "proof_block_sha256": "967174adda9699fead6a9fd01d6303ac234d1da2e0ca5f200561e0ea4ebf629c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02960.md",
+  "proof_excerpt": "Handakte 29256 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Den Deutschen wird in Chemnitz, wie anderswo, ihr täglicher friedlicher Lebensraum genommen.“ [...] „Duisburg, Berlin, Köln, Chemnitz: überall No-go Areas.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29256.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29256 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Den Deutschen wird in Chemnitz, wie anderswo, ihr täglicher friedlicher Lebensraum genommen.“ ...“",
+    "url": "https://afd-verbot.de/beweise/29256",
+    "og:title": "AfD-Akten: Beweis #29256 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Den Deutschen wird in Chemnitz, wie anderswo, ihr täglicher friedlicher Lebensraum genommen.“ ...“"
+  },
+  "handakte_sha256": "0215dac864c23ac0ed30863adb19663db7a3eedf6288c4611b9cc38d5c1fb70e",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

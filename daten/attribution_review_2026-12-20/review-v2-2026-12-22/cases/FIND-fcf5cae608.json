@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fcf5cae608",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fcf5cae608",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93183",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02550-fcf5cae608",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02550.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fcf5cae608",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02550.md",
+    "handakte": "93183",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f79fe6892411b0a1220c0f22fb6ca8ae70afc0fffeb39474ebc53f4e9d65071c",
+    "proof_block_sha256": "468c0f9fddf8cbf912c80c4dd6c561a9c6404b31355cdc336bfb8bde66129b54",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02550.md",
+  "proof_excerpt": "Handakte 93183 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Union deutscher Islamistenversteher und der arabisch- afrikanischen Ersetzungsmigration will nun nach Medienberichten ihr Programm ändern und mit der ‘Merkel-Ära‘ nichts mehr zu tun haben? Das Sammelbecken der Grauen Wölfe macht sich wieder lächerlich, denn das Original, das seit 10 Jahren vor der Islamisierung warnt, ist die Alternative für Deutschland - und genau diese wird auch gewählt.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93183.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93183 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Die Union deutscher Islamistenversteher und der arabisch-afrikanischen Ersetzungsmigration will n...“",
+    "url": "https://afd-verbot.de/beweise/93183",
+    "og:title": "AfD-Akten: Beweis #93183 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Die Union deutscher Islamistenversteher und der arabisch-afrikanischen Ersetzungsmigration will n...“"
+  },
+  "handakte_sha256": "b29aee5da93c4943ed8fd2262f597eff028ff03e469b9e044f5cc51642445fb5",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

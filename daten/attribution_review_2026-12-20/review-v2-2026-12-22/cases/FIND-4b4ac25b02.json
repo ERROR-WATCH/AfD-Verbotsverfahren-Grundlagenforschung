@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4b4ac25b02",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4b4ac25b02",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98178",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Glorifizierung der NS-Verbrechen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02838-4b4ac25b02",
+    "source_medium": "Rede auf Demonstration in Gera, Artikel in: taz",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02838.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Glorifizierung der NS-Verbrechen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4b4ac25b02",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02838.md",
+    "handakte": "98178",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cb00ad5794b70219f5659bfc3d3b9b11d36e561f184d8fa01e2920f9cc8a0bb5",
+    "proof_block_sha256": "8d4c257f840ff808a2c7f06d5496a31a36588221c9b4186bf8b14399a0051613",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02838.md",
+  "proof_excerpt": "Handakte 98178 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Glorifizierung der NS-Verbrechen, Rechtsextremismus. Beweisstück „Gera ist heute der Anfang von etwas Neuem, wir sind die Ersten von morgen.“ Quelle: Rede auf Demonstration in Gera, Artikel in: taz Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98178.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98178 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Gera ist heute der Anfang von etwas Neuem, wir sind die Ersten von morgen.“",
+    "url": "https://afd-verbot.de/beweise/98178",
+    "og:title": "AfD-Akten: Beweis #98178 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Gera ist heute der Anfang von etwas Neuem, wir sind die Ersten von morgen.“"
+  },
+  "handakte_sha256": "af16705836e766a90e5457a47596b8c2234886d625d8be12aa6104c4e8f36506",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

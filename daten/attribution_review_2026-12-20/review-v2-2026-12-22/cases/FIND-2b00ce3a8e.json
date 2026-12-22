@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2b00ce3a8e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2b00ce3a8e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81423",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03544-2b00ce3a8e",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03544.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2b00ce3a8e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03544.md",
+    "handakte": "81423",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3d3b2af66b3c4cbcb8d12534814acd748b558774b2ec4b27a7463e6ff6fe819b",
+    "proof_block_sha256": "c3f332cc4cc9cd4ded76079d44bade541f2a4b221eb54b9de1d05939a37ea626",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03544.md",
+  "proof_excerpt": "Handakte 81423 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Doch genau das ist es, was diese Politiker so unfassbar heuchlerisch erscheinen lässt: Für die Opfer alltäglicher, vor allem migrantischer Gewalt haben diese Leute, wenn überhaupt, ein paar empathielose Textbausteine übrig. Aber wenn es unter den unzähligen Angriffen gegen vor allem AfD-Politiker jemanden aus ihren eigenen Reihen trifft (was zu verurteilen ist), dann gibt es Sondersitzungen und Demonstrationen. So verhalten sich keine Demokraten, sondern eine vom Volk losgekoppelte Parlamentsoligarchie, die sich schlussendlich nur dann betroffen fühlt, wenn es denn auch wirklich mal sie persönlich trifft. Das hat mit Volksherrschaft und Repräsentation nichts zu tun.“ Quelle: X.com Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81423.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81423 | René Springer",
+    "description": "René Springer sagte: „Doch genau das ist es, was diese Politiker so unfassbar heuchlerisch erscheinen lässt: Für die ...“",
+    "url": "https://afd-verbot.de/beweise/81423",
+    "og:title": "AfD-Akten: Beweis #81423 | René Springer",
+    "og:description": "René Springer sagte: „Doch genau das ist es, was diese Politiker so unfassbar heuchlerisch erscheinen lässt: Für die ...“"
+  },
+  "handakte_sha256": "a729fd800fd6d6b226f828acd65cce0bcbb7699e1c5cd1eed898c64304f36a5d",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

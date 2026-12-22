@@ -81,7 +81,7 @@
           "minLength": 1
         },
         "mapping_status": {
-          "enum": ["exact", "exact_label", "reviewed_alias", "unresolved"]
+          "enum": ["exact", "exact_label", "reviewed_alias", "reviewed", "unresolved"]
         },
         "reason": {
           "type": "string",

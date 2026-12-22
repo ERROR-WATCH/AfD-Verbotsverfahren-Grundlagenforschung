@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e2ad5ceb64",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Harlaß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e2ad5ceb64",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81174",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": ".",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01919-e2ad5ceb64",
+    "source_medium": "Artikel in: Tag24",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01919.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": ".",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e2ad5ceb64",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01919.md",
+    "handakte": "81174",
+    "recovered_actor_label": "Andreas Harlaß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.05.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "96be9426f69adbb0faa067e802e0ba5cb14775292d656e1f38030892cd7087e0",
+    "proof_block_sha256": "e7db26a9cf12fcfc3020dc23c1fa64736ef3fc428460400816ac2eca09d76050",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01919.md",
+  "proof_excerpt": "Handakte 81174 In der Sache gegen Andreas Harlaß wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.05.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: . Beweisstück „Flüsse und Meere werden weltweit mit Plastikmüll aus Afrika, Arabien, Indien etc. biologisch ausgelöscht und deutsche Altparteien (CDU, Grüne) roden und versiegeln die deutschen Wälder für Windmühlen ohne Speicherkapazität. Wir importieren frauenfeindliche, kindersexuellaffine und naturfeindliche Menschheit massenweise, füttern sie auf Kosten unserer Rentner und fühlen uns als gute Menschen.“ Quelle: Artikel in: Tag24 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81174.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81174 | Andreas Harlaß",
+    "description": "Andreas Harlaß sagte: „Flüsse und Meere werden weltweit mit Plastikmüll aus Afrika, Arabien, Indien etc. biologisch au...“",
+    "url": "https://afd-verbot.de/beweise/81174",
+    "og:title": "AfD-Akten: Beweis #81174 | Andreas Harlaß",
+    "og:description": "Andreas Harlaß sagte: „Flüsse und Meere werden weltweit mit Plastikmüll aus Afrika, Arabien, Indien etc. biologisch au...“"
+  },
+  "handakte_sha256": "19ea1713fb2580f8567a5e2b939c4becc0c95eae5601d42270a9319d36789d4c",
+  "profiles": [
+    {
+      "slug": "andreas-harlass",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Harlaß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Harlaß belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-harlass",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Harlaß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Harlaß belegen."
+      },
+      "fields": {
+        "Name": "Andreas Harlaß",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3e28f581da82ab2e252b1568291bd752fb75bbfbc3a04ec22f3552394b55f2aa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

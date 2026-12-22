@@ -1,0 +1,138 @@
+{
+  "finding_id": "FIND-55b6058faa",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 409",
+    "finding_id": "FIND-55b6058faa",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47408",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01080-55b6058faa",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 409 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01080.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01080.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "105c1863f17a0416e214b3395e55c6a339f1ffdcaefad5df47be9edb0ea6ad31",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=504",
+      "catalog_page": 504,
+      "catalog_row_sha256": "f02270200ae2d8e3d2b06920a036e656effdfacd3eb67ea7b871e04a5c2d8a95",
+      "catalog_quote_sha256": "105c1863f17a0416e214b3395e55c6a339f1ffdcaefad5df47be9edb0ea6ad31",
+      "proof_url": "https://afd-verbot.de/beweise/47408",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-55b6058faa",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01080.md",
+    "handakte": "47408",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "4217742615b365ccb3bf70dcfe56cd7b7ed59f6580e3c2a9282d87d207c53a3a",
+    "proof_block_sha256": "a8cd56e33dcc850dadcc1ebd76950197ae6881bb04ab67fa22c26aa1978731c5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01080.md",
+  "proof_excerpt": "Handakte 47408 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „wir haben ja nun auch in den Wahlen gezeigt, dass, wo übrigens dieser Abschiebesong Teil auch der Kampagne unserer Jugendorganisation war, dass wir damit einen deutlichen Wählerzuwachs erzielen konnten. Und wenn ich so mit den Menschen spreche, am Rande von Wahlveranstaltungen, am Rande von Bürgerdialogen, dann ist es genau, was die Leute wollen. Sie wollen Ordnung haben. Sie wollen, dass das Migrationschaos beendet wird. Und sie wollen, dass abgeschoben wird. [...] Wir reden hier von der Jugendorganisation der AfD. Diese Jugendkultur hat eben eigene Mittel und Wege, um Wähler anzusprechen. Und wenn wir sehen, dass heute ein so großer Teil der Jungwähler sich für die AfD entscheidet, hat das ja offenbar auch gut funktioniert.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 409 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47408.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47408 | René Springer",
+    "description": "René Springer sagte: „wir haben ja nun auch in den Wahlen gezeigt, dass, wo übrigens dieser Abschiebesong Teil auch de...“",
+    "url": "https://afd-verbot.de/beweise/47408",
+    "og:title": "AfD-Akten: Beweis #47408 | René Springer",
+    "og:description": "René Springer sagte: „wir haben ja nun auch in den Wahlen gezeigt, dass, wo übrigens dieser Abschiebesong Teil auch de...“"
+  },
+  "handakte_sha256": "b731ec3a9ff02f8f96544327eee61fa3ea8f67616a612a0a8a2ca691971b836b",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 409,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 18,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0409.txt",
+      "image_path": null,
+      "text_sha256": "26c31f50b3821078e92e2f3e12a06fb1f8517ac3def281f57c2b654d2ab4eb8c",
+      "image_sha256": "260f29253d7b2f5c6bb6013f8a15c18ea901d5eebf64fda3ec5f3518b8b83973",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 410,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 19,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0410.txt",
+      "image_path": null,
+      "text_sha256": "cf06c8eb7a7301de8e6ab9efcafce7abf7bb2ff183e65471efa884bde391f154",
+      "image_sha256": "44b0597b877c15ea9743d0f4a8c0dc20c392d2844b3b5367124a8b3564114b2a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

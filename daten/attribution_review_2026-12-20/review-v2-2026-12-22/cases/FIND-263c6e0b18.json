@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-263c6e0b18",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Joachim Schneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 87",
+    "finding_id": "FIND-263c6e0b18",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61829",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03374-263c6e0b18",
+    "source_medium": "Gutachten 2, S. 87, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03374.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-263c6e0b18",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03374.md",
+    "handakte": "61829",
+    "recovered_actor_label": "Joachim Schneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.07.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "06b9ffa509641aa3b7781748acb20e4b6c11190823d987bc016de1d17aaf171c",
+    "proof_block_sha256": "86e2a93cc9c953399568695a2f01076ff0f786b8f9489213c76d075955339116",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03374.md",
+  "proof_excerpt": "Handakte 61829 In der Sache gegen Joachim Schneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.07.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als Deutschland, um zu erahnen, was auf uns zukommt.“ Quelle: Gutachten 2, S. 87, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61829.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61829 | Joachim Schneider",
+    "description": "Joachim Schneider sagte: „Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als ...“",
+    "url": "https://afd-verbot.de/beweise/61829",
+    "og:title": "AfD-Akten: Beweis #61829 | Joachim Schneider",
+    "og:description": "Joachim Schneider sagte: „Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als ...“"
+  },
+  "handakte_sha256": "e9e2297c515a6fb529b561d3e8e814e154185c85aed74d9806066830bdd8b957",
+  "profiles": [
+    {
+      "slug": "joachim-schneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Joachim Schneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Schneider belegen.",
+        "url": "https://afd-verbot.de/personen/joachim-schneider",
+        "og:title": "AfD-Verbot: Beweise gegen Joachim Schneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Joachim Schneider belegen."
+      },
+      "fields": {
+        "Name": "Joachim Schneider",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "eb8ba7d809e7175658ee20fc336c30651e0e9597d6a698bd4071bb7028937c7a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als Deutschland, um zu erahnen, was auf uns zukommt.“ (G",
+      "context": "n“:\n\n\n590\n„Wir ‚Biodeutsche‘ mit zwei deutschen Eltern und vier deutschen Großeltern müssen hierfür sorgen. [...] Und wir wissen, [...] Dass aus der von uns hervorgerufenen Welle eine mächtige Flut werden wird, wie all diese linksgrünen Ideologen, die nichts anderes im Sinne haben als Deutschland als Nation und die Deutschen als Volk endgültig auszulöschen, hinwegfegen und unseren Zielen zum Sieg verhelfen wird. Dafür arbeiten wir, dafür kämpfen wir dafür führen wir unseren Wahlkampf. Deutschland den Deutschen und alles für unser geliebtes Deutschland.“ (Gutachten I, S. 137, 24. April 2017)\n\n\n591\nDiese Äußerungen führten zu einer Rüge Webers durch die Klägerin, nicht jedoch durch den Flügel. Weber selbst hat nach öffentlicher Kritik die betreffenden Passagen aus dem Facebook-Beitrag gestrichen.\n\n\n592\nDie Parole „Deutschland den Deutschen“ verwendete auch Benjamin Nolte am 22. Juni 2017 (Belegsammlung I Bl. 2618).\n\n\n593\nThorsten Weiß, Koordinator des Flügels in Berlin, griff ebenfalls den „Volkstod“-Vorwurf auf:\n\n\n594\n„2050 soll es kein erkennbares deutsches Volk mehr geben. Regierung plant den Volkstod!“ (Belegsammlung I Bl. 2787, 2. Februar 2018).\n\n\n595\nThorsten Weiß griff in einer Rede am 1. Mai 2019 den „Umvolkungs“-Vorwurf auf,\n\n\n596\n„Das Ziel des linken Gesinnungsblocks ist es eindeutig: [...] Die wollen die Umvolkung [...] Liebe Freunde, ich glaube ihr seid mit mir einig, wenn ich sage, dass ist keine Zukunft von Europa, sondern dass es das Eingeständnis vollständiger geistiger und kultureller Degeneration.“ (Belegsammlung II Bl. 2300, 2302)\n\n\n597\nund am 18. Oktober 2019 sprach er vom „Großen Austausch“ (Belegsammlung II Bl. 2313).\n\n\n598\nDer damalige Obmann des Flügels in Schleswig-Holstein, Joachim Schneider, verwendete ebenfalls den „Umvolkungs“-Vorwurf:\n\n\n599\n„Manchmal hilft es in andere Länder zu schauen, die bei der Umvolkung schon viel weiter sind als Deutschland, um zu erahnen, was auf uns zukommt.“ (Gutachten II, S. 87, 25. Juli 2019)\n\n\n600\nAnhaltspunkte für verfassungsfeindliche Bestrebungen ergeben sich darüber hinaus insbesondere aus Äußerungen von Björn Höcke, der Mitbegründer des Flügels und Fraktionsvorsitzender und (einer der) Sprecher des thüringischen Landesverbandes der Klägerin ist.\n\n\n601\nDas VG Meiningen hat in einem Eilbeschluss vom 26. September 2019 die Bezeichnung Höckes als Faschist als von der Meinungsfreiheit gedeckt angesehen, weil sie auf einer überprüfbaren Tatsachengrundlage beruhe:\n\n\n602\n„Auch durch eine Reihe von Sozialwissenschaftlern und Historikern werde eine offene Übernahme von faschistischen, rassistischen, antisemitischen und geschichtsrevisionistischen Aussagen des deutschen Nationalsozialismus festgestellt. Im Juli 2018 sei sein Buch mit dem Titel „Nie zweimal in denselben Fluss“ im Manuscriptum-Verlag erschienen. Es handele sich um ein rund dreihundert-seitiges Interview. Dieses Buch bestätige insgesamt eine faschistische Agenda des Herrn Höcke. Nach seiner Auffassung sei letztlich ein neuer Führer erforderlich. Teile der Bevölkerung sollten ausgeschlossen werden, insbesondere Migranten. In rassistischer Diktion wettere er gegen den angeblich „bevorstehenden Volkstod durch den Bevölkerungsaustausch“. Gegenüber Andersdenkenden gelte: „Brandige Glieder können nicht mit Lavendelwasser kuriert werden, wusste schon Hegel“. Bezogen auf die von ihm angestrebte Umwälzung stelle er fest, dass „wir leider ein paar Volksteile verlieren werden, die zu schwach oder nicht willens sind“ mitzumachen. Er denke an einen „Aderlass“. Diejenigen Deutschen, die seinen politischen Zielen nicht zustimmten, würden aus seinem Deutschland ausgeschlossen werden. Er trete für die Reinigung Deutschlands ein. Mit starkem Besen sollten eine „feste Hand“ und ein „",
+      "dossier_pinpoint": "Gutachten 2, S. 87, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

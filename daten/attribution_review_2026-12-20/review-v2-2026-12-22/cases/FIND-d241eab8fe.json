@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d241eab8fe",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d241eab8fe",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47033",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02441-d241eab8fe",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02441.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d241eab8fe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02441.md",
+    "handakte": "47033",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "378bf469e1ce5325f230d517b44701a52c13309dc31104aa6bb8b8110c8d8d87",
+    "proof_block_sha256": "5aefc5f1695cf51a59f545fcf834d4c0f8b8c6680bf3e0a231cf0fd819757f67",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02441.md",
+  "proof_excerpt": "Handakte 47033 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Frau Ministerin, es ist eigentlich ganz einfach: Wenn der Wohnungsbedarf höher ist als angenommen, dann muss in Zukunft gelten: Deutschland hat Eigenbedarf.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47033.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47033 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Frau Ministerin, es ist eigentlich ganz einfach: Wenn der Wohnungsbedarf höher ist als angenomme...“",
+    "url": "https://afd-verbot.de/beweise/47033",
+    "og:title": "AfD-Akten: Beweis #47033 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Frau Ministerin, es ist eigentlich ganz einfach: Wenn der Wohnungsbedarf höher ist als angenomme...“"
+  },
+  "handakte_sha256": "ab826478cfa87d64393019a568bcb1d060169d12188ad1921b4bf66b6096e79a",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

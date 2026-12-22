@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-ea585d9e3b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Weyel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ea585d9e3b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58302",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen und Schwerwiegender Angriff auf die Pressefreiheit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03010-ea585d9e3b",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03010.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03010.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen, Schwerwiegender Angriff auf die Pressefreiheit",
+      "local_proof_sha256": "73f16f2fe0b6f0845e98d1556a23187739acb1c0270cc807a09a9c2eaac177f3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=456",
+      "catalog_page": 456,
+      "catalog_row_sha256": "c37c454b45bc3b2abe00b23f687801921fbc2af40707e67d01bb25c9a098c889",
+      "catalog_quote_sha256": "73f16f2fe0b6f0845e98d1556a23187739acb1c0270cc807a09a9c2eaac177f3",
+      "proof_url": "https://afd-verbot.de/beweise/58302",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ea585d9e3b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03010.md",
+    "handakte": "58302",
+    "recovered_actor_label": "Harald Weyel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "1d8b7078945538e0ed71f40b494937d72f41434650611aab134d59e5452757e7",
+    "proof_block_sha256": "819c4d4cc15999473ee1c8f0202f974d85454f2f1f3bb4619893778c1907c737",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03010.md",
+  "proof_excerpt": "Handakte 58302 In der Sache gegen Harald Weyel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen, Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Dieser Haushalt ist ein Produkt einer durch die Regierung ausgelösten Massenpsychose, der sie nunmehr selbst zum Opfer gefallen ist. [...] Er ist ein Experiment am Menschen, ein Experiment, dessen Notwendigkeit mit ebenso irreführenden wie irrelevanten Coronastatistiken begründet wird. [...] Warum können Sie seelenruhig einen solchen Haushalt einbringen und müssen außer dieser Debatte kaum Kritik fürchten? Weil die Massenhysterie alle Jahre wieder durchexerziert wird und mit dem diesjährigen Neutronenbombenthema Corona nur auf neue Spitzen getrieben wird. Die Angst wird durch geradezu irre Fallzahlkonstruktionen jenseits relevanter Hospitalisierungs- und Sterblichkeitsraten erzeugt, die in einer 24-Stunden-Bepeitschung durch Staatsmedien und gekaufte Privatmedien in die Köpfe der Wähler eingehämmert werden. Die Brechung des freien Volkswillens durch Informationsunterdrückung und mittelalterliche Endzeitszenarios erleichtert aber auch ungemein die Ausrufung eines neuen Staatsziels, nämlich die Massenimpfung nach Lobbygusto.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58302.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58302 | Harald Weyel",
+    "description": "Harald Weyel sagte: „Dieser Haushalt ist ein Produkt einer durch die Regierung ausgelösten Massenpsychose, der sie nu...“",
+    "url": "https://afd-verbot.de/beweise/58302",
+    "og:title": "AfD-Akten: Beweis #58302 | Harald Weyel",
+    "og:description": "Harald Weyel sagte: „Dieser Haushalt ist ein Produkt einer durch die Regierung ausgelösten Massenpsychose, der sie nu...“"
+  },
+  "handakte_sha256": "a93d2e4d58e4a749d1f0fcad210e95a66e85de91f36865a0ae6dc35cb2fcc7ec",
+  "profiles": [
+    {
+      "slug": "harald-weyel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen.",
+        "url": "https://afd-verbot.de/personen/harald-weyel",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen."
+      },
+      "fields": {
+        "Name": "Harald Weyel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "02c2c362c2a6df38868ade994da1732cd8768286dad64e76e4700323e0575dab",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

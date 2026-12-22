@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-045a71b80c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 130",
+    "finding_id": "FIND-045a71b80c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16219",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03108-045a71b80c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 130",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03108.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-045a71b80c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03108.md",
+    "handakte": "16219",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.06.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a9f0ab727447bb382745c580f1c9c78745a7d7a27605e53fb795074c8de099de",
+    "proof_block_sha256": "2e092e7e2d61eceddb483ff65c84f86a25aad669c8a5859c38d75954b8d32020",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03108.md",
+  "proof_excerpt": "Handakte 16219 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.06.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Das Deutsche Volk als ethnische und kulturelle Gemeinschaft ist nicht verhandelbar. Punkt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 130",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16219.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16219 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Das Deutsche Volk als ethnische und kulturelle Gemeinschaft ist nicht verhandelbar. Punkt.“",
+    "url": "https://afd-verbot.de/beweise/16219",
+    "og:title": "AfD-Akten: Beweis #16219 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Das Deutsche Volk als ethnische und kulturelle Gemeinschaft ist nicht verhandelbar. Punkt.“"
+  },
+  "handakte_sha256": "244c017430fdb0de16a46ce064cb1aeafc997eda1d9459d429e0b1f7c0ca962a",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 130,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 39,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0130.txt",
+      "image_path": null,
+      "text_sha256": "d46557071ac28106ad438395d56192493b82eaf3d2f734e271c961e97f1e8a57",
+      "image_sha256": "8283ee765b322dbe43290dfbbe5cb1da9f0cbe12cda2bca2a4d96fd28bc2d26e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

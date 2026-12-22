@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-f200abd3ad",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 599",
+    "finding_id": "FIND-f200abd3ad",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97097",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00996-f200abd3ad",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 599",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00996.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f200abd3ad",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00996.md",
+    "handakte": "97097",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/26/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9ab5788f97e9e5ef02c6ae802677dce54b82071b8d92bcad7777fe0b9fc1e603",
+    "proof_block_sha256": "20a9bffc6c38ca87a7353467275dabb33a61cc16400d086b1a3eea210dad526d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00996.md",
+  "proof_excerpt": "Handakte 97097 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/26/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Das erste und wichtigste Problem in Deutschland ist der Eigennutz, die überall vorhandene Ignoranz und Dummheit der Politiker der 'Neuen Einheitspartei Deutschlands (NED)'.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 599",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97097.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97097 | Martin Renner",
+    "description": "Martin Renner sagte: „Das erste und wichtigste Problem in Deutschland ist der Eigennutz, die überall vorhandene Ignora...“",
+    "url": "https://afd-verbot.de/beweise/97097",
+    "og:title": "AfD-Akten: Beweis #97097 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Das erste und wichtigste Problem in Deutschland ist der Eigennutz, die überall vorhandene Ignora...“"
+  },
+  "handakte_sha256": "7049e29b0bf98428e9dd879def5257ac0a992a217ad689a702c736db840681af",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 599,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 100,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0599.txt",
+      "image_path": null,
+      "text_sha256": "76a4432f743fbbb749c7b2bfc087ad4ed9c346ce3bdc76c0c162ffca42ed5390",
+      "image_sha256": "42f9f051a517b5f659a0197bc8721d724c77b56bb5d82203ee7b918c13d2b0a1",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

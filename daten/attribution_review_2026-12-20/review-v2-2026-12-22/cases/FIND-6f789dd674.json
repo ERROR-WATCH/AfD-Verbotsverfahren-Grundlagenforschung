@@ -1,0 +1,123 @@
+{
+  "finding_id": "FIND-6f789dd674",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 346",
+    "finding_id": "FIND-6f789dd674",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68878",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01060-6f789dd674",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 346 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01060.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6f789dd674",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01060.md",
+    "handakte": "68878",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.03.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5e72a1b174b55c9e0e82b8b384ec60a09aca7a5541b9c59d038f654ff83e7e43",
+    "proof_block_sha256": "106be55f94ef03fab82d5cd597a6c56d03413d10b0ddf5a1bf476315096e0ea2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01060.md",
+  "proof_excerpt": "Handakte 68878 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.03.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Fachkräfte kommen nicht mit dem Schlauchboot, zerlegen keine Innenstädte, vergewaltigen keine Frauen und kassieren kein Bürgergeld. Echte Fachkräfte verlassen Deutschland jedes Jahr. Zu Tausenden!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 346 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68878.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68878 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Fachkräfte kommen nicht mit dem Schlauchboot, zerlegen keine Innenstädte, vergewaltigen keine F...“",
+    "url": "https://afd-verbot.de/beweise/68878",
+    "og:title": "AfD-Akten: Beweis #68878 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Fachkräfte kommen nicht mit dem Schlauchboot, zerlegen keine Innenstädte, vergewaltigen keine F...“"
+  },
+  "handakte_sha256": "ae2afa6b466dbc54951c4999cf7f55fc6a019731262f10d6014da103fcd326c3",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 346,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 55,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0346.txt",
+      "image_path": null,
+      "text_sha256": "9a5f51c9624651756dce35c8432c2f7a48bbfd5c49d27f1f1733549796a58824",
+      "image_sha256": "7f9957f6fd8d61a62f66079a6f8ecb47ab21bf498f0ae073e7b492f096fdf08f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 347,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 56,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0347.txt",
+      "image_path": null,
+      "text_sha256": "5c9d0e4312ba3a8819fa68cb557d52a2fe41d12e95063ef12b80ac7ecfe92685",
+      "image_sha256": "c8ea27897fcf4eef081c50fabed7c93b49d8070921df715039b4abf9dee0b9cd",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

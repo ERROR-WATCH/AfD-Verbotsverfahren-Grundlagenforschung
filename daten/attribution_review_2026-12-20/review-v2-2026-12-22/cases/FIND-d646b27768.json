@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d646b27768",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d646b27768",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12522",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Homophobie, Transphobie.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03485-d646b27768",
+    "source_medium": "Rede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03485.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Homophobie, Transphobie.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d646b27768",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03485.md",
+    "handakte": "12522",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.06.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e30122356035edf54f4d577ac9dd430a2976bf22901d69576439898d4afb68f6",
+    "proof_block_sha256": "ce675eed0f019c59a68f44c5c29854ddbb2ccb93206903148a963c0011cf19bc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03485.md",
+  "proof_excerpt": "Handakte 12522 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.06.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Homophobie, Transphobie. Beweisstück „Wenn ein Bildungsminister sich während einer Ausschusssitzung am Christopher Streetday Sorgen macht, nicht rechtzeitig zur Huldigungsfeier vor der Regenbogenfahne erscheinen zu können, sich der selbe Bildungsminister aber weigert, einen AfD-Antrag umzusetzen, der fordert, vor jeder Schule die Nationalflagge zu hissen, dann wissen wir, dass wir in diesem letzten Stadium des kulturellen Niedergangs angekommen sind.“ Quelle: Rede",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12522.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12522 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Wenn ein Bildungsminister sich während einer Ausschusssitzung am Christopher Streetday Sorgen ma...“",
+    "url": "https://afd-verbot.de/beweise/12522",
+    "og:title": "AfD-Akten: Beweis #12522 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Wenn ein Bildungsminister sich während einer Ausschusssitzung am Christopher Streetday Sorgen ma...“"
+  },
+  "handakte_sha256": "4a75c1dc54bd40c290651da5a4293a363e95511428410cba4bb2250207ff4731",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

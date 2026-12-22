@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c82feb1697",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernd Baumann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c82feb1697",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30441",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Sexismus, Homophobie, Transphobie und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02761-c82feb1697",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02761.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02761.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Sexismus, Homophobie, Transphobie, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "6a29790f4093cf267db7bfa9d66fbceed664daa7e1b61adb4841f9dd26e7893d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=431",
+      "catalog_page": 431,
+      "catalog_row_sha256": "6fd81253d332ed08784ebfb76d15ca79c4e42e704350c591e1d7a0b5043c410a",
+      "catalog_quote_sha256": "6a29790f4093cf267db7bfa9d66fbceed664daa7e1b61adb4841f9dd26e7893d",
+      "proof_url": "https://afd-verbot.de/beweise/30441",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c82feb1697",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02761.md",
+    "handakte": "30441",
+    "recovered_actor_label": "Bernd Baumann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "bdd0728e25a810a7be4bcd240fe49b477c09b14d04ff95431d74119d6dd59aa9",
+    "proof_block_sha256": "042c65cd5cf555e7172e7a89521791468d9763c1b6a68f70b205fe8da7b83de0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02761.md",
+  "proof_excerpt": "Handakte 30441 In der Sache gegen Bernd Baumann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Sexismus, Homophobie, Transphobie, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Worauf zielen dann aber Ihre Anträge in Sachen Gender-Gaga, Transsexuelle, Homosexuelle, Migranten, People of Color, Black Lives Matter usw.? Hinter allem steht die neue Identitätspolitik der Linksgrünen: Klassische, tief bewährte, tief verinnerlichte Identitäten wollen Sie auflösen - allen voran die nationale Identität, vor allem die der Deutschen. Die Nation, unsere Heimat, das über Jahrhunderte gewachsene Zusammengehörigkeitsgefühl sollen aufgelöst und ersetzt werden durch eine neues, wirres Babylon, ein Flickwerk aus grellen Minderheitsidentitäten und einem großen, irren Regenbogenfahnenwerk.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30441.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30441 | Bernd Baumann",
+    "description": "Bernd Baumann sagte: „Worauf zielen dann aber Ihre Anträge in Sachen Gender-Gaga, Transsexuelle, Homosexuelle, Migrant...“",
+    "url": "https://afd-verbot.de/beweise/30441",
+    "og:title": "AfD-Akten: Beweis #30441 | Bernd Baumann",
+    "og:description": "Bernd Baumann sagte: „Worauf zielen dann aber Ihre Anträge in Sachen Gender-Gaga, Transsexuelle, Homosexuelle, Migrant...“"
+  },
+  "handakte_sha256": "6359dba85f09fbbe5c1ff93224c9384ad3a6f2c38848612ca78a0a51f5c81164",
+  "profiles": [
+    {
+      "slug": "bernd-baumann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernd Baumann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Baumann belegen.",
+        "url": "https://afd-verbot.de/personen/bernd-baumann",
+        "og:title": "AfD-Verbot: Beweise gegen Bernd Baumann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Baumann belegen."
+      },
+      "fields": {
+        "Name": "Bernd Baumann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "fa883583a74679f66a50370f15aee72dc6f6ca510bb27cbb2318be8ae837b310",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

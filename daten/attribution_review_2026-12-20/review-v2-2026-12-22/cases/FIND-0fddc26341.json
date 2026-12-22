@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0fddc26341",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hess",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0fddc26341",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50428",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02477-0fddc26341",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02477.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0fddc26341",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02477.md",
+    "handakte": "50428",
+    "recovered_actor_label": "Martin Hess",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.02.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "434b6d12fbb94fb26ada5d24ce7d32e9fe2baf973511ac4b8fda267097c03471",
+    "proof_block_sha256": "35379049a6b7aa152ab2d2941f2bce2f9f8ca0358141862cad9e796a666c7533",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02477.md",
+  "proof_excerpt": "Handakte 50428 In der Sache gegen Martin Hess wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.02.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte. Beweisstück „Jeder, der Asyl begehrt und aus einem sicheren europäischen Land oder ohne Ausweispapiere in unser Land einreisen will, muss zukünftig, so wie es unsere Gesetze vorsehen, draußen bleiben. Es darf nur noch eine Obergrenze für illegale Migration geben, und die liegt genau bei null.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50428.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50428 | Martin Hess",
+    "description": "Martin Hess sagte: „Jeder, der Asyl begehrt und aus einem sicheren europäischen Land oder ohne Ausweispapiere in uns...“",
+    "url": "https://afd-verbot.de/beweise/50428",
+    "og:title": "AfD-Akten: Beweis #50428 | Martin Hess",
+    "og:description": "Martin Hess sagte: „Jeder, der Asyl begehrt und aus einem sicheren europäischen Land oder ohne Ausweispapiere in uns...“"
+  },
+  "handakte_sha256": "87d1bff068a2f69545f1c7e9af06f31a6ada4c44c11b6b9ef657668612434594",
+  "profiles": [
+    {
+      "slug": "martin-hess",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hess",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen."
+      },
+      "fields": {
+        "Name": "Martin Hess",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8bfdd26fc788a0aaeb0648256d55a329cfdfe8e09f43a2140d7dfd439d894c20",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

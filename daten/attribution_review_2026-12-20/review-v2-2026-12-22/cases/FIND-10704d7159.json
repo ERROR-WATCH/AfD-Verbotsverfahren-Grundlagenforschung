@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-10704d7159",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hansjörg Müller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-10704d7159",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55863",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01695-10704d7159",
+    "source_medium": "Rede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01695.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-10704d7159",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01695.md",
+    "handakte": "55863",
+    "recovered_actor_label": "Hansjörg Müller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.08.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cc107b83ca5b91b24ba3c3bbaf0c6c948a80c531ac50f30448bb7b7a42bf5531",
+    "proof_block_sha256": "f6e9fd6cc4e8716594518d5bf798d13ec7949b06f2a823caebc32b0784e33a34",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01695.md",
+  "proof_excerpt": "Handakte 55863 In der Sache gegen Hansjörg Müller wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.08.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Zuerst müssen wir schließen für Deutschland einen Friedensvertrag! [Publikum stimmt mit ein]. Genauso schaut‘s aus. [Applaus] Weil das Kriegsende inzwischen 75 Jahre zurückliegt [...] hat unser Land inzwischen Recht, haben wir Menschen ein Recht, ein Menschenrecht auf einen Friedensvertrag, auf Augenhöhe abgeschlossen mit den allierten Siegern. Nicht unterwürfig, sondern auf Augenhöhe abgeschlossen mit den Siegern.“ Quelle: Rede",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55863.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55863 | Hansjörg Müller",
+    "description": "Hansjörg Müller sagte: „Zuerst müssen wir schließen für Deutschland einen Friedensvertrag! [Publikum stimmt mit ein]. ...“",
+    "url": "https://afd-verbot.de/beweise/55863",
+    "og:title": "AfD-Akten: Beweis #55863 | Hansjörg Müller",
+    "og:description": "Hansjörg Müller sagte: „Zuerst müssen wir schließen für Deutschland einen Friedensvertrag! [Publikum stimmt mit ein]. ...“"
+  },
+  "handakte_sha256": "9b6d36dfacaffc4f1d34fb4c9816f0796a7ef61e04ea1c17b3e48f8b090ca9f1",
+  "profiles": [
+    {
+      "slug": "hansjoerg-mueller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen.",
+        "url": "https://afd-verbot.de/personen/hansjoerg-mueller",
+        "og:title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen."
+      },
+      "fields": {
+        "Name": "Hansjörg Müller",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "42629fac7dd4822502c6a46ab93d4c9de7483ea5b5116cc6c79bcd968d291668",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

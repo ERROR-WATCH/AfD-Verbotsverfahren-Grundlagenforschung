@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-875e17a790",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 56",
+    "finding_id": "FIND-875e17a790",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57262",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02330-875e17a790",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 56",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02330.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02330.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "262b4e41d9dba5b8729b280dd612ef8f1989a8a669e4dffb9d125e5c162648da",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=359",
+      "catalog_page": 359,
+      "catalog_row_sha256": "c38f39bb7754c37c5c25fc8ee568d1d94c9c721fe16f8f4f249dd3cd40e73b94",
+      "catalog_quote_sha256": "262b4e41d9dba5b8729b280dd612ef8f1989a8a669e4dffb9d125e5c162648da",
+      "proof_url": "https://afd-verbot.de/beweise/57262",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-875e17a790",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02330.md",
+    "handakte": "57262",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c431137bfb60b305ffa320540d3e6737e85b98696a76ad789b0d1fe81c598afe",
+    "proof_block_sha256": "793afa6a5c8f5606e8dc9be609a899d4c584c7959b26a4dc3b8c06ace16b3a11",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02330.md",
+  "proof_excerpt": "Handakte 57262 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die zweite Herausforderung heißt Masseneinwanderung. Diese geht überwiegend nicht mit einer kulturellen Ausrichtung einher, vielmehr schaffen sich die Einwanderer-Communities Räume, die ihrer eigenen Prägung entsprechen und kulturell nicht mehr deutsch sind. Dortmund- Nordstadt, Duisburg-Marxloh, oder Berlin-Neukölln zeigen an wohin sich das Land entwickeln wird – und dabei sind wir noch lange nicht am Ende angekommen. Die tonangebenden Linksliberalen mit ihrer Verneinung jeder kollektiven Identität erkennen das Problem nicht, sondern halten solche durch die Migrantenkultur überformten Gebiete für einen Ausweis von Toleranz und Fortschritt: 'bunt' und 'vielfältig'.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 56",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57262.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57262 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Die zweite Herausforderung heißt Masseneinwanderung. Diese geht überwiegend nicht mit einer kul...“",
+    "url": "https://afd-verbot.de/beweise/57262",
+    "og:title": "AfD-Akten: Beweis #57262 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Die zweite Herausforderung heißt Masseneinwanderung. Diese geht überwiegend nicht mit einer kul...“"
+  },
+  "handakte_sha256": "e6cd7b5e2c6fa822250f8d38459a7238e08055e19bec8b08d43d470216695967",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-bbaa08c4c1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kay Gottschalk",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bbaa08c4c1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67864",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02050-bbaa08c4c1",
+    "source_medium": "Podcast: 7 Tage Deutschland, Ausgabe: 11/2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02050.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bbaa08c4c1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02050.md",
+    "handakte": "67864",
+    "recovered_actor_label": "Kay Gottschalk",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.3.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "dd90c0fc3058dc74a55c3cb8f4a5648cd3a9a1fc6dc0dabcb324a7835e634c9a",
+    "proof_block_sha256": "8b84e1ab64c759807641b6c5672e4d19e78c598fd7929ce281528fbbcc6b863e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02050.md",
+  "proof_excerpt": "Handakte 67864 In der Sache gegen Kay Gottschalk wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.3.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Angriff auf Transparenz und Rechenschaftspflicht der Regierung. Beweisstück „Und jetzt kommen wir an den Knochen ran und der Knochen ist Scholz, und da beiß ich entschlossen als Hund zu.“ Quelle: Podcast: 7 Tage Deutschland, Ausgabe: 11/2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67864.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67864 | Kay Gottschalk",
+    "description": "Kay Gottschalk sagte: „Und jetzt kommen wir an den Knochen ran und der Knochen ist Scholz, und da beiß ich entschlossen...“",
+    "url": "https://afd-verbot.de/beweise/67864",
+    "og:title": "AfD-Akten: Beweis #67864 | Kay Gottschalk",
+    "og:description": "Kay Gottschalk sagte: „Und jetzt kommen wir an den Knochen ran und der Knochen ist Scholz, und da beiß ich entschlossen...“"
+  },
+  "handakte_sha256": "ccb2b0c6d5fccf89690c7e02f1c7b3d50729c7d40d940d024d9436fa78684bed",
+  "profiles": [
+    {
+      "slug": "kay-gottschalk",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kay Gottschalk",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay Gottschalk belegen.",
+        "url": "https://afd-verbot.de/personen/kay-gottschalk",
+        "og:title": "AfD-Verbot: Beweise gegen Kay Gottschalk",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay Gottschalk belegen."
+      },
+      "fields": {
+        "Name": "Kay Gottschalk",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "04371711a9569a22de3b4345e4d107339e6eb4f423055f70004173dd9d67f88c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

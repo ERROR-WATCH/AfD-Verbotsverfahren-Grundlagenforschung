@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0a630231de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0a630231de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40459",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00535-0a630231de",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00535.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0a630231de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00535.md",
+    "handakte": "40459",
+    "recovered_actor_label": "Nordrhein-Westfalen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2022",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cab92ee499b4c6ae94c3e5853d4458050b1718bba070f1a70e2765dd3439068f",
+    "proof_block_sha256": "efc051e4c2d5114288b723567166eacd03f5ff951155bd184959a899eaa37df5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00535.md",
+  "proof_excerpt": "Handakte 40459 In der Sache gegen Nordrhein-Westfalen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „So erklären die Führungspersönlichkeiten selbst der großen, als gemäßigt geltenden Strömungen des Islams, wie der Großscheich der Al- Azhar-Universität in Kairo, dass die Religion zwingend über dem Staat stehe und in ihm und durch ihn herrschen müsse, dass göttliches Recht (also die Scharia) Vorrang vor weltlichem Recht habe und dass der Islam keine Aufklärung benötige. Und sie verlangen, Ehebruch, den Abfall vom Glauben (Apostasie) oder Blasphemie mit der Todesstrafe zu ahnden. Solches Gedankengut wird alltäglich in vielen der fast tausend Moscheen und Koranschulen in Nordrhein-Westfalen verbreitet. Es bildet auch die Grundlage islamistischer Verfolgung und Bedrohung von liberalen Muslimen, die als gut integrierte Mitbürger in unserem Land leben. Viele Freitagsgebete enden mit einem Bittgebet um einen Sieg über Andersgläubige.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40459.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40459 | Nordrhein-Westfalen Landesvorstand",
+    "description": "Nordrhein-Westfalen Landesvorstand sagte: „So erklären die Führungspersönlichkeiten selbst der großen, als gemäßigt geltenden Strömun...“",
+    "url": "https://afd-verbot.de/beweise/40459",
+    "og:title": "AfD-Akten: Beweis #40459 | Nordrhein-Westfalen Landesvorstand",
+    "og:description": "Nordrhein-Westfalen Landesvorstand sagte: „So erklären die Führungspersönlichkeiten selbst der großen, als gemäßigt geltenden Strömun...“"
+  },
+  "handakte_sha256": "3a46372af45a931e6aaa8ebe8d39da9fe604d59d98844e74ae31ed37124cabbd",
+  "profiles": [
+    {
+      "slug": "nordrhein-westfalen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/nordrhein-westfalen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Nordrhein-Westfalen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b76e1646cda5a61a8b1f022177e5cbae785093b1c3a0cd1653852bc1ce84a43",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

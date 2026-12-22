@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-970f269c73",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-970f269c73",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33826",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Sexismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01581-970f269c73",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01581.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Sexismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-970f269c73",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01581.md",
+    "handakte": "33826",
+    "recovered_actor_label": "Schleswig-Holstein Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2022",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ee4b54b3da00dcd3e9e17d089e207bf80f5d8a3320f2be8b7b8d7417dc239b16",
+    "proof_block_sha256": "c0878cbad5c57418e069ba4ede096ee1bfe86281c9583571135bb406262ab361",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01581.md",
+  "proof_excerpt": "Handakte 33826 In der Sache gegen Schleswig-Holstein Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Sexismus. Beweisstück „Die Ideologie des Gender-Mainstreaming leugnet naturgegebene Unterschiede zwischen den Geschlechtern. Das klassische Rollenverständnis von Mann und Frau wird schon heute durch staatlich geförderte Umerziehungsprogramme in Kindergärten und Schulen systematisch zerstört. Die AfD lehnt diese Geschlechterpädagogik als massiven Eingriff in die natürliche Entwicklung unserer Kinder und in das Elternrecht auf Erziehung ab.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33826.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33826 | Schleswig-Holstein Landesvorstand",
+    "description": "Schleswig-Holstein Landesvorstand sagte: „Die Ideologie des Gender-Mainstreaming leugnet naturgegebene Unterschiede zwischen den Geschlecht...“",
+    "url": "https://afd-verbot.de/beweise/33826",
+    "og:title": "AfD-Akten: Beweis #33826 | Schleswig-Holstein Landesvorstand",
+    "og:description": "Schleswig-Holstein Landesvorstand sagte: „Die Ideologie des Gender-Mainstreaming leugnet naturgegebene Unterschiede zwischen den Geschlecht...“"
+  },
+  "handakte_sha256": "6579806d5028eac7ada301f56426611dd503873ea59d8749c530c1e6b217c840",
+  "profiles": [
+    {
+      "slug": "schleswig-holstein-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/schleswig-holstein-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Schleswig-Holstein Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "157a328e26c2ea69d5b8ae9f1497618236700e06b7b3d8a35fab1458ffb9a718",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d7872c9bd5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d7872c9bd5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65061",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00611-d7872c9bd5",
+    "source_medium": "Rede bei Bürgerversammlung mit Björn Höcke, Martin Reichardt und Robert Farle, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00611.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d7872c9bd5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00611.md",
+    "handakte": "65061",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.01.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "02dcb0cb31196ed95f187d1a049eb3f622adb6d02f8d3aefbc52218b33e1e7d3",
+    "proof_block_sha256": "976ae5b8e35399c3e57ff39fbc02f35e61b461d4f53d5543fc2614bbe20ed28a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00611.md",
+  "proof_excerpt": "Handakte 65061 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.01.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Es ist nicht nur ein Kampf der Kulturen oder ein 'Clash of Civilizations' [...] es ist, wie Martin das gerade auch schon hat anklingen lassen, ein Zusammenprall verschiedener Epochen. Mia ist die Gegenwart. Mia ist eine aufgeklärte Gesellschaft. Mia, das sind wir! Der Mörder von Mia ist archaisch. Der Mörder von Mia ist aus einer Stammesgesellschaft. Der Mörder von Mia ist Mittelalter und wir, liebe Freunde, wir wollen nicht zurück ins Mittelalter!“ Quelle: Rede bei Bürgerversammlung mit Björn Höcke, Martin Reichardt und Robert Farle, Videomitschnitt auf Youtube vom 23.01.2018, Kanal: ______________ [sic!]",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65061.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65061 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Es ist nicht nur ein Kampf der Kulturen oder ein 'Clash of Civilizations' [...] es ist, wie Marti...“",
+    "url": "https://afd-verbot.de/beweise/65061",
+    "og:title": "AfD-Akten: Beweis #65061 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Es ist nicht nur ein Kampf der Kulturen oder ein 'Clash of Civilizations' [...] es ist, wie Marti...“"
+  },
+  "handakte_sha256": "1bd13caf25d1d1560e34375a91424266bacc3e88c58e6ca0222eaf2cd64983a3",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

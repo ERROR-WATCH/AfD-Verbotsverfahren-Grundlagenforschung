@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-31716e0dbc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Ufer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-31716e0dbc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42451",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02699-31716e0dbc",
+    "source_medium": "Rede bei #CampusAlternative, Videomittschnitt vom 05.06.2017, Kanal: Muh Kuh",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02699.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02699.md",
+      "local_preamble_categories": "Angriff auf den Staat",
+      "local_proof_sha256": "98277008a6116cc6c2fd266f5decce6dacce4b75a1aa8015ba87978284de5e79",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=425",
+      "catalog_page": 425,
+      "catalog_row_sha256": "85d7ea19c7bf9aea7f52f9fbeed63e146ff726bc1918e58c9f804fbd953318b6",
+      "catalog_quote_sha256": "98277008a6116cc6c2fd266f5decce6dacce4b75a1aa8015ba87978284de5e79",
+      "proof_url": "https://afd-verbot.de/beweise/42451",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-31716e0dbc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02699.md",
+    "handakte": "42451",
+    "recovered_actor_label": "André Ufer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "f6f7a0f826edf8832358b3d9cea6fc79a29cb01ca1503bf616d280b5e48cf78a",
+    "proof_block_sha256": "2fcc5517d0929f58ad60d8584b77dbc75cbfe86c27dbc7c9c99dee37a6312b31",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02699.md",
+  "proof_excerpt": "Handakte 42451 In der Sache gegen André Ufer wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat. Beweisstück „Der alte Mann [Bundespräsident Gauck] und seines Gleichen werden sich noch wundern was für ein Problem er und seinesgleichen mit uns bekommen haben!“ Quelle: Rede bei #CampusAlternative, Videomittschnitt vom 05.06.2017, Kanal: Muh Kuh",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42451.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42451 | André Ufer ",
+    "description": "André Ufer  sagte: „Der alte Mann [Bundespräsident Gauck] und seines Gleichen werden sich noch wundern was für ein ...“",
+    "url": "https://afd-verbot.de/beweise/42451",
+    "og:title": "AfD-Akten: Beweis #42451 | André Ufer ",
+    "og:description": "André Ufer  sagte: „Der alte Mann [Bundespräsident Gauck] und seines Gleichen werden sich noch wundern was für ein ...“"
+  },
+  "handakte_sha256": "cd604b1912ffa8acb65e52c2aa53e10977e86fb3957a70ddc6c7ed2b823537f6",
+  "profiles": [
+    {
+      "slug": "andre-ufer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Ufer ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Ufer  belegen.",
+        "url": "https://afd-verbot.de/personen/andre-ufer",
+        "og:title": "AfD-Verbot: Beweise gegen André Ufer ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Ufer  belegen."
+      },
+      "fields": {
+        "Name": "André Ufer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "976107bbfa1a50571a16526d01e0e068bf73c59c35419a3df089967c9a2a3a66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

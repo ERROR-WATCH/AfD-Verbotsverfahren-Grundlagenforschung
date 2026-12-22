@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f85f1493e9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gerrit Huy",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f85f1493e9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57142",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03539-f85f1493e9",
+    "source_medium": "Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03539.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f85f1493e9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03539.md",
+    "handakte": "57142",
+    "recovered_actor_label": "Gerrit Huy",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4cc78d76944a11eac680ae16225231bdffdeb5b6874659b3b2a93f3ae0475414",
+    "proof_block_sha256": "f8fee8361f4b278f6f14b7be2a012c1f80fd4417352f420051345242c457ffb1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03539.md",
+  "proof_excerpt": "Handakte 57142 In der Sache gegen Gerrit Huy wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Wenn sie sich mal angucken, wie die Innenministerin die Demokratie aushebeln will, indem sie selbst Gedankenkontrolle mit ihrem Herrn Haldenwang, dem Chef des Bundesverfassungsschutzes inzwischen anstellen will.“ Quelle: Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57142.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57142 | Gerrit Huy",
+    "description": "Gerrit Huy sagte: „Wenn sie sich mal angucken, wie die Innenministerin die Demokratie aushebeln will, indem sie selb...“",
+    "url": "https://afd-verbot.de/beweise/57142",
+    "og:title": "AfD-Akten: Beweis #57142 | Gerrit Huy",
+    "og:description": "Gerrit Huy sagte: „Wenn sie sich mal angucken, wie die Innenministerin die Demokratie aushebeln will, indem sie selb...“"
+  },
+  "handakte_sha256": "ea1bf4696eab8c3b1c32a88c552296263141cd5f3faf09bd30b7f839d4b49f7a",
+  "profiles": [
+    {
+      "slug": "gerrit-huy",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gerrit Huy",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerrit Huy belegen.",
+        "url": "https://afd-verbot.de/personen/gerrit-huy",
+        "og:title": "AfD-Verbot: Beweise gegen Gerrit Huy",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerrit Huy belegen."
+      },
+      "fields": {
+        "Name": "Gerrit Huy",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "0bd4c6045a6eca881bdccfc5a91c28510fb17e4b151f8a97efe35631439a5184",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

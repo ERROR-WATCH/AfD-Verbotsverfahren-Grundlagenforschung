@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a628dc737b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Willi Wagner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a628dc737b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41512",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01838-a628dc737b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01838.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a628dc737b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01838.md",
+    "handakte": "41512",
+    "recovered_actor_label": "Willi Wagner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "32c2c0fbdf3f5c1e765c2d0aa2fd79d1d4c15728d8fdfa7341b9ebe6e3e106a5",
+    "proof_block_sha256": "93f8ee0518ca8ed462918af497f33f317a3101f910f9e879a669a7e0e7d38a1b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01838.md",
+  "proof_excerpt": "Handakte 41512 In der Sache gegen Willi Wagner wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Judikative. Beweisstück „Unsere Staatsgerichte segnen aber wie die Gerichte im 3. Reich und in der DDR jedes rechtswidrige Gesetz einfach ab.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41512.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41512 | Willi Wagner",
+    "description": "Willi Wagner sagte: „Unsere Staatsgerichte segnen aber wie die Gerichte im 3. Reich und in der DDR jedes rechtswidrige...“",
+    "url": "https://afd-verbot.de/beweise/41512",
+    "og:title": "AfD-Akten: Beweis #41512 | Willi Wagner",
+    "og:description": "Willi Wagner sagte: „Unsere Staatsgerichte segnen aber wie die Gerichte im 3. Reich und in der DDR jedes rechtswidrige...“"
+  },
+  "handakte_sha256": "07d3787dedcff606c2b9acc7279ab4c454422c4f219b97e2a298241d9e265000",
+  "profiles": [
+    {
+      "slug": "willi-wagner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen.",
+        "url": "https://afd-verbot.de/personen/willi-wagner",
+        "og:title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen."
+      },
+      "fields": {
+        "Name": "Willi Wagner",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b4ec8468a0286a80970c52533e40e28040e512977304f86ea73f638dcc6054d5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

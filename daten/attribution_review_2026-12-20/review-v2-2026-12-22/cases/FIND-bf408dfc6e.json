@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-bf408dfc6e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Bessin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bf408dfc6e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50192",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02779-bf408dfc6e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02779.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bf408dfc6e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02779.md",
+    "handakte": "50192",
+    "recovered_actor_label": "Birgit Bessin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4230c7fcfdc1fdd33ccf1e53850cd61864d1e292cf43ec77c64f7b1587191954",
+    "proof_block_sha256": "3cae5b61f81238cbd778318b6b2271eeb7185ad81e27dc76e60c45dfa38c5d34",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02779.md",
+  "proof_excerpt": "Handakte 50192 In der Sache gegen Birgit Bessin wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Grenzen dicht! Remigration Jetzt!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50192.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50192 | Birgit Bessin",
+    "description": "Birgit Bessin sagte: „Grenzen dicht! Remigration Jetzt!“",
+    "url": "https://afd-verbot.de/beweise/50192",
+    "og:title": "AfD-Akten: Beweis #50192 | Birgit Bessin",
+    "og:description": "Birgit Bessin sagte: „Grenzen dicht! Remigration Jetzt!“"
+  },
+  "handakte_sha256": "f00be19bbe2523c53e77375fd4733286053e9e7a89607c0a60dcc741be7454e1",
+  "profiles": [
+    {
+      "slug": "birgit-bessin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-bessin",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen."
+      },
+      "fields": {
+        "Name": "Birgit Bessin",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8627d9fd082bbd2db2bb4f6f1a7b1a502b3bb28bef01999daa7b12070467de66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 413,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 22,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0413.txt",
+      "image_path": null,
+      "text_sha256": "b680285778d43de27e57977bb5bffa0d25369101ccbb212afeee91fbe700ebe6",
+      "image_sha256": "3138bad1ca68fe27236caa6711aaaa2bb0fe979a031e75cd51c60eb66c79aa54",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 85.71,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-e3809985eb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enxhi Seli-Zacharias",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e3809985eb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55972",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00377-e3809985eb",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00377.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e3809985eb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00377.md",
+    "handakte": "55972",
+    "recovered_actor_label": "Enxhi Seli-Zacharias",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/20/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e11f67eafb63650f5ddf00f9f0c6bd373ec45f410fccc0d4e10573112f913358",
+    "proof_block_sha256": "df480e12b1596b9674c996b6a91b02dddaf7040bcb9290c8856141482f7902d9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00377.md",
+  "proof_excerpt": "Handakte 55972 In der Sache gegen Enxhi Seli-Zacharias wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/20/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Schon wieder Messertote. Schon wieder ein afghanischer Täter. Und schon wieder stirbt ein Kind. Wann rafft es der letzte Horst, dass die unzivilisierten #Messermörder fast ausnahmslos aus arabsichen Ländern importiert wurden?“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55972.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55972 | Enxhi Seli-Zacharias",
+    "description": "Enxhi Seli-Zacharias sagte: „Schon wieder Messertote. Schon wieder ein afghanischer Täter. Und schon wieder stirbt ein Kind. ...“",
+    "url": "https://afd-verbot.de/beweise/55972",
+    "og:title": "AfD-Akten: Beweis #55972 | Enxhi Seli-Zacharias",
+    "og:description": "Enxhi Seli-Zacharias sagte: „Schon wieder Messertote. Schon wieder ein afghanischer Täter. Und schon wieder stirbt ein Kind. ...“"
+  },
+  "handakte_sha256": "570ca496b551329eda67d90fa9253f8e9c885d5991d2197cb195cd48451d2037",
+  "profiles": [
+    {
+      "slug": "enxhi-seli-zacharias",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen.",
+        "url": "https://afd-verbot.de/personen/enxhi-seli-zacharias",
+        "og:title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen."
+      },
+      "fields": {
+        "Name": "Enxhi Seli-Zacharias",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "32af5c2769024614240443911843611017a9d624ccbaf1736a8d0f6986b920fe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 906,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 7,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0906.txt",
+      "image_path": null,
+      "text_sha256": "8c52aa46aa879e5ccdca7093e9f2f5ab123e1b905bc60147267febd313d3b305",
+      "image_sha256": "a1aedc611fb756fa2b5fda3749d4cfb28336b21fa22aca0716773e361307abbe",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 82.01,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 905,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 6,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0905.txt",
+      "image_path": null,
+      "text_sha256": "cbefe01c6ed2c66a94ced4ff98f61567360b06a61b9a41bccccf982af180e93c",
+      "image_sha256": "fd93b0225590d56a9f71379127b3067b37237672effbcfe27f668b7009ff03b2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

@@ -1,0 +1,744 @@
+[
+  {
+    "finding_id": "FIND-20e0aaaee3",
+    "prior_result": {
+      "finding_id": "FIND-20e0aaaee3",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-20e0aaaee3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0115.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0115.jpg"
+      ],
+      "evidence_quote": "In einem weiteren Beitrag erklärte Christina Baum: „Wir dürfen nicht zulassen, dass [...] man zum ‚deutschen Volk‘ nicht mehr durch Abstammung gehört",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Zitat auf S. 115 dem Telegram-Beitrag vom 13.07.2022 zugeordnet (Marker 405 → Fn. 405 ‚Baum, Christina: Telegram-Beitrag vom 13.07.2022‘, deckungsgleich mit Dossier); Akteur und Datum belegt. Die Seite enthält jedoch keine AfD-/JA-Rollenangabe zu Baum (auch im Bild nicht) → Rollenelement fehlt, unklar.",
+      "review_method": "Fallakte gelesen; OCR page-0115.txt (sha256 verifiziert) und Seitenbild page-0115.jpg gesichtet; Marker 405 → Fn. 405 ‚Telegram-Beitrag vom 13.07.2022‘ im Bild zugeordnet. Fünf-Elemente-Gate: Rollenelement auf dieser Seite nicht belegt → unklar.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtens-Druckseite 114 (PDF-S. 23 von Geheimgutachten_Teil A_pages_101_to_200.pdf) zur Rollenklärung beschaffen; ersatzweise Original-Telegram-Beitrag vom 13.07.2022 mit AfD-Rollenbeleg Baums.",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": null,
+        "action": "Telegram-Beitrag mit Zitat ‚Wir dürfen nicht zulassen…‘ (Marker 405)",
+        "event_date": "2022-07-13",
+        "pinpoint": "BfV-Gutachten Druck-S. 115, PDF-S. 24 (Geheimgutachten_Teil A_pages_101_to_200.pdf), Fn. 405",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-044.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c7ba32c613",
+    "prior_result": {
+      "finding_id": "FIND-c7ba32c613",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c7ba32c613.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0663.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0663.jpg"
+      ],
+      "evidence_quote": "Christina Baum zeigte sich in einem Facebook-Post vom 6. August 2024 zudem solidarisch mit Martin Sellner und forderte Polizistinnen und Polizisten erneut dazu auf, sich Anordnungen zu widersetzen:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 663 (OCR+Bild, Hashes OK): Dossier-Zitat „Polizei stürmt erneut in voller Montur…“ wortgleich, Akteurin benannt, Datum 6. August 2024 im Text (= Dossier 8/6/24), Pinpoint Drucks. 663 = PDF-S. 64 belegt. Auf der Seite fehlt jedoch jede Rollen-/Mandatangabe zu Baum (weder MdB/BW-ST noch AfD-Funktion; auch kein expliziter AfD-Bezug auf der Seite; die FN 1821 betrifft ein Interview vom 21.12.2021). Gate-Element 2 nicht im eigenen Evidenzkontext erfuellt.",
+      "review_method": "Fallakte cases3/FIND-c7ba32c613.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": true,
+      "procurement_target": "Drucks. 662 (PDF-S. 63, Geheimgutachten_Teil B_pages_101_to_200.pdf) mit Rollenkontext zu Christina Baum als fall-eigene Evidenz beifuegen oder datierten Rollenbeleg zu Baum zum 06.08.2024 beschaffen.",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": null,
+        "action": "Facebook-Post vom 6.8.2024 mit dem Zitat „Polizei stürmt erneut in voller Montur…“",
+        "event_date": "06.08.2024 (Text)",
+        "pinpoint": "Drucks. 663, PDF-S. 64 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8d32c23931",
+    "prior_result": {
+      "finding_id": "FIND-8d32c23931",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8d32c23931.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0595.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0595.jpg"
+      ],
+      "evidence_quote": "Das damalige AfD-Bundesvorstandsmitglied Christina Baum (MdB, BW/ST) schrieb in einem auf Telegram veröffentlichten Beitrag vom 26. Januar 2024:",
+      "missing_elements": [
+        "actor (eigene Evidenz S. 595/FN 1632 ordnet das Zitat Christina Baum zu – Widerspruch zum Dossier-Subjekt Christine Anderson, anderer Akteur)",
+        "role_at_event, action, event_date (fuer Christine Anderson nicht belegt; der 26.01.2024 betrifft den Baum-Beitrag)"
+      ],
+      "rationale": "S. 595 (OCR+Bild, Hashes OK; FN 1632: „Baum, Christina: Telegram-Beitrag vom 26.01.2024“) ordnet das wortgleiche Dossier-Zitat „Meine Kindheit und Jugendzeit in der DDR holt mich ein…“ ausdruecklich Christina Baum („das damalige AfD-Bundesvorstandsmitglied“) zu – nicht dem Dossier-Subjekt Christine Anderson. Akteurswiderspruch (anderer Akteur); Dossier-Rohdatum 1/26/24 entspricht dem Baum-Beitrag. Gemäss Widerspruchsklausel unklar.",
+      "review_method": "Fallakte cases3/FIND-8d32c23931.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": true,
+      "procurement_target": "Urheberschaft klaeren: Original-Telegram-Beitrag vom 26.01.2024 (FN 1632 zu BfV-Gutachten S. 595, PDF-S. 96) beschaffen und pruefen, ob Handakte 52839 faelschlich Christine Anderson statt Christina Baum zugeordnet wurde; Dossier-Zuordnung ggf. korrigieren.",
+      "chain": {
+        "actor": "Christina Baum (lt. eigener Evidenz S. 595/FN 1632) – Widerspruch zum Dossier-Subjekt Christine Anderson",
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": "Drucks. 595, PDF-S. 96 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-821f0380b8",
+    "prior_result": {
+      "finding_id": "FIND-821f0380b8",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-821f0380b8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0622.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0622.jpg"
+      ],
+      "evidence_quote": "Am 21. Mai 2022 teilte Anderson einen Tweet des amtierenden Bundesgesundheitsministers Karl Lauterbach",
+      "missing_elements": [
+        "role_at_event (auf S. 622 fehlt jede Rollen-/Mandatangabe zu Anderson)",
+        "action (Zitatfortsetzung „…Herr @Karl_Lauterbach! Geben Sie endlich Butter bei die Fische…“ und die zugehoerige Fußnote stehen auf S. 623 und sind nicht Teil der eigenen primary_evidence)"
+      ],
+      "rationale": "S. 622 (OCR+Bild, Hashes OK): Zitatbeginn „Dieser ‚Pakt gegen neue Pandemien‘ ist in Wahrheit ein Pakt um die Volksherrschaft (Art. 20, Abs. 2 GG) abzuschaffen…“ und Datum „Am 21. Mai 2022“ (= Dossier 5/21/22) belegt; Akteurin im Text nur „Anderson“. Auf S. 622 fehlt jede Rollenangabe zu Anderson; Zitatende und Fußnote zum 21.05.2022-Tweet stehen auf S. 623 (nicht beigefuegt). Gate-Elemente 2 und 3 nicht im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3/FIND-821f0380b8.json vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text-/Bild-Hashes OK); OCR-Text gelesen und hash-verifiziertes Seitenbild bildlich geprueft (OCR links abgeschnitten, Bild voll lesbar); 5-Elemente-Positiv-Gate nach REVIEW_V2_INSTRUCTIONS.md und CODEBOOK_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": true,
+      "procurement_target": "Drucks. 623 (PDF-S. 24, Geheimgutachten_Teil B_pages_101_to_200.pdf) mit Zitatfortsetzung und Fußnote zum Tweet vom 21.05.2022 sowie Drucks. 621 (PDF-S. 22) mit Rollenkontext zu Christine Anderson als fall-eigene Evidenz beifuegen.",
+      "chain": {
+        "actor": "Anderson (Vorname „Christine“ auf S. 622 nur in FN 1719/1720 zu anderen Eintraegen)",
+        "role_at_event": null,
+        "action": "Tweet-Teilung mit Zitatbeginn (Fortsetzung und Fußnote auf S. 623, nicht in Evidenz)",
+        "event_date": "21.05.2022 (Text)",
+        "pinpoint": "Drucks. 622, PDF-S. 23 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-045.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4e3260a070",
+    "prior_result": {
+      "finding_id": "FIND-4e3260a070",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4e3260a070.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0132.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0132.jpg",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Auch der Europaabgeordnete Krah argumentierte am 26. November 2021 für eine Unterscheidung zwischen dem deutschen Volk und der Gemeinschaft der Staatsbürger:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "BfV-Druck S. 132/PDF S. 41 und VG Rn. 881–882 belegen Krah, Tweet vom 26.11.2021, Zitat und Bl. 207 GA. Zum Ereignis wird nur die Europaabgeordnetenrolle genannt; AfD-Bundesvorstand erst 2022–2024. Die verlangt AfD-/JA-/Gliederungsrolle am 26.11.2021 fehlt.",
+      "review_method": "Case-JSON, BfV-OCR-Text und Seitenbild sowie amtlichen VG-Volltext gelesen; Text-/Bild-Hashes abgeglichen. Druckseite 132 = PDF-Seite 41 und VG Rn. 881–882 gegen das Positiv-Gate geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Zeitgenössische Primärquelle zu Maximilian Krahs AfD-/JA-/Gliederungsfunktion am 26.11.2021 beschaffen; die vorhandenen Belege nennen nur Europaabgeordnetenrolle, AfD-Erklärungsunterzeichnung und spätere AfD-Funktionen.",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Mitglied des Europäischen Parlaments; keine AfD-/JA-/Gliederungsrolle zum Ereignis belegt",
+        "action": "Tweet zur Modifizierung des Einbürgerungsrechts mit dem zitierten Volk-/Staatsbürger-Vergleich",
+        "event_date": "2021-11-26",
+        "pinpoint": "BfV-Gutachten, Druck S. 132, PDF S. 41; VG Köln, 13 K 326/21, Rn. 881–882, Bl. 207 GA",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-063.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9677c494ed",
+    "prior_result": {
+      "finding_id": "FIND-9677c494ed",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9677c494ed.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0419.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0419.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf"
+      ],
+      "evidence_quote": "äußerte René Springer (MdB, BB) als Reaktion:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "BfV-Bild S. 419 ordnet den Tweet René Springer zu; Fn. 1219 datiert ihn auf 10.01.2024. „MdB, BB“ belegt aber keine ausdrücklich AfD-/JA-Rolle. Die genannten „AfD-Mitglieder“ betreffen das Treffen, nicht ausdrücklich Springer; das Profil ist nur Dossiermetadatum.",
+      "review_method": "Falldatei, OCR-Text/Bild S. 419 und Quell-PDF geprüft; Text- und Bild-Hashes stimmen. Die Bildsicht korrigiert OCR-Ausfälle, ersetzt aber nicht den ausdrücklichen AfD-Rollenachweis.",
+      "needs_procurement": true,
+      "procurement_target": "Archivierter offizieller Bundestags- oder AfD-Gliederungsnachweis mit Stand 10.01.2024 beschaffen, der René Springers AfD-Mandats- oder Gliederungsrolle ausdrücklich nennt.",
+      "chain": {
+        "actor": "René Springer",
+        "role_at_event": null,
+        "action": "Tweet mit der Forderung, Ausländer millionenfach in ihre Heimat zurückzuführen",
+        "event_date": "2024-01-10",
+        "pinpoint": "BfV-Druckseite 419, PDF-Seite 28, Fn. 1219",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-073.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0f0e5b3a1f",
+    "prior_result": {
+      "finding_id": "FIND-0f0e5b3a1f",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0f0e5b3a1f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0920.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0920.jpg"
+      ],
+      "evidence_quote": "Noch schärfer äußerte sich am 8. Januar 2025 Fabian Küble, der zum damaligen\nZeitpunkt Beisitzer im JA-Bundesvorstand war und zudem für die AfD dem Stadtbe-\n\nzirksbeirat Plauen (SN) angehört, in einem Tweet:\n„Die Invasoren führen sich bereits auf wie die neuen Herrn im Lande",
+      "missing_elements": [
+        "event_date"
+      ],
+      "rationale": "S. 920 (PDF 21) belegt Fabian Küble (damals JA-Bundesvorstandsbeisitzer, AfD-Stadtbezirksbeirat Plauen) mit Invasoren-Zitat vom 08.01.2025 (FN 2936) - Kette sonst vollstaendig. Aber Handakte 38746 datiert denselben Beweis auf '2/8/25' (08.02. oder 02.08.2025): Datumswiderspruch ohne deckungsgleiche Lesart. Nach Widerspruchsregel unklar.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild S. 920 (SHA256 abgeglichen) geprueft. Kette bis auf das Datum vollstaendig belegt (FN 2936: 08.01.2025); Dossier-Datum 2/8/25 widerspricht dem - Widerspruchsregel angewendet, Datum muss beschafft/geklaert werden.",
+      "needs_procurement": true,
+      "procurement_target": "Datumsklaerung zu Handakte 38746: Original-X-Post (Account 'Fabian Keubel') oder korrigierte Datumsangabe beschaffen - Beleg S. 920 (FN 2936) datiert den Tweet auf 08.01.2025, das Dossier nennt 2/8/25.",
+      "chain": {
+        "actor": "Fabian Küble",
+        "role_at_event": "Beisitzer im JA-Bundesvorstand; fuer die AfD dem Stadtbezirksbeirat Plauen (SN) angehoerig",
+        "action": "Tweet 'Die Invasoren fuehren sich bereits auf wie die neuen Herrn im Lande.', FN 2936",
+        "event_date": null,
+        "pinpoint": "Druckseite 920, PDF-Seite 21 (Teil B_pages_401_to_500, printed=pdf+899)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-076.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e110d8bbfc",
+    "prior_result": {
+      "finding_id": "FIND-e110d8bbfc",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e110d8bbfc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0570.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0570.jpg"
+      ],
+      "evidence_quote": "Böhm (MdL BY) veröffentlichte am 2. Januar 2024 ebenfalls einen Kommentar auf Facebook, dem er einen Bildbeitrag mit folgender Aufschrift anhängte:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Akteur, Facebook-Handlung, Bildzitat, Datum 02.01.2024 und Pinpoint sind belegt. Die eigene Primärstelle nennt Martin Böhm aber nur 'MdL BY' und weist keine ausdrückliche AfD-/JA-/Gliederungsrolle zum Ereigniszeitpunkt aus.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Die bloße Mandatsabkürzung nicht durch Profil oder Namenswissen zur AfD-Rolle ergänzt.",
+      "needs_procurement": true,
+      "procurement_target": "Zeitgenössische amtliche Quelle, die Martin Böhm am 02.01.2024 ausdrücklich als AfD-MdL oder Inhaber einer anderen AfD-/JA-Funktion ausweist.",
+      "chain": {
+        "actor": "Martin Böhm",
+        "role_at_event": null,
+        "action": "Facebook-Kommentar mit Bildaufschrift 'Migranten-Mob regiert die Straße'",
+        "event_date": "2024-01-02",
+        "pinpoint": "Druck S. 570; PDF S. 71",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-855a0b50ec",
+    "prior_result": {
+      "finding_id": "FIND-855a0b50ec",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-855a0b50ec.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0633.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0633.jpg"
+      ],
+      "evidence_quote": "Kuffert, Roman: Rede auf dem Parteitag der AfD Brandenburg; veröffentlicht in: www.youtube.com am 07.04.2024",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Fußnote 1751 belegt Kufferts Rede, den AfD-Parteitag und den 07.04.2024; die Seite enthält das Ende des Zitats. Eine Rede auf einem AfD-Parteitag belegt aber nicht ohne Einleitung seine eigene AfD-/JA-/Gliederungsrolle.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Veranstaltungsbezug und persönliche Parteifunktion ausdrücklich getrennt bewertet.",
+      "needs_procurement": true,
+      "procurement_target": "BfV-Gutachten Druck S. 632, PDF S. 33 mit der Einleitung zu Fußnote 1751 oder eine amtliche zeitgenössische Quelle zu Roman Kufferts AfD-Rolle am 07.04.2024.",
+      "chain": {
+        "actor": "Roman Kuffert",
+        "role_at_event": null,
+        "action": "Rede auf dem Parteitag der AfD Brandenburg mit Migrationswaffen-Zitat",
+        "event_date": "2024-04-07",
+        "pinpoint": "Druck S. 633; PDF S. 34; Fußnote 1751",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2bf983f1b5",
+    "prior_result": {
+      "finding_id": "FIND-2bf983f1b5",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2bf983f1b5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0604.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0604.jpg"
+      ],
+      "evidence_quote": "Dezember 2022 schrieb Harald Laatsch (MdA) auf Twitter",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Harald Laatsch, der Tweet, das Totalitarismus-Zitat und der 13.12.2022 sind durch Fließtext und Fußnote belegt. Die eigene Primärstelle nennt jedoch nur 'MdA' und keine ausdrückliche AfD-/JA-/Gliederungsrolle zum Ereigniszeitpunkt.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Mandatsangabe und Dossier-Profil nicht als ausreichende Parteikante behandelt.",
+      "needs_procurement": true,
+      "procurement_target": "Zeitgenössische amtliche Quelle, die Harald Laatsch am 13.12.2022 ausdrücklich als AfD-MdA oder Inhaber einer anderen AfD-/JA-Funktion ausweist.",
+      "chain": {
+        "actor": "Harald Laatsch",
+        "role_at_event": null,
+        "action": "Tweet 'Faeser träumt vom Wiederaufbau des Totalitarismus'",
+        "event_date": "2022-12-13",
+        "pinpoint": "Druck S. 604; PDF S. 5; Fußnote zu Harald Laatsch",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-238a9c1a00",
+    "prior_result": {
+      "finding_id": "FIND-238a9c1a00",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-238a9c1a00.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0630.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0630.jpg"
+      ],
+      "evidence_quote": "Es gibt keine Gewaltenteilung mehr in Deutschland, es gibt eine Gewaltenkoppelung.",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "Der Fließtext datiert den Tweet mit diesem Zitat auf den 21.07.2024, Fußnote 1743 dagegen auf den 20.12.2024. Zusätzlich wird Laatsch nur als 'MdA' ohne ausdrückliche AfD-Rolle geführt; beides verhindert das Positiv-Gate.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild einschließlich Fußnote 1743 gelesen; Hashes geprüft. Internen Datumswiderspruch nicht zugunsten des Dossierdatums aufgelöst.",
+      "needs_procurement": true,
+      "procurement_target": "Original-Tweet von Harald Laatsch mit URL und Zeitstempel zur Klärung 21.07.2024 versus 20.12.2024 sowie eine zeitgenössische amtliche Quelle zu seiner damaligen ausdrücklichen AfD-Rolle.",
+      "chain": {
+        "actor": "Harald Laatsch",
+        "role_at_event": null,
+        "action": "Tweet 'Es gibt keine Gewaltenteilung mehr in Deutschland'",
+        "event_date": null,
+        "pinpoint": "Druck S. 630; PDF S. 31; Fußnote 1743",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c6e40abd32",
+    "prior_result": {
+      "finding_id": "FIND-c6e40abd32",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c6e40abd32.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0361.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0361.jpg"
+      ],
+      "evidence_quote": "Dirk Spaniel (zum damaligen Zeitpunkt MdB, BW) veröffentlichte am 9. Oktober 2023 einen Tweet mit folgendem Wortlaut: „Keine Sorge liebe deutsche Mitbürger, weitere Hunderte von antisemitischen Sozialbetrügern sind dank der Ampel auf dem Weg nach #Deutschland...",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Hash-gepruefte BfV-Seite 361 (Bild voll lesbar, OCR linksseitig abgeschnitten) belegt Akteur, Tweet-Handlung, Datum 09.10.2023 (Fn 1050) und Pinpoint. Auf S. 361 fehlt jede ausdrueckliche AfD-Zuordnung der Rolle ('zum damaligen Zeitpunkt MdB, BW' ohne Parteiangabe; Hoecke auf derselben Seite dagegen 'Co-Landessprecher der AfD Thueringen'). AfD-Mitgliedschaft aus Fn 1326 (S. 468, anderer Fall) waere Kreuzfall-Evidenz; Profilangabe ist Dossier-Metadatum.",
+      "review_method": "Falldatei gelesen; page-0361.txt und page-0361.jpg gelesen; SHA-256 von Text und Bild gegen primary_evidence verifiziert; Fusszeile 361 und Mapping (printed=pdf+291, 70+291=361) geprueft; fuenf Gate-Elemente einzeln gegen den Bildkontext geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Stelle im BfV-Gutachten Teil A (z.B. vor S. 361) oder amtlicher Nachweis, der Dirk Spaniels AfD-Zugehoerigkeit bzw. AfD-Funktion zum 09.10.2023 ausdruecklich benennt.",
+      "chain": {
+        "actor": "Dirk Spaniel",
+        "role_at_event": null,
+        "action": "Tweet-Veröffentlichung am 09.10.2023 mit Zitat (Fn 1050: 'Spaniel, Dirk: Tweet vom 09.10.2023, abgerufen am 17.11.2023')",
+        "event_date": "09.10.2023",
+        "pinpoint": "Druckseite 361, PDF-S. 70 (Geheimgutachten Teil A, pages 301-400)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-079.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a785ddfee7",
+    "prior_result": {
+      "finding_id": "FIND-a785ddfee7",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a785ddfee7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0707.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0707.jpg"
+      ],
+      "evidence_quote": "René Springer (MdB, BB) teilte den Tweet.",
+      "missing_elements": [
+        "actor",
+        "role_at_event",
+        "action",
+        "event_date"
+      ],
+      "rationale": "S. 707 zeigt für den Tweet vom 16.09.2024 nur René Springer als teilenden Akteur; eine eigene Kette für Christoph Berndt fehlt. Der spätere Berndt-Abschnitt betrifft den 20.10.2024 und darf nicht auf dieses Zitat übertragen werden.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Den vollständigen BfV-Kontext auf S. 706–707 einschließlich Fn. 1924 und den ursprünglichen Tweet vom 16.09.2024 beschaffen, um Autor, AfD-Rolle und die Springer-/Berndt-Zuordnung aufzulösen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": "Druckseite 707; PDF-Seite 8 (Geheimgutachten_Teil B_pages_201_to_300.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3f7bef00d5",
+    "prior_result": {
+      "finding_id": "FIND-3f7bef00d5",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3f7bef00d5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0390.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0390.jpg"
+      ],
+      "evidence_quote": "Seli-Zacharias (MdL NW) stellte in einem Facebook-Beitrag der Fraktion vom 23. Juni 2022",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "S. 390 nennt Enxhi Seli-Zacharias und den Facebook-Beitrag, aber nur „MdL NW“ ohne ausdrückliche AfD-Rolle. Zudem datieren Text und Fn. 135 den Beitrag auf den 23.06.2022, das Dossier auf den 30.06.2022. Rolle und Datum bleiben ungeklärt.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Den Original-Facebook-Beitrag nach Fn. 135 und einen zeitgenössischen Beleg für Seli-Zacharias’ AfD-Rolle beschaffen sowie den Datumskonflikt 30.06.2022 (Dossier) gegen 23.06.2022 (BfV) auflösen.",
+      "chain": {
+        "actor": "Enxhi Seli-Zacharias",
+        "role_at_event": null,
+        "action": "Facebook-Beitrag der Fraktion mit dem zitierten Freibad-Zitat",
+        "event_date": null,
+        "pinpoint": "Druckseite 390; PDF-Seite 99 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-75aff09219",
+    "prior_result": {
+      "finding_id": "FIND-75aff09219",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-75aff09219.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0339.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0339.jpg"
+      ],
+      "evidence_quote": "Oliver Kirchner, Landtagsabgeordneter aus Sachsen-Anhalt, postulierte in einem Facebook-Eintrag vom 23. Juli 2022",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 339 belegt Oliver Kirchner, Facebook-Eintrag vom 23.07.2022 und Zitat, nennt ihn aber nur „Landtagsabgeordneter aus Sachsen-Anhalt“. Eine AfD-/Gliederungs-Rolle zum Ereigniszeitpunkt steht nicht im eigenen Evidenzkontext; Kreuzfall-Evidenz ist unzulässig.",
+      "review_method": "Falldatei, OCR-Text und Seitenbild der eigenen primary_evidence gelesen; Text-/Bild-SHA-256 stimmten. Akteur, Rolle, Handlung, Datum und Pinpoint gegen Dossier und Positiv-Gate geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Den eigenen BfV-Kontext vor S. 339 (insbesondere S. 338), den Original-Facebook-Eintrag nach Fn. 995 und einen zeitgenössischen Beleg für Oliver Kirchners AfD-Rolle am 23.07.2022 beschaffen.",
+      "chain": {
+        "actor": "Oliver Kirchner",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit dem zitierten Satz zu Kriminalität und Terrorismus",
+        "event_date": "2022-07-23",
+        "pinpoint": "Druckseite 339; PDF-Seite 48 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-092.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-abaed95603",
+    "prior_result": {
+      "finding_id": "FIND-abaed95603",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-abaed95603.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0742.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0743.txt"
+      ],
+      "evidence_quote": "Neben Gnauck erklärte Jan Wenzel Schmidt (MdB, ST) im April 2023 öffentlich, dass er an Ein Prozent gespendet habe.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Akteur, Handlung (Telegram-Post „Demokratieabgabe“ an JA/IfS/Ein Prozent), Zitat (S. 742 f.), Datum (27.04.2023, Fn. auf S. 743) und Pinpoint sind belegt; die Rollenangabe lautet nur „(MdB, ST)“ ohne Parteizuordnung. Die Fußnote verweist auf Doppelverwendung aus Kapitel E. 1. 1. a. aa.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (zwei Seiten, BfV-Direkt-OCR, footer_verified, Hashes verifiziert) ausgewertet; Positiv-Gate an Element Rolle (fehlende Parteiangabe) nicht erfüllt.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtenstelle Kapitel E. 1. 1. a. aa. (laut Fußnotenverweis auf S. 742 f.) mit expliziter AfD-Rollenangabe zu Jan Wenzel Schmidt zum 27.04.2023 beschaffen.",
+      "chain": {
+        "actor": "Jan Wenzel Schmidt",
+        "role_at_event": null,
+        "action": "Telegram-Beitrag mit dem zitierten Text (Spende an Ein Prozent/JA/IfS)",
+        "event_date": "27.04.2023",
+        "pinpoint": "Druckseite 742 f., PDF-Seiten 43-44 (Teil B_pages_201_to_300)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2a6b8eea0c",
+    "prior_result": {
+      "finding_id": "FIND-2a6b8eea0c",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2a6b8eea0c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0162.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0162.jpg"
+      ],
+      "evidence_quote": "Der damalige Landtagskandidat Jean-Pascal Hohm (heute MdL BB) gab im März 2024 dem Heimatkurier ein Interview.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Akteur, Handlung (Heimatkurier-Interview), Zitat, Datum (März 2024; Fn. 512: 25.03.2024) und Pinpoint (S. 162/PDF-S. 71) sind belegt; die Rolle lautet nur „damaliger Landtagskandidat (heute MdL BB)“ ohne Parteiangabe. Die AfD-Kante zum Ereigniszeitpunkt fehlt im eigenen Evidenzkontext.",
+      "review_method": "Fall-JSON gelesen; primary_evidence (BfV-Direkt-OCR, footer_verified, Hashes verifiziert) mit Referenzbild page-0162.jpg abgeglichen; Positiv-Gate an Element Rolle (fehlende Parteiangabe) nicht erfüllt.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtenstelle mit expliziter Parteizuordnung der Kandidatur/MdL-Rolle von Jean-Pascal Hohm zum März 2024 beschaffen (z. B. S. 212 mit „Vorsitzender des AfD-Kreisverbands Cottbus und Direktkandidat“).",
+      "chain": {
+        "actor": "Jean-Pascal Hohm",
+        "role_at_event": null,
+        "action": "Interview im Heimatkurier mit dem zitierten Text",
+        "event_date": "25.03.2024 (Interview im März 2024, Fn. 512)",
+        "pinpoint": "Druckseite 162, PDF-Seite 71 (Teil A_pages_101_to_200)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-093.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e941b3e02d",
+    "prior_result": {
+      "finding_id": "FIND-e941b3e02d",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e941b3e02d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0575.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0575.jpg"
+      ],
+      "evidence_quote": "Am 24. November 2022 sprach Wolfgang Pöschl",
+      "missing_elements": [
+        "actor",
+        "role_at_event",
+        "action",
+        "event_date",
+        "pinpoint"
+      ],
+      "rationale": "Die bereitgestellte Seite 575 betrifft Wolfgang Pöschl und eine Rede vom 24.11.2022, nicht den im Finding behaupteten Marvin-Weber-Beitrag vom 20.12.2022 mit dem Ampel-/US-Statthalter-Zitat. Akteur, Handlung und Datum widersprechen der Dossierzuordnung.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Originären Facebook-Beitrag von Marvin Weber vom 20.12.2022 mit dem Ampel-/US-Statthalter-/Great-Reset-Zitat, vollständigem Kontext, damals gültiger AfD-Rolle und archivierbarem Pinpoint beschaffen; S. 575/PDF 76 ist nicht einschlägig.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": null,
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0c7e36308d",
+    "prior_result": {
+      "finding_id": "FIND-0c7e36308d",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0c7e36308d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0379.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0379.jpg"
+      ],
+      "evidence_quote": "In einem Facebook-Post vom 14. April 2023 bezeichnete die sächsische AfD-Bundestagsabgeordnete Caroline Bachmann Migranten als „Invasoren“ und sprach von einem „Asyl-Tsunami“:",
+      "missing_elements": [
+        "actor"
+      ],
+      "rationale": "Auf S. 379 steht im Fließtext „Caroline Bachmann“, in Fußnote 1109 dagegen „Bachmann, Carolin“. Rolle, Facebook-Post, Datum und Zitat sind lesbar, aber die abweichende Akteurschreibweise ist ohne Klärung nicht zu raten; daher bleibt die Kette unklar.",
+      "review_method": "Case-JSON, OCR-Text und Seitenbild gelesen; Text-/Bild-Hashes stimmen mit primary_evidence überein. Die entscheidenden Passagen sind im Bild lesbar; Akteur, Ereignisrolle, Handlung, Datum und Pinpoint wurden einzeln gegen das Positiv-Gate und das Codebook geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Originären Facebook-Post vom 14.04.2023 und amtlichen Rollenbeleg für die dort genannte Abgeordnete beschaffen, der die Schreibweise Carolin/Caroline Bachmann eindeutig auflöst; S. 379/PDF 88 allein ist widersprüchlich.",
+      "chain": {
+        "actor": null,
+        "role_at_event": "sächsische AfD-Bundestagsabgeordnete",
+        "action": "Facebook-Post mit den Begriffen „Invasoren“ und „Asyl-Tsunami“ sowie dem wiedergegebenen Ampel-Zitat",
+        "event_date": "2023-04-14",
+        "pinpoint": "Druckseite 379; PDF-Seite 88 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-094.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ed1c9403cd",
+    "prior_result": {
+      "finding_id": "FIND-ed1c9403cd",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ed1c9403cd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.jpg"
+      ],
+      "evidence_quote": "Diese Situation gibt den Nährboden für Spannungen, wie sie sonst nur von Apartheidsystemen hervorgerufen werden.",
+      "missing_elements": [
+        "role_at_event",
+        "action"
+      ],
+      "rationale": "Unklar: S.155 belegt Michael Adam, Facebook-Eintrag vom 13.01.2023 und den Apartheid-Vergleich, aber keine AfD-/JA-Rolle. Zudem weicht der erste Zitatteil im Dossier ('und'/'blebend'/'Staatbürgern') vom Seitenwortlaut ('oder'/'bleibend'/'Staatsbürgern') ab.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 9bcb78bd120ce9489be98faf0bb3dea928cdc7fa99a04e4213516516b1c07866; Bild a5d1890e08a1aef67279a57e8d623c4139e4f1e3d25f178e93fed2669d59581c). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Original-Facebook-Eintrag von Michael Adam vom 13.01.2023 sowie Druckseite 154/PDF-Seite 63 oder eine amtliche Quelle zu seiner AfD-/JA-Rolle beschaffen; Zitatabweichungen klären.",
+      "chain": {
+        "actor": "Michael Adam",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit Kultur-/Apartheidvergleich; Finding-Wortlaut weicht im ersten Satzteil ab",
+        "event_date": "13.01.2023",
+        "pinpoint": "BfV-Gutachten Druckseite 155; PDF-Seite 64 (geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-41c427e525",
+    "prior_result": {
+      "finding_id": "FIND-41c427e525",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-41c427e525.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0952.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0952.jpg"
+      ],
+      "evidence_quote": "Die BILD wird immer noch gelesen, die Kartellparteien mehrheitlich gewählt...",
+      "missing_elements": [
+        "role_at_event",
+        "action",
+        "event_date"
+      ],
+      "rationale": "Unklar: Dossierdatum 12/17/24 und 'sagte'-Metadaten passen nicht zu S.952: Dort teilte Frömming im November 2024 einen Höcke-Tweet; die Fußnote nennt 17.11.2024. Außerdem wird er nur als MdB geführt, ohne eigene AfD-Rolle.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 8fa84b686fc6d5cd52c06bec586b060f502fddea8ed62d3b46755909e7f83d45; Bild d5fadc18e6a5cb542a6daf9338d33af6576584ed510bf40ae5da2d06c1c364ad). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Original-Retweet von Götz Frömming und Höcke-Originaltweet vom 17.11.2024 mit Zeitstempeln sowie amtlicher Beleg von Frömmings AfD-Rolle beschaffen; Dossierdatum 12/17/24 und 'sagte'-Zuordnung klären.",
+      "chain": {
+        "actor": "Götz Frömming",
+        "role_at_event": "MdB (BR) zum damaligen Zeitpunkt; AfD-Zugehörigkeit auf der Seite nicht ausgewiesen",
+        "action": "Retweet eines Tweets von Björn Höcke mit dem zitierten 'Kartellparteien'-Inhalt; Dossier metadaten sagen dagegen 'sagte'",
+        "event_date": null,
+        "pinpoint": "BfV-Gutachten Druckseite 952; PDF-Seite 53 (geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ea7120f031",
+    "prior_result": {
+      "finding_id": "FIND-ea7120f031",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ea7120f031.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0152.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0152.jpg"
+      ],
+      "evidence_quote": "Wenn man die Titelseiten von #Mode- und #Decomagazinen, #Kleiderwerbung u. Regierungsbroschüren liest, könnte man meinen, autochtone #Europäer seien 'endangered species' wie Primaten. Doch das wird erst in 25 Jahren so sein, wenn die #Propaganda Früchte trägt.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Unklar: S.152 ordnet den Tweet vom 29.08.2022 über die Fußnote Gunnar Beck zu und enthält das Zitat. Eine AfD-/JA-/Gliederungsrolle Becks zum Ereignis steht auf der eigenen Seite nicht; Rollen anderer Personen sind nicht übertragbar.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 61a4a33cbb066acfac7f8d33ffccfdc89872c1baf0aba8e7647d90e28246445f; Bild f42c3395b57e6445db56a4923a9f3f070572e6bd18e8653ffbfa04279b645f18). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 151/PDF-Seite 60, Original-Tweet vom 29.08.2022 und eine zeitgenössische Quelle zu Gunnar Becks AfD-/JA-Rolle zur Klärung beschaffen.",
+      "chain": {
+        "actor": "Gunnar Beck",
+        "role_at_event": null,
+        "action": "Tweet mit Vergleich autochtoner Europäer und 'endangered species'",
+        "event_date": "29.08.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 152; PDF-Seite 61 (geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-89f92a0439",
+    "prior_result": {
+      "finding_id": "FIND-89f92a0439",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-89f92a0439.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0221.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0221.jpg"
+      ],
+      "evidence_quote": "28% mehr #Einbürgerungstest in 2022 als 2021. Vor allem aus #Syrien, #Ukraine, #Irak und #Türkei. Aber eine Umvolkung findet natürlich nicht statt in #Deutschland. Schlafen Sie beruhigt weiter. Gute Nacht.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Unklar: S.221 belegt Gunnar Lindemann, Tweet vom 30.05.2023 und Zitat, nennt aber nur 'Landesvorstandsmitglied BR und MdA'. Die Organisation und damit die AfD-/Gliederungsrolle bleiben unbelegt.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text c1d4d4631c94352375087c253952a8001899ac8ab86efac5cfb428c88f78f098; Bild c56e9a987afe9711a0a6118f82936ce54bd5e8b80f7810c285b2ef8e051c1414). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Original-Tweet vom 30.05.2023 und amtliche AfD-Landesvorstands-/Parlamentsquelle beschaffen, die Organisation und Rolle Gunnar Lindemanns am Ereignisdatum ausweist.",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA; Organisation nicht ausgewiesen",
+        "action": "Tweet mit 'Umvolkung'-Äußerung",
+        "event_date": "30.05.2023",
+        "pinpoint": "BfV-Gutachten Druckseite 221; PDF-Seite 30 (geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-bf2bc555fc",
+    "prior_result": {
+      "finding_id": "FIND-bf2bc555fc",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-bf2bc555fc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0608.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0608.jpg"
+      ],
+      "evidence_quote": "Deutschland auf dem Weg in die linksgrüne Diktatur.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Unklar: S.608 belegt Lindemanns Tweet vom 13.12.2022 und das Zitat, nennt aber nur 'Landesvorstandsmitglied BR und MdA' bzw. 'Berliner Abgeordneter'. Eine AfD-/Gliederungsrolle ist nicht ausgewiesen.",
+      "review_method": "BfV-Original-PDF (bfv_original_pdf_direct_ocr): OCR-Text und Seitenbild gelesen; SHA-256 bestätigt (Text 4313f34891dedff9b7f2d46f4270f55fea0d39df30155e2cfe74e42da98c3759; Bild f1bfccf5520d1e8f1751f37d785b19d30a46fe3ebc2852f9c502f8092334ddc4). Fünferkette ausschließlich aus eigenem Fall und Pinpoint geprüft.",
+      "needs_procurement": true,
+      "procurement_target": "Original-Tweet vom 13.12.2022 und amtliche AfD-Landesvorstands-/Parlamentsquelle zur Organisations- und Rollenklärung Lindemanns am Ereignisdatum beschaffen.",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA; später 'Berliner Abgeordneter', ohne Parteiangabe",
+        "action": "Tweet: 'Deutschland auf dem Weg in die linksgrüne Diktatur.'",
+        "event_date": "13.12.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 608; PDF-Seite 9 (geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-097.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-42349231bc",
+    "prior_result": {
+      "finding_id": "FIND-42349231bc",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-42349231bc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.jpg"
+      ],
+      "evidence_quote": "hsische Bundestagsabgeordnete Carolin Bachmann veröffentlichte im Okto-\n2 einen zweiteiligen Gastbeitrag auf der Internetseite des Magazins COM-",
+      "missing_elements": [
+        "actor (Akteurswiderspruch: Finding nennt \"Hanno Bachmann\", Evidenz nennt Carolin Bachmann)",
+        "role_at_event (AfD-Rollen-Token im OCR links abgeschnitten: \"hsische Bundestagsabgeordnete\")"
+      ],
+      "rationale": "Akteurswiderspruch: Der Finding-Akteur \"Hanno Bachmann\" kommt in der Primaerevidenz nicht vor; das BfV-OCR (S. 178) schreibt das Zitat der \"Bundestagsabgeordnete[n] Carolin Bachmann\" zu (zweiteiliger Gastbeitrag, Fussnote 08.10.2022). Zudem ist das AfD-Rollen-Token im OCR links abgeschnitten. Dossier-Label und Namensnaehe ersetzen die Akteurskette nicht.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Klaerung der Akteurszuordnung zum Gastbeitrag vom 08.10.2022 (Druckseite 178, Teil A 101-200, PDF-S. 87): nicht linksbeschnittene OCR beschaffen und Primaerquelle zu einer etwaigen AfD-Rolle eines \"Hanno Bachmann\" einholen; die Evidenz nennt abweichend Carolin Bachmann.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": "08.10.2022",
+        "pinpoint": "Druckseite 178, PDF-S. 87 (Geheimgutachten Teil A 101-200)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  }
+]

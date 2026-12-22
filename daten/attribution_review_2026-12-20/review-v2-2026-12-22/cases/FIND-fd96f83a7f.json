@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fd96f83a7f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fd96f83a7f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46708",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00704-fd96f83a7f",
+    "source_medium": "Artikel in: ZEIT Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00704.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fd96f83a7f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00704.md",
+    "handakte": "46708",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.01.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cb8079587206c07be3c7d7825006e6ad5d3f61d6dfa3b3fffa081cde106a3bfb",
+    "proof_block_sha256": "943423871ed2b4fa2379ff6202cd4389c98863a77f48fe630b38f37e93f3a497",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00704.md",
+  "proof_excerpt": "Handakte 46708 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.01.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Die Identität des Volkes ist eine Mischung aus Herkunft, aus Kultur und aus rechtlichen Rahmenbedingungen. Der Pass alleine macht noch keinen Deutschen. Als AfD sind wir deshalb dafür, das sogenannte Abstammungsprinzip, das bis vor Kurzem noch gegolten hat, wieder einzuführen.“ Quelle: Artikel in: ZEIT Online",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46708.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46708 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Die Identität des Volkes ist eine Mischung aus Herkunft, aus Kultur und aus rechtlichen Rahmenbe...“",
+    "url": "https://afd-verbot.de/beweise/46708",
+    "og:title": "AfD-Akten: Beweis #46708 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Die Identität des Volkes ist eine Mischung aus Herkunft, aus Kultur und aus rechtlichen Rahmenbe...“"
+  },
+  "handakte_sha256": "d84fb2f4fb24ddcdf918386100f51aa959840ae582beddfe4bdf088c2c86505b",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

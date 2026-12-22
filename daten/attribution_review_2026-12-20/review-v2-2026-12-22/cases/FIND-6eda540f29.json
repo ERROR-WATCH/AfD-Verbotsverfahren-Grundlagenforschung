@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6eda540f29",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6eda540f29",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28919",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03289-6eda540f29",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03289.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6eda540f29",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03289.md",
+    "handakte": "28919",
+    "recovered_actor_label": "Sachsen-Anhalt Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "März 2020",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "b551ecc98ab597e0e7745acf349d2ed7113f456451fd08fcb2e9d1acae7a372d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03289.md",
+  "proof_excerpt": "Handakte 28919 In der Sache gegen Sachsen-Anhalt Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im März 2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück Da Spielpläne „politisch höchst einseitig orientiert“ seien und „kaum deutsche Theaterstücke auf die Bühne gebracht“ würden, forderte die AfD-Landtagsfraktion, die finanzielle Unterstützung für Theater des Landes von 38 Millionen auf 18 bis 19 Millionen zu kürzen. Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28919.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28919 | Sachsen-Anhalt Landesvorstand",
+    "description": "Sachsen-Anhalt Landesvorstand sagte: Da Spielpläne „politisch höchst einseitig orientiert“ seien und „kaum deutsche Theaterstück...“",
+    "url": "https://afd-verbot.de/beweise/28919",
+    "og:title": "AfD-Akten: Beweis #28919 | Sachsen-Anhalt Landesvorstand",
+    "og:description": "Sachsen-Anhalt Landesvorstand sagte: Da Spielpläne „politisch höchst einseitig orientiert“ seien und „kaum deutsche Theaterstück...“"
+  },
+  "handakte_sha256": "eb471e1ff94859f04eb316511db8a261572fe6eaf067b1a86d3f27f3255dda99",
+  "profiles": [
+    {
+      "slug": "sachsen-anhalt-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/sachsen-anhalt-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Sachsen-Anhalt Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7ac1947d050625f9145b610aaddd2c0f4903cd5962a9508128d3e9d7bec68643",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

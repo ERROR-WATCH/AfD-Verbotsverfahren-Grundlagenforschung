@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ea565703f4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiko Heßenkemper",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ea565703f4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29883",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02536-ea565703f4",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02536.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ea565703f4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02536.md",
+    "handakte": "29883",
+    "recovered_actor_label": "Heiko Heßenkemper",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.03.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a1b40890a17d6d61377cf8c43bdc221fe6f11c40196f686dc5b9efda27e9be90",
+    "proof_block_sha256": "6b4f967c6239af019c94e701e679561a9f1ff8ac86bbeb6a6dd4e071725b985d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02536.md",
+  "proof_excerpt": "Handakte 29883 In der Sache gegen Heiko Heßenkemper wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.03.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Vollkosten beim Themenfeld 'Asyl und Ausländerversorgung' liegen inzwischen wahrscheinlich im Bereich von über 60 Milliarden Euro und sind gut versteckt in vielen Budgets, und es geht munter weiter mit dem Bevölkerungsaustausch: eine Einwanderung dominant in die Sozialsysteme, und nur ein einstelliger Prozentsatz ist beruflich integrierbar.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29883.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29883 | Heiko Heßenkemper",
+    "description": "Heiko Heßenkemper sagte: „Die Vollkosten beim Themenfeld 'Asyl und Ausländerversorgung' liegen inzwischen wahrscheinlich i...“",
+    "url": "https://afd-verbot.de/beweise/29883",
+    "og:title": "AfD-Akten: Beweis #29883 | Heiko Heßenkemper",
+    "og:description": "Heiko Heßenkemper sagte: „Die Vollkosten beim Themenfeld 'Asyl und Ausländerversorgung' liegen inzwischen wahrscheinlich i...“"
+  },
+  "handakte_sha256": "43d4dab68cf4bac0ab20265fc547fe8ff005b601ccbc7b7c2c478cf271461467",
+  "profiles": [
+    {
+      "slug": "heiko-hessenkemper",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen.",
+        "url": "https://afd-verbot.de/personen/heiko-hessenkemper",
+        "og:title": "AfD-Verbot: Beweise gegen Heiko Heßenkemper",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Heßenkemper belegen."
+      },
+      "fields": {
+        "Name": "Heiko Heßenkemper",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundetag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b83426c2e4df56de8fcdc4ea817bac11632f5e13a0ce5b5db06133b3f4310f02",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

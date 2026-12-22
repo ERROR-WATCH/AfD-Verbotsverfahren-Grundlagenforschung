@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7150ca5da9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Christian Hansel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7150ca5da9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80057",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03483-7150ca5da9",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03483.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7150ca5da9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03483.md",
+    "handakte": "80057",
+    "recovered_actor_label": "Frank Christian Hansel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "21.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2933f4e60ea28474ec048742c70e333970a6b9681af100d23037d8b437f2babb",
+    "proof_block_sha256": "b6a9d34c102393fcc6b7dbe3ad759f671b2748ecf8acae205823451debdd8b9e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03483.md",
+  "proof_excerpt": "Handakte 80057 In der Sache gegen Frank Christian Hansel wird in diesem Zusammenhang der Verdacht erhoben, am/im 21.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus. Beweisstück „Demokratie Demokratur der roten Führerin [Angela Merkel].“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80057.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80057 | Frank Christian Hansel",
+    "description": "Frank Christian Hansel sagte: „Demokratie Demokratur der roten Führerin [Angela Merkel].“",
+    "url": "https://afd-verbot.de/beweise/80057",
+    "og:title": "AfD-Akten: Beweis #80057 | Frank Christian Hansel",
+    "og:description": "Frank Christian Hansel sagte: „Demokratie Demokratur der roten Führerin [Angela Merkel].“"
+  },
+  "handakte_sha256": "3b5fa34d1ab61f8f0bcc328ea5d053196ec5c8d289363f8d9831f9727f8345cf",
+  "profiles": [
+    {
+      "slug": "frank-christian-hansel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Christian Hansel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Christian Hansel belegen.",
+        "url": "https://afd-verbot.de/personen/frank-christian-hansel",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Christian Hansel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Christian Hansel belegen."
+      },
+      "fields": {
+        "Name": "Frank Christian Hansel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e0ae9841f8a9add1df434ebc84547516ef22afe024806bf720382b727be47c3f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

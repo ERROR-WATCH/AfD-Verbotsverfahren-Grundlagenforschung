@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fd65523471",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Reimond Hoffmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fd65523471",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46071",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03409-fd65523471",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03409.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fd65523471",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03409.md",
+    "handakte": "46071",
+    "recovered_actor_label": "Reimond Hoffmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9796fac7fe8dcd41c33394d034b71e39293e1471a6e785d7c1c0461513c79162",
+    "proof_block_sha256": "3d8d90a556de4aa2336a9f53559edfa82f4048c873d5e2d961241424389e1fb8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03409.md",
+  "proof_excerpt": "Handakte 46071 In der Sache gegen Reimond Hoffmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verachtung von Andersdenkenden. Beweisstück „'Seenotretter sind Schleuser' – gesungen auf die Melodie '7 Nation Army' in einer Dorfdisko. Was sagt ihr?“ Quelle: Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46071.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46071 | Reimond Hoffmann",
+    "description": "Reimond Hoffmann sagte: „'Seenotretter sind Schleuser' – gesungen auf die Melodie '7 Nation Army' in einer Dorfdisko. Wa...“",
+    "url": "https://afd-verbot.de/beweise/46071",
+    "og:title": "AfD-Akten: Beweis #46071 | Reimond Hoffmann",
+    "og:description": "Reimond Hoffmann sagte: „'Seenotretter sind Schleuser' – gesungen auf die Melodie '7 Nation Army' in einer Dorfdisko. Wa...“"
+  },
+  "handakte_sha256": "c12f8c0786499e3c1e24734dcff207fb7b743ac2a2d3103eb3fc854d17531f93",
+  "profiles": [
+    {
+      "slug": "reimond-hoffmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen.",
+        "url": "https://afd-verbot.de/personen/reimond-hoffmann",
+        "og:title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen."
+      },
+      "fields": {
+        "Name": "Reimond Hoffmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "470d0d67547243724aef8ea082ff3814559aa1e311646d8dd903dfc60b346304",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-ce52358e7b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 250",
+    "finding_id": "FIND-ce52358e7b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "13903",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03113-ce52358e7b",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 250",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03113.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ce52358e7b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03113.md",
+    "handakte": "13903",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.11.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "268c5aa8b831fecb1aea2d079a95713eca9199e3871d91ca059d3c23eeedc433",
+    "proof_block_sha256": "d70f0fe1dc8c177eed49e45c9f59a3b6e082be46a918b5631ebf3ac10345b8e6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03113.md",
+  "proof_excerpt": "Handakte 13903 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.11.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „#Deutschland heißt Deutschland, weil hier die Deutschen leben. Nicht andersrum. Wer also das #Staatsvolk sukzessive durch #Einbürgerung ersetzt, verändert Deutschland nicht, sondern schafft es ab. Ohne Deutsche kein Deutschland. Widerstand ist darum Pflicht. Für Deutschland.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 250",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/13903.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #13903 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „#Deutschland heißt Deutschland, weil hier die Deutschen leben. Nicht andersrum. Wer also das #St...“",
+    "url": "https://afd-verbot.de/beweise/13903",
+    "og:title": "AfD-Akten: Beweis #13903 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „#Deutschland heißt Deutschland, weil hier die Deutschen leben. Nicht andersrum. Wer also das #St...“"
+  },
+  "handakte_sha256": "fe27e99d8ceec86adf906ce050d8587517b23ec9da152d3afd3eae887e223ce4",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 250,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 59,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0250.txt",
+      "image_path": null,
+      "text_sha256": "75ab515c2139f27e5fd78cc46db19deddb00149f72c4a8476e1ca6821fa864f3",
+      "image_sha256": "4ecedd4b2f917b80ad713d4e37d60fdcf189fd5438552d7a3a03326b4fa23987",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

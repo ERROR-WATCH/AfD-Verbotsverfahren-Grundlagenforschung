@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-53644092f6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mario N.",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-53644092f6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72590",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00057-53644092f6",
+    "source_medium": "Artikel in: TAZ",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00057.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00057.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "9cbabeb754d9e081ff8ffbcfb48359adbef7ca7de82a6d3de350984407a8c9db",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=5",
+      "catalog_page": 5,
+      "catalog_row_sha256": "4f43ece14b6f288d1f725660dde2f9c3a68799f5699e636accf412052ceae432",
+      "catalog_quote_sha256": "9cbabeb754d9e081ff8ffbcfb48359adbef7ca7de82a6d3de350984407a8c9db",
+      "proof_url": "https://afd-verbot.de/beweise/72590",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-53644092f6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00057.md",
+    "handakte": "72590",
+    "recovered_actor_label": "Mario N.",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "0cbbe8b00f60d6e14ac6bf26e489b6b4963ea0a3f02b9f915fc8cf4fe05d3f52",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00057.md",
+  "proof_excerpt": "Handakte 72590 In der Sache gegen Mario N. wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Wurde wegen Mordes an Alexander W. verurteilt. Quelle: Artikel in: TAZ Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72590.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72590 | Mario N.",
+    "description": "Mario N. sagte: Wurde wegen Mordes an Alexander W. verurteilt.",
+    "url": "https://afd-verbot.de/beweise/72590",
+    "og:title": "AfD-Akten: Beweis #72590 | Mario N.",
+    "og:description": "Mario N. sagte: Wurde wegen Mordes an Alexander W. verurteilt."
+  },
+  "handakte_sha256": "3718009be589ea2a2e05077401b1f6ce595195de0239241440c52e3615cd7f2e",
+  "profiles": [
+    {
+      "slug": "mario-n",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mario N.",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mario N. belegen.",
+        "url": "https://afd-verbot.de/personen/mario-n",
+        "og:title": "AfD-Verbot: Beweise gegen Mario N.",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mario N. belegen."
+      },
+      "fields": {
+        "Name": "Mario N.",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Anhänger",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "6e3972cc3db8f3fe54102b3fbd306ac2746ff63c8f5b0053518d860fe78caae8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

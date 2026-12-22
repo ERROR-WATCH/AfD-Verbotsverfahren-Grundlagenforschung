@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0ce4d05680",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0ce4d05680",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80867",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01995-0ce4d05680",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01995.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0ce4d05680",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01995.md",
+    "handakte": "80867",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.02.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e2ef3ecf96aeacae6289d2750a1fdf47a42890711dbc99ddb4e3706bc57392a8",
+    "proof_block_sha256": "b7ad0d597080d8bd58982ad57d3fcb44e08db8a0967968fdd63ee260c0d2a020",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01995.md",
+  "proof_excerpt": "Handakte 80867 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.02.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Dabei ist klar, dass unter dieser Politik am meisten jene leiden werden, die von Merkel so gerne als 'die, die schon länger hier leben' umschrieben werden, um ja nicht das Wort 'Deutsche' in den Mund zu nehmen. Sonderrechte für Migranten aller Couleur wird dann das Gebot sein, bei wachsendem Souveränitätsverlust der einheimischen Deutschen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80867.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80867 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Dabei ist klar, dass unter dieser Politik am meisten jene leiden werden, die von Merkel so gerne ...“",
+    "url": "https://afd-verbot.de/beweise/80867",
+    "og:title": "AfD-Akten: Beweis #80867 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Dabei ist klar, dass unter dieser Politik am meisten jene leiden werden, die von Merkel so gerne ...“"
+  },
+  "handakte_sha256": "0317f5d81445e559d1b3bd740984da371558594b17688b6d84eb92d1f1941f1f",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

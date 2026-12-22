@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d98573be9d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Ehrhorn",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d98573be9d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21458",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02544-d98573be9d",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02544.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Sexismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d98573be9d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02544.md",
+    "handakte": "21458",
+    "recovered_actor_label": "Thomas Ehrhorn",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1441cc416ffaccc61cb83097c91335ddc37ba34bb77c4ca98e3f3c2a63463446",
+    "proof_block_sha256": "33ca5745351438fc5c4ed669692c7730d515881f678d03140b3dbbe9ea157d30",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02544.md",
+  "proof_excerpt": "Handakte 21458 In der Sache gegen Thomas Ehrhorn wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Auch die von linken Ideologen angestrebte Frühsexualisierung in unseren Kitas und Schulen, die durchaus auch eine Form des Missbrauchs darstellt, die uns von Minderheiten aufgezwungene Vielfaltspolitik, die Queer-Propaganda an unseren Schulen – das alles atmet den Geist eines Helmut Kentler und der Bewunderer seiner kruden Theorien.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21458.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21458 | Thomas Ehrhorn",
+    "description": "Thomas Ehrhorn sagte: „Auch die von linken Ideologen angestrebte Frühsexualisierung in unseren Kitas und Schulen, die d...“",
+    "url": "https://afd-verbot.de/beweise/21458",
+    "og:title": "AfD-Akten: Beweis #21458 | Thomas Ehrhorn",
+    "og:description": "Thomas Ehrhorn sagte: „Auch die von linken Ideologen angestrebte Frühsexualisierung in unseren Kitas und Schulen, die d...“"
+  },
+  "handakte_sha256": "ccb8dcc3dd91d048f496ab48c78173c823018cf8d933b5141b7e45b428e7d5b6",
+  "profiles": [
+    {
+      "slug": "thomas-ehrhorn",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-ehrhorn",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen."
+      },
+      "fields": {
+        "Name": "Thomas Ehrhorn",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "415d318d8c59d03043be0247022b65733909ee1047a7937be4f8a55c5fa12cf5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

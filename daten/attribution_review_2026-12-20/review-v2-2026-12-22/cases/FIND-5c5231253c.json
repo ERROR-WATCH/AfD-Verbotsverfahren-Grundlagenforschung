@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5c5231253c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ralph Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5c5231253c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41830",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02224-5c5231253c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02224.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5c5231253c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02224.md",
+    "handakte": "41830",
+    "recovered_actor_label": "Ralph Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.04.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "17bc76aede1788c5510d78936a013f63a5a3f4b4c54217e7fdec90920c02ff63",
+    "proof_block_sha256": "2dc124be67e8d11e0d164c5bee36cdea50e1fdc38a446a3b9621306420109ef6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02224.md",
+  "proof_excerpt": "Handakte 41830 In der Sache gegen Ralph Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.04.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Schließlich muss der uns von den Siegermächten aufgezwungene […] 'Schuldkult' aufhören. Wir sind ein freies selbstbewusstes Volk unter gleichberechtigten anderen Völkern und eben kein 'Tätervolk' ohne Rechte und ohne Berechtigung zu eigenem Nationalstolz. […] Damit muss nicht nur endgültig Schluss sein, hier bedarf es in der Tat einer Kehrtwende um 180 Grad.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41830.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41830 | Ralph Weber",
+    "description": "Ralph Weber sagte: „Schließlich muss der uns von den Siegermächten aufgezwungene […] 'Schuldkult' aufhören. Wir ...“",
+    "url": "https://afd-verbot.de/beweise/41830",
+    "og:title": "AfD-Akten: Beweis #41830 | Ralph Weber",
+    "og:description": "Ralph Weber sagte: „Schließlich muss der uns von den Siegermächten aufgezwungene […] 'Schuldkult' aufhören. Wir ...“"
+  },
+  "handakte_sha256": "0ff25a96ce4c9c3ececc8d578e990927a6305ae6c899e5dd1b75403d7f767976",
+  "profiles": [
+    {
+      "slug": "ralph-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ralph Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ralph Weber belegen.",
+        "url": "https://afd-verbot.de/personen/ralph-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Ralph Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ralph Weber belegen."
+      },
+      "fields": {
+        "Name": "Ralph Weber",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "51a16ea32c2ffa92094555883de9df366ed4ad6af40c8fe6d6834e30e392cb76",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

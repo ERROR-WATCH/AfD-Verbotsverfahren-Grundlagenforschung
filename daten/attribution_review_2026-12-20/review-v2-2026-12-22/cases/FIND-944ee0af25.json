@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-944ee0af25",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Michael Klonovsky",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-944ee0af25",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40267",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00458-944ee0af25",
+    "source_medium": "Artikel auf Welt.de vom 04.09.2015",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00458.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Sexismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-944ee0af25",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00458.md",
+    "handakte": "40267",
+    "recovered_actor_label": "Michael Klonovsky",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c8ec4a013924ea88560bb5e37309254b67259d2f2d4c27c8f8f4165a550cf038",
+    "proof_block_sha256": "d6a71f8a00211dd1546bcf0204fa8ccb7c7c616a62066610fcb643d67fcb1896",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00458.md",
+  "proof_excerpt": "Handakte 40267 In der Sache gegen Michael Klonovsky wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden. Beweisstück „Wer sich allzu sehr feminisiert, ob Mann oder Land, sollte sich nicht wundern, wenn er schließlich auch gefickt wird.“ Quelle: Artikel auf Welt.de vom 04.09.2015 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40267.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40267 | Michael Klonovsky",
+    "description": "Michael Klonovsky sagte: „Wer sich allzu sehr feminisiert, ob Mann oder Land, sollte sich nicht wundern, wenn er schließli...“",
+    "url": "https://afd-verbot.de/beweise/40267",
+    "og:title": "AfD-Akten: Beweis #40267 | Michael Klonovsky",
+    "og:description": "Michael Klonovsky sagte: „Wer sich allzu sehr feminisiert, ob Mann oder Land, sollte sich nicht wundern, wenn er schließli...“"
+  },
+  "handakte_sha256": "05ded709df384b8e530721eb19a7dfad71430f9641224d2723daf36044f8722f",
+  "profiles": [
+    {
+      "slug": "michael-klonovsky",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen.",
+        "url": "https://afd-verbot.de/personen/michael-klonovsky",
+        "og:title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen."
+      },
+      "fields": {
+        "Name": "Michael Klonovsky",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "167e63db2c6f88006891330d1f06a2c70280c492a76fc6ace3d18b6ff9be6b06",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

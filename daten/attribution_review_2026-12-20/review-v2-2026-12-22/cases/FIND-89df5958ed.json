@@ -1,0 +1,140 @@
+{
+  "finding_id": "FIND-89df5958ed",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nils Hartwig",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 116",
+    "finding_id": "FIND-89df5958ed",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43981",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02574-89df5958ed",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 116",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02574.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-89df5958ed",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02574.md",
+    "handakte": "43981",
+    "recovered_actor_label": "Nils Hartwig",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.03.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d371c38ef08ff3a28291630f351e2219cfe96b1267cb532532b24de713fbe00d",
+    "proof_block_sha256": "f1529aefc6c02f6ed691965c4574aa0b4621f2a3bb19620925e196ee6f8d2298",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02574.md",
+  "proof_excerpt": "Handakte 43981 In der Sache gegen Nils Hartwig wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.03.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Wenn der Deutsche Städte- und Gemeindebund davon spricht, dass wir unsere Innenstädte nach der Pandemie nicht mehr wiedererkennen, heißt das dann, dass wir im Westen wieder Deutsche beim durch die Stadt bummeln sehen?“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 116",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43981.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43981 | Nils Hartwig",
+    "description": "Nils Hartwig sagte: „Wenn der Deutsche Städte- und Gemeindebund davon spricht, dass wir unsere Innenstädte nach der ...“",
+    "url": "https://afd-verbot.de/beweise/43981",
+    "og:title": "AfD-Akten: Beweis #43981 | Nils Hartwig",
+    "og:description": "Nils Hartwig sagte: „Wenn der Deutsche Städte- und Gemeindebund davon spricht, dass wir unsere Innenstädte nach der ...“"
+  },
+  "handakte_sha256": "dfe48b93d011c8e12b1474915ba737114cc62ce256ffc90895a526d2512cb223",
+  "profiles": [
+    {
+      "slug": "nils-hartwig",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nils Hartwig",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nils Hartwig belegen.",
+        "url": "https://afd-verbot.de/personen/nils-hartwig",
+        "og:title": "AfD-Verbot: Beweise gegen Nils Hartwig",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nils Hartwig belegen."
+      },
+      "fields": {
+        "Name": "Nils Hartwig",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e0153fd53448ea6f964d4b3772d954c463be5ce463942a1f8ca2d8f6a4fdfde7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 116,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 25,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0116.txt",
+      "image_path": null,
+      "text_sha256": "d67281b026232ca1f5be0711e344922e65da347baee021bdcc181345c2acfadd",
+      "image_sha256": "2345b8b4426f463f93c5483aee7e741c77126632c273e07dbbb24f9b41843dba",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 118,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 27,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0118.txt",
+      "image_path": null,
+      "text_sha256": "dda3a966abd0922fe68663ba77c88b9d580916cd1836780030d93b8c8acd4254",
+      "image_sha256": "784359af3b83e68f2aec5ab3f84f15ed052cf71b3b32d4deb2d08019ad7c937e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 95.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Wenn der Deutsche Städte- und Gemeindebund davon spricht, dass wir unsere Innenstädte nach der Pandemie nicht mehr wieder erkennen, heißt das dann, dass wir im Westen wieder Deutsche beim durch die Stadt bummeln sehen?“ (F",
+      "context": "d wird eine entsprechende Erklärung hierzu noch veröffentlichen. In aller Kürze: Neumann und damit stellvertretend Tausende junger Menschen hierzulande für Äußerungen, wie die von ihm getätigten, mundtot machen zu wollen, schafft eine Atmosphäre der Angst und besorgt das Geschäft des politischen Gegners. Es kann nicht sein, daß selbst innerhalb der AfD die linke Cancel Culture Einzug hält.\n\n\n261\nEs ist schade, wie eine ohnehin schon stigmatisierte AfD mit ihrer noch stärker stigmatisierten Parteijugend umgeht. In der JA engagieren sich junge Patrioten, die für ein besseres Deutschland in jungen Jahren alles riskieren. Sie hätten Anerkennung, Respekt und Rückendeckung verdient. Nichts davon haben sie vom Bundesvorstand der AfD erhalten. [...]“ (Bl. 817 GA des Verfahrens 13 K 208/20)\n\n\n262\nDaran zeigt sich, dass der Bundesvorstand der JA hinter den rassistischen und das chinesische Staatsmodell befürwortenden Äußerungen seines zurückgetretenen Vorsitzenden steht und das Eingreifen des Bundesvorstandes der Klägerin und die Arbeit der parteiinternen „AG Verfassungsschutz“ aufs Schärfste kritisiert. Nach dem Verständnis Neumanns kann ein Einwanderer niemals Teil des Volkes werden. Auch soll eine Assimilation unwahrscheinlich oder schwer werden, je „unähnlicher“ sich die ethnischen Gruppen seien.\n\n\n263\nHinzu kommen Äußerungen aus dem amtierenden Vorstand der JA:\n\n\n264\nDer Bundesschriftführer der JA, Nils Hartwig, verwendete in einem Tweet am 24. Februar 2021 den Begriff des „(Großen) Austauschs“:\n\n\n265\n„Was ist wichtiger, in der Bahn keine Maske zu tragen oder den Bevölkerungsaustausch zu stoppen? Bitte endlich wieder Prioritäten setzen.“ (Bl. 818 GA des Verfahrens 13 K 208/20)\n\n\n266\nAm 31. März 2021 klagte er über zu viele Ausländer im Stadtbild westdeutscher Städte:\n\n\n267\n„Wenn der Deutsche Städte- und Gemeindebund davon spricht, dass wir unsere Innenstädte nach der Pandemie nicht mehr wieder erkennen, heißt das dann, dass wir im Westen wieder Deutsche beim durch die Stadt bummeln sehen?“ (Fortschreibung Materialsammlung, Bl. 43)\n\n\n268\nAm 16. Mai 2021 kommentierte er Forderungen nach einer Familienzusammenführung von Geflüchteten aus Eritrea und knüpft damit an die Forderung der „Remigration“ an:\n\n\n269\n„Eine Familienzusammenführung kann so einfach sein. Schickt sie einfach wieder in die Heimat zurück!“ (Fortschreibung Materialsammlung, Bl. 85)\n\n\n270\nAm 18. Mai 2021 kommentierte er einen Bericht über die vorläufige Unterbringung von Geflüchteten in einem Stadion mit den Worten:\n\n\n271\n„No Way!\n\n\n272\nyou will not make Europe Home!“ (Fortschreibung Materialsammlung, Bl. 90)\n\n\n273\nIn einem Tweet vom 30. Mai 2021 sprach er mit Bezug auf einen Pressebericht zu jugendlichen Randalierern in Stuttgart von einem „ethnischen Experiment“, dass es zu stoppen gelte.\n\n\n274\n„Deutschlands Zukunft. Stoppt dieses ethnische Experiment endlich.“ (Fortschreibung Materialsammlung, Bl. 92)\n\n\n275\nAm 1. Juni 2021 schrieb er:\n\n\n276\n„Wer niemanden einreisen lässt, der braucht auch niemanden abschieben.“ (Fortschreibung Materialsammlung, Bl. 94)\n\n\n277\nWeitere Anhaltspunkte für ein völkisch-ethnisches Volksverständnis liefern auch zahlreiche Äußerungen von Funktionären und Landesverbänden der JA, in denen vorwiegend unter Verwendung überkommener rechtsextremer Kampfbegriffe die „Umvolkung“, der „Austausch“ und „Untergang“ des deutschen Volkes beschworen wird. Der autochthone Deutsche wird als Idealbild dargestellt, auf die deutsche Staatsangehörigkeit allein soll es nicht ankommen.\n\n\n278\nDer Bremer Landesverband der JA schrieb am 20. Februar 2017 in einem Facebook-Eintrag:\n\n\n279\n„In Gröpelingen ist der Große Austausch bittere Realität! [...] Stoppt diesen Wahnsinn, stoppt den Großen Austausch“ (Belegsammlung I, Bl. 3909).\n\n\n280\nDer Landesverband Mecklenburg-Vorpommern schrieb am 12. Mai",
+      "dossier_pinpoint": "Verfassungsschutz-Gutachten April 2025, S. 116"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

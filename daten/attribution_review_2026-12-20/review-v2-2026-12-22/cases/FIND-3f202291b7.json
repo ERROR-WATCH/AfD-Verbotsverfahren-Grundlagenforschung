@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3f202291b7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Protschka",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 146",
+    "finding_id": "FIND-3f202291b7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68134",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03077-3f202291b7",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 146",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03077.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3f202291b7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03077.md",
+    "handakte": "68134",
+    "recovered_actor_label": "Stephan Protschka",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.12.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "70222e981d74b2343545016c0ab53663a120ec78b1ba636b3be6566f8759f546",
+    "proof_block_sha256": "3236b712d8f87c337a2004f87584f0504f5525a060a2b168767ae509a60d58fe",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03077.md",
+  "proof_excerpt": "Handakte 68134 In der Sache gegen Stephan Protschka wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.12.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Wenn sich ein #Hund einem #Wolfsrudel anschließt. Ist er dann ein #Wolf oder bleibt er ein Hund? #Passbeschenkter“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 146",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68134.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68134 | Stephan Protschka",
+    "description": "Stephan Protschka sagte: „Wenn sich ein #Hund einem #Wolfsrudel anschließt. Ist er dann ein #Wolf oder bleibt er ein Hund?...“",
+    "url": "https://afd-verbot.de/beweise/68134",
+    "og:title": "AfD-Akten: Beweis #68134 | Stephan Protschka",
+    "og:description": "Stephan Protschka sagte: „Wenn sich ein #Hund einem #Wolfsrudel anschließt. Ist er dann ein #Wolf oder bleibt er ein Hund?...“"
+  },
+  "handakte_sha256": "3314493f541ab0768c2ca99b239b40daa509f06080def7a73e962ab1d721349d",
+  "profiles": [
+    {
+      "slug": "stephan-protschka",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-protschka",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen."
+      },
+      "fields": {
+        "Name": "Stephan Protschka",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "19bafa8cc805a60d70235a0dd87171d3f7c5149fe19993ed328b728a14c9ffa9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 146,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 55,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0146.txt",
+      "image_path": null,
+      "text_sha256": "056a1788547eb831ae8e439fccc560f03cf2c8e7a7658cd0de89e8ee9da2d64d",
+      "image_sha256": "cc97f80295f39bec30ecd21c6761171039f8521df8388ad1f83e394cd16f5c7f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

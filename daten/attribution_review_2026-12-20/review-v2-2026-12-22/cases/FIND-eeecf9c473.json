@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-eeecf9c473",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Haseloff",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 199",
+    "finding_id": "FIND-eeecf9c473",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "87129",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03212-eeecf9c473",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 199",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03212.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eeecf9c473",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03212.md",
+    "handakte": "87129",
+    "recovered_actor_label": "Daniel Haseloff",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.01.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6db4e16377ee083d0cce18810986a4acf2b6125197c8097dd6240a9e859d4b81",
+    "proof_block_sha256": "232716ce5dfc3927b0d0142eb4e7fc96e197a6e5aa42f71b3fea0f3df3f994ba",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03212.md",
+  "proof_excerpt": "Handakte 87129 In der Sache gegen Daniel Haseloff wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.01.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Sozial-Tourismus: Die Deutschen werden systematisch ausgetauscht.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 199",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/87129.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #87129 | Daniel Haseloff",
+    "description": "Daniel Haseloff sagte: „Sozial-Tourismus: Die Deutschen werden systematisch ausgetauscht.“",
+    "url": "https://afd-verbot.de/beweise/87129",
+    "og:title": "AfD-Akten: Beweis #87129 | Daniel Haseloff",
+    "og:description": "Daniel Haseloff sagte: „Sozial-Tourismus: Die Deutschen werden systematisch ausgetauscht.“"
+  },
+  "handakte_sha256": "a95257aed7888ac1528ff5f4917d053566f0da556b88a4da7be7ca08d265c0e7",
+  "profiles": [
+    {
+      "slug": "daniel-haseloff",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Haseloff",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Haseloff belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-haseloff",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Haseloff",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Haseloff belegen."
+      },
+      "fields": {
+        "Name": "Daniel Haseloff",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e0761240d62c250348f9493eff59ceaded73a3ece763b456ce57aea6dec6a04f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 199,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 8,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0199.txt",
+      "image_path": null,
+      "text_sha256": "9161c219f1cdc2b9c9993e6c62df491131fef5ecb28b3e1855c9facfda310a36",
+      "image_sha256": "46db87768aea5832e416f8ee738c7a0b8fe95fd337b7950cc644b65097546570",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

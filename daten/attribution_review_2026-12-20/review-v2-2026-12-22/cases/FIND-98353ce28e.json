@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-98353ce28e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-98353ce28e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96993",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Deutschland ist kurz vor dem Ende und der große Wumms wird in Bälde Deutschland endgültig in den Abgrund stürzen. Deshalb darf am 23.2.2025 keine Partei dieses Altparteien-Kartells mehr gewählt werden. Wie konnte es passieren, dass in unserem Deutschland alle Parteien der 'Neuen Sozialistischen Einheitspartei Deutschlands, N-SED'- außer der AfD - so irre, so undemokratisch und so totalitär geworden sind. Ich erkläre das seit 12 Jahren ständig und leicht nachvollziehbar in Hunderten von Vorträgen.",
+    "originaltext_auszug": "Deutschland ist kurz vor dem Ende und der große Wumms wird in Bälde Deutschland endgültig in den Abgrund stürzen. Deshalb darf am 23.2.2025 keine Partei dieses Altparteien-Kartells mehr gewählt werden. Wie konnte es passieren, dass in unserem Deutschland alle Parteien der 'Neuen Sozialistischen Einheitspartei Deutschlands, N-SED'- außer der AfD - so irre, so undemokratisch und so totalitär geworden sind. Ich erkläre das seit 12 Jahren ständig und leicht nachvollziehbar in Hunderten von Vorträgen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01001-98353ce28e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01001.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-98353ce28e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01001.md",
+    "handakte": "96993",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/4/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c6d730e190157e28ac738577db27a6a8673527eccdd48e84d1da78dbe3dcb409",
+    "proof_block_sha256": "2199fe7357a02f3f71cf422967c0fac34465ef104257e868da5776b20192fa09",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01001.md",
+  "proof_excerpt": "Handakte 96993 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/4/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Deutschland ist kurz vor dem Ende und der große Wumms wird in Bälde Deutschland endgültig in den Abgrund stürzen. Deshalb darf am 23.2.2025 keine Partei dieses Altparteien-Kartells mehr gewählt werden. Wie konnte es passieren, dass in unserem Deutschland alle Parteien der 'Neuen Sozialistischen Einheitspartei Deutschlands, N-SED'- außer der AfD - so irre, so undemokratisch und so totalitär geworden sind. Ich erkläre das seit 12 Jahren ständig und leicht nachvollziehbar in Hunderten von Vorträgen. \" Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96993.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96993 | Martin Renner",
+    "description": "Martin Renner sagte: „Deutschland ist kurz vor dem Ende und der große Wumms wird in Bälde Deutschland endgültig in d...“",
+    "url": "https://afd-verbot.de/beweise/96993",
+    "og:title": "AfD-Akten: Beweis #96993 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Deutschland ist kurz vor dem Ende und der große Wumms wird in Bälde Deutschland endgültig in d...“"
+  },
+  "handakte_sha256": "619fa1345c82dae8debc71631e0ec89eff7b2cbd8664df59af33f328d144ec9c",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

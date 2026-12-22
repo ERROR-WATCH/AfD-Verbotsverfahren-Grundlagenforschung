@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0b1a23c048",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0b1a23c048",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32655",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00730-0b1a23c048",
+    "source_medium": "Artikel in: Deutschland-Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00730.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00730.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "fe88de593229c1489ba5db1581aa683ff7796e8d1e48e4c092c350d5955c8639",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=70",
+      "catalog_page": 70,
+      "catalog_row_sha256": "30081cc8b49eee72108463a5247483212e676820ac99179906eb9fa815232592",
+      "catalog_quote_sha256": "fe88de593229c1489ba5db1581aa683ff7796e8d1e48e4c092c350d5955c8639",
+      "proof_url": "https://afd-verbot.de/beweise/32655",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0b1a23c048",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00730.md",
+    "handakte": "32655",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9e48af59369adaa43bac8babd83b2fd7730d6feb360d7c272abe6e77a505f080",
+    "proof_block_sha256": null,
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00730.md",
+  "proof_excerpt": "Handakte 32655 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Die Regeln werden nicht mehr klar sein. Es ist nicht mehr dort, wo wir uns nicht erklären müssen, sondern es ist dort, wo wir jeden Tag aufs Neue die Regeln des Zusammenlebens aushandeln müssen - vermutlich mit Messern. Es ist deshalb unbedingt notwendig schleunigst die Rechstgrundlagen zu ändern, auf deren Basis die Linken diese Einwanderung durchführen. Es ist zuallererst die Genfer Flüchtlingskonvention, die es in ihrem Artikel 33 verbietet, Ankommende sofort an der Grenze zurückzuweisen mit sogenannten Pushbacks. Es ist eine Europäische Menschenrechtskonvention, deren Auslegung durch die Gerichte dazu führt, dass Abschiebungen nahezu unmöglich sind. Und es ist ein Artikel 16a GG, insbesondere derer Absatz 5 - nicht 2 - in dem der Vorrang des EU-Rechts und des Humanitären Völkerrechts vorgeschrieben ist. Wir müssen die Diskussion führen, Europa abzuschotten. Wir brauchen harte, starke Außengrenzen. Wir brauchen die Festung Europa.“ Quelle: Artikel in: Deutschland-Kurier Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32655.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32655 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Die Regeln werden nicht mehr klar sein. Es ist nicht mehr dort, wo wir uns nicht erklären müsse...“",
+    "url": "https://afd-verbot.de/beweise/32655",
+    "og:title": "AfD-Akten: Beweis #32655 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Die Regeln werden nicht mehr klar sein. Es ist nicht mehr dort, wo wir uns nicht erklären müsse...“"
+  },
+  "handakte_sha256": "473490ba35098a130635a1502be0b3bbdc9e4d3c5be7b024d49c0d6629125fde",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

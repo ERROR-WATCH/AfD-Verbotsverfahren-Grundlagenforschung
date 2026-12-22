@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-64200abd2b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christine Anderson",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-64200abd2b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21519",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01389-64200abd2b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01389.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-64200abd2b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01389.md",
+    "handakte": "21519",
+    "recovered_actor_label": "Christine Anderson",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/1/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a6729fbfa5b0bd710a2a901dd1b8cc6a9bd3b864fbceebd2ecebbee732d29199",
+    "proof_block_sha256": "337355fbf42aacfcd44a6bf755a15dcaea668fc427ca4918430fd8fff58f4f79",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01389.md",
+  "proof_excerpt": "Handakte 21519 In der Sache gegen Christine Anderson wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/1/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden. Beweisstück „Denn jeder mit Durchblick weiß: Die heutige Zivilgesellschaft ist nichts anderes als das mit Steuergeld angefütterte politische Vorfeld der Regierungs- und Altparteien. Durchsetzt mit staatlich finanzierten Vereinen, Bündnissen, Medienschaffenden und NGOs ist dies nichts anderes als das, was einst in der DDR die Massenorganisationen der SED waren: Kettenhunde und Speichellecker des Establishments.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21519.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21519 | Christine Anderson",
+    "description": "Christine Anderson sagte: „Denn jeder mit Durchblick weiß: Die heutige Zivilgesellschaft ist nichts anderes als das mit Ste...“",
+    "url": "https://afd-verbot.de/beweise/21519",
+    "og:title": "AfD-Akten: Beweis #21519 | Christine Anderson",
+    "og:description": "Christine Anderson sagte: „Denn jeder mit Durchblick weiß: Die heutige Zivilgesellschaft ist nichts anderes als das mit Ste...“"
+  },
+  "handakte_sha256": "620c84c3b2234d8831f4def1e645a44b1c2251199ebbe98f6e07fcde2197d8e8",
+  "profiles": [
+    {
+      "slug": "christine-anderson",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen.",
+        "url": "https://afd-verbot.de/personen/christine-anderson",
+        "og:title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen."
+      },
+      "fields": {
+        "Name": "Christine Anderson",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "28c5ac75e16a21dab13f34c3996213b18992599c54f335e968930f9f7d10907e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

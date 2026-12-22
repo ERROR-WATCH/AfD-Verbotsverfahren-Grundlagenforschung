@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d48e4f7705",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Bochmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 413",
+    "finding_id": "FIND-d48e4f7705",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91061",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00482-d48e4f7705",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 413",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00482.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d48e4f7705",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00482.md",
+    "handakte": "91061",
+    "recovered_actor_label": "René Bochmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.06.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ab17f3bfe97042128c729f4c84941c03267f6cb0cd2484a56b6f5c250440d5e2",
+    "proof_block_sha256": "2f31776ea53c13cbf15315f591147c890fa965fd093ecfb92a5b83b37ad9e28b",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00482.md",
+  "proof_excerpt": "Handakte 91061 In der Sache gegen René Bochmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.06.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Unser Parteivorsitzender Tino Chrupalla verlangt zurecht dass das Asylrecht zur Disposition gestellt werden muss, wenn es nicht im deutschen Interesse funktioniert. Eine Remigrationsoffensive ist unseres Erachtens darüber hinaus nötig!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 413",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91061.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91061 | René Bochmann",
+    "description": "René Bochmann sagte: „Unser Parteivorsitzender Tino Chrupalla verlangt zurecht dass das Asylrecht zur Disposition geste...“",
+    "url": "https://afd-verbot.de/beweise/91061",
+    "og:title": "AfD-Akten: Beweis #91061 | René Bochmann",
+    "og:description": "René Bochmann sagte: „Unser Parteivorsitzender Tino Chrupalla verlangt zurecht dass das Asylrecht zur Disposition geste...“"
+  },
+  "handakte_sha256": "4b8e537a94c10484af87103c0112c9bb0c3be125ac2e1a1fd38e0204c6e2c399",
+  "profiles": [
+    {
+      "slug": "rene-bochmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Bochmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Bochmann belegen.",
+        "url": "https://afd-verbot.de/personen/rene-bochmann",
+        "og:title": "AfD-Verbot: Beweise gegen René Bochmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Bochmann belegen."
+      },
+      "fields": {
+        "Name": "René Bochmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c5c40e2d944cde18bfdf0c2e9d9e0d223a077d6ec8377ffbf697f59358061d53",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 413,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 22,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0413.txt",
+      "image_path": null,
+      "text_sha256": "b680285778d43de27e57977bb5bffa0d25369101ccbb212afeee91fbe700ebe6",
+      "image_sha256": "3138bad1ca68fe27236caa6711aaaa2bb0fe979a031e75cd51c60eb66c79aa54",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-715431c8d4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Reimond Hoffmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 396",
+    "finding_id": "FIND-715431c8d4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40870",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03248-715431c8d4",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 396",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03248.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-715431c8d4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03248.md",
+    "handakte": "40870",
+    "recovered_actor_label": "Reimond Hoffmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.08.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "25afef6c9564ce4aaf8a1ce59cb8ac74175c470a466d2acb36f13435e5cfd8c5",
+    "proof_block_sha256": "6526ff96445015f5ac3c0bbe687d1e0c016b8219e8805560a71ef510cf725a63",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03248.md",
+  "proof_excerpt": "Handakte 40870 In der Sache gegen Reimond Hoffmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.08.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Wir haben die Lösung: Abschieben schafft Wohnraum!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 396",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40870.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40870 | Reimond Hoffmann",
+    "description": "Reimond Hoffmann sagte: „Wir haben die Lösung: Abschieben schafft Wohnraum!“",
+    "url": "https://afd-verbot.de/beweise/40870",
+    "og:title": "AfD-Akten: Beweis #40870 | Reimond Hoffmann",
+    "og:description": "Reimond Hoffmann sagte: „Wir haben die Lösung: Abschieben schafft Wohnraum!“"
+  },
+  "handakte_sha256": "37f4ea45278b417fb147c2106ea677c5e31be09c4cd67910c15832992fb0e296",
+  "profiles": [
+    {
+      "slug": "reimond-hoffmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen.",
+        "url": "https://afd-verbot.de/personen/reimond-hoffmann",
+        "og:title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen."
+      },
+      "fields": {
+        "Name": "Reimond Hoffmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "470d0d67547243724aef8ea082ff3814559aa1e311646d8dd903dfc60b346304",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 396,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 5,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0396.txt",
+      "image_path": null,
+      "text_sha256": "30a92be51bf584b6a77c6eb120ef8a1c903ed691626a60e289d5c71078de7baa",
+      "image_sha256": "728ed99972eb7fd6a0e52c4e20b8739ee870a2a8c628ac318cdade50a92fea66",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 395,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 4,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0395.txt",
+      "image_path": null,
+      "text_sha256": "015cbed902d7f32fb440465be18e5a37df56eea4af6ede61eb9fa78ad6f99d96",
+      "image_sha256": "2f64423c200edcb85703fb004426bcaddef441e7f6258ebf133d178adb29fc7a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

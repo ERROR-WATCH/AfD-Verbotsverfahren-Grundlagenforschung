@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-99d556b279",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Kalbitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-99d556b279",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14151",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02707-99d556b279",
+    "source_medium": "Roger de Weck: Die Kraft der Demokratie. Eine Antwort auf die autoritären Reaktionäre. Suhrkamp, Berlin 2021, S.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02707.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02707.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus",
+      "local_proof_sha256": "07af3c8c710fb82e29cf3a504f6afd855ebfaaade0db4341bbccf62d90117b00",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=426",
+      "catalog_page": 426,
+      "catalog_row_sha256": "50f6a129498a10368cfbc1b8f1aba2b3532074672ff30bae52e18a011f6a6e36",
+      "catalog_quote_sha256": "07af3c8c710fb82e29cf3a504f6afd855ebfaaade0db4341bbccf62d90117b00",
+      "proof_url": "https://afd-verbot.de/beweise/14151",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-99d556b279",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02707.md",
+    "handakte": "14151",
+    "recovered_actor_label": "Andreas Kalbitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "42290d76bac9cb4484f017d9a8f86fc54de955bc9feae409885720df7dae7af4",
+    "proof_block_sha256": "b4626afa75e5a30251a63de38dd1b923a87504d531546cff9b30313da3227028",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02707.md",
+  "proof_excerpt": "Handakte 14151 In der Sache gegen Andreas Kalbitz wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Genozid am deutschen Volk“ Quelle: Roger de Weck: Die Kraft der Demokratie. Eine Antwort auf die autoritären Reaktionäre. Suhrkamp, Berlin 2021, S. 148.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14151.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14151 | Andreas Kalbitz",
+    "description": "Andreas Kalbitz sagte: „Genozid am deutschen Volk“",
+    "url": "https://afd-verbot.de/beweise/14151",
+    "og:title": "AfD-Akten: Beweis #14151 | Andreas Kalbitz",
+    "og:description": "Andreas Kalbitz sagte: „Genozid am deutschen Volk“"
+  },
+  "handakte_sha256": "0a6f12a3d17d52fbc9935aad8b3b9309d3682c1f68e7c747bc265b7bcb546295",
+  "profiles": [
+    {
+      "slug": "andreas-kalbitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-kalbitz",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen."
+      },
+      "fields": {
+        "Name": "Andreas Kalbitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5c0de99fcc94d1e71e9447eb00e79673c228161107a333aaed714429f7e4e551",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

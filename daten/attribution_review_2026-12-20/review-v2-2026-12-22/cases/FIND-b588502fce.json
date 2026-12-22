@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-b588502fce",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christian Blex",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 912",
+    "finding_id": "FIND-b588502fce",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33655",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung — in unser Land gelassen.",
+    "originaltext_auszug": "sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung — in unser Land gelassen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00190-b588502fce",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 912",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00190.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b588502fce",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00190.md",
+    "handakte": "33655",
+    "recovered_actor_label": "Christian Blex",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/15/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "146788ca20d437b0ce2a31b3633dda72d3c12072247e813fed259d536da8c457",
+    "proof_block_sha256": "baf10212ebf7bb7239bfacf9168c2b507eabde7a45e236b70d95c1a88bcd83d3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00190.md",
+  "proof_excerpt": "Handakte 33655 In der Sache gegen Christian Blex wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/15/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung — in unser Land gelassen.\" Quelle: Verfassungsschutz-Gutachten April 2025, S. 912",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33655.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33655 | Christian Blex",
+    "description": "Christian Blex sagte: „sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung �...“",
+    "url": "https://afd-verbot.de/beweise/33655",
+    "og:title": "AfD-Akten: Beweis #33655 | Christian Blex",
+    "og:description": "Christian Blex sagte: „sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung �...“"
+  },
+  "handakte_sha256": "8c6f4ecdeb82fe374f1475787f15486a46e0002334024dfdb99b67b8c520eeca",
+  "profiles": [
+    {
+      "slug": "christian-blex",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christian Blex",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Blex belegen.",
+        "url": "https://afd-verbot.de/personen/christian-blex",
+        "og:title": "AfD-Verbot: Beweise gegen Christian Blex",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Blex belegen."
+      },
+      "fields": {
+        "Name": "Christian Blex",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2dc41a88bd41b06b884bfafd4062dbd7f8c938a21e53f006150dc316f3694cdf",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 912,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 13,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0912.txt",
+      "image_path": null,
+      "text_sha256": "67571d9c90b64ce78e4f63e26740b97319d2549e4c87b3d1b00a0fc206a10463",
+      "image_sha256": "eaeb0ae2dbb5413cc6e2cdbd3c2ba9fcbbdee0d29fe74df90dedd55083d19630",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 911,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 12,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0911.txt",
+      "image_path": null,
+      "text_sha256": "a9fdb8fdfb442ee783ef52569d3b163fde7585fc63160b5f5db4e4465366f9e7",
+      "image_sha256": "c572d57b80b9ce5b608ab3c4d977bd40040d606ccc7900abe8391d66ad363a87",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

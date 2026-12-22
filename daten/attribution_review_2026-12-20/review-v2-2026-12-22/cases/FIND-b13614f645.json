@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b13614f645",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b13614f645",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76016",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie, Wissenschaftsfeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03168-b13614f645",
+    "source_medium": "Youtube: Dr. Bernd Baumann",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03168.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Homophobie, Transphobie, Wissenschaftsfeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b13614f645",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03168.md",
+    "handakte": "76016",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "02205816ec7884b5873bb552aa70ece389bbdd2dc4f4a587c99208cdfe8ffa3f",
+    "proof_block_sha256": "74c92d998de15250f043121d51b6c933f3cb345f79bdb1383898ec26aa7ed4f1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03168.md",
+  "proof_excerpt": "Handakte 76016 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie, Wissenschaftsfeindlichkeit. Beweisstück „Dieser sogenannte Aktionsplan ist im Grunde ein Aktionsplan für Familienzerstörung. Er fordert unter anderem gegen LSBTQ- Feindlichkeit in Bildungseinrichtungen vorzugehen [...] Er ist letztlich ein Aktionsplan zur Umsetzung der sexuellen Fantasien Erwachsener. Das Wort Kindeswohl kommt in diesem Aktionsplan überhaupt nicht vor.“ Quelle: Youtube: Dr. Bernd Baumann",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76016.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76016 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Dieser sogenannte Aktionsplan ist im Grunde ein Aktionsplan für Familienzerstörung. Er fordert ...“",
+    "url": "https://afd-verbot.de/beweise/76016",
+    "og:title": "AfD-Akten: Beweis #76016 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Dieser sogenannte Aktionsplan ist im Grunde ein Aktionsplan für Familienzerstörung. Er fordert ...“"
+  },
+  "handakte_sha256": "c3c58fb0f6a21289da91d1433374ba8f16b5a752fd836778aeb21feaaa8c5d55",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

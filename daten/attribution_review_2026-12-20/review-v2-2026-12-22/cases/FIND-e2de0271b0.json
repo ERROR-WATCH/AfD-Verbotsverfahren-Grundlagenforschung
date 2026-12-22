@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e2de0271b0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Laatsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e2de0271b0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "92592",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Schwerwiegender Angriff auf die Pressefreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03216-e2de0271b0",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03216.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Schwerwiegender Angriff auf die Pressefreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e2de0271b0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03216.md",
+    "handakte": "92592",
+    "recovered_actor_label": "Harald Laatsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/19/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "34500528f2d661a4b8837072a944f6dc7ebe4c2c8dc696068754d929a8df4f6a",
+    "proof_block_sha256": "f15b84bbb6066be238e573c944fad57e6b4b937e3610f78e0e733e2ab61743b1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03216.md",
+  "proof_excerpt": "Handakte 92592 In der Sache gegen Harald Laatsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/19/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Die Feinde der Demokratie sitzen in den Altparteien und Redaktionen!“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/92592.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #92592 | Harald Laatsch",
+    "description": "Harald Laatsch sagte: „Die Feinde der Demokratie sitzen in den Altparteien und Redaktionen!“",
+    "url": "https://afd-verbot.de/beweise/92592",
+    "og:title": "AfD-Akten: Beweis #92592 | Harald Laatsch",
+    "og:description": "Harald Laatsch sagte: „Die Feinde der Demokratie sitzen in den Altparteien und Redaktionen!“"
+  },
+  "handakte_sha256": "795f801f39b722497912b5f5adc37781d08657823cd72aa9e85f0c6e05cb39a9",
+  "profiles": [
+    {
+      "slug": "harald-laatsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen.",
+        "url": "https://afd-verbot.de/personen/harald-laatsch",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen."
+      },
+      "fields": {
+        "Name": "Harald Laatsch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b52e7b484394674bb6c7ea17b8d5b1f728809633d8f9afd2f340703dc265127",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

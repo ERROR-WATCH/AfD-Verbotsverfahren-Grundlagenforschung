@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-99bbf91b2b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-99bbf91b2b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "45430",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02414-99bbf91b2b",
+    "source_medium": "Bundestagsrede, Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02414.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-99bbf91b2b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02414.md",
+    "handakte": "45430",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "921bde1ecb9435066c6072c211f980b2f087592474607b6006ce3805fac2a045",
+    "proof_block_sha256": "811f9d7a120f7044c53c67ff920577b4276366b774412c50b64fd4cc60f41682",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02414.md",
+  "proof_excerpt": "Handakte 45430 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die fremde Landnahme auf deutschen Straßen ist nicht vom Himmel gefallen. Sie ist die logische Konsequenz Ihrer verrückten Einwanderungspolitik, meine Damen und Herren.“ Quelle: Bundestagsrede, Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/45430.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #45430 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Die fremde Landnahme auf deutschen Straßen ist nicht vom Himmel gefallen. Sie ist die logische K...“",
+    "url": "https://afd-verbot.de/beweise/45430",
+    "og:title": "AfD-Akten: Beweis #45430 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Die fremde Landnahme auf deutschen Straßen ist nicht vom Himmel gefallen. Sie ist die logische K...“"
+  },
+  "handakte_sha256": "a5b61c3c992e785d1708efc67454be0878addd57e38fc7f593a4aa743599ed07",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

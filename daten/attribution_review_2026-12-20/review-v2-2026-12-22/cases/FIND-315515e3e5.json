@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-315515e3e5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Wild",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-315515e3e5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44385",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01931-315515e3e5",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01931.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-315515e3e5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01931.md",
+    "handakte": "44385",
+    "recovered_actor_label": "Andreas Wild",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "21.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9784f60a20f96773db283ad4103188f066bcddab9e5832cd899410a174cb9aa7",
+    "proof_block_sha256": "fcda51d6f9999c25229623d8a1283078cc9e304ae8dfcc6257e6e6348116213e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01931.md",
+  "proof_excerpt": "Handakte 44385 In der Sache gegen Andreas Wild wird in diesem Zusammenhang der Verdacht erhoben, am/im 21.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Bildungsausschuß im AGH: R2G will ‘Geflüchtete‘ zu Tagesvätern und - müttern ausbilden. Also künftig die Kinder zu Onkel Osama in die Tagesspflege bringen!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44385.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44385 | Andreas Wild",
+    "description": "Andreas Wild sagte: „Bildungsausschuß im AGH: R2G will ‘Geflüchtete‘ zu Tagesvätern und - müttern ausbilden.\nA...“",
+    "url": "https://afd-verbot.de/beweise/44385",
+    "og:title": "AfD-Akten: Beweis #44385 | Andreas Wild",
+    "og:description": "Andreas Wild sagte: „Bildungsausschuß im AGH: R2G will ‘Geflüchtete‘ zu Tagesvätern und - müttern ausbilden.\nA...“"
+  },
+  "handakte_sha256": "d502a0ac0834592964cc2d96bdbe3c8d568be9a2625761a6e713ce6ddf7e80eb",
+  "profiles": [
+    {
+      "slug": "andreas-wild",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-wild",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen."
+      },
+      "fields": {
+        "Name": "Andreas Wild",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e50ada85fccbde53c16155efa6ac55ee0031329932b08c9dbd6100c4305db826",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

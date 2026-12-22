@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-75abf56347",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Poggenburg",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-75abf56347",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27845",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02694-75abf56347",
+    "source_medium": "Artikel in: Vice",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02694.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-75abf56347",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02694.md",
+    "handakte": "27845",
+    "recovered_actor_label": "André Poggenburg",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "dff4f226be23857e8a7be4e122a45cade7dda2ba891cea1ca146c7b637d25314",
+    "proof_block_sha256": "3318fe3123541baf80c03e27de6327f66f5adebbdca4e7480c55aecf6d63ffe2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02694.md",
+  "proof_excerpt": "Handakte 27845 In der Sache gegen André Poggenburg wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Rechtsextremismus. Beweisstück „Dieses Land hat den Deutschen zu gehören, wem denn sonst?“ Quelle: Artikel in: Vice Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27845.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27845 | André Poggenburg",
+    "description": "André Poggenburg sagte: „Dieses Land hat den Deutschen zu gehören, wem denn sonst?“",
+    "url": "https://afd-verbot.de/beweise/27845",
+    "og:title": "AfD-Akten: Beweis #27845 | André Poggenburg",
+    "og:description": "André Poggenburg sagte: „Dieses Land hat den Deutschen zu gehören, wem denn sonst?“"
+  },
+  "handakte_sha256": "17db523ee8df1a91f4d68445bd64d37f4c84c6feb350ff33e610e3b8b32b79fa",
+  "profiles": [
+    {
+      "slug": "andre-poggenburg",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Poggenburg",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Poggenburg belegen.",
+        "url": "https://afd-verbot.de/personen/andre-poggenburg",
+        "og:title": "AfD-Verbot: Beweise gegen André Poggenburg",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Poggenburg belegen."
+      },
+      "fields": {
+        "Name": "André Poggenburg",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "6f33dbcbe92cee418c0626b495a18c933fe818042ed413182153d2e29efb1699",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

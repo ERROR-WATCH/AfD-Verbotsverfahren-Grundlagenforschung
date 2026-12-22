@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-4f751d920b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4f751d920b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70840",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00136-4f751d920b",
+    "source_medium": "YouTube-Kanal: Weichreite TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00136.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f751d920b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00136.md",
+    "handakte": "70840",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.08.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e52dc28e708ee196e2e80704d22d24aef1bd6c3e1cbca23cf93521b7d6c38b3c",
+    "proof_block_sha256": "653193bd99f4af081fcd571eb93d295e740c3ecafc204c3d3d48d6130f32764a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00136.md",
+  "proof_excerpt": "Handakte 70840 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.08.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Migration ist die Mutter aller Krisen. Die Migration bedeutet Zerfall der inneren Sicherheit, bedeutet Gruppenvergewaltigung und bedeutet Messermorde. Die Migration bedeutet die Plünderung der Sozialversicherungssysteme. 50 Prozent der Bürgergeldempfänger sind mittlerweile Ausländer. Migration bedeutet den Kollaps unserer Bildungssysteme. Auch das hat was mit Migration zu tun. Bedeutet Überlastung des Wohnungsmarktes. Wir hätten keine Wohnungsnot, wenn die Kartellparteien nicht Millionen in den letzten zehn Jahren illegal über die Grenze gelassen hätten.“ Quelle: YouTube-Kanal: Weichreite TV",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70840.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70840 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die Migration ist die Mutter aller Krisen. Die Migration bedeutet Zerfall der inneren Sicherheit,...“",
+    "url": "https://afd-verbot.de/beweise/70840",
+    "og:title": "AfD-Akten: Beweis #70840 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die Migration ist die Mutter aller Krisen. Die Migration bedeutet Zerfall der inneren Sicherheit,...“"
+  },
+  "handakte_sha256": "f21b7151e30377908e27f41d7eee3c3a3fbfd31d7081e6f5a248dfc41e17d33c",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 382,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 91,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0382.txt",
+      "image_path": null,
+      "text_sha256": "a7537cd597348379325b499ead1ad3a9b2d4817c95960e5052872f5f7099c80c",
+      "image_sha256": "67e2940c3aeab2fffcf0e3f230171bf39fc380030e4e52cdefc8bc13da4dd5c1",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 91.53,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 381,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 90,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0381.txt",
+      "image_path": null,
+      "text_sha256": "e8895e9748c6e76d6088a46913c4e71d02c5680a0fbe449c3ea77006cf1d7f63",
+      "image_sha256": "61f01e12eda0dd31ce7253e23269c23c397ea19f5a6ad0a9e9ae3031a95a65fc",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ca293913f2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carsten Becker",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ca293913f2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "24829",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00836-ca293913f2",
+    "source_medium": "Artikel in: SR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00836.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ca293913f2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00836.md",
+    "handakte": "24829",
+    "recovered_actor_label": "Carsten Becker",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.08.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ba6e40f5b16c85ff47dc3ca8da94534bd35fa94944ea56d062d258c73dbaac8d",
+    "proof_block_sha256": "933412468366d4721ea8ba6e3a6d188d149eb7c06d2715a4a57ca2500b207cd3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00836.md",
+  "proof_excerpt": "Handakte 24829 In der Sache gegen Carsten Becker wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.08.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus. Beweisstück „Unser Volk zuerst. Autarkie - Souveränität - Remigration.“ Quelle: Artikel in: SR Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/24829.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #24829 | Carsten Becker",
+    "description": "Carsten Becker sagte: „Unser Volk zuerst. Autarkie - Souveränität - Remigration.“",
+    "url": "https://afd-verbot.de/beweise/24829",
+    "og:title": "AfD-Akten: Beweis #24829 | Carsten Becker",
+    "og:description": "Carsten Becker sagte: „Unser Volk zuerst. Autarkie - Souveränität - Remigration.“"
+  },
+  "handakte_sha256": "481620653308d2739c746a19095b9045b2bd4dfb51485cdbfa5946d4e558afea",
+  "profiles": [
+    {
+      "slug": "carsten-becker",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carsten Becker",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Becker belegen.",
+        "url": "https://afd-verbot.de/personen/carsten-becker",
+        "og:title": "AfD-Verbot: Beweise gegen Carsten Becker",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Becker belegen."
+      },
+      "fields": {
+        "Name": "Carsten Becker",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Saarland)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "949b39888aac7dd652301499f3bbd833e85bc5e820d1db71b81222f7de8497af",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

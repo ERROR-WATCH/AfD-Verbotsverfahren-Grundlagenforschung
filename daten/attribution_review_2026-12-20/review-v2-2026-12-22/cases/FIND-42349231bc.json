@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-42349231bc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hanno Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 178",
+    "finding_id": "FIND-42349231bc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12000",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03228-42349231bc",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 178",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03228.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-42349231bc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03228.md",
+    "handakte": "12000",
+    "recovered_actor_label": "Hanno Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6b282849aff0e329224b10fbe11d8877971c16d6c14415437844e15adbe4aa7f",
+    "proof_block_sha256": "6657f938db9751f988365b67f63ecc00a019643181580b066aad2cf2c83387e3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03228.md",
+  "proof_excerpt": "Handakte 12000 In der Sache gegen Hanno Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der Große Austausch nimmt konkrete Gestalt an: Zahlen belegen, dass Deutsche von der Stadt auf das Land flüchten. Zugleich steigt die Zahl der Flüchtlinge in den Ballungsräumen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 178",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12000.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12000 | Carolin Bachmann",
+    "description": "Carolin Bachmann sagte: „Der Große Austausch nimmt konkrete Gestalt an: Zahlen belegen, dass Deutsche von der Stadt auf d...“",
+    "url": "https://afd-verbot.de/beweise/12000",
+    "og:title": "AfD-Akten: Beweis #12000 | Carolin Bachmann",
+    "og:description": "Carolin Bachmann sagte: „Der Große Austausch nimmt konkrete Gestalt an: Zahlen belegen, dass Deutsche von der Stadt auf d...“"
+  },
+  "handakte_sha256": "14dae15c1439ed3d7a4fc37eff9338eb47ecc2e412344e19a059be4d0214eb10",
+  "profiles": [
+    {
+      "slug": "carolin-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/carolin-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Carolin Bachmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "73decd8d8e71cad2807d52c61f85baa322168b7718d0fd43dd6c034c7365f6cc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 178,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 87,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0178.txt",
+      "image_path": null,
+      "text_sha256": "6cd14f779511c125b33dfcf3008a8a8cd966b1e4ccfb9d57bec4209f16b0d3f5",
+      "image_sha256": "e8fcca27d64a3b7c39ef53c6b2a55c63844091ec382570b259453b3e2c408525",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": "image_inspected_2026-12-22",
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 177,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 86,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0177.txt",
+      "image_path": null,
+      "text_sha256": "bbf5cdc4766feeaffd7170d2e44de6ee7942e807bfa5e1ad0fec3b92de25a0fc",
+      "image_sha256": "1f61c007eb66a423d96f96162e32c82b0e94b74a82af46a06a78ebc96bc423fc",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

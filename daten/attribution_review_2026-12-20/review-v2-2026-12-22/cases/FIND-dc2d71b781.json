@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-dc2d71b781",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-dc2d71b781",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61910",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02999-dc2d71b781",
+    "source_medium": "Website: Der Flügel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02999.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dc2d71b781",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02999.md",
+    "handakte": "61910",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.01.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7aac4ae74a2b462b9968ab8e62f9de07c1ac1bbcc32824a1f268774fbb580492",
+    "proof_block_sha256": "276d6f2490261ab84634d7d8cfaf61a9f7674e77fc1f04c5a2e35546a09873e0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02999.md",
+  "proof_excerpt": "Handakte 61910 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.01.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Wenn fremdkulturelle Religionen die Religionsfreiheit in gleichem Umfang wie die christlichen Kirchen in Anspruch nehmen, sind multikulturelle Verhältnisse die Folge. Die Religionsfreiheit wird zum Vehikel einer multikulturellen Transformation. Sie fungiert als trojanisches Pferd, den Kulturrahmen aufzubrechen, der unsere Verfassungsordnung erst möglich gemacht aus. […]“ Quelle: Website: Der Flügel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61910.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61910 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Wenn fremdkulturelle Religionen die Religionsfreiheit in gleichem Umfang wie die christlichen Kir...“",
+    "url": "https://afd-verbot.de/beweise/61910",
+    "og:title": "AfD-Akten: Beweis #61910 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Wenn fremdkulturelle Religionen die Religionsfreiheit in gleichem Umfang wie die christlichen Kir...“"
+  },
+  "handakte_sha256": "f87a4f5db8378a231620bceef76a8beab470591c9efaaef97c56c122e0f51783",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

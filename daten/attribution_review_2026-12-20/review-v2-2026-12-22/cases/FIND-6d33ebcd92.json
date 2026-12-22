@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6d33ebcd92",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Rüdiger Lucassen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6d33ebcd92",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53823",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03489-6d33ebcd92",
+    "source_medium": "Interview mit WDR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03489.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6d33ebcd92",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03489.md",
+    "handakte": "53823",
+    "recovered_actor_label": "Rüdiger Lucassen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "19a6f88b68cb667e6fcbad44bdbb274303668c66f977f220847c9ff7742226f9",
+    "proof_block_sha256": "94c50efb23fd97e3aa0603d8aeec86ba168412d517472741ba69e596abad4ddc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03489.md",
+  "proof_excerpt": "Handakte 53823 In der Sache gegen Rüdiger Lucassen wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Und insofern ist das, was der Flügel politisch vertritt, als rechter Arm, wenn Sie so wollen, [...] ein wichtiger Teil unserer Partei. Zu unterscheiden ist halt die Vorgehensweise, die Modalität. Und da bin ich kritisch. [...] So weit zu Herrn Kalbitz und bei Herrn Höcke ist es so, dass er eben ja in überwiegend anschaulicher Weise eine politische Richtung vorträgt. Und das hat hier halt im Laufe der Jahre sehr, sehr viele Anhänger gefunden. Und inhaltlich, kann ich sagen ist, ist das durch die Programmatik der AfD abgedeckt.“ Quelle: Interview mit WDR",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53823.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53823 | Rüdiger Lucassen",
+    "description": "Rüdiger Lucassen sagte: „Und insofern ist das, was der Flügel politisch vertritt, als rechter Arm, wenn Sie so wollen, [....“",
+    "url": "https://afd-verbot.de/beweise/53823",
+    "og:title": "AfD-Akten: Beweis #53823 | Rüdiger Lucassen",
+    "og:description": "Rüdiger Lucassen sagte: „Und insofern ist das, was der Flügel politisch vertritt, als rechter Arm, wenn Sie so wollen, [....“"
+  },
+  "handakte_sha256": "a230f2aa21fb487d44654071c678ce59305c000864ae9a461d3e3d2772661c0a",
+  "profiles": [
+    {
+      "slug": "ruediger-lucassen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Rüdiger Lucassen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rüdiger Lucassen belegen.",
+        "url": "https://afd-verbot.de/personen/ruediger-lucassen",
+        "og:title": "AfD-Verbot: Beweise gegen Rüdiger Lucassen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rüdiger Lucassen belegen."
+      },
+      "fields": {
+        "Name": "Rüdiger Lucassen",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (NRW)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "da0d4d73198916403d5e9a13bf3fd44c42da12272ff234045ff0401525ff5465",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

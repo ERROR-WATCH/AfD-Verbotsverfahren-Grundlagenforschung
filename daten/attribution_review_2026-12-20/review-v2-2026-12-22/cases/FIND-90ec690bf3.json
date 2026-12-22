@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-90ec690bf3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Möller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-90ec690bf3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31186",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03416-90ec690bf3",
+    "source_medium": "Buch: Marcus Voigt, Die ,Lügenpresse´- ein nützliches Instrument für den (Rechts-)populismus?, Marburg, 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03416.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-90ec690bf3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03416.md",
+    "handakte": "31186",
+    "recovered_actor_label": "Stefan Möller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.07.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4f11280b628bfe15ad924ec971c6883b7161d69663b544e1f58d36d6f6d50fcc",
+    "proof_block_sha256": "8042f5af2841a6d58f7ab8a624863dc21dd460eaebd03ffcb2c49a16af5e90cf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03416.md",
+  "proof_excerpt": "Handakte 31186 In der Sache gegen Stefan Möller wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.07.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ja ... Europa ... Grenzöffnung ... führt halt zu Einbruchskriminalität und Drogenkriminalität, das ist Fakt und das bekämpfen wir...deshalb sagen wir: Grenzen müssen geschlossen werden. Das ist pragmatisch und gesunder Menschenverstand.“ Quelle: Buch: Marcus Voigt, Die ,Lügenpresse´- ein nützliches Instrument für den (Rechts-)populismus?, Marburg, 2018",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31186.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31186 | Stefan Möller",
+    "description": "Stefan Möller sagte: „Ja ... Europa ... Grenzöffnung ... führt halt zu Einbruchskriminalität und Drogenkriminalität...“",
+    "url": "https://afd-verbot.de/beweise/31186",
+    "og:title": "AfD-Akten: Beweis #31186 | Stefan Möller",
+    "og:description": "Stefan Möller sagte: „Ja ... Europa ... Grenzöffnung ... führt halt zu Einbruchskriminalität und Drogenkriminalität...“"
+  },
+  "handakte_sha256": "3cd447f3ececf07534cc91c16bcf4511378760906c58f5d7eab6360b3e64a52f",
+  "profiles": [
+    {
+      "slug": "stefan-moeller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Möller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Möller belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-moeller",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Möller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Möller belegen."
+      },
+      "fields": {
+        "Name": "Stefan Möller",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b30d163db06aaf77e057f88beb325525ad46ff48e623fa28d8d087e73d9608dd",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

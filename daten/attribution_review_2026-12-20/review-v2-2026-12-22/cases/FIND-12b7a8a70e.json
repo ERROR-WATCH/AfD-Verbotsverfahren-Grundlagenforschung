@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-12b7a8a70e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Yvonne Prause",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde / Minderheitenfeindlichkeit",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde / Minderheitenfeindlichkeit",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-12b7a8a70e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52847",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Sie, die Altparteien, tolerieren uns zu Tode. Deutschland braucht wieder Hoffnung & Mut,um sich gegen diese Messer-Invasion zu erwehren. Für eine Migrationspolitische Wende",
+    "originaltext_auszug": "Sie, die Altparteien, tolerieren uns zu Tode. Deutschland braucht wieder Hoffnung & Mut,um sich gegen diese Messer-Invasion zu erwehren. Für eine Migrationspolitische Wende",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01155-12b7a8a70e",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01155.md",
+    "thema": "Menschenwürde / Minderheitenfeindlichkeit",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-12b7a8a70e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01155.md",
+    "handakte": "52847",
+    "recovered_actor_label": "Yvonne Prause",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/19/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "efc3352140ea61bcb53fc5917a1e6055fc7358b64eb53f122d48b18b006c8550",
+    "proof_block_sha256": "a0f9d8e144fe55fe9d03717d444e057f418e0691b2f1450294b009f922f0fa9c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01155.md",
+  "proof_excerpt": "Handakte 52847 In der Sache gegen Yvonne Prause wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/19/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Sie, die Altparteien, tolerieren uns zu Tode. Deutschland braucht wieder Hoffnung & Mut,um sich gegen diese Messer-Invasion zu erwehren. Für eine Migrationspolitische Wende\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52847.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52847 | Yvonne Prause",
+    "description": "Yvonne Prause sagte: „Sie, die Altparteien, tolerieren uns zu Tode. Deutschland braucht wieder Hoffnung & Mut,um sich g...“",
+    "url": "https://afd-verbot.de/beweise/52847",
+    "og:title": "AfD-Akten: Beweis #52847 | Yvonne Prause",
+    "og:description": "Yvonne Prause sagte: „Sie, die Altparteien, tolerieren uns zu Tode. Deutschland braucht wieder Hoffnung & Mut,um sich g...“"
+  },
+  "handakte_sha256": "97c95f9df0afb0779b27f2cf64d2f3e514e3641d2cc482245682007ed0c3144e",
+  "profiles": [
+    {
+      "slug": "yvonne-prause",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Yvonne Prause",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yvonne Prause belegen.",
+        "url": "https://afd-verbot.de/personen/yvonne-prause",
+        "og:title": "AfD-Verbot: Beweise gegen Yvonne Prause",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yvonne Prause belegen."
+      },
+      "fields": {
+        "Name": "Yvonne Prause",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "152570e7953cd3664975c1893ae822b13d067594645c2e720542ba786dd0c3a5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

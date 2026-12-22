@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6081e69153",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lars Schieske",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6081e69153",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82859",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die demokratische Entscheidung des Volkes soll durch ein administratives Bollwerk ausgehebelt werden. Wenn die demokratischen Prozesse nicht das gewünschte Ergebnis bringen – wird das System einfach angepasst. Mit jedem Versuch, die AfD mundtot zu machen, wächst ihre Zustimmung. Immer mehr Bürger durchschauen das Spiel und wenden sich mit berechtigter Sorge von den Kartellparteien ab.",
+    "originaltext_auszug": "Die demokratische Entscheidung des Volkes soll durch ein administratives Bollwerk ausgehebelt werden. Wenn die demokratischen Prozesse nicht das gewünschte Ergebnis bringen – wird das System einfach angepasst. Mit jedem Versuch, die AfD mundtot zu machen, wächst ihre Zustimmung. Immer mehr Bürger durchschauen das Spiel und wenden sich mit berechtigter Sorge von den Kartellparteien ab.",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03092-6081e69153",
+    "source_medium": "lars-schieske.de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03092.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6081e69153",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03092.md",
+    "handakte": "82859",
+    "recovered_actor_label": "Lars Schieske",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "81eb529ad21dffe081036debd519b936c801af0dce7dbdf1f108bd76d372a145",
+    "proof_block_sha256": "8c7b6e7e07ac5bde5255a5b9e1d4f01105d69347e2a38cdbc9a850a8ac5edcd4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03092.md",
+  "proof_excerpt": "Handakte 82859 In der Sache gegen Lars Schieske wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Die demokratische Entscheidung des Volkes soll durch ein administratives Bollwerk ausgehebelt werden. Wenn die demokratischen Prozesse nicht das gewünschte Ergebnis bringen – wird das System einfach angepasst. Mit jedem Versuch, die AfD mundtot zu machen, wächst ihre Zustimmung. Immer mehr Bürger durchschauen das Spiel und wenden sich mit berechtigter Sorge von den Kartellparteien ab.\" Quelle: lars-schieske.de",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82859.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82859 | Lars Schieske",
+    "description": "Lars Schieske sagte: „Die demokratische Entscheidung des Volkes soll durch ein administratives Bollwerk ausgehebelt wer...“",
+    "url": "https://afd-verbot.de/beweise/82859",
+    "og:title": "AfD-Akten: Beweis #82859 | Lars Schieske",
+    "og:description": "Lars Schieske sagte: „Die demokratische Entscheidung des Volkes soll durch ein administratives Bollwerk ausgehebelt wer...“"
+  },
+  "handakte_sha256": "6a478469a7b92ddb6aadc8b2010e87f1c44267222a895a44ba5235f7999ebd50",
+  "profiles": [
+    {
+      "slug": "lars-schieske",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lars Schieske",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Schieske belegen.",
+        "url": "https://afd-verbot.de/personen/lars-schieske",
+        "og:title": "AfD-Verbot: Beweise gegen Lars Schieske",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Schieske belegen."
+      },
+      "fields": {
+        "Name": "Lars Schieske",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "1deac326b6098f02e9573b6d1b5361867dccc6c0af1b8045752ec0089447b965",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

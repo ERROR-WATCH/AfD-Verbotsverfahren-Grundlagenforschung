@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-73d65fd78e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-73d65fd78e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42527",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02785-73d65fd78e",
+    "source_medium": "Belegsammlung 1 Bl. 2154, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02785.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-73d65fd78e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02785.md",
+    "handakte": "42527",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.05.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bd7b2839d34cb392c22ce3c9340a92587750a1845295f68fd12bf02268611f0b",
+    "proof_block_sha256": "bcc5ea6c57011e33e09d16f5fb6317015af4e6d8c00aacc8bc9d8eab8a9d36fc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02785.md",
+  "proof_excerpt": "Handakte 42527 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.05.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus. Beweisstück „[...] die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausch. Die Flüchtlinge sind ihnen nur Mittel zum Zweck, damit das verhasste eigene Volk endlich von der Weltbühne verschwindet.“ Quelle: Belegsammlung 1 Bl. 2154, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42527.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42527 | Björn Höcke",
+    "description": "Björn Höcke sagte: „[...] die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausc...“",
+    "url": "https://afd-verbot.de/beweise/42527",
+    "og:title": "AfD-Akten: Beweis #42527 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „[...] die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausc...“"
+  },
+  "handakte_sha256": "45f7148fcb47d18ffbbe2877326ff98660a256794b5e6eed1f5b1309b1adc396",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausch. Die Flüchtlinge sind ihnen nur Mittel zum Zweck, damit das verhasste eigene Volk endlich von der Weltbühne verschwindet.“ (B",
+      "context": "stod“. Der Kanzlerin wurde dort vorgeworfen, sie unterstütze die „endgültige Auflösung der deutschen Identität“ (Gutachten I, S. 346).\n\n\n559\nBjörn Höcke, Mitbegründer des Flügels, spricht an einigen Stellen von der „Auflösung“ Deutschlands, dem „Volkstod“ und dem „Verschwinden“ und „Austausch“ des deutschen Volkes.\n\n\n560\n„Es kann kein Zweifel sein, die Altparteien, die lösen unser Deutschland auf, ob sie das willentlich machen oder weil sie einfach zu blöd sind, um Politik zu betreiben. Sie lösen unser Deutschland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl“ (Gutachten I, S. 77), 13. September 2017.\n\n\n561\n„Ich sage es in aller Deutlichkeit: Diese Regierung ist keine Regierung mehr, diese Regierung ist zu einem Regime mutiert! [...] Diese alten Kräfte, die ich gerade genannt habe, sie lösen unser liebes deutsches Vaterland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl. Aber wir, liebe Freunde, wir Patrioten werden diesen Wasserstrahl jetzt zu drehen, wir werden uns unser Deutschland Stück für Stück zurückholen!“ (Gutachten I, S. 368 f.), 17. Januar 2017.\n\n\n562\n„Diese auf Verantwortungsethik beruhende Einsicht existiert leider bei den Altparteienvertretern im Altparteienkartell nicht, dort will man, dass die Deutschen verschwinden, sie und ihre Kultur, denn das kann nicht anders erkannt werden.“ (Gutachten I, S. 77, 9. September 2017)\n\n\n563\n„Wir stehen vor einem Kultur- und Zivilisationsbruch historischen Ausmaßes, liebe Freunde, und es ist ein Faktum und es ist ein trauriger Befund. Deutschland, liebe Freunde, unser Deutschland, das wir lieben und das wir verteidigen wollen und das wir unseren Kindern als Erben hinterlassen wollen, dieses Deutschland verflüchtigt sich jeden Tag ein wenig mehr.“ (Gutachten I, S. 355, 13. Mai 2016)\n\n\n564\n„[...] die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausch. Die Flüchtlinge sind ihnen nur Mittel zum Zweck, damit das verhasste eigene Volk endlich von der Weltbühne verschwindet.“ (Belegsammlung I Bl. 2154)\n\n\n565\nIn Bezug auf den Begriff der „Umvolkung“ sagte er in einem Interview mit Jürgen Elsässer im Compact-Magazin im Juni 2019:\n\n\n566\n„Elsässer: Die Nichtwähler sind angefressen von Floskeln des etablierten Politikbetriebs und schätzen klare Kante. Sie würden sich freuen, wenn Björn Höcke von ‚Umvolkung‘ spricht. Immerhin hat sogar Maximilian Krah, Platz 3 auf der EU-Liste der AfD und kein Anhänger des Flügels, im COMPACT-Interview gesagt, dass er zu diesem provokanten Begriff steht.\n\n\n567\nHöcke: Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch kein treffenderer Begriff ein. [...] Spätestens mit dem Rauswurf von Hans-Georg Maaßen ist auch diese Institution zum reinen Exekutivorgan für den völkerauflösenden und als pervers zu bezeichnenden Geist eines George Soros geworden.“ (Belegsammlung II Bl. 1606)\n\n\n568\nIn seiner Rede am 1. Mai 2019 in Erfurt und am 9. August 2019 in Grimma verwendete er die Begriffe der gesteuerten „Auflösung“ und „Abwicklung“ Deutschlands (Belegsammlung II Bl. 3569; 1814, 1823).\n\n\n569\nIn einer Wahlkampfrede am 3. Oktober 2019 in Mödlareuth sagte er:\n\n\n570\n„Und wir sehen uns zusätzlich, liebe Freunde, mit einer politischen Elite konfrontiert, die das Volk trotz aller Sonntagsreden als Störfaktor betrachtet. Einer politischen Elite, die es zudem nicht gut mit Deutschland und dem deutschen Volk meint. [...] Sie gefährden unsere in Jahrhunderten gewachsene Vertrauensgemeinschaft, die die Grundlage einer funktionierenden Demokratie ist. Ja, sie gefährden abschließend auch unsere Identität. [...] Die Kartellparteien, das medial-politische Establishment dieses Landes, sie lösen unser Deutschland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl.“ (Belegsammlung II Bl. 1857, 186",
+      "dossier_pinpoint": "Belegsammlung 1 Bl. 2154, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

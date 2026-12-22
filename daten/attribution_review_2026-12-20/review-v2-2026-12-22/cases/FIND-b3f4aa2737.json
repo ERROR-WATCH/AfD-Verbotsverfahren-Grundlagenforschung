@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b3f4aa2737",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 552",
+    "finding_id": "FIND-b3f4aa2737",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94702",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00907-b3f4aa2737",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 552",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00907.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b3f4aa2737",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00907.md",
+    "handakte": "94702",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/16/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b7c90b4983242afdfeed8df59b866231471670ce82aa48a6355ea73217045801",
+    "proof_block_sha256": "a75b96daf080dca1542d2aea83e09cbc1124ad1a49834086e11d4866df9062ef",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00907.md",
+  "proof_excerpt": "Handakte 94702 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/16/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Diese sogenannte Bundesregierung unterwirft sich bedingungslos den USA. Um den Herren in Washington sogar noch was besser zu gefallen, beschimpft um Herren in Washington sogar noch was besser zu gefallen, beschimpft und beleidigt sie Russland am laufenden Band. So vergiftet die Bundesregierung unser Verhältnis zu Russland. [...] Diese Bundesregierung verhält sich wie eine abgetakelte weinerliche Dirne.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 552",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94702.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94702 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Diese sogenannte Bundesregierung unterwirft sich bedingungslos den USA. Um den Herren in Washingt...“",
+    "url": "https://afd-verbot.de/beweise/94702",
+    "og:title": "AfD-Akten: Beweis #94702 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Diese sogenannte Bundesregierung unterwirft sich bedingungslos den USA. Um den Herren in Washingt...“"
+  },
+  "handakte_sha256": "ed1755f07ff2d09e7314524f0b39a81765a864446c1b9a5d6e50840efa15bf3f",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 552,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 53,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0552.txt",
+      "image_path": null,
+      "text_sha256": "946bc2d10e1a595556b3488dc8e7fdaaca7dd4077ac18eb0ce1cfaafa8aef379",
+      "image_sha256": "f076f9d188eee12e486ed69675dc93b1e67b47873a83921851b5c3e2a705ed83",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

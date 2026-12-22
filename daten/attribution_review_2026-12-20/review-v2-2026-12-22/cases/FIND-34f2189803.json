@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-34f2189803",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Weyel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-34f2189803",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72860",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01763-34f2189803",
+    "source_medium": "Redebeitrag in der Diskussionsrunde „Europa, wer schützt eure Grenzen?“, Videomitschnitt auf Youtube, Kanal: Für",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01763.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-34f2189803",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01763.md",
+    "handakte": "72860",
+    "recovered_actor_label": "Harald Weyel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c42f9f9eb4cd1ec4ef74d0f0cd7460205be2e0f983b120f48c5d7f02b7c4f9fc",
+    "proof_block_sha256": "e799b8c9e086ce44fe75725b312388797456fb601e3d949e0a7ce4683c2ddeef",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01763.md",
+  "proof_excerpt": "Handakte 72860 In der Sache gegen Harald Weyel wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Aber es ist eben nicht erlaubt, auf anderer Leute Kosten zu leben und ungefragt irgendwo, ich sag jetzt mal, einzuwandern, einzumarschieren oder durchzumarschieren und sich dann noch verköstigen zu lassen.“ Quelle: Redebeitrag in der Diskussionsrunde „Europa, wer schützt eure Grenzen?“, Videomitschnitt auf Youtube, Kanal: Für Gerechtigkeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72860.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72860 | Harald Weyel",
+    "description": "Harald Weyel sagte: „Aber es ist eben nicht erlaubt, auf anderer Leute Kosten zu leben und ungefragt irgendwo, ich sag...“",
+    "url": "https://afd-verbot.de/beweise/72860",
+    "og:title": "AfD-Akten: Beweis #72860 | Harald Weyel",
+    "og:description": "Harald Weyel sagte: „Aber es ist eben nicht erlaubt, auf anderer Leute Kosten zu leben und ungefragt irgendwo, ich sag...“"
+  },
+  "handakte_sha256": "7e67ecff433b0b89290acc0e19671ee1ec83e47e9f484628595c77256e8380ff",
+  "profiles": [
+    {
+      "slug": "harald-weyel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen.",
+        "url": "https://afd-verbot.de/personen/harald-weyel",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen."
+      },
+      "fields": {
+        "Name": "Harald Weyel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "02c2c362c2a6df38868ade994da1732cd8768286dad64e76e4700323e0575dab",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

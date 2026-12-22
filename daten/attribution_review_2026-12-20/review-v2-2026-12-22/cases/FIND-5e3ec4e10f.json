@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5e3ec4e10f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carolin Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5e3ec4e10f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21002",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02452-5e3ec4e10f",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02452.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5e3ec4e10f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02452.md",
+    "handakte": "21002",
+    "recovered_actor_label": "Carolin Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.04.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fa537a8cffada035b6cd7ad981041aef9cfbd02a8c4f79c0a231908eeae09488",
+    "proof_block_sha256": "963fb28678d2cab701b62df02b09252fe0289332d77d6a6d2eff3798b275235c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02452.md",
+  "proof_excerpt": "Handakte 21002 In der Sache gegen Carolin Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.04.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Anstatt uns in Zukunft vorzuschreiben, wie wir wohnen, Grundrisse zu zerschneiden und unsere Städte für Klima und Migration umzubauen, sollten Sie die Wohnungsnot und den hohen Ressourcenverbrauch lösen: durch konsequente Remigrationspolitik. Denn Remigration spart Energie, Ressourcen und Wohnraum.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21002.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21002 | Carolin Bachmann",
+    "description": "Carolin Bachmann sagte: „Anstatt uns in Zukunft vorzuschreiben, wie wir wohnen, Grundrisse zu zerschneiden und unsere Stä...“",
+    "url": "https://afd-verbot.de/beweise/21002",
+    "og:title": "AfD-Akten: Beweis #21002 | Carolin Bachmann",
+    "og:description": "Carolin Bachmann sagte: „Anstatt uns in Zukunft vorzuschreiben, wie wir wohnen, Grundrisse zu zerschneiden und unsere Stä...“"
+  },
+  "handakte_sha256": "93fd77421d35d19ccc1767eadbaa664e6b05e7b768c0e4ac3107e174290d5d70",
+  "profiles": [
+    {
+      "slug": "carolin-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/carolin-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Carolin Bachmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "73decd8d8e71cad2807d52c61f85baa322168b7718d0fd43dd6c034c7365f6cc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

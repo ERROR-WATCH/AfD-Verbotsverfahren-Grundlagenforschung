@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-887049df7a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-887049df7a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46187",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00145-887049df7a",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00145.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-887049df7a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00145.md",
+    "handakte": "46187",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/8/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5af5cfb432511a2c6152b897909c5d3d8993d379c9d8cc275900d75ffb9cfdcd",
+    "proof_block_sha256": "7914227cd00a87f9ce59830744b68be32ffdb695a77c372b22d27eb5049480d6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00145.md",
+  "proof_excerpt": "Handakte 46187 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/8/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Leugnung der Legitimität der Judikative. Beweisstück „Was sind das für Richter, die heutzutage, da islamischer Terror bereits in Deutschland stattfindet und sich deutsche Gerichte mit der Zwangsverheiratung von Kindern beschäftigen müssen, jegliche kritische Meinungsäußerung zu diesen Themen bestrafen? Man könnte fast annehmen, dass hier jemand vor den demographischen Realitäten der Verdrängungs-/Masseneinwanderung innerlich kapituliert hat und die Fortführung seiner Karriere im künftigen Kalifat auf deutschen Boden nicht gefährden will… Auch wenn Michael Stürzenberger, wie so viele Dissidenten, den Glauben an den Rechtsstaat längst verloren haben dürfte, geht er in die nächste Instanz.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46187.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46187 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Was sind das für Richter, die heutzutage, da islamischer Terror bereits in Deutschland stattfind...“",
+    "url": "https://afd-verbot.de/beweise/46187",
+    "og:title": "AfD-Akten: Beweis #46187 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Was sind das für Richter, die heutzutage, da islamischer Terror bereits in Deutschland stattfind...“"
+  },
+  "handakte_sha256": "5858a6b6a3578785c8f12617161f7f5d2bb8354d9a315b2dd075915031372e5f",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-018c44f4ba",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Bothe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-018c44f4ba",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43127",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03418-018c44f4ba",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03418.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-018c44f4ba",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03418.md",
+    "handakte": "43127",
+    "recovered_actor_label": "Stephan Bothe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "dbf1286fa4ebe4a9f2b66c6b4b6aeeb93e6508f76dd374f6571cd4f13162d704",
+    "proof_block_sha256": "785a472af8c2adc6e67570ae474944e0124d4e456ed61aeb5658aff48cc38a61",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03418.md",
+  "proof_excerpt": "Handakte 43127 In der Sache gegen Stephan Bothe wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Deutschland ist vielleicht das einzige Land, das sich freiwillig TERRORISTEN ins Land holt.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43127.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43127 | Stephan Bothe",
+    "description": "Stephan Bothe sagte: „Deutschland ist vielleicht das einzige Land, das sich freiwillig TERRORISTEN ins Land holt.“",
+    "url": "https://afd-verbot.de/beweise/43127",
+    "og:title": "AfD-Akten: Beweis #43127 | Stephan Bothe",
+    "og:description": "Stephan Bothe sagte: „Deutschland ist vielleicht das einzige Land, das sich freiwillig TERRORISTEN ins Land holt.“"
+  },
+  "handakte_sha256": "1ba694ac3313f9e0d60afd1883c78365ab68c9dc038a4ac83b4e0a325e895a59",
+  "profiles": [
+    {
+      "slug": "stephan-bothe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Bothe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Bothe belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-bothe",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Bothe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Bothe belegen."
+      },
+      "fields": {
+        "Name": "Stephan Bothe",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "249518766435a6d7544ddcfd04efc344ad7983b0533e63d3569b76d26e20dbe8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

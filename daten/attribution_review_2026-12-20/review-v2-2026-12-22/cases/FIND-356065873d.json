@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-356065873d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-356065873d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83378",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02396-356065873d",
+    "source_medium": "Artikel auf pressereader.com vom 08.04.2024",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02396.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-356065873d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02396.md",
+    "handakte": "83378",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c522e2453b4802d3f9e7bae4aeffd25d68b48a4f240014c363bd0cabd06832a6",
+    "proof_block_sha256": "21d9b8ce0aa441ceced833fe5b658637d55a69cacd1e3615195ef98db18df4c1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02396.md",
+  "proof_excerpt": "Handakte 83378 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Deutschland ist das Land der Deutschen, deswegen heißt das Land auch Deutschland und nicht TakaTuka-Land.“ Quelle: Artikel auf pressereader.com vom 08.04.2024 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83378.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83378 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Deutschland ist das Land der Deutschen, deswegen heißt das Land auch Deutschland und nicht TakaT...“",
+    "url": "https://afd-verbot.de/beweise/83378",
+    "og:title": "AfD-Akten: Beweis #83378 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Deutschland ist das Land der Deutschen, deswegen heißt das Land auch Deutschland und nicht TakaT...“"
+  },
+  "handakte_sha256": "61c4a6cb80446f1c8096ce40e3ab25b605acea8c7d0953d143674ca9cd7855eb",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6fc475da0a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernd Pachal",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6fc475da0a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68107",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Antisemitismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00601-6fc475da0a",
+    "source_medium": "85 K 10.13 OB, Urteil Verwaltungsgericht Berlin (21.11.2018)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00601.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00601.md",
+      "local_preamble_categories": "Antisemitismus",
+      "local_proof_sha256": "a8ad34a40cf1b91f82c2a1c2bba141f85104690a796a00fa6a069172b0988fe5",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=57",
+      "catalog_page": 57,
+      "catalog_row_sha256": "ef14305cc99a4a6681f709e8d9eadff5958f06b4d88ae9b65b974932c54887fe",
+      "catalog_quote_sha256": "a8ad34a40cf1b91f82c2a1c2bba141f85104690a796a00fa6a069172b0988fe5",
+      "proof_url": "https://afd-verbot.de/beweise/68107",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6fc475da0a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00601.md",
+    "handakte": "68107",
+    "recovered_actor_label": "Bernd Pachal",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "5744c159616d3bbb7bc1ea8dd352a0c7aad3010198a995ca61bffd4991ebc0e7",
+    "proof_block_sha256": "61002253b85bdf12db6927fc6e15b4688693124bc657ca6234dad0d2152c08ba",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00601.md",
+  "proof_excerpt": "Handakte 68107 In der Sache gegen Bernd Pachal wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Antisemitismus. Beweisstück „Kann ja nichts werden, das hat ja auch ein Jude gebaut.“ Quelle: 85 K 10.13 OB, Urteil Verwaltungsgericht Berlin (21.11.2018) Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68107.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68107 | Bernd Pachal",
+    "description": "Bernd Pachal sagte: „Kann ja nichts werden, das hat ja auch ein Jude gebaut.“",
+    "url": "https://afd-verbot.de/beweise/68107",
+    "og:title": "AfD-Akten: Beweis #68107 | Bernd Pachal",
+    "og:description": "Bernd Pachal sagte: „Kann ja nichts werden, das hat ja auch ein Jude gebaut.“"
+  },
+  "handakte_sha256": "2708fd02e1b983403937bfd132c45677b42b16f8cad9c27c5203561a1d5b3f46",
+  "profiles": [
+    {
+      "slug": "bernd-pachal",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernd Pachal",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Pachal belegen.",
+        "url": "https://afd-verbot.de/personen/bernd-pachal",
+        "og:title": "AfD-Verbot: Beweise gegen Bernd Pachal",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Pachal belegen."
+      },
+      "fields": {
+        "Name": "Bernd Pachal",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0dbab2d330dfc3ad0268a0f409e3d7fb1869500e08222b465a193f0757eb4d56",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

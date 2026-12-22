@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-013b3f9498",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-013b3f9498",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21180",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01493-013b3f9498",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01493.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-013b3f9498",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01493.md",
+    "handakte": "21180",
+    "recovered_actor_label": "Niedersachsen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.02.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0b9158e31d1a45f40e2d77b980250888aef072ffd609c7a12a43743d1d5540b1",
+    "proof_block_sha256": "e5bcf4c8b9b98f36eb6a9f38f2a034c5c5dcd773b32cdea95e321b73636ca396",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01493.md",
+  "proof_excerpt": "Handakte 21180 In der Sache gegen Niedersachsen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.02.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Weiterhin wird unsere Heimat islamisiert. Man legt schamlos und unverfroren die Axt an die Wurzeln von Volk und Nation – Deutschland soll um jeden Preis abgeschafft werden! Wir wollen das nicht! Die Politik von Regierung und Opposition, mit Ausnahme der AfD, bringt für uns ausschließlich enorm große Nachteile und steht dem Amtseid unserer Staatsführung diametral entgegen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21180.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21180 | Niedersachsen Landesvorstand",
+    "description": "Niedersachsen Landesvorstand sagte: „Weiterhin wird unsere Heimat islamisiert. Man legt schamlos und unverfroren die Axt an die Wurzel...“",
+    "url": "https://afd-verbot.de/beweise/21180",
+    "og:title": "AfD-Akten: Beweis #21180 | Niedersachsen Landesvorstand",
+    "og:description": "Niedersachsen Landesvorstand sagte: „Weiterhin wird unsere Heimat islamisiert. Man legt schamlos und unverfroren die Axt an die Wurzel...“"
+  },
+  "handakte_sha256": "b8e8efbde054fe2ffd3e223b20d929a29c53e0443bed1727b5afc95f267faf50",
+  "profiles": [
+    {
+      "slug": "niedersachsen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/niedersachsen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Niedersachsen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa31904f80ee4e8a3d67e42090c6304860ade8eb693452347153e1c6f545f262",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

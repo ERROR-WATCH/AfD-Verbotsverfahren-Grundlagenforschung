@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d1a27d706b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Corina Bülow",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d1a27d706b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73397",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime und Verstoß gegen die ungestörte Religionsausübung",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02905-d1a27d706b",
+    "source_medium": "Resolution: Kein Ruf des Muezins in unseren Städten, Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02905.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02905.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung",
+      "local_proof_sha256": "ebad7854db778f7c1c3832b4acb99c92496f35bb7b606c8cbf757a8299dc349f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=446",
+      "catalog_page": 446,
+      "catalog_row_sha256": "647a25d57d06653353c9d28ca115b5126165ad603315d6a404e71303fef281ef",
+      "catalog_quote_sha256": "ebad7854db778f7c1c3832b4acb99c92496f35bb7b606c8cbf757a8299dc349f",
+      "proof_url": "https://afd-verbot.de/beweise/73397",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d1a27d706b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02905.md",
+    "handakte": "73397",
+    "recovered_actor_label": "Corina Bülow",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "dcca6e16991623b0d7361a07cffac53b7ea235a1a970fe014d89753f6cfa02ec",
+    "proof_block_sha256": "6baab7304eb688647208ca83a1a85f20338414904a78060c1ceb2c43fe58ff88",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02905.md",
+  "proof_excerpt": "Handakte 73397 In der Sache gegen Corina Bülow wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntnis des Islam nicht nur die Überlegenheit der eigenen Religion zum Ausdruck bringt, nämlich 'Gott (=Allah) ist am größten', sondern seit Jahren zum Schlachtruf des Djihad geworden ist, der Europa mit verheerenden Terroranschlägen heimgesucht hat. [...] Umso mehr muss diese Forderung als Machtdemonstration und Vereinnahmung des öffentlichen Raumes durch den politischen Islam betrachtet werden, die den gesellschaftlichen Frieden stört. [...] Die AfD hingegen macht sich für eine deutsche Leitkultur stark, die den abendländischen Charakter unseres Landes bewahrt, und erneuert deshalb auf dem Bundesparteitag ihren Wahlspruch: Der Islam gehört nicht zu Deutschland! […] Der Bundesparteitag fordert die politisch Verantwortlichen aller Ebenen auf, [...] die rechtlichen Grundlagen für ein Verbot des Rufes des Muezzins im öffentlichen Raum mittels Lautsprecher zu schaffen, und sich zur christlich-abendländischen Prägung Deutschlands und zur deutschen Leitkultur zu bekennen.“ Quelle: Resolution: Kein Ruf des Muezins in unseren Städten, Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73397.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73397 | Corina Bülow",
+    "description": "Corina Bülow sagte: „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntn...“",
+    "url": "https://afd-verbot.de/beweise/73397",
+    "og:title": "AfD-Akten: Beweis #73397 | Corina Bülow",
+    "og:description": "Corina Bülow sagte: „Kritische Bürger wissen, dass das an jedem Freitag per Lautsprecher ausgerufene Glaubensbekenntn...“"
+  },
+  "handakte_sha256": "7d2df0a6ad4f9c83758b17513ec45a161897a7003ec260a8ea8e9703472df8b0",
+  "profiles": [
+    {
+      "slug": "corina-buelow",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Corina Bülow",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Corina Bülow belegen.",
+        "url": "https://afd-verbot.de/personen/corina-buelow",
+        "og:title": "AfD-Verbot: Beweise gegen Corina Bülow",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Corina Bülow belegen."
+      },
+      "fields": {
+        "Name": "Corina Bülow",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3fe51ac0dc765bbb848c1af4b8ade58c42fcdb7a713581001c3e7812ac3fd476",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

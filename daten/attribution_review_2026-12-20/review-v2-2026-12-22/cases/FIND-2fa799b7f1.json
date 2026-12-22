@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2fa799b7f1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Möller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2fa799b7f1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79311",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01661-2fa799b7f1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01661.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2fa799b7f1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01661.md",
+    "handakte": "79311",
+    "recovered_actor_label": "Stefan Möller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "988db57457304af0c5717358faa9836e835412361bf88653bc7e3c42c9bcc178",
+    "proof_block_sha256": "e616c68ba07b68836c817f6f3fda46282efff4b2a1d4f68ea38abaf61eb631f2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01661.md",
+  "proof_excerpt": "Handakte 79311 In der Sache gegen Stefan Möller wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir sind die einzige Opposition, die den Fokus ihrer Politik nach wie vor grundsätzlich ausrichtet, was dem eigenen Volk nützt. Das ist natürlich ein offener Affront für eine Regierung, die an einer Auflösung des Nationalstaats interessiert ist und in deren Reihen haufenweise regelrechte Deutschlandhasser mitbestimmen. Diese Fanatiker wollen durch die massive Förderung einer schon quantitativ nicht integrierbaren Zuwanderung das Volk in seinem Bestand völlig verändern. Mal wird das ganz unumwunden zugegeben (z. B. wenn Ostdeutschland für ‘zu weiß‘ erklärt wird), um es dann an anderer Stelle wieder als Verschwörungstheorie darzustellen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79311.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79311 | Stefan Möller",
+    "description": "Stefan Möller sagte: „Wir sind die einzige Opposition, die den Fokus ihrer Politik nach wie vor grundsätzlich ausricht...“",
+    "url": "https://afd-verbot.de/beweise/79311",
+    "og:title": "AfD-Akten: Beweis #79311 | Stefan Möller",
+    "og:description": "Stefan Möller sagte: „Wir sind die einzige Opposition, die den Fokus ihrer Politik nach wie vor grundsätzlich ausricht...“"
+  },
+  "handakte_sha256": "be91843f2a0a5f96b9cc09fd5ba3193e71224fb7273a138e79cff339e5dfc949",
+  "profiles": [
+    {
+      "slug": "stefan-moeller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Möller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Möller belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-moeller",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Möller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Möller belegen."
+      },
+      "fields": {
+        "Name": "Stefan Möller",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b30d163db06aaf77e057f88beb325525ad46ff48e623fa28d8d087e73d9608dd",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

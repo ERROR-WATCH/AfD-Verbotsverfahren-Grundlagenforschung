@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-834d71b245",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Miguel Klauß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 476",
+    "finding_id": "FIND-834d71b245",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68356",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02581-834d71b245",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 476",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02581.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-834d71b245",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02581.md",
+    "handakte": "68356",
+    "recovered_actor_label": "Miguel Klauß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "de4f423fed6193591b9fdb0e74a66e873b9bcc30fa405cd67262efee660ac217",
+    "proof_block_sha256": "31b23389809b405efb7fe20838817cfcd22d420a36a63b62f6fd9c2f1405accd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02581.md",
+  "proof_excerpt": "Handakte 68356 In der Sache gegen Miguel Klauß wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Köln ist nur der Beginn. Der Islam wird keine Ruhe geben, bis er überall Einzug erhalten hat. Dann ist es aber zu spät.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 476",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68356.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68356 | Miguel Klauß",
+    "description": "Miguel Klauß sagte: „Köln ist nur der Beginn. Der Islam wird keine Ruhe geben, bis er überall Einzug erhalten hat. D...“",
+    "url": "https://afd-verbot.de/beweise/68356",
+    "og:title": "AfD-Akten: Beweis #68356 | Miguel Klauß",
+    "og:description": "Miguel Klauß sagte: „Köln ist nur der Beginn. Der Islam wird keine Ruhe geben, bis er überall Einzug erhalten hat. D...“"
+  },
+  "handakte_sha256": "04cceef93483b6c4aec022b070917987ff29eec75476d57984ff5d5813b3baba",
+  "profiles": [
+    {
+      "slug": "miguel-klauss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen.",
+        "url": "https://afd-verbot.de/personen/miguel-klauss",
+        "og:title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen."
+      },
+      "fields": {
+        "Name": "Miguel Klauß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "273a085798c4b1e3ca1cb6d289a93c8b2a8c369ece5153c1bf46180ea1e5a39c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 476,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 85,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0476.txt",
+      "image_path": null,
+      "text_sha256": "f5351b20e1a81a3c61a413d04bff44c579fe8b0cc64cbb75c509f1c86bdebbae",
+      "image_sha256": "e8227e4e05064f3d39860d2b1ceff924e5658504bcce4bd568040468a9a41d8c",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

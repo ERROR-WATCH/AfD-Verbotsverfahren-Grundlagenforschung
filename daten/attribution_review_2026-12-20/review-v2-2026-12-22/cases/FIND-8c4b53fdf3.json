@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8c4b53fdf3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8c4b53fdf3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88873",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00463-8c4b53fdf3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00463.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8c4b53fdf3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00463.md",
+    "handakte": "88873",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f69607ef3f0a9f843f868c126395e628b112343b7c4cb4f0ae507f4622a54c3c",
+    "proof_block_sha256": "a1670f5714fea23c80a863ecd269f96f2d0015d752ae37f2017d257d1088646e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00463.md",
+  "proof_excerpt": "Handakte 88873 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Sie haben Millionen archaisch geprägte Muslime und Antisemiten aus den größten Krisenherden der Welt mit der schäbigen Fachkräftelüge ins gelobte Land geholt und zerstören mal eben unseren Sozialstaat, zersetzen unsere Kultur und schaffen Sicherheit und Wohlstand ab. Heute werden die üblichen Heuchler der Nation dann wieder von ihrem ‘Nie wieder‘ schwafeln, dabei müssen Synagogen und Kindergärten in Deutschland jetzt wieder massiv durch Polizeischutz bewacht werden, einfach weil diese geschichtsvergessene und antisemitische und antideutsche Politelite keinerlei Bewusstsein für den Erhalt der eigenen Kultur und des eigenen Volkes hat.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88873.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88873 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Sie haben Millionen archaisch geprägte Muslime und Antisemiten aus den größten Krisenherden de...“",
+    "url": "https://afd-verbot.de/beweise/88873",
+    "og:title": "AfD-Akten: Beweis #88873 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Sie haben Millionen archaisch geprägte Muslime und Antisemiten aus den größten Krisenherden de...“"
+  },
+  "handakte_sha256": "5a4d147ae1e9b00919829b615e6a62e43e99468dcaad1f0a349336c8327e5a4e",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

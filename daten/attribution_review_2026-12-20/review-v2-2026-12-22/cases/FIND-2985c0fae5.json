@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-2985c0fae5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 213",
+    "finding_id": "FIND-2985c0fae5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73101",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00922-2985c0fae5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 213",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00922.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2985c0fae5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00922.md",
+    "handakte": "73101",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.11.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "76887bb10d6465c53ebec2f5673ae7dcff09ff150f648a3f5474a446a7041ec9",
+    "proof_block_sha256": "5b45e1f9c554053ccfdc791f9502c457fe8c6a52ca64478b2f6d80a4aef1ff7f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00922.md",
+  "proof_excerpt": "Handakte 73101 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.11.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die Bundesregierung forciert seit Jahren die von UN und EU geplante Ersetzungsmigration ('Resettlement/Replacement-Migration'). Mit weltweit einzigartigen Sozialleistungen hat sie einen Asylansturm ausgelöst der inzwischen den von 2015 übertrifft. [...] Das Staatsvolk darf nicht ersetzt werden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 213",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73101.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73101 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die...“",
+    "url": "https://afd-verbot.de/beweise/73101",
+    "og:title": "AfD-Akten: Beweis #73101 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Wir protestieren gegen die planmäßige Ersetzung der deutschen Bevölkerung durch Migranten. Die...“"
+  },
+  "handakte_sha256": "8e207dcb970af1dc51f918076c94ea433d32948fa1746101300e3f89c906ebca",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 213,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 22,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0213.txt",
+      "image_path": null,
+      "text_sha256": "5cc1e33e785680cab039321c10cd43cb75406f231a46ba3cc0b4926ad82c047d",
+      "image_sha256": "65426f8b89a37302569848702058caa2c2438f74c0fd9c979a347c307f8b5bf6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

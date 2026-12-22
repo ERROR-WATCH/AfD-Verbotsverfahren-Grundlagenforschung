@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1fc82c941a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1fc82c941a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78843",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Migranten sind im Schnitt nicht nur krimineller, sondern auch häufiger eine Belastung für den Sozialstaat als Deutsche.",
+    "originaltext_auszug": "Migranten sind im Schnitt nicht nur krimineller, sondern auch häufiger eine Belastung für den Sozialstaat als Deutsche.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03115-1fc82c941a",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03115.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1fc82c941a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03115.md",
+    "handakte": "78843",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/9/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4a02d69cabb61914b43b910c00e9ca1b689dd6b26469cf7dea6b46a80b3d0b54",
+    "proof_block_sha256": "aa8285a149d1e59d44ad5596148e7a4d3f6aa08a38e7b684d50a600a6f0ac75e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03115.md",
+  "proof_excerpt": "Handakte 78843 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/9/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Migranten sind im Schnitt nicht nur krimineller, sondern auch häufiger eine Belastung für den Sozialstaat als Deutsche.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78843.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78843 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Migranten sind im Schnitt nicht nur krimineller, sondern auch häufiger eine Belastung für den S...“",
+    "url": "https://afd-verbot.de/beweise/78843",
+    "og:title": "AfD-Akten: Beweis #78843 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Migranten sind im Schnitt nicht nur krimineller, sondern auch häufiger eine Belastung für den S...“"
+  },
+  "handakte_sha256": "59e7fb43e4f06de74303c3e825b397979f56a49bb10bef1872dd9f31527c4779",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

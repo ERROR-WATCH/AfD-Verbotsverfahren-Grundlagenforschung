@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-09f8840152",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-09f8840152",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41350",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02507-09f8840152",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02507.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-09f8840152",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02507.md",
+    "handakte": "41350",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f1c6c3384deb2a84e9f16f71c1cc6d11083496dc77a91c5a9053a560f3afa648",
+    "proof_block_sha256": "39c820bc2037f6a0162202baac86354bf5798c2a871b68a19896e1895a4f4af5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02507.md",
+  "proof_excerpt": "Handakte 41350 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Gar nicht erst reinlassen oder zumindest schnell abschieben, das wäre ein richtiger Ansatz, um die Polizei und die Justiz in Deutschland zu entlasten.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41350.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41350 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „Gar nicht erst reinlassen oder zumindest schnell abschieben, das wäre ein richtiger Ansatz, um d...“",
+    "url": "https://afd-verbot.de/beweise/41350",
+    "og:title": "AfD-Akten: Beweis #41350 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „Gar nicht erst reinlassen oder zumindest schnell abschieben, das wäre ein richtiger Ansatz, um d...“"
+  },
+  "handakte_sha256": "fa7c8c0aa2716d9b3f3597925caf05e6efa792a8cde0b17fbf347d01b57fc6f7",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

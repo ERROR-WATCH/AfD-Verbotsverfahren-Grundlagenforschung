@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-821e06e046",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sandro Hersel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-821e06e046",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56204",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00739-821e06e046",
+    "source_medium": "Website: Goslar gegen Rechtsextremismus",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00739.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00739.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "c364f4d09bf77c58f5adda81b22c8aa1869f5c0fb8cd9600f706a2f495a962e2",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=71",
+      "catalog_page": 71,
+      "catalog_row_sha256": "532d433cc1f9595f2fde905200df09aac1698902d4acfe528bcdbc3edbda8e51",
+      "catalog_quote_sha256": "c364f4d09bf77c58f5adda81b22c8aa1869f5c0fb8cd9600f706a2f495a962e2",
+      "proof_url": "https://afd-verbot.de/beweise/56204",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-821e06e046",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00739.md",
+    "handakte": "56204",
+    "recovered_actor_label": "Sandro Hersel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "952fbe9bdeae5fef978c07480150ec7564adb51b1771eb746e64d8ef12c9e036",
+    "proof_block_sha256": "a9611c04ef3636ef3d199fd767933f11f519ff0b5a44c6d607db7a85db3cadca",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00739.md",
+  "proof_excerpt": "Handakte 56204 In der Sache gegen Sandro Hersel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Brennende Flüchtlingsheime sind kein Akt der Aggression, sondern ein Akt der Verzweiflung gegen Beschlüsse von oben.“ Quelle: Website: Goslar gegen Rechtsextremismus",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56204.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56204 | Sandro Hersel",
+    "description": "Sandro Hersel sagte: „Brennende Flüchtlingsheime sind kein Akt der Aggression, sondern ein Akt der Verzweiflung gegen ...“",
+    "url": "https://afd-verbot.de/beweise/56204",
+    "og:title": "AfD-Akten: Beweis #56204 | Sandro Hersel",
+    "og:description": "Sandro Hersel sagte: „Brennende Flüchtlingsheime sind kein Akt der Aggression, sondern ein Akt der Verzweiflung gegen ...“"
+  },
+  "handakte_sha256": "57de372be53f69827ca78aad646668f15eacf2b5633020431cb3bb00f1459fc1",
+  "profiles": [
+    {
+      "slug": "sandro-hersel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sandro Hersel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sandro Hersel belegen.",
+        "url": "https://afd-verbot.de/personen/sandro-hersel",
+        "og:title": "AfD-Verbot: Beweise gegen Sandro Hersel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sandro Hersel belegen."
+      },
+      "fields": {
+        "Name": "Sandro Hersel",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c7a75f35ba6dfa17f49e6751133a2b730904cb091804510e238065c1e9ad8a26",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

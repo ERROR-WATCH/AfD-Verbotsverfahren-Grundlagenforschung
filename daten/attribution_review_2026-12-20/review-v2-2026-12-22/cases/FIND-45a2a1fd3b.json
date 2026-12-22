@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-45a2a1fd3b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dominik Kaufner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-45a2a1fd3b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33476",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00489-45a2a1fd3b",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00489.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-45a2a1fd3b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00489.md",
+    "handakte": "33476",
+    "recovered_actor_label": "Dominik Kaufner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/3/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "aad6de89aa83228f3f31ba88be54cc38559612a174343b5e1715d3d21189d08a",
+    "proof_block_sha256": "cc65dff397a973e17e0dedf2069bd2d9656ae3ea19e50a85ab7325362fe95659",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00489.md",
+  "proof_excerpt": "Handakte 33476 In der Sache gegen Dominik Kaufner wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/3/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Messerstechende Talahons sind ein besonders verstörendes Phänomen der multikulturellen Bundesrepublik. Unerträglich.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33476.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33476 | Dominik Kaufner",
+    "description": "Dominik Kaufner sagte: „Messerstechende Talahons sind ein besonders verstörendes Phänomen der multikulturellen Bundesre...“",
+    "url": "https://afd-verbot.de/beweise/33476",
+    "og:title": "AfD-Akten: Beweis #33476 | Dominik Kaufner",
+    "og:description": "Dominik Kaufner sagte: „Messerstechende Talahons sind ein besonders verstörendes Phänomen der multikulturellen Bundesre...“"
+  },
+  "handakte_sha256": "acc942b604bdf733de0ef444597dc464bd12c523b78455079dba36e2c6e923bb",
+  "profiles": [
+    {
+      "slug": "dominik-kaufner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen.",
+        "url": "https://afd-verbot.de/personen/dominik-kaufner",
+        "og:title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen."
+      },
+      "fields": {
+        "Name": "Dominik Kaufner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d1bd234687caad7c6ee917bb8e6bbe7e501ff46ea444d28ef02907a51821946b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

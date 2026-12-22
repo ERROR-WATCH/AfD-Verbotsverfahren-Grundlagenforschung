@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0bef5cf773",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0bef5cf773",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98892",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02079-0bef5cf773",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02079.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02079.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust, Rechtsextremismus",
+      "local_proof_sha256": "64df5840e78b21963591454a8039472b5480493d38cb5b4c73e6eb5374380c30",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=290",
+      "catalog_page": 290,
+      "catalog_row_sha256": "ec52ae31dc29cde3e2804dc03c87813b3ad804412710510c5e8d39e818432104",
+      "catalog_quote_sha256": "64df5840e78b21963591454a8039472b5480493d38cb5b4c73e6eb5374380c30",
+      "proof_url": "https://afd-verbot.de/beweise/98892",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0bef5cf773",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02079.md",
+    "handakte": "98892",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "4af073d1f720219421e3421605d0cfc0a32454fb7e3faaee70f83ae34fb455f2",
+    "proof_block_sha256": "dec315c9618b51939a0521f98a4ee0e50d465250b56593ff98ff3abc18970a60",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02079.md",
+  "proof_excerpt": "Handakte 98892 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verharmlosung des Holocaust, Rechtsextremismus. Beweisstück „dass die Jugend systematisch zu Schuld und Scham über ihr Deutschsein erzogen wird, dass sie lernt, mit Deutschland Negatives, ja Böses zu assoziieren, und dass sie lernt, sich an einen Gedanken zu gewöhnen: Deutschland hat eigentlich gar kein historisches Lebensrecht. Es ist gut, wenn Deutschland verschwindet. Besser ist es, andere nehmen hier unseren Platz ein. - Das ist doch die eigentliche Absicht dieser Form von Gedächtnispolitik. [...] Sie ist darauf ausgelegt, den Daseinswillen der Deutschen als Volk und Nation zu brechen, und sie ist damit schon erschreckend weit vorangeschritten, meine Damen und Herren.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98892.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98892 | Marc Jongen",
+    "description": "Marc Jongen sagte: „dass die Jugend systematisch zu Schuld und Scham über ihr Deutschsein erzogen wird, dass sie ler...“",
+    "url": "https://afd-verbot.de/beweise/98892",
+    "og:title": "AfD-Akten: Beweis #98892 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „dass die Jugend systematisch zu Schuld und Scham über ihr Deutschsein erzogen wird, dass sie ler...“"
+  },
+  "handakte_sha256": "f6debc8e73860d041a340a62a6515809cca59b2d254cc99e4dfc08e710685da9",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

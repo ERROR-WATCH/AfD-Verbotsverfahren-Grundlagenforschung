@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e3acdc4dc4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Silke Schöps",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e3acdc4dc4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48258",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03449-e3acdc4dc4",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03449.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e3acdc4dc4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03449.md",
+    "handakte": "48258",
+    "recovered_actor_label": "Silke Schöps",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1ca7db6188b65367bf2e3b9d40721a099e66ae9419b6f6e8151c04db262452ed",
+    "proof_block_sha256": "abf4142375faa844b23cfe9db4ad096bc0971ca96cd3a68b5e0f0e8e21396753",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03449.md",
+  "proof_excerpt": "Handakte 48258 In der Sache gegen Silke Schöps wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück „Wenn die Qualität stimmt, sind Besucher auch bereit, deutlich höhere Eintrittspreise zu zahlen. Betont niedrige Eintrittspreise und kostenlose Angebote sind der falsche Weg. National wie international gibt es Bühnen, die sich ganz ohne oder mit deutlich weniger Zuschüssen finanzieren. [...] Kunst darf sich nicht zum Protagonisten politisch linker Randgruppen machen lassen. Warum sollten das gerade diejenigen mit Ihren Steuergeldern auch noch (mit)finanzieren, für die das alles keinerlei Relevanz hat oder die sogar gezielt aus dem Diskurs ausgegrenzt werden?“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48258.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48258 | Silke Schöps",
+    "description": "Silke Schöps sagte: „Wenn die Qualität stimmt, sind Besucher auch bereit, deutlich höhere Eintrittspreise zu zahlen....“",
+    "url": "https://afd-verbot.de/beweise/48258",
+    "og:title": "AfD-Akten: Beweis #48258 | Silke Schöps",
+    "og:description": "Silke Schöps sagte: „Wenn die Qualität stimmt, sind Besucher auch bereit, deutlich höhere Eintrittspreise zu zahlen....“"
+  },
+  "handakte_sha256": "fd1c5494cfa49ab10339023f0634e752661d3bba3bcf23a6ee66ad14730938d0",
+  "profiles": [
+    {
+      "slug": "silke-schoeps",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Silke Schöps",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Silke Schöps belegen.",
+        "url": "https://afd-verbot.de/personen/silke-schoeps",
+        "og:title": "AfD-Verbot: Beweise gegen Silke Schöps",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Silke Schöps belegen."
+      },
+      "fields": {
+        "Name": "Silke Schöps",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e68670239da8480649116263442bdada000f7faad0bfc8698d98eabbfc3db075",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

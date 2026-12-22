@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-de5865a07b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dieter Görnert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-de5865a07b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "24256",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00651-de5865a07b",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00651.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-de5865a07b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00651.md",
+    "handakte": "24256",
+    "recovered_actor_label": "Dieter Görnert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Oktober 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c50aa43107c41fab7c3575f74ee0ff012af9f0849c58c689eae15a932eafe568",
+    "proof_block_sha256": "5065019a240283ef239a4110a00c9db6a197fb1dbb6f10c1c1b6055cde6af6eb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00651.md",
+  "proof_excerpt": "Handakte 24256 In der Sache gegen Dieter Görnert wird in diesem Zusammenhang der Verdacht erhoben, am/im Oktober 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Die Nazis waren eine linke Partei.“ Quelle: Twitter Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/24256.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #24256 | Dieter Görnert",
+    "description": "Dieter Görnert sagte: „Die Nazis waren eine linke Partei.“",
+    "url": "https://afd-verbot.de/beweise/24256",
+    "og:title": "AfD-Akten: Beweis #24256 | Dieter Görnert",
+    "og:description": "Dieter Görnert sagte: „Die Nazis waren eine linke Partei.“"
+  },
+  "handakte_sha256": "f39dbf41206a38869a0ffd5027aad0218b0cddf5bec1eb0b0e5b62b8fb605988",
+  "profiles": [
+    {
+      "slug": "dieter-goernert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dieter Görnert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Görnert belegen.",
+        "url": "https://afd-verbot.de/personen/dieter-goernert",
+        "og:title": "AfD-Verbot: Beweise gegen Dieter Görnert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dieter Görnert belegen."
+      },
+      "fields": {
+        "Name": "Dieter Görnert",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "4a9a1d10d071e27b5b3724ea916a9a2d467843be4a1dcf844808cd3a184c5996",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

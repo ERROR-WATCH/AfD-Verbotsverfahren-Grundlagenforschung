@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-f794b331f6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Peter Gebhardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f794b331f6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86584",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben und Verharmlosung des Holocaust",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00094-f794b331f6",
+    "source_medium": "Bl. 233 GA, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00094.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00094.md",
+      "local_preamble_categories": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben, Verharmlosung des Holocaust",
+      "local_proof_sha256": "c941b283ee2f2c586f19dcf7a3b07c373346fe255e1e4d35de3bdb9bbeff304e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=9",
+      "catalog_page": 9,
+      "catalog_row_sha256": "ded0b947d3e4e20af79019e2b24d30c374ca87e590d5c9f41c274dc73a83e9a9",
+      "catalog_quote_sha256": "c941b283ee2f2c586f19dcf7a3b07c373346fe255e1e4d35de3bdb9bbeff304e",
+      "proof_url": "https://afd-verbot.de/beweise/86584",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f794b331f6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00094.md",
+    "handakte": "86584",
+    "recovered_actor_label": "Peter Gebhardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2362ce7610725f2aa99c1e93192729980e8a991c55917ea67dfc1466dc0111c0",
+    "proof_block_sha256": "3672ea330964ff3299181174954679f6882ef3b5eaf7261e6f5f5deffe259732",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00094.md",
+  "proof_excerpt": "Handakte 86584 In der Sache gegen Peter Gebhardt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben, Verharmlosung des Holocaust. Beweisstück „Wäre Herr H. rechtzeitig ermordet worden, wäre der Welt viel Leid erspart geblieben. Aber wenn sich Geschichte wiederholt ... “ Quelle: Bl. 233 GA, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86584.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86584 | Peter Gebhardt",
+    "description": "Peter Gebhardt sagte: „Wäre Herr H. rechtzeitig ermordet worden, wäre der Welt viel Leid erspart geblieben. Aber wenn ...“",
+    "url": "https://afd-verbot.de/beweise/86584",
+    "og:title": "AfD-Akten: Beweis #86584 | Peter Gebhardt",
+    "og:description": "Peter Gebhardt sagte: „Wäre Herr H. rechtzeitig ermordet worden, wäre der Welt viel Leid erspart geblieben. Aber wenn ...“"
+  },
+  "handakte_sha256": "d4f91f5c80db06375da239028fc6e91788e73a441e742d2f8718d612f587f8a4",
+  "profiles": [
+    {
+      "slug": "peter-gebhardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Peter Gebhardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Peter Gebhardt belegen.",
+        "url": "https://afd-verbot.de/personen/peter-gebhardt",
+        "og:title": "AfD-Verbot: Beweise gegen Peter Gebhardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Peter Gebhardt belegen."
+      },
+      "fields": {
+        "Name": "Peter Gebhardt",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d7b4462f750513ccaecb03dee36a091858ae7d376227c3e4efa48c97ceea9f0f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Wäre Herr H. rechtzeitig ermordet worden, wäre der Welt viel Leid erspart geblieben. Aber wenn sich Geschichte wiederholt...“ (B",
+      "context": "rufe zur Gewaltanwendung geäußert. Zu den Administratoren der Gruppe zählten der Landesvorsitzende Protschka, der auch dem Bundesvorstand der Klägerin angehört, sowie der Bundestagsabgeordnete Huber (Bl. 253 ff. GA).\n\n\n918\nEiner der weiteren Administratoren Paulwitz schrieb dort, man lebe „in einem totalitär regierten Land - falls das jemandem in dieser Gruppe unerklärlicherweise bisher entgangen sein sollte“. Ein ehemaliger Landtagskandidat forderte im Januar 2021: „Die AfD muss auch endlich offen die Systemfrage stellen. Im bestehenden System wird sich nichts zum Besseren ändern. Georg Hoch, Mitglied des Landesvorstands, äußerte daraufhin „Zustimmung insbesondere zum Stellen der Systemfrage“ (Bl. 263 ff. GA).\n\n\n919\nAlois Ostermair, damaliger Kreisvorsitzender, kam zu dem Schluss, dass „ohne Umsturz und Revolution“ kein Kurswechsel erreicht werde. Dies kommentierten die Landtagsabgeordnete Cyron und das Landesvorstandsmitglied Hock zustimmend.\n\n\n920\nDiese Aussagen sind von den Beteiligten nicht bestritten, sondern verteidigt worden. Auch die Klägerin trägt nun vor, Parteiordnungsverfahren eingeleitet zu haben (Bl. 1180 ff. GA). Stephan Protschka, Landesvorsitzender des bayerischen Landesverbandes, verteidigte die Aufrufe als von der Meinungsfreiheit gedeckt (Bl. 253 ff. GA). In dieselbe Richtung ging die Äußerung des Fraktionsvorsitzenden der Klägerin im Bayerischen Landtag. Auch dieser berief sich auf die Meinungsfreiheit und sagte, dass keine rechtswidrigen Äußerungen getätigt worden seien (Bl. 269 ff. GA).\n\n\n921\nPeter Gebhardt, stellvertretender Vorsitzender des Kreisverbandes Landshut schrieb auf Facebook, Merkel sei schlimmer als Hitler (Fortschreibung Materialsammlung Bl. 361) und ließ durchblicken, dass er die Ermordung Merkels für begrüßenswert erachte:\n\n\n922\n„Wäre Herr H. rechtzeitig ermordet worden, wäre der Welt viel Leid erspart geblieben. Aber wenn sich Geschichte wiederholt...“ (Bl. 233 GA).\n\n\n923\nZudem suggerierte er, im Falle der Machtübernahme der Klägerin den politischen Gegner an „die Wand stellen“ zu wollen:\n\n\n924\n„Wir werden längere Wände als 1989 in Rumänien brauchen - Freiwillige für die Pelotons dürften aber kein Problem sein...“ (Fortschreibung Materialsammlung Bl. 479)\n\n\n925\nNach dem Fackelaufmarsch vor dem Haus der sächsischen Staatsministerin für Soziales und Gesellschaftlichen Zusammenhalt Köpping in Grimma verweigerten drei Stadträte der Klägerin, sich der Solidaritätserklärung des Stadtrates anzuschließen. Der sächsische Landtagsabgeordnete Dornau begrüßte dies - im Gegensatz zu dem Co-Bundessprecher der Klägerin Chrupalla (Bl. 234 f. GA).\n\n\n926\nAuch der brandenburgische Landtagsabgeordnete Galau rief in seinem Facebook-Beitrag vom 30. November 2021 zum Widerstand auf:\n\n\n927\n„Mir bleibt da nur ein weiteres Zitat: ‚Wenn Unrecht zu Recht wird, wird #Widerstand zu Pflicht und Gehorsam ist Verbrechen!“ (Bl. 236 GA).\n\n\n928\nd. Zusammenfassend lässt sich im Wege der Gesamtschau für die Klägerin feststellen, dass sich im maßgeblichen Zeitpunkt Anhaltspunkte von hinreichendem Gewicht für verfassungsfeindliche Bestrebungen nicht nur bei den Teilorganisationen JA und Flügel, sondern auch aus den Verlautbarungen der Gesamtpartei und dort der führenden Repräsentanten entnehmen lassen. Es handelt sich bei den genannten Zitaten um Äußerungen von Mitgliedern des Vorstands der Klägerin, des Ehrenvorsitzenden, zahlreicher Bundestagsabgeordneter oder sonstiger Mandats- oder Funktionsträger. Diese Äußerungen sind von hinreichendem Gewicht und liegen in ausreichender Zahl vor.\n\n\n929\nEs finden sich viele Äußerungen, die die Menschenwürdegarantie verletzen. Das in den Äußerungen zutage geförderte Volksverständnis widerspricht dem im Grundgesetz zum Au",
+      "dossier_pinpoint": "Bl. 233 GA, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

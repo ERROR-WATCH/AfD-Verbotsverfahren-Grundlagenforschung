@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6eacfab94c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6eacfab94c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29728",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02074-6eacfab94c",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02074.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02074.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus",
+      "local_proof_sha256": "5ce01f4a94a3361d48ab146b09849f9c3d97d90a94cc5a34481222bfed6a64c4",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=289",
+      "catalog_page": 289,
+      "catalog_row_sha256": "6433661934e103852f8fbacf01f3bc0fade1c1fae0b74e3501b08cd24882870d",
+      "catalog_quote_sha256": "5ce01f4a94a3361d48ab146b09849f9c3d97d90a94cc5a34481222bfed6a64c4",
+      "proof_url": "https://afd-verbot.de/beweise/29728",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6eacfab94c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02074.md",
+    "handakte": "29728",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "261700318da52cca7347f045c7fa335dda384e0906070e480d3db95545346da4",
+    "proof_block_sha256": "5b7af25e2c6598359fd1696c2d551bd260b27a3b2fd102d145133619ff44c20f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02074.md",
+  "proof_excerpt": "Handakte 29728 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Eigene kulturelle Identität ohne Denkverbote und permanente Nazikeule.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29728.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29728 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Eigene kulturelle Identität ohne Denkverbote und permanente Nazikeule.“",
+    "url": "https://afd-verbot.de/beweise/29728",
+    "og:title": "AfD-Akten: Beweis #29728 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Eigene kulturelle Identität ohne Denkverbote und permanente Nazikeule.“"
+  },
+  "handakte_sha256": "9cedcfcd9ef632f246e9c7c64e69f7891dfec4cc27b322d6234eb94cf0ce20e0",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

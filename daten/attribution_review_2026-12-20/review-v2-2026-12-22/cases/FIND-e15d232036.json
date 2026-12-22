@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e15d232036",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Augustin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e15d232036",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47249",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00097-e15d232036",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00097.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e15d232036",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00097.md",
+    "handakte": "47249",
+    "recovered_actor_label": "René Augustin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.10.2015",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "07c54cdea6dd195f2e8cc6e54bc9a98a080b80fd184f7a5964e269abad237338",
+    "proof_block_sha256": "2a5d0b63b5f987620cf443d887138eb2e711aca5f103eec3554f7790f9a2a01d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00097.md",
+  "proof_excerpt": "Handakte 47249 In der Sache gegen René Augustin wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.10.2015 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Die Völkerwanderung muss aufgehalten werden. Die sich Deutsche nennen und dies fördern, gehören an die Wand gestellt. Macht endlich was und wartet nicht auf andere. Wir haben nur eine Heimat und die ist nun mal Deutschland.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47249.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47249 | René Augustin",
+    "description": "René Augustin sagte: „Die Völkerwanderung muss aufgehalten werden. Die sich Deutsche nennen und dies fördern, gehöre...“",
+    "url": "https://afd-verbot.de/beweise/47249",
+    "og:title": "AfD-Akten: Beweis #47249 | René Augustin",
+    "og:description": "René Augustin sagte: „Die Völkerwanderung muss aufgehalten werden. Die sich Deutsche nennen und dies fördern, gehöre...“"
+  },
+  "handakte_sha256": "d005e1a67558937af1f74e1c61a4b7e3dff9230e02cbbeba3d0ba6c589434813",
+  "profiles": [
+    {
+      "slug": "rene-augustin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Augustin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Augustin belegen.",
+        "url": "https://afd-verbot.de/personen/rene-augustin",
+        "og:title": "AfD-Verbot: Beweise gegen René Augustin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Augustin belegen."
+      },
+      "fields": {
+        "Name": "René Augustin",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7cba37c7ab64ab6e2d099f2b73a6d5a6b8eb0654cdd6c241d3dedff7a2b5eb1f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-68dda694d6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Emil Sänze",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-68dda694d6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39029",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03344-68dda694d6",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03344.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-68dda694d6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03344.md",
+    "handakte": "39029",
+    "recovered_actor_label": "Emil Sänze",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Oktober 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "76a7ebbc69612d1305429ae4ad5d08b9ffc86f5bf6a4b0a96c084dab2da51c3b",
+    "proof_block_sha256": "b04b7b7d2ebb04da29fb19db937877f3c7d1e55838e9db0892dae2be7851ac96",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03344.md",
+  "proof_excerpt": "Handakte 39029 In der Sache gegen Emil Sänze wird in diesem Zusammenhang der Verdacht erhoben, am/im Oktober 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Angriff auf die Kunstfreiheit. Beweisstück „Der Staat hat sich eine abhängige Künstlerklientel geschaffen, die ihm der Abhängigkeit entsprechend politisch hörig ist. So erklären sich die Politisierung der Kunst und ihre Tendenz zur Umerziehung Andersdenkender.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39029.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39029 | Emil Sänze",
+    "description": "Emil Sänze sagte: „Der Staat hat sich eine abhängige Künstlerklientel geschaffen, die ihm der Abhängigkeit entspr...“",
+    "url": "https://afd-verbot.de/beweise/39029",
+    "og:title": "AfD-Akten: Beweis #39029 | Emil Sänze",
+    "og:description": "Emil Sänze sagte: „Der Staat hat sich eine abhängige Künstlerklientel geschaffen, die ihm der Abhängigkeit entspr...“"
+  },
+  "handakte_sha256": "343e72d1a63d344efc312ae38bcb2b832c8efa8c812b3d723a3e9552bcf04696",
+  "profiles": [
+    {
+      "slug": "emil-saenze",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen.",
+        "url": "https://afd-verbot.de/personen/emil-saenze",
+        "og:title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen."
+      },
+      "fields": {
+        "Name": "Emil Sänze",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "efe8d624ed715194c15fc3adeaadf129d3525b99f91f8409b878896df2408eaf",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

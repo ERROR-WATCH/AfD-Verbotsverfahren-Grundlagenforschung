@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7d4d11044e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roman Reusch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7d4d11044e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19449",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00449-7d4d11044e",
+    "source_medium": "Interview auf Spiegel online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00449.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7d4d11044e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00449.md",
+    "handakte": "19449",
+    "recovered_actor_label": "Roman Reusch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.05.2007",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f2289fcb18dc4ca4728136fe994e1135e792fd662b4b90b48b1fa216a4ce568c",
+    "proof_block_sha256": "089e8f178884f47ca8b29e817bb570d7b319d0da23278cbcf79490d75e192f8b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00449.md",
+  "proof_excerpt": "Handakte 19449 In der Sache gegen Roman Reusch wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.05.2007 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen Grund- und Menschenrechte. Beweisstück „Es gibt nun mal Extremfälle, die sind nicht beeinflussbar, die sind brandgefährlich für ihre Mitmenschen. Solange uns nicht die medizinische Wissenschaft eine Möglichkeit gibt, diese ungefährlich zu machen, hilft halt nur eines: sie so lange wegzuschließen, wie es nötig ist.“ Quelle: Interview auf Spiegel online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19449.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19449 | Roman Reusch",
+    "description": "Roman Reusch sagte: „Es gibt nun mal Extremfälle, die sind nicht beeinflussbar, die sind brandgefährlich für ihre M...“",
+    "url": "https://afd-verbot.de/beweise/19449",
+    "og:title": "AfD-Akten: Beweis #19449 | Roman Reusch",
+    "og:description": "Roman Reusch sagte: „Es gibt nun mal Extremfälle, die sind nicht beeinflussbar, die sind brandgefährlich für ihre M...“"
+  },
+  "handakte_sha256": "3394dde0392a9420d6d62a965f6273bdcc351f8ccf00c7f62c92219e01ecbaf9",
+  "profiles": [
+    {
+      "slug": "roman-reusch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen.",
+        "url": "https://afd-verbot.de/personen/roman-reusch",
+        "og:title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen."
+      },
+      "fields": {
+        "Name": "Roman Reusch",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3a1302ec83475ae0b4076651b8cc8ffa2b4ff4603b4ef21fe31c6b345e3647d6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b5b8c239a5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 192",
+    "finding_id": "FIND-b5b8c239a5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91507",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00975-b5b8c239a5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 192",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00975.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b5b8c239a5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00975.md",
+    "handakte": "91507",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.10.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5287c8ebc91dc76280def3346f7005400a837328af4136726afc7b7b96e95b7c",
+    "proof_block_sha256": "aceff63b2c7134208e4db7a82cb2b8af578e3a0b6227a1582e19bab56b280a55",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00975.md",
+  "proof_excerpt": "Handakte 91507 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.10.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die 'Migranten-Quote' dokumentiert eindrucksvoll den ganzen Wahnsinn und die nicht enden wollende Ideologie der 'Vielfalt', die unser Land zerstört. Nur die AfD kann und will diese Deutschlandzerstörer stoppen. Es wird Zeit, dass wir uns unser Land zurückholen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 192",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91507.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91507 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Die 'Migranten-Quote' dokumentiert eindrucksvoll den ganzen Wahnsinn und die nicht enden wollende...“",
+    "url": "https://afd-verbot.de/beweise/91507",
+    "og:title": "AfD-Akten: Beweis #91507 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Die 'Migranten-Quote' dokumentiert eindrucksvoll den ganzen Wahnsinn und die nicht enden wollende...“"
+  },
+  "handakte_sha256": "68a6113381a9be50670f0685c0611b1ba2361e8f1c156272e3f2002f1a0dad8d",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 192,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 1,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0192.txt",
+      "image_path": null,
+      "text_sha256": "b25b909738dbe549ab0695dadb814e58f315173d2eb05a33c5cc67f63d2cbc96",
+      "image_sha256": "433edac092e8ee3f77473654a9ec0ee09c0dbf74e06c091f463472d0cc81de89",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

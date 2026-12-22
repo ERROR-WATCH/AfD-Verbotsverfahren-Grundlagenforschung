@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-955dd79156",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-955dd79156",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23936",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02295-955dd79156",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02295.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-955dd79156",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02295.md",
+    "handakte": "23936",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Oktober 2017",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d7d1d7a3dbfc9e75a1fe177a5fbba78dc62cc4f5fe04c881feddaa91ccb0c098",
+    "proof_block_sha256": "c440257388767b121cd5056fc1cf8825b65ee17d63bb20ee68d0a09253474a03",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02295.md",
+  "proof_excerpt": "Handakte 23936 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im Oktober 2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Als Mitglied des Deutschen Bundestages bin ich der Vertreter des ganzen Volkes. Gemeint ist damit des ganzen Deutschen Volkes. Also alle, die schon länger hier leben. Integrierte Migranten – also keine Özils, die sich weiter als Türken sehen – gehören selbstverständlich auch dazu. Reine Passdeutsche formal auch – leider.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23936.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23936 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „Als Mitglied des Deutschen Bundestages bin ich der Vertreter des ganzen Volkes. Gemeint ist damit...“",
+    "url": "https://afd-verbot.de/beweise/23936",
+    "og:title": "AfD-Akten: Beweis #23936 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „Als Mitglied des Deutschen Bundestages bin ich der Vertreter des ganzen Volkes. Gemeint ist damit...“"
+  },
+  "handakte_sha256": "49f4aebfdddaf19bb3df10887b72b70ad46d3c7d5b98e92089dbc7d811ca8c77",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 119,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 28,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0119.txt",
+      "image_path": null,
+      "text_sha256": "83bfb19321bc3671c9825d172f567dfd504d9f148869ba0db1fbed8ae98a0215",
+      "image_sha256": "de57ac98e07d982d18700097f6919abd9651923fa067ba47ddece819a4d2d0af",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 93.56,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Als Mitglied des Deutschen Bundestages bin ich der Vertreter des ganzen Volkes. Gemeint ist damit des ganzen Deutschen Volkes. Also alle, die schon länger hier leben. Integrierte Migranten - also keine Özils, die sich weiter als Türken sehen - gehören selbstverständlich auch dazu. Reine Passdeutsche formal auch - leider.“ (F",
+      "context": "greichen Ausführungen der Klägerseite - keine solchen vorgetragen), die als ernsthafte Abgrenzungsbemühungen gewertet werden können. Betrachtet man den Flügel als Teilorganisation, so ist daher davon auszugehen, dass dieser jedenfalls bis zu seiner formalen Auflösung von einer die freiheitliche demokratische Grundordnung ablehnenden Grundtendenz beherrscht war, da gegenläufige Äußerungen, Zurechtweisungen oder Distanzierungen innerhalb des Flügels nicht verzeichnet werden können.\n\n\n794\nFür die Beurteilung ist nicht relevant, ob der Flügel im hier maßgeblichen Zeitpunkt immer noch als erwiesen extremistische Bestrebung eingestuft werden kann. Diese Frage hat das erkennende Gericht im Verfahren 13 K 207/20 verneint und damit begründet, dass keine Gewissheit (mehr) über die Existenz des Flügels als Personenzusammenschluss vorliegt. Im Rahmen der Einstufung der Gesamtpartei als Verdachtsfall kommt es hierauf aber nicht an. Es ist vielmehr ausreichend, dass hinsichtlich des Flügels im maßgeblichen Zeitpunkt der mündlichen Verhandlung noch tatsächliche Anhaltspunkte für verfassungsfeindliche Bestrebungen und damit auch hinsichtlich der Frage, ob der Flügel als Personenzusammenschluss noch existiert, vorliegen. Dies ist - wie oben dargelegt - der Fall.\n\n\n795\nDies gilt nicht nur für die Existenz als Personenzusammenschluss, sondern auch (und erst recht) für die inhaltliche Ausrichtung des Flügels. Denn die bereits genannten Anhaltspunkte werden durch Belege aus der jüngsten Zeit noch untermauert, wie die Fortschreibung der Materialsammlung zeigt. Darin kommen erneut ein ethnisches Volksverständnis und eine pauschale ausländerfeindliche Agitation zum Ausdruck. Dazu exemplarisch:\n\n\n796\nDer Bundestagsabgeordnete und Flügel Anhänger Seitz schreibt in seinem Facebook-Profil:\n\n\n797\n„Als Mitglied des Deutschen Bundestages bin ich der Vertreter des ganzen Volkes. Gemeint ist damit des ganzen Deutschen Volkes. Also alle, die schon länger hier leben. Integrierte Migranten - also keine Özils, die sich weiter als Türken sehen - gehören selbstverständlich auch dazu. Reine Passdeutsche formal auch - leider.“ (Fortschreibung Materialsammlung Bl. 116 f.)\n\n\n798\nDarin kommt ein ethnisch begründetes Volksverständnis zum Vorschein, da Seitz sein Bedauern darüber zum Ausdruck bringt, dass „Passdeutsche [...] leider“ formal auch zum Deutschen Volk gehörten. Auch sollen „Özils, die sich weiter als Türken sehen“ nicht zum Deutschen Volk gehören.\n\n\n799\nDer sächsische Landtagsabgeordnete und Flügel-Anhänger Dornau erhob am 26. September 2021 den „Umvolkungs“-Vorwurf (Fortschreibung Materialsammlung Bl. 847).\n\n\n800\nDie ehemalige Landesobfrau des Flügels für Baden-Württemberg Dr. Christina Baum (nunmehr MdB) äußerte am 18. August 2021:\n\n\n801\n„Deutschland darf nicht zum Fremdland werden! +++ Asylmoratorium jetzt! +++ Jede einzelne Aufnahme weiterer kulturfremder Menschen in Deutschland bedeutet einen weiteren Schritt zum kulturellen Selbstmord unserer Nation.“ (Fortschreibung Materialsammlung Bl. 13 f.)\n\n\n802\nDamit stellt sie jeden Migranten („jede einzelne Aufnahme“) als Bedrohung dar, der zum „kulturellen Selbstmord“ führe.\n\n\n803\nAm 28. Oktober 2021 schrieb sie auf ihrer Facebook-Seite:\n\n\n804\n„Für mich gibt es nur eine Antwort auf die immer weiter fortschreitende von einzelnen Gesellschaftsgruppen bewusst herbeigeführte Zerstörung unserer kulturellen Identität: Wir brauchen dringend einen Kulturvorbehalt.\n\n\n805\nEr besagt nichts Anderes, als dass unser kulturelles Erbe, das seit vielen Jahrhunderten von Generation zu Generation weitergegeben wurde und neben der Sprache die wichtigste verbindende Grundlage des Zusammenlebens der Deutschen darstellt, immer Vorrang vor allen anderen kulturellen, besonders aber auch religiösen Einflüssen haben muß. […]\n\n\n806\nJeder Migrant, ‚Flüchtling‘ oder Asylant, der zu uns kommt, weiß genau, dass wir ein christlich geprägtes Land sind. Wer also seine eigen",
+      "dossier_pinpoint": "Facebook"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

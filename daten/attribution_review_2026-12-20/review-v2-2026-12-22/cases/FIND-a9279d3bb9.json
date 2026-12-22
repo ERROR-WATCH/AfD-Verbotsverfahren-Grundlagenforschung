@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a9279d3bb9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a9279d3bb9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61579",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02490-a9279d3bb9",
+    "source_medium": "X.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02490.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a9279d3bb9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02490.md",
+    "handakte": "61579",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.07.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fe1927183658cc21cd8f86540a25ca6dc9bacc1f65585bfb981a04e5a80ce668",
+    "proof_block_sha256": "f0feecdaf0e3b4c43f6f7d92d5b8d85ffce2187d1f5c49ab9514169a14bf2936",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02490.md",
+  "proof_excerpt": "Handakte 61579 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.07.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wehr euch [...]. Das ist unser Land. Formt eure Körper! Esst einfach keinen Müll! Werdet nicht dick! Und am besten: '[...] Kampfgeist wie Opa', geht Boxen!“ Quelle: X.com",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61579.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61579 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Wehr euch [...]. Das ist unser Land. Formt eure Körper! Esst einfach keinen Müll! Werdet nicht ...“",
+    "url": "https://afd-verbot.de/beweise/61579",
+    "og:title": "AfD-Akten: Beweis #61579 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Wehr euch [...]. Das ist unser Land. Formt eure Körper! Esst einfach keinen Müll! Werdet nicht ...“"
+  },
+  "handakte_sha256": "dcda7bcb0b9c6b74dee78a29c37dacc8cc082a20b9f26c486d3ff75a43774918",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

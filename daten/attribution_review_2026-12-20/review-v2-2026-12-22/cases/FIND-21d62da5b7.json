@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-21d62da5b7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Luis Torges",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-21d62da5b7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39498",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00812-21d62da5b7",
+    "source_medium": "Artikel in: Süddeutsche Zeitung; Website: endstation-rechts",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00812.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00812.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "bb3f4f160a7b5f1aad8c7246f200a3c6961d99acbdf94511590764c62dcc8739",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=177",
+      "catalog_page": 177,
+      "catalog_row_sha256": "476b54c34efdd616eae2954bc32f9f5d01422eb01d2ef2a698d0bb884b37c70d",
+      "catalog_quote_sha256": "bb3f4f160a7b5f1aad8c7246f200a3c6961d99acbdf94511590764c62dcc8739",
+      "proof_url": "https://afd-verbot.de/beweise/39498",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-21d62da5b7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00812.md",
+    "handakte": "39498",
+    "recovered_actor_label": "Luis Torges",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "ae02d4354bf87afbf927d18fa07716269781cd5d40fabf5c7aa19dbbb616455d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00812.md",
+  "proof_excerpt": "Handakte 39498 In der Sache gegen Luis Torges wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden. Beweisstück Wurde wegen versuchter Körperverletzung, Körperverletzung und Beleidigung zu einer Haftstrafe von zehn Monaten ohne Bewährung verurteilt. Quelle: Artikel in: Süddeutsche Zeitung; Website: endstation-rechts Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39498.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39498 | Luis Torges",
+    "description": "Luis Torges sagte: Wurde wegen versuchter Körperverletzung, Körperverletzung und Beleidigung zu einer Haftstrafe von ...“",
+    "url": "https://afd-verbot.de/beweise/39498",
+    "og:title": "AfD-Akten: Beweis #39498 | Luis Torges",
+    "og:description": "Luis Torges sagte: Wurde wegen versuchter Körperverletzung, Körperverletzung und Beleidigung zu einer Haftstrafe von ...“"
+  },
+  "handakte_sha256": "deae63cc140712b651de24c77b2f6e3bbed5d16751bc5d38e83183b0a8b733c6",
+  "profiles": [
+    {
+      "slug": "luis-torges",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Luis Torges",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Luis Torges belegen.",
+        "url": "https://afd-verbot.de/personen/luis-torges",
+        "og:title": "AfD-Verbot: Beweise gegen Luis Torges",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Luis Torges belegen."
+      },
+      "fields": {
+        "Name": "Luis Torges",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "57547a98e76979886e8433754fae01522faf5098c825158b6cd7c6c31bc5a123",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

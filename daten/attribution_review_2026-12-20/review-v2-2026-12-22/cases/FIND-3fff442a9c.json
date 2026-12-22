@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-3fff442a9c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3fff442a9c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "54685",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03564-3fff442a9c",
+    "source_medium": "YouTube-Kanal: Weichreite TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03564.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3fff442a9c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03564.md",
+    "handakte": "54685",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/21/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2fef0d5b2b6c562e993dbe3399942f5b508e7c87433c6ba45e8de98e6e6b21b5",
+    "proof_block_sha256": "b0d7d4e0d3a6612c75df2966161132ba69e2f26c20a19ebdbcc4f957cd1ec8cd",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03564.md",
+  "proof_excerpt": "Handakte 54685 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/21/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Rechtsextremismus. Beweisstück „Was ist das denn für ein Bild, dass die Ministerin eines Landes im eigenen Land von einer fremden Macht die Order bekommt, wie sie sich außenpolitisch, wie sie sich wehrpolitisch zu verhalten hat. Liebe Freunde, dieses Land ist immer noch nicht vollständig souverän. Dieses Land ist nach wie vor fremdbestimmt.“ Quelle: YouTube-Kanal: Weichreite TV",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/54685.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #54685 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Was ist das denn für ein Bild, dass die Ministerin eines Landes im eigenen Land von einer fremde...“",
+    "url": "https://afd-verbot.de/beweise/54685",
+    "og:title": "AfD-Akten: Beweis #54685 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Was ist das denn für ein Bild, dass die Ministerin eines Landes im eigenen Land von einer fremde...“"
+  },
+  "handakte_sha256": "5a5c3e64a95e0129a9e9099eef62cc722e2b95faaa8857b3b05eccd77f3d4859",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 544,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 45,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0544.txt",
+      "image_path": null,
+      "text_sha256": "43fcc7a46eb09a588501b3c8c97f377ab63f3bbf1cb9bd6cd5e984405078ad29",
+      "image_sha256": "c181d879ac1ddaa231168f85f78f38ce8bbd8a335730a7006090e7833b28ddd9",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 91.34,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 543,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 44,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0543.txt",
+      "image_path": null,
+      "text_sha256": "41c62c5fafa60578d1294ee1ef09b686d9aadff9412f1bd19af69dc122792f5e",
+      "image_sha256": "f2f3a6047012c50f5b6b39d5719b6541f8078d2e03f472685bdba6626f761624",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-91913db5ce",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-91913db5ce",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55453",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03486-91913db5ce",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03486.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-91913db5ce",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03486.md",
+    "handakte": "55453",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "abfdbac48f19fe3775499e6149edd414523e5ad71eebb2cccdd453129d052c0c",
+    "proof_block_sha256": "2e1ccb67d2b8e2fb4b4e819771edcee59f413e0099435390586af8bca2484eef",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03486.md",
+  "proof_excerpt": "Handakte 55453 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Der Flügel ist eine einzigartige Erfolgsgeschichte und eine Erfolgsgeschichte, die zwar jetzt formal abgeschlossen wird, die aber in gewisser Weise weiter geschrieben wird, weil der Geist des Flügels natürlich in der Partei bleiben wird. [...] Wir haben einen Geist formuliert, wir haben ihn in die Partei getragen, und wir haben ihn weit über die Parteigrenzen hinaus getragen. Es ist der Geist eines neuen, herrlichen, vitalen und bescheidenen Patriotismus, und den lassen wir uns nicht mehr austreiben. Der Flügel wird jetzt bald Geschichte sein, aber der Geist des Flügels, der wird lebendig sein. In dieser AfD halten wir an diesem Geist fest.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55453.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55453 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Der Flügel ist eine einzigartige Erfolgsgeschichte und eine Erfolgsgeschichte, die zwar jetzt fo...“",
+    "url": "https://afd-verbot.de/beweise/55453",
+    "og:title": "AfD-Akten: Beweis #55453 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Der Flügel ist eine einzigartige Erfolgsgeschichte und eine Erfolgsgeschichte, die zwar jetzt fo...“"
+  },
+  "handakte_sha256": "3f475f2bcadb9c58061fd88d7f0ca47b84e676dc32051ab6a2ba59b9b6c70354",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

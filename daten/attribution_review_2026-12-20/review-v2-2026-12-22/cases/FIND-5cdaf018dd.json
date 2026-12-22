@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-5cdaf018dd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 608",
+    "finding_id": "FIND-5cdaf018dd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55663",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01081-5cdaf018dd",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 608",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01081.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5cdaf018dd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01081.md",
+    "handakte": "55663",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/22/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0b35d21e75a4226c585a5b1f2a85d2a6b791cf93f89e240a27b4e105734c87f1",
+    "proof_block_sha256": "7b2823152001a2adf5e1ea85abd3ebc64f998fd703c9afa594e21ce7d198abb9",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01081.md",
+  "proof_excerpt": "Handakte 55663 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/22/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Liebe Freunde, wenn sich Parteien den Staat zur Beute machen, wenn Grundrechte willkürlich außer Kraft gesetzt werden, wenn die Gewaltenteilung nur noch auf dem Papier existiert, dann nennt man das in allen Sprachen dieser Welt Tyrannei. Es ist einfache und absolute Tyrannei und sie mag noch so mild daherkommen, sie bleibt Tyrannei und sie nimmt uns die Freiheit.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 608",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55663.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55663 | René Springer",
+    "description": "René Springer sagte: „Liebe Freunde, wenn sich Parteien den Staat zur Beute machen, wenn Grundrechte willkürlich auße...“",
+    "url": "https://afd-verbot.de/beweise/55663",
+    "og:title": "AfD-Akten: Beweis #55663 | René Springer",
+    "og:description": "René Springer sagte: „Liebe Freunde, wenn sich Parteien den Staat zur Beute machen, wenn Grundrechte willkürlich auße...“"
+  },
+  "handakte_sha256": "947bcfd1e3db0f890a279f93a294f409f97a671c27d942fbe4e88459d621c3b6",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 608,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 9,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0608.txt",
+      "image_path": null,
+      "text_sha256": "4313f34891dedff9b7f2d46f4270f55fea0d39df30155e2cfe74e42da98c3759",
+      "image_sha256": "f1bfccf5520d1e8f1751f37d785b19d30a46fe3ebc2852f9c502f8092334ddc4",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 607,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 8,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0607.txt",
+      "image_path": null,
+      "text_sha256": "1001f9724b621a3b01002e5bc50e39754f834545ec8deda79844e070909148f5",
+      "image_sha256": "41ff888797fc0f69ecc333c8621cd85f4ae5ca9564df573b53fb86af66a6bf8d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

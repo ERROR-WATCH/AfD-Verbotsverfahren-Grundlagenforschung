@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d83baa8d3c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d83baa8d3c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22788",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Angriff auf das Pluralitätsprinzip",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02815-d83baa8d3c",
+    "source_medium": "Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02815.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02815.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Angriff auf das Pluralitätsprinzip",
+      "local_proof_sha256": "fb2f6feca90a1c85f7f53aca05518313c1f92b715166ffff94b6f4eb591b55db",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=437",
+      "catalog_page": 437,
+      "catalog_row_sha256": "dc955affaba07dfb74d8e38827b9824b8e8b3999d7602fc08e20b6064e15d1ab",
+      "catalog_quote_sha256": "fb2f6feca90a1c85f7f53aca05518313c1f92b715166ffff94b6f4eb591b55db",
+      "proof_url": "https://afd-verbot.de/beweise/22788",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d83baa8d3c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02815.md",
+    "handakte": "22788",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ed835d8faa41eeb5107c7f7ce9eea18164c5402c348c14f3079110e942b6f6bc",
+    "proof_block_sha256": "53d4d83b3ab9c33d18fd7b382b609bb95289779d7017feb0eb509c533ce57195",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02815.md",
+  "proof_excerpt": "Handakte 22788 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Angriff auf das Pluralitätsprinzip. Beweisstück „Überlegung über ein Zusammengehen oder Koalieren mit Teilen des politischen Establishments setzt deren Läuterung und prinzipielle Neujustierung voraus. Das ist erst zu erwarten, wenn das Altparteienkartell unter der steigenden Krisenlast zerbrochen ist.“ Quelle: Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22788.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22788 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Überlegung über ein Zusammengehen oder Koalieren mit Teilen des politischen Establishments setz...“",
+    "url": "https://afd-verbot.de/beweise/22788",
+    "og:title": "AfD-Akten: Beweis #22788 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Überlegung über ein Zusammengehen oder Koalieren mit Teilen des politischen Establishments setz...“"
+  },
+  "handakte_sha256": "0e9268d7173b23f0d2eeb031ef55af33854a725394cfba349f8a91074ebd1007",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

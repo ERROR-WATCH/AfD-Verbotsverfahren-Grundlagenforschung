@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-5d21453e39",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5d21453e39",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19035",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00712-5d21453e39",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00712.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00712.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "f5c57ae405073bed1867cead5cb169461062044fd51f852f0fc5bfffe6112ee6",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=68",
+      "catalog_page": 68,
+      "catalog_row_sha256": "85f5803fd7a6e0f003a088664c98c4429a331a6f6d6d29d21aa2c3f434bb5892",
+      "catalog_quote_sha256": "f5c57ae405073bed1867cead5cb169461062044fd51f852f0fc5bfffe6112ee6",
+      "proof_url": "https://afd-verbot.de/beweise/19035",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5d21453e39",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00712.md",
+    "handakte": "19035",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "abca8891f18e65a094d3ba567b83a77aef46e457921f878041aabd9cd503164d",
+    "proof_block_sha256": "d6766d659fd2b824aa1447bab1f69c1c9d498e9f9cd65b55b1a36ae8ee80ac97",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00712.md",
+  "proof_excerpt": "Handakte 19035 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Aber im Zentrum unserer Gedächtnispolitik müssen die hellen, die lichtvollen Seiten der deutschen Geschichte stehen, und daher lehnen wir Ihren Antrag ab.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19035.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19035 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Aber im Zentrum unserer Gedächtnispolitik müssen die hellen, die lichtvollen Seiten der deutsch...“",
+    "url": "https://afd-verbot.de/beweise/19035",
+    "og:title": "AfD-Akten: Beweis #19035 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Aber im Zentrum unserer Gedächtnispolitik müssen die hellen, die lichtvollen Seiten der deutsch...“"
+  },
+  "handakte_sha256": "90d20b66e89732ac925c78a7818edcb82378d5c7d99dfd246fb7e6a1d8d97148",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

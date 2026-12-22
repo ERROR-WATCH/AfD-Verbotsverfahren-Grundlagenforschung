@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6fd9bdb0f2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Anne Cyron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6fd9bdb0f2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76321",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01950-6fd9bdb0f2",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01950.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6fd9bdb0f2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01950.md",
+    "handakte": "76321",
+    "recovered_actor_label": "Anne Cyron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "396e445f040f8e3ecb3a11675ec197c50bf7b9c43d18621df4e5dac4363de701",
+    "proof_block_sha256": null,
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01950.md",
+  "proof_excerpt": "Handakte 76321 In der Sache gegen Anne Cyron wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Das beste Deutschland, das wir je hatten ... +++ Schulen als Angsträume: Migranten-Raubüberfälle erschüttern Halle! +++ Es vergeht kein Tag in Deutschland, wo nicht die Schattenseiten der ungezügelten Migration den Bürgern an Leib und Leben den Alltag zur Hölle machen. Ein Brennpunkt sind die Schulen in Halle. Dort trauen sich viele Kinder und Jugendliche nur noch bewaffnet außer Haus. Hunderte Raubüberfälle durch migrantisch dominierte Banden, die ihre Opfer mit Fäusten traktieren, sie schubsen, Ohrfeigen und Fußtritte verteilen, lassen die Bildungseinrichtungen zu Angsträumen werden. Auch Pfefferspray, Messer oder Schreckschusspistolen kommen zum Einsatz. Die Polizei greift nicht durch, gilt den Betroffenen als kaputtgespart. Es hat sich eine Bürgerinitiative gebildet, die Eltern patrouillieren. Sie wollen ihre Kinder nicht diesen Banden überlassen. Wann handelt die Politik endlich und vollzieht die nötige 180-Grad Kurswende? Die Situation ist unzumutbar! AfD wählen!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76321.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76321 | Anne Cyron",
+    "description": "Anne Cyron sagte: „Das beste Deutschland, das wir je hatten ...\n+++ Schulen als Angsträume: Migranten-Raubüberfäl...“",
+    "url": "https://afd-verbot.de/beweise/76321",
+    "og:title": "AfD-Akten: Beweis #76321 | Anne Cyron",
+    "og:description": "Anne Cyron sagte: „Das beste Deutschland, das wir je hatten ...\n+++ Schulen als Angsträume: Migranten-Raubüberfäl...“"
+  },
+  "handakte_sha256": "ffb6f2a97c06dbb1538640ac45a40e81f9a654fe2dd9ddf62667c96ae02189a6",
+  "profiles": [
+    {
+      "slug": "anne-cyron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen.",
+        "url": "https://afd-verbot.de/personen/anne-cyron",
+        "og:title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen."
+      },
+      "fields": {
+        "Name": "Anne Cyron",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "828efb9fcb307d6f04235b5d5f90a9c40a894ff84ff821512606c845bb77db61",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

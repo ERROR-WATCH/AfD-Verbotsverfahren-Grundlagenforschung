@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-fb716348f1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petra Federau",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fb716348f1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85390",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02217-fb716348f1",
+    "source_medium": "Website: Brigitte Zypries",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02217.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fb716348f1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02217.md",
+    "handakte": "85390",
+    "recovered_actor_label": "Petra Federau",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.06.2014",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3998c8cf100253093b96e1041b401a80fbf1578daeb1b5ec71b58fb1d952b2a3",
+    "proof_block_sha256": "23dddb4553cebfe20712432e4a4f8a236fbe935353149e1a35c8e2ae8067c932",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02217.md",
+  "proof_excerpt": "Handakte 85390 In der Sache gegen Petra Federau wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.06.2014 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Wie krank sind diese Leute, die sich selbst und jeden Deutschen hassen, weil sie Deutsche sind - zumal sie selbst Deutsche sind. Es gibt kein anderes Volk auf der Welt, welches sich selbst vernichten will. Danke Grüne Jugend und Antifa - ihr entlarvt Euch selbst mit diesen schwachsinnigen Aktionen. Und selbst der normale Bürger begreift langsam, wer die Feinde der Demokratie und Meinungsfreiheit sind.“ Quelle: Website: Brigitte Zypries Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85390.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85390 | Petra Federau",
+    "description": "Petra Federau sagte: „Wie krank sind diese Leute, die sich selbst und jeden Deutschen hassen, weil sie Deutsche sind - ...“",
+    "url": "https://afd-verbot.de/beweise/85390",
+    "og:title": "AfD-Akten: Beweis #85390 | Petra Federau",
+    "og:description": "Petra Federau sagte: „Wie krank sind diese Leute, die sich selbst und jeden Deutschen hassen, weil sie Deutsche sind - ...“"
+  },
+  "handakte_sha256": "3ecb6908e3057272b109c7a0377bb668638ee5db2f30461187cd8982e1b097a1",
+  "profiles": [
+    {
+      "slug": "petra-federau",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petra Federau",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petra Federau belegen.",
+        "url": "https://afd-verbot.de/personen/petra-federau",
+        "og:title": "AfD-Verbot: Beweise gegen Petra Federau",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petra Federau belegen."
+      },
+      "fields": {
+        "Name": "Petra Federau",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9658176b9cef511307db1bf3ba45bf29e6852c36387a49090d00cc04af79c2bc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

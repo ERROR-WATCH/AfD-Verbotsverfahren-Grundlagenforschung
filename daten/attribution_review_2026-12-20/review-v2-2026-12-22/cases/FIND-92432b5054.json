@@ -1,0 +1,139 @@
+{
+  "finding_id": "FIND-92432b5054",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 235",
+    "finding_id": "FIND-92432b5054",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38711",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03234-92432b5054",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 235",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03234.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-92432b5054",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03234.md",
+    "handakte": "38711",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "40b6399ff40d68377b8649745b307e41fce5dd6485797dbda927a3660b300be9",
+    "proof_block_sha256": "7e82b012090ebb7120064e773753567a345993ad489abafe08a9319fa72ebee6",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03234.md",
+  "proof_excerpt": "Handakte 38711 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Einwander die sich in Deutschland integrieren, die unsere Sprache sprechen und unsere kulturellen Regeln annehmen, sind In Deutschland willkommen. Leider sind solche Einwanderer- gerade wenn sie aus muslimischen Ländern kommen - in der Minderheit, wie die sich entwickelnden Parallelgesellschaften beweisen. 'Der rosarote Elefant im Raum' ist eine Metapher für ein offensichtliches Problem, das zwar mitten im Raum steht, aber dennoch nicht angesprochen wird. Dieser Elefant ist die Frage nach dem Erhalt unseres deutschen Volkes als Kulturnation.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 235",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38711.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38711 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Einwander die sich in Deutschland integrieren, die unsere Sprache sprechen und unsere kulturellen...“",
+    "url": "https://afd-verbot.de/beweise/38711",
+    "og:title": "AfD-Akten: Beweis #38711 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Einwander die sich in Deutschland integrieren, die unsere Sprache sprechen und unsere kulturellen...“"
+  },
+  "handakte_sha256": "deee5fc750a8ebbda48c7f6fadf4329811182ca08bf41f23a0dc61308ccbbcec",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 235,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 44,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0235.txt",
+      "image_path": null,
+      "text_sha256": "5d4e3b5167b65d06fafb6e1bb19fdde7fab4c9a8daa9885f9dccfd5a518f0ac5",
+      "image_sha256": "be44a871043892d3689a662d0ef2d98c1d2f36b061939047d50b72b8fafd7ee0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 236,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 45,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0236.txt",
+      "image_path": null,
+      "text_sha256": "db1458b40f2559a1c741c3625dd2031e52d7bedf85b3b336c2486ce7a11a5adb",
+      "image_sha256": "9692192c2e52a5c8dc863cde7510308c11d061e8951042a6e71b68278219aa8d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 95.86,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 234,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 43,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0234.txt",
+      "image_path": null,
+      "text_sha256": "3b1c631d57299fc86da88d7018d56bc845c08aae8665d97e290ba77c6b46694e",
+      "image_sha256": "60c07cb9649890b5b8650b560fd13c85966e1825c1293727bcb01fd0a7b3759a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

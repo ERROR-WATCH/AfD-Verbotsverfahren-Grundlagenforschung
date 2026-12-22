@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-14b1514d3f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-14b1514d3f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40317",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02439-14b1514d3f",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02439.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-14b1514d3f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02439.md",
+    "handakte": "40317",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8e451e1faa8a355a09923ce2ddf3334f7c3d2a9fb27bb202ae67239f1aa004d2",
+    "proof_block_sha256": "893ffcd3d72d01f200f50d4525e00afb144ff150ed8ec77ad4ea66a52dc39370",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02439.md",
+  "proof_excerpt": "Handakte 40317 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Der Islam gehört nicht zu Deutschland.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40317.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40317 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „Der Islam gehört nicht zu Deutschland.“",
+    "url": "https://afd-verbot.de/beweise/40317",
+    "og:title": "AfD-Akten: Beweis #40317 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „Der Islam gehört nicht zu Deutschland.“"
+  },
+  "handakte_sha256": "3bbdbf93ced69741e10c8dbb0fee327f76e1dbcc4d21d1d6c1801c7e3ee61a6f",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 223,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 32,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0223.txt",
+      "image_path": null,
+      "text_sha256": "10edea0bbeb9d0c718f9647d7c5bc0788d33a9e83f0a9c203b54a1680d10616c",
+      "image_sha256": "818265e723e68def6d750beadecf6ec4bfeec5003a31885582f3b810be51ae6c",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 100.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Der Islam gehört NICHT zu Deutschland! #A",
+      "context": "h der Beachtung und Ausübung religiöser Gebote und Gebräuche wie Gottesdienst, Gebete und Prozessionen, sondern auch die religiöse Erziehung, Feiern und andere Äußerungen des religiösen und weltanschaulichen Lebens sowie allgemein die Pflege und Förderung des jeweiligen Bekenntnisses,\n\n\n491\nBVerfG, Beschluss der 2. Kammer des Zweiten Senats vom 24. Oktober 2006 - 2 BvR 1908/03 -, juris Rn. 20.\n\n\n492\nNeben den oben genannten Anhaltspunkten für eine Gleichsetzung des Islam mit Islamismus und der Herabwürdigung von Muslimen finden sich in der von der Beklagten vorgelegten Belegsammlung auch Vorschläge, die Rechte von Muslimen in Deutschland zu beschneiden.\n\n\n493\nIndem sich die JA gleichermaßen undifferenziert gegen Menschen muslimischen Glaubens und jeglichen Moscheebau positioniert, verstößt sie gegen die grundgesetzlich geschützte Religionsfreiheit (Art. 4 Abs. 1 und 2 GG),\n\n\n494\nso auch VG Berlin Beschluss vom 28. Mai 2020 - VG 1 L 95.20 -, juris Rn. 41; OVG Berlin-Brandenburg, Beschluss vom 19. Juni 2020 - OVG 1 S 55.20 -, juris Rn. 37; vgl. auch BVerfG, Urteil vom 17. Januar 2017 - 2 BvB 1/13 -, BVerfGE 144, 20 Rn. 732 ff.\n\n\n495\nExemplarisch seien hier folgende Äußerungen genannt:\n\n\n496\n„Wir sorgen dafür das keine Ruhe einkehrt in der heimlich Moscheen genehmigt werden können. [...]\n\n\n497\nWir kommen wieder - Keine Moschee an der Ostsee“. (Mecklenburg-Vorpommern, Gutachten I, S. 278, Belegsammlung I Bl. 4032)\n\n\n498\n„Die Islamisierung geht weiter. Keine Moscheen in unserer Stadt!“ (Bremen, Gutachten I, S. 278, Belegsammlung I Bl. 4031)\n\n\n499\n„Heute in Rostock gegen den geplanten Moscheebau auf der Straße!\n\n\n500\n#afd #hro #jungealternative“ (Mecklenburg-Vorpommern, Bl. 23 BA 1 des Verfahrens 13 K 208/20)\n\n\n501\n„Genehmigung dann nach der Landtagswahl 2019? Nicht mit uns! Der Islam gehört NICHT zu Deutschland! #AfD“. (Sachsen, Bl. 24 BA 1 des Verfahrens 13 K 208/20)\n\n\n502\n„Keine weitere Moschee in Dresden!\n\n\n503\nDas #Schweinefleischverbot in Leipzig und eine Ankündigung zum #Moscheebau samt Minarett in Dresden sind Beleg für die zunehmende Islamisierung des christlichen Abendlandes. Nicht mit uns!“ (Sachsen, Bl. 25 BA 1 des Verfahrens 13 K 208/20)\n\n\n504\n„Erinnerung: Am kommenden Montag geht die #AfD in #Rostock erneut gegen den geplanten Moscheebau und die damit verbundene Islamisierung unserer Heimat auf die Straße!“ (Mecklenburg-Vorpommern, Bl. 26 BA 1 des Verfahrens 13 K 208/20)\n\n\n505\nAuch finden sich in diesem Kontext Anhaltspunkte für einen Verstoß gegen Ausprägungen des Menschenwürdegrundsatzes des Art. 1 Abs. 1 GG.\n\n\n506\nDies ergibt sich insbesondere aus dem Grundsatzprogramm der JA Dort plädiert die JA dafür, das Asylrecht in ein „rein mildtätiges Gnadenrecht unserer Nation“ auszugestalten, das „vor keinem Gericht eingeklagt werden kann“. Folge soll sein, „dass wir uns in Zukunft aussuchen dürfen, wen wir als Flüchtling aufnehmen und in welchem zahlenmäßigen Umfang das geschehen soll - und auch, dass wir den Aufenthalt in Deutschland jederzeit wieder beenden können“. Die JA führt dazu weiter aus, dass sie es in diesem Zusammenhang begrüße, „dass in Zukunft bei der Auswahl von Flüchtlingen uns kulturell nahestehende Minderheiten bevorzugt aufgenommen werden. Hingegen sollte die Aufnahme arabischer bzw. muslimischer Flüchtlinge primär durch stabile Staaten mit vergleichbarer Kultur erfolgen.“,\n\n\n507\nJA, Deutschlandplan, abrufbar unter https://netzseite.jungealternative.online/wp-content/uploads/2019/08/Junge-Alternative-Deutschlandplan.pdf, Seite 31 [abgerufen am 24. Januar 2022].\n\n\n508\nDie JA beabsichtigt folglich, die Zuerkennung eines Asylstatus von der Religionszugehö",
+      "dossier_pinpoint": "Bundestagsrede"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

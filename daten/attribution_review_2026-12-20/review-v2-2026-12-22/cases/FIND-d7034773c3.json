@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d7034773c3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roland Ulbrich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d7034773c3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56336",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03598-d7034773c3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03598.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d7034773c3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03598.md",
+    "handakte": "56336",
+    "recovered_actor_label": "Roland Ulbrich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "97b405503447652481557b0e905949aefb6700c16477b4d0b87a74e6e0b7e6ae",
+    "proof_block_sha256": "7f423107145d9e4a506f596d9569d6532a731a86932def2ef3802673ef71e605",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03598.md",
+  "proof_excerpt": "Handakte 56336 In der Sache gegen Roland Ulbrich wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „In Sachsen hält nicht nur die Spitze, sondern auch die Basis zu Höcke und Kalbitz!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56336.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56336 | Roland Ulbrich",
+    "description": "Roland Ulbrich sagte: „In Sachsen hält nicht nur die Spitze, sondern auch die Basis zu Höcke und Kalbitz!“",
+    "url": "https://afd-verbot.de/beweise/56336",
+    "og:title": "AfD-Akten: Beweis #56336 | Roland Ulbrich",
+    "og:description": "Roland Ulbrich sagte: „In Sachsen hält nicht nur die Spitze, sondern auch die Basis zu Höcke und Kalbitz!“"
+  },
+  "handakte_sha256": "7546c41876118a12f2c52326e766c8a0c2fb6c5e330761844ecdcf7b16e81ca4",
+  "profiles": [
+    {
+      "slug": "roland-ulbrich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roland Ulbrich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Ulbrich belegen.",
+        "url": "https://afd-verbot.de/personen/roland-ulbrich",
+        "og:title": "AfD-Verbot: Beweise gegen Roland Ulbrich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Ulbrich belegen."
+      },
+      "fields": {
+        "Name": "Roland Ulbrich",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0b741a958be0d3489a73e07966a5c915e82bc09e5ef1c8c6be97661e8487703b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3a576ef5e4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3a576ef5e4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "13171",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Bedrohung der Zivilgesellschaft.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02816-3a576ef5e4",
+    "source_medium": "Rede bei Pegida-Demonstration, Artikel in: Business Insider",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02816.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Bedrohung der Zivilgesellschaft.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3a576ef5e4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02816.md",
+    "handakte": "13171",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9dd708b18c5f714807631b76b6acf336bc64fcdb10a6924467529f91d00e2cbe",
+    "proof_block_sha256": "a779fe47ece81a4e36f66c60a4099e69db10282e8f15acba1c6fa834bc2f8820",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02816.md",
+  "proof_excerpt": "Handakte 13171 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Bedrohung der Zivilgesellschaft. Beweisstück „Die Herrschaft der verbrauchten Parteien und Eliten muss abgelöst werden und wir werden sie ablösen. Das Land steht Kopf. Wir müssen es wieder auf die Füße stellen, wir müssen das Unterste wieder nach unten stellen. Wir werden diesen Kampf gemeinsam führen und gemeinsam gewinnen. […] „[wir werden] die sogenannte Zivilgesellschaft, die sich aus Steuergeldern speist, leider trockenlegen müssen.“ Quelle: Rede bei Pegida-Demonstration, Artikel in: Business Insider Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/13171.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #13171 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die Herrschaft der verbrauchten Parteien und Eliten muss abgelöst werden und wir werden sie abl�...“",
+    "url": "https://afd-verbot.de/beweise/13171",
+    "og:title": "AfD-Akten: Beweis #13171 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die Herrschaft der verbrauchten Parteien und Eliten muss abgelöst werden und wir werden sie abl�...“"
+  },
+  "handakte_sha256": "465eaa444465642e3abf00822bc07becee6e70d35b834cdb29e31e78288fb62f",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-819a183460",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roman Reusch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-819a183460",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83098",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00450-819a183460",
+    "source_medium": "Interview auf Spiegel online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00450.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-819a183460",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00450.md",
+    "handakte": "83098",
+    "recovered_actor_label": "Roman Reusch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.05.2007",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ceaf97878f48c92d36dce2fcb0739a39034b06794784786b595d9ba6a224bc2d",
+    "proof_block_sha256": "9996a8e815caa1c795f261c9045caaef2b16eeaf80d1f426fa3529cf51a078b1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00450.md",
+  "proof_excerpt": "Handakte 83098 In der Sache gegen Roman Reusch wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.05.2007 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir haben schlicht und ergreifend zu viel von der falschen Sorte. Knapp 80 Prozent meiner Täter haben einen Migrationshintergrund, 70 Prozent sind orientalische Migranten. Jeder Einzelne dieser ausländischen Täter hat in diesem Land nicht das Geringste verloren. Jeder, der sich in dieser Weise aufführt, verdient es, dieses Landes verwiesen zu werden. Hier sind die gesetzlichen und praktischen Möglichkeiten einfach erbärmlich gering. Unser Gesetz strotzt von Ausweisungsschutz über Ausweisungsschutz...“ Quelle: Interview auf Spiegel online",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83098.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83098 | Roman Reusch",
+    "description": "Roman Reusch sagte: „Wir haben schlicht und ergreifend zu viel von der falschen Sorte. Knapp 80 Prozent meiner Täter ...“",
+    "url": "https://afd-verbot.de/beweise/83098",
+    "og:title": "AfD-Akten: Beweis #83098 | Roman Reusch",
+    "og:description": "Roman Reusch sagte: „Wir haben schlicht und ergreifend zu viel von der falschen Sorte. Knapp 80 Prozent meiner Täter ...“"
+  },
+  "handakte_sha256": "7e968bcefa884a3a386e4326c4c989f14dd47ec0390d0d7c65d2fb5b7b6c60e3",
+  "profiles": [
+    {
+      "slug": "roman-reusch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen.",
+        "url": "https://afd-verbot.de/personen/roman-reusch",
+        "og:title": "AfD-Verbot: Beweise gegen Roman Reusch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roman Reusch belegen."
+      },
+      "fields": {
+        "Name": "Roman Reusch",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3a1302ec83475ae0b4076651b8cc8ffa2b4ff4603b4ef21fe31c6b345e3647d6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

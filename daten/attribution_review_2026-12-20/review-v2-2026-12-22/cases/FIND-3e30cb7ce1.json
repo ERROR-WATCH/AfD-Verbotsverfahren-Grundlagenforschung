@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3e30cb7ce1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Willi Wagner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3e30cb7ce1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50084",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01909-3e30cb7ce1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01909.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3e30cb7ce1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01909.md",
+    "handakte": "50084",
+    "recovered_actor_label": "Willi Wagner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.02.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "caa91c1fd2347d621d1ec46b7d108771fb5dde4e55e9a461108001efc3d24871",
+    "proof_block_sha256": "80bbac497c177495a07a771db36d5005a35ff299d6bb3bd122eba6659552acfd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01909.md",
+  "proof_excerpt": "Handakte 50084 In der Sache gegen Willi Wagner wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.02.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte, Instrumentalisierung von Menschen, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Die Krisengebiete befinden sich im Nahen Osten und in Afrika. Und aus diesen Städten kommen auch unsere Asylbewerber. Neben Syrien und dem Irak haben wir Probleme in Afghanistan (99,7% Muslime), Jemen (99,1% Muslime) und dem Irak (95% Muslime). Dort werden auch noch christliche Minderheiten verfolgt, umgebracht oder vergewaltigt. In Afrika fallen mir die Staaten Somalia (99,8% Muslime), Mali (95% Muslime) und Sudan (97% Muslime) ein. Nun kommt erschwerend hinzu, dass in diesen Staaten die Bevölkerung besonders stark zunimmt. Dies muss man wissen, um das Problem lösen zu können! Durch Einwanderung nach Deutschland können diese Probleme jedenfalls nicht gelöst werden. Was sind nun meine Vorschläge? Wir müssen die Anhänger des Islams zwingen, ihre Religion toleranter zu leben und den Islam neu zu schreiben und anders zu interpretieren. Auch solle eine Familienplanung und eine Geburtenreduzierung schnellstens erfolgen. Fazit: Wir Deutschen können diese Probleme nicht lösen. Dies müssen die Muslime selbst übernehmen. Die in Deutschland befindlichen Muslime sollten als Entwicklungshelfer zurück in ihre Heimat auswandern.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50084.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50084 | Willi Wagner",
+    "description": "Willi Wagner sagte: „Die Krisengebiete befinden sich im Nahen Osten und in Afrika. Und aus diesen Städten kommen auch...“",
+    "url": "https://afd-verbot.de/beweise/50084",
+    "og:title": "AfD-Akten: Beweis #50084 | Willi Wagner",
+    "og:description": "Willi Wagner sagte: „Die Krisengebiete befinden sich im Nahen Osten und in Afrika. Und aus diesen Städten kommen auch...“"
+  },
+  "handakte_sha256": "f06ce202a5c49e2ce0ebde189a99204421edbfe6b78341a3197774035a3ae7d0",
+  "profiles": [
+    {
+      "slug": "willi-wagner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen.",
+        "url": "https://afd-verbot.de/personen/willi-wagner",
+        "og:title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen."
+      },
+      "fields": {
+        "Name": "Willi Wagner",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b4ec8468a0286a80970c52533e40e28040e512977304f86ea73f638dcc6054d5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

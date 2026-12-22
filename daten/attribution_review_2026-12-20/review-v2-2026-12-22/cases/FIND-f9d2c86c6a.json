@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-f9d2c86c6a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f9d2c86c6a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29467",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02135-f9d2c86c6a",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02135.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02135.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit",
+      "local_proof_sha256": "d0e2bd7c720d466960aeea627dcc7d3847c4f2943bf1e75dbd266123e1ad71ad",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=295",
+      "catalog_page": 295,
+      "catalog_row_sha256": "df207c80e4c4ad572523f118cd06329f9cbe1dc94bd2f49a4fc0bd7c777a01e5",
+      "catalog_quote_sha256": "d0e2bd7c720d466960aeea627dcc7d3847c4f2943bf1e75dbd266123e1ad71ad",
+      "proof_url": "https://afd-verbot.de/beweise/29467",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f9d2c86c6a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02135.md",
+    "handakte": "29467",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ad5c4b164e626cc5070ce14530c085f21a3a002f536098935fedfdba3b017ba0",
+    "proof_block_sha256": "f1fd8b1c9f17454b2ee0084d2dbe69a063cfb4da9efe3298b97be8656e2b399e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02135.md",
+  "proof_excerpt": "Handakte 29467 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Wissen Sie, was Linksextremisten, Rechtsextremisten, Islamisten und die Bundesregierung gemeinsam haben? Die Befeuerung des Antisemitismus und des Kampfes gegen Israel. Reden wir doch mal Klartext: Wenn Sie Antisemitismus nicht propagandistisch ausschlachten können, stören Sie sich doch überhaupt nicht daran. Ganz im Gegenteil: Bei den Vereinten Nationen stimmen Sie ständig der Verurteilung Israels zu und befeuern so auch den Antisemitismus in Deutschland.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29467.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29467 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Wissen Sie, was Linksextremisten, Rechtsextremisten, Islamisten und die Bundesregierung gemeinsam...“",
+    "url": "https://afd-verbot.de/beweise/29467",
+    "og:title": "AfD-Akten: Beweis #29467 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Wissen Sie, was Linksextremisten, Rechtsextremisten, Islamisten und die Bundesregierung gemeinsam...“"
+  },
+  "handakte_sha256": "d36a74042fa41ee04d08856388b075dc59f87b6f1fd50bb412075f18c357f18a",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

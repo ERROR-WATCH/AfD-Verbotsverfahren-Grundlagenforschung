@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-33c00404ef",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-33c00404ef",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40636",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Behörde hat in ihrer jetzigen Form in einer Demokratie nichts verloren. [...] Das Argument einer Sonderbehandlung wegen der deutschen Geschichte konnte man ja in den 50ern und 60ern noch nachvollziehen, als man nicht genau wusste, wie viele überzeugte NS- Ideologen es noch gab. Inzwischen haben wir aber 2025. [...]",
+    "originaltext_auszug": "Die Behörde hat in ihrer jetzigen Form in einer Demokratie nichts verloren. [...] Das Argument einer Sonderbehandlung wegen der deutschen Geschichte konnte man ja in den 50ern und 60ern noch nachvollziehen, als man nicht genau wusste, wie viele überzeugte NS- Ideologen es noch gab. Inzwischen haben wir aber 2025. [...]",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00914-33c00404ef",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00914.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-33c00404ef",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00914.md",
+    "handakte": "40636",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/4/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "613029a742550981e047a7b3551c0db11e92237abf1e6e14fa78d10312969d3b",
+    "proof_block_sha256": "083aa586f1bec465b6d702a6a688d41facf856700f1eb70ab2173d39c3036b73",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00914.md",
+  "proof_excerpt": "Handakte 40636 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/4/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Die Behörde hat in ihrer jetzigen Form in einer Demokratie nichts verloren. [...] Das Argument einer Sonderbehandlung wegen der deutschen Geschichte konnte man ja in den 50ern und 60ern noch nachvollziehen, als man nicht genau wusste, wie viele überzeugte NS- Ideologen es noch gab. Inzwischen haben wir aber 2025. [...]\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40636.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40636 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Die Behörde hat in ihrer jetzigen Form in einer Demokratie nichts verloren. [...] Das Argument e...“",
+    "url": "https://afd-verbot.de/beweise/40636",
+    "og:title": "AfD-Akten: Beweis #40636 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Die Behörde hat in ihrer jetzigen Form in einer Demokratie nichts verloren. [...] Das Argument e...“"
+  },
+  "handakte_sha256": "57aea99a7836c8773a64d47c4876afd9a19475dab8a94caf6510a7eb5ab1db78",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

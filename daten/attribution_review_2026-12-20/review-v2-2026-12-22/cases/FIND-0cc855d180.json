@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0cc855d180",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Sell",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0cc855d180",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31145",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02486-0cc855d180",
+    "source_medium": "Film: Simon Brückner, Eine deutsche Partei, ZDF/3sat Mainz; rbb Potsdam, 2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02486.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02486.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "01fb713bf579a842847677b38b924f08e0331e27f436c2d98abacede35cbbe34",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=374",
+      "catalog_page": 374,
+      "catalog_row_sha256": "c272a107a4b25493ceb2c93903d928a0a4a642ba21c4816e192cd88f8617f8fa",
+      "catalog_quote_sha256": "01fb713bf579a842847677b38b924f08e0331e27f436c2d98abacede35cbbe34",
+      "proof_url": "https://afd-verbot.de/beweise/31145",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0cc855d180",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02486.md",
+    "handakte": "31145",
+    "recovered_actor_label": "Alexander Sell",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "51ff23b53900923034a422771629c5db5a567844d06482042ac7e10f6d07491c",
+    "proof_block_sha256": "928b7289eaa6cdfe0d5b370405091a298e2dfbb73e43345122e559a0ad0433ae",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02486.md",
+  "proof_excerpt": "Handakte 31145 In der Sache gegen Alexander Sell wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Liebe Parteifreunde, wir wenigen hier müssen unser Land und unser Volk vor der totalen Vernichtung durch eine kriminelle politische Klasse bewahren. Das ist unsere historische Aufgabe und diese Aufgabe erfordert all unsere Kraft. Jeder einzelne von uns muss die Aufgaben machen, die ihm von der Partei gegeben werden, klug und gewissenhaft jeder auf seinem Posten. Das ist der Grund, weshalb ich heute hier an dieser Position kandidiere, weil ich feststellen musste, dass mein Mitbewerber diese Professionalität vermissen lässt.“ Quelle: Film: Simon Brückner, Eine deutsche Partei, ZDF/3sat Mainz; rbb Potsdam, 2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31145.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31145 | Alexander Sell",
+    "description": "Alexander Sell sagte: „Liebe Parteifreunde, wir wenigen hier müssen unser Land und unser Volk vor der totalen Vernichtu...“",
+    "url": "https://afd-verbot.de/beweise/31145",
+    "og:title": "AfD-Akten: Beweis #31145 | Alexander Sell",
+    "og:description": "Alexander Sell sagte: „Liebe Parteifreunde, wir wenigen hier müssen unser Land und unser Volk vor der totalen Vernichtu...“"
+  },
+  "handakte_sha256": "a9e0378d808042ad7dcc9a20891a08e0b033c648a6db77296271dcea95597ddf",
+  "profiles": [
+    {
+      "slug": "alexander-sell",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-sell",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Sell",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Sell belegen."
+      },
+      "fields": {
+        "Name": "Alexander Sell",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Voristzender der Europapartei Europa der Souveränen Nationen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "85dd091fa521fe8e2d14698d8dcededdb1dd55d7e35c09b9abb895a378471130",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

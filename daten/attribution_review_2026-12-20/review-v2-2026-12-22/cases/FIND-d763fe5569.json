@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d763fe5569",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d763fe5569",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38295",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00754-d763fe5569",
+    "source_medium": "Artikel in: Der Tagesspiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00754.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d763fe5569",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00754.md",
+    "handakte": "38295",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.09.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8967491a8b33126aae7a870a111df609fbc0d4430f2b068de03e44ef55bd8e50",
+    "proof_block_sha256": "920e3824a4d97dbe9ccaca2cedd0980fdc1710364664c1c0a9539076f97e4e47",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00754.md",
+  "proof_excerpt": "Handakte 38295 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.09.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Menschen mit schwarzer Hautfarbe [sollte man] auch weiterhin N**** zu nennen.“ Quelle: Artikel in: Der Tagesspiegel Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38295.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38295 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „Menschen mit schwarzer Hautfarbe [sollte man] auch weiterhin N**** zu nennen.“",
+    "url": "https://afd-verbot.de/beweise/38295",
+    "og:title": "AfD-Akten: Beweis #38295 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „Menschen mit schwarzer Hautfarbe [sollte man] auch weiterhin N**** zu nennen.“"
+  },
+  "handakte_sha256": "a86d15c0ff840fcbce7784e3b9c79ee643b95f130012f979dd8ce47e610ae753",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-258f23b2eb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dominik Kaufner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-258f23b2eb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40022",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00487-258f23b2eb",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00487.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-258f23b2eb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00487.md",
+    "handakte": "40022",
+    "recovered_actor_label": "Dominik Kaufner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/26/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1529fa377da08b83893092aba853fd2f9c01c97a1b2f72b4129b408f948f1b5c",
+    "proof_block_sha256": "41c8a48ea3c01d6e310aadc4517bf814552c3aca2701745e55653044290d37d5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00487.md",
+  "proof_excerpt": "Handakte 40022 In der Sache gegen Dominik Kaufner wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/26/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden. Beweisstück „Unsere Kinder und Kindeskinder werden uns anflehen, endlich eine umfangreiche Remigration durchzuführen und sie werden uns fragen, warum wir es zugelassen haben, dass wahnsinnige Kosmopoliten wie die Grünen unsere Heimat ruinieren.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40022.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40022 | Dominik Kaufner",
+    "description": "Dominik Kaufner sagte: „Unsere Kinder und Kindeskinder werden uns anflehen, endlich eine umfangreiche Remigration durchzu...“",
+    "url": "https://afd-verbot.de/beweise/40022",
+    "og:title": "AfD-Akten: Beweis #40022 | Dominik Kaufner",
+    "og:description": "Dominik Kaufner sagte: „Unsere Kinder und Kindeskinder werden uns anflehen, endlich eine umfangreiche Remigration durchzu...“"
+  },
+  "handakte_sha256": "385a33a3d59e8221faa01ed8d4b0dd10545f0904e105b4a3101ae0a1ee14b40a",
+  "profiles": [
+    {
+      "slug": "dominik-kaufner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen.",
+        "url": "https://afd-verbot.de/personen/dominik-kaufner",
+        "og:title": "AfD-Verbot: Beweise gegen Dominik Kaufner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dominik Kaufner belegen."
+      },
+      "fields": {
+        "Name": "Dominik Kaufner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d1bd234687caad7c6ee917bb8e6bbe7e501ff46ea444d28ef02907a51821946b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

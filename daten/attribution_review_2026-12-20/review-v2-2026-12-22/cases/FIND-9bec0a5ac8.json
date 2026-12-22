@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9bec0a5ac8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karl-Ludwig Kunstein",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9bec0a5ac8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23176",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01716-9bec0a5ac8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01716.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9bec0a5ac8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01716.md",
+    "handakte": "23176",
+    "recovered_actor_label": "Karl-Ludwig Kunstein",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "76c7671da826bc01b878247cc4ad0ea8bf8bb21787d2cc330b1fa45376fabb2b",
+    "proof_block_sha256": "30f6ab9b5c5e2d7970afe5b97d025b7e05d24c0c9dea982bde897c75895df3a2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01716.md",
+  "proof_excerpt": "Handakte 23176 In der Sache gegen Karl-Ludwig Kunstein wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Seit mindestens 100 Jahren versucht man uns Deutsche kleinzukriegen [Anm.: Betonung auf ‘kriegen‘] und das im wahrsten Sinne des Wortes. Kleinkriegen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23176.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23176 | Karl-Ludwig Kunstein",
+    "description": "Karl-Ludwig Kunstein sagte: „Seit mindestens 100 Jahren versucht man uns Deutsche kleinzukriegen [Anm.: Betonung auf ‘kriege...“",
+    "url": "https://afd-verbot.de/beweise/23176",
+    "og:title": "AfD-Akten: Beweis #23176 | Karl-Ludwig Kunstein",
+    "og:description": "Karl-Ludwig Kunstein sagte: „Seit mindestens 100 Jahren versucht man uns Deutsche kleinzukriegen [Anm.: Betonung auf ‘kriege...“"
+  },
+  "handakte_sha256": "21048e89dce5646821ef3b00fec5fb699f78583f93c1dd864c86f20c0989da3e",
+  "profiles": [
+    {
+      "slug": "karl-ludwig-kunstein",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karl-Ludwig Kunstein",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karl-Ludwig Kunstein belegen.",
+        "url": "https://afd-verbot.de/personen/karl-ludwig-kunstein",
+        "og:title": "AfD-Verbot: Beweise gegen Karl-Ludwig Kunstein",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karl-Ludwig Kunstein belegen."
+      },
+      "fields": {
+        "Name": "Karl-Ludwig Kunstein",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3bac6b24ef518fa894e44d7d360830b4cd848e02231b47c26ebd95c8938c4c1",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

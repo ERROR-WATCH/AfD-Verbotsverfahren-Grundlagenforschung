@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-656e22ddf5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dubravko Mandic",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-656e22ddf5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58642",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Mit Merkel zusammen müssen auch etwa 870.000 Kollaborateure aus den Ministerien, Fernsehstudios, Redaktionsstuben, Lehrkörpern, Sozialämtern und Gewerkschaften entsorgt werden. Endlich wird in Deutschland aufgeräumt!",
+    "originaltext_auszug": "Mit Merkel zusammen müssen auch etwa 870.000 Kollaborateure aus den Ministerien, Fernsehstudios, Redaktionsstuben, Lehrkörpern, Sozialämtern und Gewerkschaften entsorgt werden. Endlich wird in Deutschland aufgeräumt!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00655-656e22ddf5",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00655.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-656e22ddf5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00655.md",
+    "handakte": "58642",
+    "recovered_actor_label": "Dubravko Mandic",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "f015a793b0fe06f8d13dc73765a4299c7ce76d72bb9de9bb276f81424ca124bd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00655.md",
+  "proof_excerpt": "Handakte 58642 In der Sache gegen Dubravko Mandic wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Totalitäre Tendenzen oder Autoritarismus. Beweisstück „Mit Merkel zusammen müssen auch etwa 870.000 Kollaborateure aus den Ministerien, Fernsehstudios, Redaktionsstuben, Lehrkörpern, Sozialämtern und Gewerkschaften entsorgt werden. Endlich wird in Deutschland aufgeräumt!” Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58642.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58642 | Dubravko Mandic",
+    "description": "Dubravko Mandic sagte: „Mit Merkel zusammen müssen auch etwa 870.000 Kollaborateure aus den Ministerien, Fernsehstudios,...“",
+    "url": "https://afd-verbot.de/beweise/58642",
+    "og:title": "AfD-Akten: Beweis #58642 | Dubravko Mandic",
+    "og:description": "Dubravko Mandic sagte: „Mit Merkel zusammen müssen auch etwa 870.000 Kollaborateure aus den Ministerien, Fernsehstudios,...“"
+  },
+  "handakte_sha256": "0730fc4664d5d1bf6bb46c2ab30abb8fe670303bd4ccc6c5589583c5fd96af31",
+  "profiles": [
+    {
+      "slug": "dubravko-mandic",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen.",
+        "url": "https://afd-verbot.de/personen/dubravko-mandic",
+        "og:title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen."
+      },
+      "fields": {
+        "Name": "Dubravko Mandic",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9ef828cb5b2f81c9f3da057a2cd476277eea7884b11b5fd3efadc0022647b8a8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

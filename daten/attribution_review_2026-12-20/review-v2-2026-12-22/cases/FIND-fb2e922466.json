@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-fb2e922466",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Siegbert Droese",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fb2e922466",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20748",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Glorifizierung der NS-Verbrechen und Bekenntnis zum Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00743-fb2e922466",
+    "source_medium": "Artikel in: Welt",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00743.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00743.md",
+      "local_preamble_categories": "Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus",
+      "local_proof_sha256": "8f636f1515b16a7ec8d1ce6e345f0f4d9d94edb218746f0da40ebd5bb2c251a9",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=71",
+      "catalog_page": 71,
+      "catalog_row_sha256": "67b0d32852eef700890cb5454fa205fe92694da17610e9b2a06ece9f39033e62",
+      "catalog_quote_sha256": "8f636f1515b16a7ec8d1ce6e345f0f4d9d94edb218746f0da40ebd5bb2c251a9",
+      "proof_url": "https://afd-verbot.de/beweise/20748",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fb2e922466",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00743.md",
+    "handakte": "20748",
+    "recovered_actor_label": "Siegbert Droese",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "9ea8da22043cc9ef43486bf0193cc4453929a316367276a6e64ce3ace4872534",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00743.md",
+  "proof_excerpt": "Handakte 20748 In der Sache gegen Siegbert Droese wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück Nutzte 2 Autos für AfD-Werbezwecke mit den Nummernschildern L-AH 1818 und L-GD 3345, die für Adolf Hitler und Großdeutschland zwischen 1933 und 1945 stehen. Quelle: Artikel in: Welt",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20748.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20748 | Siegbert Droese",
+    "description": "Siegbert Droese sagte: Nutzte 2 Autos für AfD-Werbezwecke mit den Nummernschildern L-AH 1818 und L-GD 3345, die für Adolf...“",
+    "url": "https://afd-verbot.de/beweise/20748",
+    "og:title": "AfD-Akten: Beweis #20748 | Siegbert Droese",
+    "og:description": "Siegbert Droese sagte: Nutzte 2 Autos für AfD-Werbezwecke mit den Nummernschildern L-AH 1818 und L-GD 3345, die für Adolf...“"
+  },
+  "handakte_sha256": "b1b9e31ae608526c4c0b8d1d2c3f7771cbcca6d3c12cc5fceabbd7cec886b77f",
+  "profiles": [
+    {
+      "slug": "siegbert-droese",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen.",
+        "url": "https://afd-verbot.de/personen/siegbert-droese",
+        "og:title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen."
+      },
+      "fields": {
+        "Name": "Siegbert Droese",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Sachsen)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bb2b91e28c0c404406530bc372fe4323e0bbe1c46d4f16b048680d665207799f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

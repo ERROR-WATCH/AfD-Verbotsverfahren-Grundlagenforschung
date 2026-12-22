@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-ddbfd308d9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 549",
+    "finding_id": "FIND-ddbfd308d9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27697",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03252-ddbfd308d9",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 549",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03252.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ddbfd308d9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03252.md",
+    "handakte": "27697",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/13/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4ade670451ccd05247ee823ad59861d293adeea63be364f584df9d341d20586b",
+    "proof_block_sha256": "df27aabc5644fe697a47e0f90d0ce5c2abae80f79322001ab273aa563224b260",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03252.md",
+  "proof_excerpt": "Handakte 27697 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/13/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Rechtsextremismus. Beweisstück „Das sind politische Marionetten, die US-Politik umsetzen. [...] Und wir müssen uns aus dieser amerikanischen Umklammerung lösen. Dieser Vasallen-Status, den wir momentan haben, der muss überwunden werden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 549",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27697.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27697 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Das sind politische Marionetten, die US-Politik umsetzen. [...] Und wir müssen uns aus dieser a...“",
+    "url": "https://afd-verbot.de/beweise/27697",
+    "og:title": "AfD-Akten: Beweis #27697 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Das sind politische Marionetten, die US-Politik umsetzen. [...] Und wir müssen uns aus dieser a...“"
+  },
+  "handakte_sha256": "201f6f6bcb6426d86b2305a3d6c2b59029edb3e482922f0d3e75423abc0cea37",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 549,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 50,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0549.txt",
+      "image_path": null,
+      "text_sha256": "f5e50a3f07d2f4050c2ef2e694023a9a54e7dcbc737773148c469fa6d322025d",
+      "image_sha256": "2ee78552589798a5a3b5d6266a36c3a9f9bd25c3baa734d4e4bdc34251eddc41",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 548,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 49,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0548.txt",
+      "image_path": null,
+      "text_sha256": "7153e6736eae5e95f256c33daaab87783c6fbb30e8069244f3768bfeffbc156d",
+      "image_sha256": "ca7add76ebb3301e810cda5a63a6c8be854f9a5d2c69506afc6e0c01aa893ac1",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

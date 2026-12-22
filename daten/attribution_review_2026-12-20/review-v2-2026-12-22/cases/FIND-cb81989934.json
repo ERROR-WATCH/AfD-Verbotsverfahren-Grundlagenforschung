@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cb81989934",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hess",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 333",
+    "finding_id": "FIND-cb81989934",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69043",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00959-cb81989934",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 333",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00959.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cb81989934",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00959.md",
+    "handakte": "69043",
+    "recovered_actor_label": "Martin Hess",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "47aa9d0437ddd3329c82f725c9b54318e6b30aad21f222ad9509281fc640fead",
+    "proof_block_sha256": "5328587805e72b44bfab89fb545c5c662c68cf8ec278681bc5736486502fe554",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00959.md",
+  "proof_excerpt": "Handakte 69043 In der Sache gegen Martin Hess wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Das Land hat sich verändert Drastisch. Man erkennt es kaum wieder. #Asylbewerber stechen Passanten nieder, vergewaltigen und ermorden junge Frauen und legen Innenstädte in Schutt und Asche.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 333",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69043.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69043 | Martin Hess",
+    "description": "Martin Hess sagte: „Das Land hat sich verändert Drastisch. Man erkennt es kaum wieder. #Asylbewerber stechen Passant...“",
+    "url": "https://afd-verbot.de/beweise/69043",
+    "og:title": "AfD-Akten: Beweis #69043 | Martin Hess",
+    "og:description": "Martin Hess sagte: „Das Land hat sich verändert Drastisch. Man erkennt es kaum wieder. #Asylbewerber stechen Passant...“"
+  },
+  "handakte_sha256": "abae8311a771947850b9273f5521bd938746ede3fffcfda20a9087ad996139fa",
+  "profiles": [
+    {
+      "slug": "martin-hess",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hess",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen."
+      },
+      "fields": {
+        "Name": "Martin Hess",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8bfdd26fc788a0aaeb0648256d55a329cfdfe8e09f43a2140d7dfd439d894c20",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 333,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 42,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0333.txt",
+      "image_path": null,
+      "text_sha256": "6aa818ac774145495234f6d179ca39eaa69c96e85ca1ae9212654ce6f4687c74",
+      "image_sha256": "787b49407029d93fce355eb16b54b8ec80be696cdf7b3652a3675012a151cb01",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

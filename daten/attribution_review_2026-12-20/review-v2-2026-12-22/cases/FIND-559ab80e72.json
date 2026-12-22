@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-559ab80e72",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 143",
+    "finding_id": "FIND-559ab80e72",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73554",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02988-559ab80e72",
+    "source_medium": "Gutachten 1, S. 143, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02988.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-559ab80e72",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02988.md",
+    "handakte": "73554",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.09.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1e42949029e0c0e918cf22d9f0163e7c0e36eb6414723fd89e7e0bfc10ec64b7",
+    "proof_block_sha256": "0d7a0046d42c2925c13b05d3ae697b426b443abce333eefeb0a9d2180ae310cf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02988.md",
+  "proof_excerpt": "Handakte 73554 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.09.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Gemeinsam gegen die Umvolkung! 'Umvolkung' ist kein 'Nazi-Sprech', sondern eintreffender und sachangemessener Begriff für das, was gerade in unserem Land geschieht.“ Quelle: Gutachten 1, S. 143, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73554.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73554 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Gemeinsam gegen die Umvolkung! 'Umvolkung' ist kein 'Nazi-Sprech', sondern eintreffender und sach...“",
+    "url": "https://afd-verbot.de/beweise/73554",
+    "og:title": "AfD-Akten: Beweis #73554 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Gemeinsam gegen die Umvolkung! 'Umvolkung' ist kein 'Nazi-Sprech', sondern eintreffender und sach...“"
+  },
+  "handakte_sha256": "bf4e634b22ce11d6e507b71d3a86da030a112069d17fbbc875bd93fd66ae3294",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Gemeinsam gegen die Umvolkung! ‚Umvolkung‘ ist kein ‚Nazi-Sprech‘, sondern ein treffender und sachangemessener Begriff für das, was gerade in unserem Land geschieht.“ (G",
+      "context": "vorantreiben. Die wollen unser Deutschland, die wollen unsere Nation und die wollen unser Volk auflösen, weil sie den Traum von der One World träumen. Wir träumen diesen Traum nicht, weil dieser Traum, wenn er umgesetzt wird, ins Chaos führt, weil er zur Kulturvernichtung führt und weil er in eine autoritäre Welt führt, die wir so nicht haben wollen. Wir wollen Demokratie und wir wollen Bürgerfreiheit und dafür sind wir angetreten.“ (Gutachten II, S. 68)\n\n\n577\nHöcke bezeichnete Migranten mehrfach als „Invasoren“ (Belegsammlung II Bl. 1412, 1490; Bl. 3569; Bl. 1412, 1490). Dies tat auch Andreas Kalbitz (Belegsammlung II Bl. 2300, 2304).\n\n\n578\nAndreas Kalbitz, bis Mai 2020 brandenburgischer Landesvorsitzender der Klägerin und Beisitzer im Bundesvorstand der Klägerin, war neben Höcke einer der führenden Köpfe des Flügels und Erstunterzeichner der Erfurter Resolution. Auch Kalbitz hat zum Teil die o.g. Begriffe in eindeutigem Kontext verwendet:\n\n\n579\n„Was ist aus unserem Land geworden, wenn die pseudochristliche, linksfaschistische Deutschlandhasserin Margot Käßmann [Buhrufe] alle Ethnodeutschen, also alle Menschen, deren familiäre und traditionelle Wurzeln in unserem Land liegen, man könnte auch sagen indigene Bevölkerung, das seid Ihr, wenn diese Menschen pauschal als Nazis beschimpft werden. Wir sind nicht bereit, dabei zuzusehen, wie sich unser Land auflöst. Es löst sich auf in den Köpfen und Seelen unserer Menschen, die durch die Multikultipropaganda der Deutschlandhasser bis hin zu Selbstvernichtung verblendet und verbündet sind.“ (Gutachten I, S. 74 f., 7. Juli 2017)\n\n\n580\nDr. Hans-Thomas Tillschneider, ebenfalls Erstunterzeichner der Erfurter Resolution und Vertreter des Flügels, verwendete im streitgegenständlichen Zeitraum die genannten Begriffe ebenfalls:\n\n\n581\n„Gemeinsam gegen die Umvolkung! ‚Umvolkung‘ ist kein ‚Nazi-Sprech‘, sondern ein treffender und sachangemessener Begriff für das, was gerade in unserem Land geschieht.“ (Gutachten I, S. 143, 26. September 2016)\n\n\n582\n„Wenn wir wollen, dass Deutschland Deutsch bleibt, wenn wir nicht wollen, dass unser Volk und unsere Kultur sich auflösen wie Brausetabletten im Wasserglas, müssen wir uns für diesen Willen nicht rechtfertigen, denn ist das natürlichste der Welt.“ (Belegsammlung I Bl. 4443 ff., 2. September 2017)\n\n\n583\nDr. Christina Baum, eine weitere Erstunterzeichnerin der Erfurter Resolution, erhob am 12. Mai 2016 den „Volkstod“-Vorwurf im Zusammenhang mit der Wahl der türkischen stimmigen muslimischen Politikerin Aras zur Landtagspräsidentin in Baden-Württemberg:\n\n\n584\nIch stehe weiterhin zu dem Begriff des schleichenden Genozids an der deutschen Bevölkerung durch die falsche Flüchtlingspolitik der Grünen. Der Genozid bezeichnet nach einer UN-Resolution die Absicht, eine nationale, ethnische, religiöse Gruppe teilweise oder ganz zu zerstören. Und diese Absicht unterstelle ich den Grünen.“ (Gutachten I, S. 139, 11. Mai 2016)\n\n\n585\nJörg Urban, Vorsitzender des sächsischen Landesverbandes der Klägerin, vom Flügel als „unser Spitzenkandidat für Sachsen“ bezeichnet (B33, BA 1), sprach ebenfalls in einem Facebook-Beitrag vom 29. April 2018 von der Auflösung Deutschlands:\n\n\n586\n„Wie ihrem Vortänzer Joschka Fischer geht es den Grünen um die Auflösung Deutschlands. Unsere Kultur und unsere Lebensweise sollen verwässert und aufgelöst werden.“ (Gutachten I, S. 75)\n\n\n587\nProf. Dr. Ralph Weber, führender Repräsentant des Flügels in Mecklenburg-Vorpommern, verwendete den Begriff des „Großen Austauschs“:\n\n\n588\n„Dies bedeutet [...] eine ebenso deutliche Absage an alle Versuche, unser Volk durch Überfremdung mittels Zuwanderung auszutauschen. [...] Denn dann findet dieser ‚Große Austausch‘ nicht statt.“ (Belegsammlung I Bl. 2627, 24. April 2017)\n\n\n589\nIn",
+      "dossier_pinpoint": "Gutachten 1, S. 143, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

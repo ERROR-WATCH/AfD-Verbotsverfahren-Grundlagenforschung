@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-32c7de4a01",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hansjörg Schrade",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 222",
+    "finding_id": "FIND-32c7de4a01",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33065",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02609-32c7de4a01",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 222",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02609.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-32c7de4a01",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02609.md",
+    "handakte": "33065",
+    "recovered_actor_label": "Hansjörg Schrade",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.08.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "af151cac5f8f0e11addf238402f156c993c679f97941f1d8e25b140cbacb7556",
+    "proof_block_sha256": "e0b3481d8b6040d0a5cd847868f6817ed4994b3a56907b605318deef90e4aafa",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02609.md",
+  "proof_excerpt": "Handakte 33065 In der Sache gegen Hansjörg Schrade wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.08.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Frau Esken (und die ganze SPD) [ist] [...] schon längst nicht mehr dem deutschen Volk, dessen Frieden, Sicherheit und Wohlstand verpflichtet, sondern [...] ihren perfiden Plan der Umvolkung, des großes Austauschs.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 222",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33065.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33065 | Hansjörg Schrade",
+    "description": "Hansjörg Schrade sagte: „Frau Esken (und die ganze SPD) [ist] [...] schon längst nicht mehr dem deutschen Volk, dessen Fr...“",
+    "url": "https://afd-verbot.de/beweise/33065",
+    "og:title": "AfD-Akten: Beweis #33065 | Hansjörg Schrade",
+    "og:description": "Hansjörg Schrade sagte: „Frau Esken (und die ganze SPD) [ist] [...] schon längst nicht mehr dem deutschen Volk, dessen Fr...“"
+  },
+  "handakte_sha256": "a368de93d3ac66328ecfb7b098a46d450d267dd24aeae5451568c56851728ca4",
+  "profiles": [
+    {
+      "slug": "hansjoerg-schrade",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hansjörg Schrade",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Schrade belegen.",
+        "url": "https://afd-verbot.de/personen/hansjoerg-schrade",
+        "og:title": "AfD-Verbot: Beweise gegen Hansjörg Schrade",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Schrade belegen."
+      },
+      "fields": {
+        "Name": "Hansjörg Schrade",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e2d04095540c82a259954f574e8f91b62810cd8d832bfd943c5051ae822fd323",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 222,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 31,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0222.txt",
+      "image_path": null,
+      "text_sha256": "58eff9db0c8025f7f46284f4c1787e8618cb601994c8cb167abb7c193665486f",
+      "image_sha256": "b008b493913141745b5e80e9468c91b5312b103079a76be309490bcceaeef0b2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

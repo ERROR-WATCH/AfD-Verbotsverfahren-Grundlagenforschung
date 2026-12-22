@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-44c01bb82c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Wippel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-44c01bb82c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79127",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01755-44c01bb82c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01755.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-44c01bb82c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01755.md",
+    "handakte": "79127",
+    "recovered_actor_label": "Sebastian Wippel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.12.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bea4cd180b9db0dd3cf1a942394cb8474c307c2ab4f060c6f794a7414772e5b8",
+    "proof_block_sha256": "debc50c7ea2996135d09723a17e22a23059755f78d898d73dd9e2fa6099b92bf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01755.md",
+  "proof_excerpt": "Handakte 79127 In der Sache gegen Sebastian Wippel wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.12.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wer Millionen Menschen aus archaischen und gewaltaffinen Kulturen ins Land lässt, öffnet eben auch archaischer Gewalt Tür und Tor. Masseneinwanderung bedeutet Messereinwanderung. Die AfD wird an unseren Grenzen wieder Sicherheit herstellen. Wir werden Messer- Migranten konsequent abschieben.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79127.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79127 | Sebastian Wippel",
+    "description": "Sebastian Wippel sagte: „Wer Millionen Menschen aus archaischen und gewaltaffinen Kulturen ins Land lässt, öffnet eben a...“",
+    "url": "https://afd-verbot.de/beweise/79127",
+    "og:title": "AfD-Akten: Beweis #79127 | Sebastian Wippel",
+    "og:description": "Sebastian Wippel sagte: „Wer Millionen Menschen aus archaischen und gewaltaffinen Kulturen ins Land lässt, öffnet eben a...“"
+  },
+  "handakte_sha256": "1aa29f989b59f441e5fcc7fa95d4d0438b9930bf67aad8a767f1f3fde79675f2",
+  "profiles": [
+    {
+      "slug": "sebastian-wippel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-wippel",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Wippel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a5f20d4753bd4006da48beca365fc870c0e315907e9d1d2e6aaadd88e7cb9736",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

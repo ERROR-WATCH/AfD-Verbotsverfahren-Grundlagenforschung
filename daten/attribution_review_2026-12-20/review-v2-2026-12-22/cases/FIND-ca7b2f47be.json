@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ca7b2f47be",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Rainer Balzer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ca7b2f47be",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94598",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03500-ca7b2f47be",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03500.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ca7b2f47be",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03500.md",
+    "handakte": "94598",
+    "recovered_actor_label": "Rainer Balzer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "86b4ed2ed0a3bdaac39e7d8c1c80eb09234ba52874e81ef842c8337c558185ff",
+    "proof_block_sha256": "f443f96e205a553ea4fe4f4f9c238616ad856b357558fe9a3bbb11846d2e93cc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03500.md",
+  "proof_excerpt": "Handakte 94598 In der Sache gegen Rainer Balzer wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Das ist falsch, der aufrecht gehende Mensch war ein hellhäutiger Europäer...auch wenn das heute nicht mehr gerne gehört wird!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94598.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94598 | Rainer Balzer",
+    "description": "Rainer Balzer sagte: „Das ist falsch, der aufrecht gehende Mensch war ein hellhäutiger Europäer...auch wenn das heute...“",
+    "url": "https://afd-verbot.de/beweise/94598",
+    "og:title": "AfD-Akten: Beweis #94598 | Rainer Balzer",
+    "og:description": "Rainer Balzer sagte: „Das ist falsch, der aufrecht gehende Mensch war ein hellhäutiger Europäer...auch wenn das heute...“"
+  },
+  "handakte_sha256": "be51bfe6f16f210013a41a70f77e6f14cf417b080ea6074dfe86bf1316986a03",
+  "profiles": [
+    {
+      "slug": "rainer-balzer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Rainer Balzer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Balzer belegen.",
+        "url": "https://afd-verbot.de/personen/rainer-balzer",
+        "og:title": "AfD-Verbot: Beweise gegen Rainer Balzer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Balzer belegen."
+      },
+      "fields": {
+        "Name": "Rainer Balzer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c1a8056853bb57053ed125517a9ae874b42e02f0a6fb08a4d508d21d55e91c7a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

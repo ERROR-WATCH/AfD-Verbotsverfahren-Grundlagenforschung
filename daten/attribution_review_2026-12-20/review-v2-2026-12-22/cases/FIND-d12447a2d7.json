@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d12447a2d7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d12447a2d7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81822",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02041-d12447a2d7",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02041.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02041.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "12812b1d480748818c324127a35011b0ffa115d64ad7a3450e9c19f0c821fe90",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=286",
+      "catalog_page": 286,
+      "catalog_row_sha256": "58b61ac7785ad942683361ae4fa15365fa8e47da00b7481ea1e98424ac8bca50",
+      "catalog_quote_sha256": "12812b1d480748818c324127a35011b0ffa115d64ad7a3450e9c19f0c821fe90",
+      "proof_url": "https://afd-verbot.de/beweise/81822",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d12447a2d7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02041.md",
+    "handakte": "81822",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "64b3f0e494745ef91b654652c99a7cd03a0631471edfd469e334752ac8add38c",
+    "proof_block_sha256": "4bc80a3e4f879dee421cc40993ee903e855f9a40674f3fe6ddf2dc9a4e8e0885",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02041.md",
+  "proof_excerpt": "Handakte 81822 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „die typische Ausdrucksweise eines am Asperger-Syndrom leidenden bedauernswerten Kindes.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81822.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81822 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „die typische Ausdrucksweise eines am Asperger-Syndrom leidenden bedauernswerten Kindes.“",
+    "url": "https://afd-verbot.de/beweise/81822",
+    "og:title": "AfD-Akten: Beweis #81822 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „die typische Ausdrucksweise eines am Asperger-Syndrom leidenden bedauernswerten Kindes.“"
+  },
+  "handakte_sha256": "e4621bc6b4647244475042e79df3ae84fe0b7745efe47d62d215e602fb1ce2ba",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-480d05647a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-480d05647a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75144",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02444-480d05647a",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02444.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-480d05647a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02444.md",
+    "handakte": "75144",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4d7a18f0b3081eca21a97f631e70567466344ca9c5792e9060773ffecc0a7f8b",
+    "proof_block_sha256": "48e7f632d8dbbf93bcdd71bbaf5bb8164ee264f2988a70507fa5b097929cb42d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02444.md",
+  "proof_excerpt": "Handakte 75144 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Nicht Sie, aber alle Menschen in diesem Land, alle Einheimischen, alle Deutschen und andere Einheimische, zahlen mit ihren Steuern die Wohnungen der Menschen, die die Wohnungen bekommen, aber nichts dafür tun, die Sie hierher eingeladen haben.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75144.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75144 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Nicht Sie, aber alle Menschen in diesem Land, alle Einheimischen, alle Deutschen und andere Einhe...“",
+    "url": "https://afd-verbot.de/beweise/75144",
+    "og:title": "AfD-Akten: Beweis #75144 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Nicht Sie, aber alle Menschen in diesem Land, alle Einheimischen, alle Deutschen und andere Einhe...“"
+  },
+  "handakte_sha256": "adea803d39cdab8fa546a5bdcbeee5d231a2b4f86b222eb4d70bde566e3ac87c",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e099fcf61d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Wenzel Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e099fcf61d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80444",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02347-e099fcf61d",
+    "source_medium": "Rede, Artikel in Mitteldeutsche Zeitung vom 12.06.2016",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02347.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e099fcf61d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02347.md",
+    "handakte": "80444",
+    "recovered_actor_label": "Jan Wenzel Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.04.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bdf0ffdad99e19567c3bae53a3ddcfdf2f254b3ae529eba48b64532858fc72a0",
+    "proof_block_sha256": "7070b14eba46f786bd875dc028465dad6bd453db421ac5a7bdd2795f1e51ef55",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02347.md",
+  "proof_excerpt": "Handakte 80444 In der Sache gegen Jan Wenzel Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.04.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Bevölkerung wird ja in dem Sinne ausgetauscht, dass sie eben durch diese Asylbewerber ersetzt werden soll und gar nicht mehr angeregt werden soll zur eigenen Reproduktion hier in Deutschland.“ Quelle: Rede, Artikel in Mitteldeutsche Zeitung vom 12.06.2016 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80444.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80444 | Jan Wenzel Schmidt",
+    "description": "Jan Wenzel Schmidt sagte: „Die Bevölkerung wird ja in dem Sinne ausgetauscht, dass sie eben durch diese Asylbewerber ersetz...“",
+    "url": "https://afd-verbot.de/beweise/80444",
+    "og:title": "AfD-Akten: Beweis #80444 | Jan Wenzel Schmidt",
+    "og:description": "Jan Wenzel Schmidt sagte: „Die Bevölkerung wird ja in dem Sinne ausgetauscht, dass sie eben durch diese Asylbewerber ersetz...“"
+  },
+  "handakte_sha256": "9751630d802fa864aa2aeb6cb711b6d55991f5b2007b644a5e2276695ff8306a",
+  "profiles": [
+    {
+      "slug": "jan-wenzel-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Wenzel Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Wenzel Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/jan-wenzel-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Wenzel Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Wenzel Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Jan Wenzel Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "134ac77b4f677481028fbdd6771e7bfb5b6bde80f1bfcf665270abb739115316",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

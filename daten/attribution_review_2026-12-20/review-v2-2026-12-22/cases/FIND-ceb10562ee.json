@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ceb10562ee",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Barth",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ceb10562ee",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78169",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Was die Partei jetzt bräuchte, ist ein Anschlag, Anis Amri 2. So was darf man sich natürlich nicht wünschen.",
+    "originaltext_auszug": "Was die Partei jetzt bräuchte, ist ein Anschlag, Anis Amri 2. So was darf man sich natürlich nicht wünschen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00577-ceb10562ee",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00577.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ceb10562ee",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00577.md",
+    "handakte": "78169",
+    "recovered_actor_label": "André Barth",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.08.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "0f4f93501a62505987aaaa4ed75798afb45e6b7c76e13e16eabb2360148058e0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00577.md",
+  "proof_excerpt": "Handakte 78169 In der Sache gegen André Barth wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.08.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Was die Partei jetzt bräuchte, ist ein Anschlag, Anis Amri 2. So was darf man sich natürlich nicht wünschen.” Quelle: Twitter Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78169.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78169 | André Barth",
+    "description": "André Barth sagte: „Was die Partei jetzt bräuchte, ist ein Anschlag, Anis Amri 2. So was darf man sich natürlich ni...“",
+    "url": "https://afd-verbot.de/beweise/78169",
+    "og:title": "AfD-Akten: Beweis #78169 | André Barth",
+    "og:description": "André Barth sagte: „Was die Partei jetzt bräuchte, ist ein Anschlag, Anis Amri 2. So was darf man sich natürlich ni...“"
+  },
+  "handakte_sha256": "cf9cb0a095e9fc5ad179381b91fbd4f403fb2e10eb3045d824cf725c084295d5",
+  "profiles": [
+    {
+      "slug": "andre-barth",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Barth",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Barth belegen.",
+        "url": "https://afd-verbot.de/personen/andre-barth",
+        "og:title": "AfD-Verbot: Beweise gegen André Barth",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Barth belegen."
+      },
+      "fields": {
+        "Name": "André Barth",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landtag; Bürgermeister von Altenberg",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "58e6887d028a753bd147a76a6596cadef4c527ea1bdd0ded1c534b13df5fa11c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

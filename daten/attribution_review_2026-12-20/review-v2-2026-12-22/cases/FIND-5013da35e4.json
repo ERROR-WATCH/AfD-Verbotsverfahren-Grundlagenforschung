@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5013da35e4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Seitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5013da35e4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "92952",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00865-5013da35e4",
+    "source_medium": "Rede auf einer Kundgebung, Videomittschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00865.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5013da35e4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00865.md",
+    "handakte": "92952",
+    "recovered_actor_label": "Thomas Seitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "064fb1b960e87da1d5c7e1b780befe592c59c365c22f1045ca0568f5c56c4547",
+    "proof_block_sha256": "8da371ce1d2b5ffaf3b88e9abed54e7882bf1c05d2bad71f6e5991e2b8942e1d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00865.md",
+  "proof_excerpt": "Handakte 92952 In der Sache gegen Thomas Seitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Und es sind nicht nur diese herausragenden Terroranschläge, die uns bewegen, sondern eben auch ein gewaltiger Anstieg von Straftaten, und zwar vor allen Dingen von schweren Straftaten, insbesondere bei Sexualdelikten und aber dann bei Körperverletzungen bis hin auch zu vollendeten Tötungsdelikten. Und was natürlich jedem, der Zeitung liest, auffällt: Es greift immer mehr um sich ein bestimmtes Tatmittel und das ist das Messer. Wir haben alle Messer zu Hause in der Küchenschublade, aber wir tragen sie nicht in der Gegend rum. Und bei den Menschen, die hier zu uns neu kommen, sind eben ganz viele dabei, für die ist es normal mit einem Messer durch die Gegend zu laufen und dieses Messer nicht nur spazieren zu tragen, sondern auch bei jeder Gelegenheit zu ziehen und einzusetzen. Und das ist es, was wir nicht wollen. Messerkriminalität gehört bei uns nicht zur deutschen Kultur. Das hat bei uns keine Tradition.“ Quelle: Rede auf einer Kundgebung, Videomittschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/92952.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #92952 | Thomas Seitz",
+    "description": "Thomas Seitz sagte: „Und es sind nicht nur diese herausragenden Terroranschläge, die uns bewegen, sondern eben auch e...“",
+    "url": "https://afd-verbot.de/beweise/92952",
+    "og:title": "AfD-Akten: Beweis #92952 | Thomas Seitz",
+    "og:description": "Thomas Seitz sagte: „Und es sind nicht nur diese herausragenden Terroranschläge, die uns bewegen, sondern eben auch e...“"
+  },
+  "handakte_sha256": "d57ebefacaf6e4abb6763d8beff02987a6057657acf40df57603a9a889e277c1",
+  "profiles": [
+    {
+      "slug": "thomas-seitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-seitz",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Seitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Seitz belegen."
+      },
+      "fields": {
+        "Name": "Thomas Seitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "458f3f1557abd00c2aef6e26e5fe91906f66dfca735c797d6b9074d8f3d56188",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

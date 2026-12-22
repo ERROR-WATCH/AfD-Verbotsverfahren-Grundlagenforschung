@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1a3e8735f8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1a3e8735f8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57937",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02045-1a3e8735f8",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02045.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02045.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "a8a20faea5d642b9194bbfba563b04eebb0fd0ce97d1ca827bceabbcc3f412a3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=286",
+      "catalog_page": 286,
+      "catalog_row_sha256": "6bd26973472de4e6c7c720a4f0570050552db4a1c98a378f4082110eb7c31b55",
+      "catalog_quote_sha256": "a8a20faea5d642b9194bbfba563b04eebb0fd0ce97d1ca827bceabbcc3f412a3",
+      "proof_url": "https://afd-verbot.de/beweise/57937",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1a3e8735f8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02045.md",
+    "handakte": "57937",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "efa3f508fa16816cab8f143be40836c50b2c73259cc30109cec58b0478b2b066",
+    "proof_block_sha256": "4585102548f757c283d2679ac72f4da97846ca5c09cd2cbe3ef69d7450c665c7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02045.md",
+  "proof_excerpt": "Handakte 57937 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Sie haben den Euro mit dem Geld der Deutschen gerettet. Sie haben der Umvolkung Deutschlands Tür und Tor geöffnet, als sie untersagten, die Grenzen zu schließen [...] und Sie haben Millionen hochwertschöpfender Arbeitsplätze dauerhaft aus diesem Land vertrieben. Dafür zahlen wir die höchsten Strompreise der Welt. Unterstützt, nein, getrieben wurden Sie dabei von den grünen Kommunisten, deren wahre und willige Vollstreckerin Sie immer waren und noch immer sind.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57937.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57937 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Sie haben den Euro mit dem Geld der Deutschen gerettet. Sie haben der Umvolkung Deutschlands Tür...“",
+    "url": "https://afd-verbot.de/beweise/57937",
+    "og:title": "AfD-Akten: Beweis #57937 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Sie haben den Euro mit dem Geld der Deutschen gerettet. Sie haben der Umvolkung Deutschlands Tür...“"
+  },
+  "handakte_sha256": "703de74c40859e9407530662f7f0c5890d3f72e70917e509d21a7264adde623f",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

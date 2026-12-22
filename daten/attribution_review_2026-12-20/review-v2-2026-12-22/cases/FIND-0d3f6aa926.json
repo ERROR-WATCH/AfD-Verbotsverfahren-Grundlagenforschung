@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0d3f6aa926",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christine Anderson",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0d3f6aa926",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "37419",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01388-0d3f6aa926",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01388.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0d3f6aa926",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01388.md",
+    "handakte": "37419",
+    "recovered_actor_label": "Christine Anderson",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/26/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "63b3f09f83f31eea158d9082e62ad9af400e78af012e02de90d6a4f64f96fc91",
+    "proof_block_sha256": "775506b0291d90f90f4b8bfa5d3ec48b16a644d55011c419bb5344e239da0f3f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01388.md",
+  "proof_excerpt": "Handakte 37419 In der Sache gegen Christine Anderson wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/26/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Der sog. 'Werte-Westen' lässt seine Masken fallen & dahinter sehen wir die hässliche Fratze des Totalitarismus. Die falschen Eliten setzen alles auf eine Karte. Es geht ihnen um Meinungskontrolle & die Macht über Gedanken & Worte. Wenn sie jetzt gewinnen, leben wir ab morgen in einem feudalen Polizeistaat. Und zwar weltweit.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/37419.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #37419 | Christine Anderson",
+    "description": "Christine Anderson sagte: „Der sog. 'Werte-Westen' lässt seine Masken fallen & dahinter sehen wir die hässliche Fratze des...“",
+    "url": "https://afd-verbot.de/beweise/37419",
+    "og:title": "AfD-Akten: Beweis #37419 | Christine Anderson",
+    "og:description": "Christine Anderson sagte: „Der sog. 'Werte-Westen' lässt seine Masken fallen & dahinter sehen wir die hässliche Fratze des...“"
+  },
+  "handakte_sha256": "d97cdaa0a6bcb6d6f013dc5b2518a581f49894a81b4a9c01f8132b654698385e",
+  "profiles": [
+    {
+      "slug": "christine-anderson",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen.",
+        "url": "https://afd-verbot.de/personen/christine-anderson",
+        "og:title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen."
+      },
+      "fields": {
+        "Name": "Christine Anderson",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "28c5ac75e16a21dab13f34c3996213b18992599c54f335e968930f9f7d10907e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

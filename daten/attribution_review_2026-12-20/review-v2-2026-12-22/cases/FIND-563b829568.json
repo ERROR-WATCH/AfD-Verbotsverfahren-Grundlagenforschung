@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-563b829568",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-563b829568",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "10027",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03583-563b829568",
+    "source_medium": "Bundestagsrede, Videomitschnitt auf Youtube vom 21.11.2023",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03583.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03583.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "acc3ccda5289cbd3d49d00da862ef02b4ec515f396f323646c4d815c231fe92e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=549",
+      "catalog_page": 549,
+      "catalog_row_sha256": "07cde833695f22e18fd7c3cd7a1c51e81d30a4449803ad24c9d577b5bb3108c1",
+      "catalog_quote_sha256": "acc3ccda5289cbd3d49d00da862ef02b4ec515f396f323646c4d815c231fe92e",
+      "proof_url": "https://afd-verbot.de/beweise/10027",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-563b829568",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03583.md",
+    "handakte": "10027",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "56ba81f386dc71bccef2dd8fa8f0b9ba7bad09de14414a5e93a36031b4398aaa",
+    "proof_block_sha256": "f418dd156c90973bbb89762d7d62075360a6d2ed8c423c533980c1485666a99c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03583.md",
+  "proof_excerpt": "Handakte 10027 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Ihre ach so wertegeleitete, ach so feministische Politik macht Frauen in Deutschland zu Freiwild. ‘Wer halb Kalkutta aufnimmt, hilft nicht Kalkutta, sondern wird selbst zu Kalkutta‘ sagte Herr Scholl-Latour. Das können oder wollen Sie nicht verstehen und importieren zu Hauf Männer, die unsere freie westliche Art zu leben auf das Tiefste verachten. Ihre Vielfalt ist frauenverachtend. Sie lassen Gewalt gegen Frauen zu, sagt die Kriminalitätsstatistik, wo diese Männer im Verhältnis zu ihrem Anteil an der Bevölkerung überproportional bei den Gewaltverbrechen vertreten sind.“ Quelle: Bundestagsrede, Videomitschnitt auf Youtube vom 21.11.2023",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/10027.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #10027 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Ihre ach so wertegeleitete, ach so feministische Politik macht Frauen in Deutschland zu Freiwild....“",
+    "url": "https://afd-verbot.de/beweise/10027",
+    "og:title": "AfD-Akten: Beweis #10027 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Ihre ach so wertegeleitete, ach so feministische Politik macht Frauen in Deutschland zu Freiwild....“"
+  },
+  "handakte_sha256": "c9f1e1ec524b459422b0584b83a763a2c6e8c9ab5e5e9991197285366d36f7d3",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

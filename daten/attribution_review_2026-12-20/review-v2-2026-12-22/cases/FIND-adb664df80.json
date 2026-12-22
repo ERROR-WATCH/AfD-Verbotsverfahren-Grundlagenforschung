@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-adb664df80",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Adam Golkontt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-adb664df80",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35236",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Antisemitismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00792-adb664df80",
+    "source_medium": "Rede: Familienpolitik in Polen, Videomittschnitt auf Youtube vom 30.10.2021",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00792.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00792.md",
+      "local_preamble_categories": "Antisemitismus",
+      "local_proof_sha256": "ddf99b5e10b8f9640136a2a3014c0c2cd3334bf12be0885398362197888d6680",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=175",
+      "catalog_page": 175,
+      "catalog_row_sha256": "c3d93af7d5f8a1289dc229d66e70bc0958669bf1944c7b70b52587661069a17e",
+      "catalog_quote_sha256": "ddf99b5e10b8f9640136a2a3014c0c2cd3334bf12be0885398362197888d6680",
+      "proof_url": "https://afd-verbot.de/beweise/35236",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-adb664df80",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00792.md",
+    "handakte": "35236",
+    "recovered_actor_label": "Adam Golkontt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "aefef2078159c4edf236fee30f613e6b8a69d54e5dee21f2b352daf998a7c72e",
+    "proof_block_sha256": "0188ae030029a3822e587e751f64435ab0b3644683e9c391eb5d02ab96cb8ac0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00792.md",
+  "proof_excerpt": "Handakte 35236 In der Sache gegen Adam Golkontt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Antisemitismus. Beweisstück „Real müssen wir eigentlich sagen, dass 1989, das war die große Zeit des Raubzuges des Großkapitals unter Anleitung von Soros und natürlich der kommunistischen Eliten, weil sie entschieden, wer wo was privatisieren durfte und wer davon profitierte.“ Quelle: Rede: Familienpolitik in Polen, Videomittschnitt auf Youtube vom 30.10.2021",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35236.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35236 | Adam Golkontt",
+    "description": "Adam Golkontt sagte: „Real müssen wir eigentlich sagen, dass 1989, das war die große Zeit des Raubzuges des Großkapi...“",
+    "url": "https://afd-verbot.de/beweise/35236",
+    "og:title": "AfD-Akten: Beweis #35236 | Adam Golkontt",
+    "og:description": "Adam Golkontt sagte: „Real müssen wir eigentlich sagen, dass 1989, das war die große Zeit des Raubzuges des Großkapi...“"
+  },
+  "handakte_sha256": "905f83b5b241ffd8ed5cc646eb41c193c67a5cdfca59cefee732058daf1448ee",
+  "profiles": [
+    {
+      "slug": "adam-golkontt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Adam Golkontt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Adam Golkontt belegen.",
+        "url": "https://afd-verbot.de/personen/adam-golkontt",
+        "og:title": "AfD-Verbot: Beweise gegen Adam Golkontt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Adam Golkontt belegen."
+      },
+      "fields": {
+        "Name": "Adam Golkontt",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4442edf327e2e53b031fbc911c259676c423c2fc46c148f8e144a25c02c93ecb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

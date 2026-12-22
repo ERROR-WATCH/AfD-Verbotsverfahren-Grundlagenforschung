@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-f7ce2e9d5b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Ehrhorn",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f7ce2e9d5b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "45881",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02288-f7ce2e9d5b",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02288.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02288.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "4b279b896f3c127269dbaf096af3f663e1d18bc61be938523225dcb5dd6718ae",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=311",
+      "catalog_page": 311,
+      "catalog_row_sha256": "349372df40b74ce3d1c134305491019095fda847f65f01823437a83b823aa533",
+      "catalog_quote_sha256": "4b279b896f3c127269dbaf096af3f663e1d18bc61be938523225dcb5dd6718ae",
+      "proof_url": "https://afd-verbot.de/beweise/45881",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f7ce2e9d5b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02288.md",
+    "handakte": "45881",
+    "recovered_actor_label": "Thomas Ehrhorn",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0643c28a3c2958a036d5b002d065ae1374d08dbe9dcb004d5ecf2b5795fc646e",
+    "proof_block_sha256": "1d8d3e6f0b896f56fe4ba678fe17d5c8e369eb6d07f7f7cd7d5d1f137b9b5af6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02288.md",
+  "proof_excerpt": "Handakte 45881 In der Sache gegen Thomas Ehrhorn wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wer denkt sich so etwas aus? Für so etwas kommen natürlich nur die Besten der Besten infrage. Wir holen uns ja immer die Besten. Messerfachkräfte holen wir uns aus Nordafrika. Aber wenn es um das Aushorchen von Kindern geht, kommt nur eine einzige Person infrage: Anette Kahane, selbst lange Zeit Stasispitzel, bekannt unter dem Namen IM Victoria, und heute - richtig! - Vorstandsvorsitzende der roten Amadeu-Antonia-Stiftung. Aber Sie haben recht: Wenn man eine Sekretärin für Agitation und Propaganda des FDJ-Führungskaders in der Regierungsspitze hat, dann kommt es darauf vielleicht auch nicht mehr an.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/45881.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #45881 | Thomas Ehrhorn",
+    "description": "Thomas Ehrhorn sagte: „Wer denkt sich so etwas aus? Für so etwas kommen natürlich nur die Besten der Besten infrage. W...“",
+    "url": "https://afd-verbot.de/beweise/45881",
+    "og:title": "AfD-Akten: Beweis #45881 | Thomas Ehrhorn",
+    "og:description": "Thomas Ehrhorn sagte: „Wer denkt sich so etwas aus? Für so etwas kommen natürlich nur die Besten der Besten infrage. W...“"
+  },
+  "handakte_sha256": "9988ba22ea26ee005a019f338a986083be60da2faf1a161b82ea0b161eb10d6e",
+  "profiles": [
+    {
+      "slug": "thomas-ehrhorn",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-ehrhorn",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen."
+      },
+      "fields": {
+        "Name": "Thomas Ehrhorn",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "415d318d8c59d03043be0247022b65733909ee1047a7937be4f8a55c5fa12cf5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,684 @@
+[
+  {
+    "finding_id": "FIND-cc25a6ec4c",
+    "candidate": {
+      "finding_id": "FIND-cc25a6ec4c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cc25a6ec4c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0303.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0303.jpg"
+      ],
+      "evidence_quote": "Christine Anderson, hessisches Mitglied des Europaparlaments, kommentierte diesen Vorfall in Dortmund etwa in einem Tweet vom 15. August 2022",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 303 (Hashes geprueft; Scan qualitaetlich schlecht, Schluesselpassage am Bild lesbar): Akteurin Anderson, Rolle „hessisches Mitglied des Europaparlaments“ im Absatzkontext „Mitglieder der AfD kommentierten …“, Handlung Tweet mit wortgleichem Zitat, Datum 15.08.2022 (Text + Fn 909) = Dossier-Datum, Pinpoint S. 303/PDF-S. 12 belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christine Anderson",
+        "role_at_event": "hessisches Mitglied des Europaparlaments; Absatzkontext „Mitglieder der AfD kommentierten in den sozialen Medien ebenfalls …“",
+        "action": "Tweet mit dem Zitat „Ein marxistisches System erkennt man daran, daß es die Kriminellen verschont … ‚Messerstecher Lives Matter‘!“ (Fn 909)",
+        "event_date": "15.08.2022 (Text + Fn 909)",
+        "pinpoint": "Drucks. 303, PDF-S. 12 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4c8edce008",
+    "candidate": {
+      "finding_id": "FIND-4c8edce008",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4c8edce008.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0309.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0310.txt"
+      ],
+      "evidence_quote": "ing, :AfD-Bundestagsabgeordneter aus Mecklenburg-Vorpommern und\nortigen AfD-Landesvorstand, antwortete in einem Gespräch mit dem\n\\UF1 vom 30. Januar 2023",
+      "missing_elements": [],
+      "rationale": "Eigene Evidenz S. 309 f. (PDF 18 f.) enthaelt die volle Kette: S. 309 'AfD-Bundestagsabgeordneter aus Mecklenburg-Vorpommern und [L]andesvorstand, antwortete in einem Gespraech ... vom 30. Januar 2023' mit Zitat; S. 310 benennt 'Komning' im direkten Zitatbezug ('des Zitats fordert Komning ...'), Fussnote datiert auf 30.01.2023. Zitat deckt sich mit proof_excerpt. OCR-Randschaeden beruehren die Kettenelemente nicht entscheidend.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Enrico Komning",
+        "role_at_event": "AfD-Bundestagsabgeordneter aus Mecklenburg-Vorpommern und AfD-Landesvorstand",
+        "action": "Aussagen in einem Gespraech vom 30.01.2023 (Zitat zu Migrantenkriminalitaet und Entwaffnung)",
+        "event_date": "2023-01-30",
+        "pinpoint": "Druckseite 309 f., PDF-Seite 18 f. (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-219bcebe10",
+    "candidate": {
+      "finding_id": "FIND-219bcebe10",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-219bcebe10.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0883.txt"
+      ],
+      "evidence_quote": "Im Rahmen seiner Rede im Vorfeld eines Bürgerdialogs am 8. Januar 2025 äußerte\nGottfried Curio (MdB, BR) bezüglich der in der Silvesternacht 2024/2025 verübten\nStraftaten:",
+      "missing_elements": [],
+      "rationale": "OCR S. 883 (Teil B, PDF 84) ist voll lesbar: 'Im Rahmen seiner Rede im Vorfeld eines Buergerdialogs am 8. Januar 2025 ausserte Gottfried Curio (MdB, BR) ...' im Absatz 'in Verlautbarungen der AfD'; Fussnote 2858 nennt 'Curio, Gottfried: Rede ... am 08.01.2025'. Zitat deckt sich wortgleich mit proof_excerpt. Alle fuenf Kettenelemente im eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gottfried Curio",
+        "role_at_event": "MdB (BR); Rede vom Gutachten als Verlautbarung der AfD eingeordnet",
+        "action": "Rede im Vorfeld eines Buergerdialogs am 08.01.2025 zu den Silvesterstraftaten 2024/2025 (Zitat)",
+        "event_date": "2025-01-08",
+        "pinpoint": "Druckseite 883, PDF-Seite 84 (Geheimgutachten_Teil B_pages_301_to_400.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-80754238cf",
+    "candidate": {
+      "finding_id": "FIND-80754238cf",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-80754238cf.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0417.txt"
+      ],
+      "evidence_quote": "& JA-Bundesvorsitzende Hannes Gnauck (MdB, BB) sowie der seiner-",
+      "missing_elements": [],
+      "rationale": "BfV-OCR S. 417 (PDF 26): 'JA-Bundesvorsitzende Hannes Gnauck (MdB, BB)' voll lesbar; 'So schrieb er am 23. September 2023 auf X:' mit Zitat; Fussnote 'Hannes: Tweet vom 23.09.2023, abgerufen am 25.09.2023' bestaetigt Autor und Datum. JA-Bundesvorsitz = JA-/Gliederungsrolle. Zitat stueckweise OCR-verstuemmelt, Zuordnung aber eindeutig; deckt sich mit proof_excerpt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hannes Gnauck",
+        "role_at_event": "JA-Bundesvorsitzender (MdB, BB)",
+        "action": "Tweet auf X am 23.09.2023 (Zitat zu Obergrenze/#Remigration)",
+        "event_date": "2023-09-23",
+        "pinpoint": "Druckseite 417, PDF-Seite 26 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c6e8916139",
+    "candidate": {
+      "finding_id": "FIND-c6e8916139",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c6e8916139.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0413.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0413.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) veröffentlichte am 10. November 2023 auf Instagram ein Foto",
+      "missing_elements": [],
+      "rationale": "BfV S. 413 (OCR+Bild geprueft, Fn 1201): Helferich - zum Ereigniszeitpunkt ausdruecklich 'fraktionsloser MdB und AfD-Mitglied' - veroeffentlichte am 10.11.2023 auf Instagram ein Foto mit Stoffbanner 'Remigration jetzt!'. Alle fuenf Gate-Elemente (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung mit Zitat, Datum, Pinpoint S. 413/PDF-S. 22) vollstaendig lesbar im selben Evidenzkontext; Datum deckt sich mit dem Dossier (10.11.2023). Code direkt (belegte Parteikante: AfD-Mitglied).",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence geprueft (OCR-Text und Seitenbild cited-ocr-v2/page-0413.*, SHA-256 von Text/Bild gegen Falldatei verifiziert, Fusszeile/Seitennummer im Bild kontrolliert). Positiv-Gate (Akteur, AfD-/JA-/Gliederungs-Rolle, Handlung/Zitat, Datum, Pinpoint im selben Evidenzkontext) fallbezogen angewandt; Dossier-Metadaten (proof_excerpt, Handakte, Profil) nicht als Primaerquelle gewertet; Zitat gegen Seitenbild verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (NW), zum damaligen Zeitpunkt",
+        "action": "Instagram-Foto mit Stoffbanner „Remigration jetzt!“ veröffentlicht (Fn 1201)",
+        "event_date": "2023-11-10",
+        "pinpoint": "Druckseite 413, PDF-Seite 22 (Geheimgutachten Teil A pages 401_to_500)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-008.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1402e494bc",
+    "candidate": {
+      "finding_id": "FIND-1402e494bc",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1402e494bc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0414.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0414.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) bot sich im Oktober 2022 als „Remigrationsbeauftragter“ an und schrieb hierzu:",
+      "missing_elements": [],
+      "rationale": "S. 414 (PDF 23) weist Helferich zum Ereigniszeitpunkt ausdrücklich als fraktionsloser MdB und AfD-Mitglied aus; er bot sich im Oktober 2022 als „Remigrationsbeauftragter“ an. Facebook-Eintrag vom 13.10.2022 (FN 1207), Zitat wörtlich deckungsgleich mit Dossier. Alle fünf Kettenelemente im selben Evidenzkontext belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (Oktober 2022)",
+        "action": "bot sich als „Remigrationsbeauftragter“ an und schrieb auf Facebook: „+++ Helferich wird Remigrationsbeauftragter +++ [...] Es scheint, als habe die Union vergessen, wer 2015/2016 die Grenzen offen ließ …“",
+        "event_date": "13.10.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 414, PDF-S. 23",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f3b016f948",
+    "candidate": {
+      "finding_id": "FIND-f3b016f948",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f3b016f948.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0416.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0416.jpg"
+      ],
+      "evidence_quote": "In ähnlicher Weise argumentierte auch Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied, seit 2025 Mitglied der AfD-Bundestagsfraktion, NW) im Juni 2022 auf Instagram für die „Remigration“",
+      "missing_elements": [],
+      "rationale": "S. 416 (PDF 25): Helferich zum damaligen Zeitpunkt fraktionsloser MdB und AfD-Mitglied; Instagram-Post vom 22.06.2022 (FN 1211) mit wörtlich übereinstimmendem Zitat („… Unsere Antwort darauf? Remigration!“). Vollkette auf derselben Seite belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": "fraktionsloser MdB und AfD-Mitglied (Juni 2022)",
+        "action": "argumentierte auf Instagram für die „Remigration“ von Ausländern: „Ausländer an Straftaten mit Schusswaffen überproportional beteiligt +++ … Unsere Antwort darauf? Remigration!“",
+        "event_date": "22.06.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 416, PDF-S. 25",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-14798d5b0a",
+    "candidate": {
+      "finding_id": "FIND-14798d5b0a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-14798d5b0a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0342.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0342.jpg"
+      ],
+      "evidence_quote": "Maximilian Krah (zum damaligen Zeitpunkt Beisitzer im AfD-Bundesvorstand und MdEP, mittlerweile MdB, SN) veröffentlichte am 4. Oktober 2023 auf Facebook ein Video, in welchem er folgende Aussage tätigte:",
+      "missing_elements": [],
+      "rationale": "S. 342 (PDF 51): Krah zum damaligen Zeitpunkt Beisitzer im AfD-Bundesvorstand und MdEP; Facebook-Video vom 04.10.2023 (FN 1005) mit wörtlich deckungsgleichem Zitat. Akteursname im OCR-Textfeld links abgeschnitten, am Seitenbild vollständig lesbar. Vollkette belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "Beisitzer im AfD-Bundesvorstand und MdEP (Oktober 2023)",
+        "action": "veröffentlichte auf Facebook ein Video: „Gruppenvergewaltigungen gehören in Deutschland mittlerweile zum Alltag. Berlin, Görlitzer Park erst letzte Woche. …“",
+        "event_date": "04.10.2023",
+        "pinpoint": "BfV-Gutachten Druckseite 342, PDF-S. 51",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-bb2ea88683",
+    "candidate": {
+      "finding_id": "FIND-bb2ea88683",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-bb2ea88683.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0168.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0168.jpg"
+      ],
+      "evidence_quote": "brachte die rheinland-pfälzische AfD-Bundestagsabgeordnete Nicole Höchst ihre ethnopluralistische Weltanschauung in einem Beitrag mit dem Titel „Invasive Arten 2.0“ zum Ausdruck, der im November 2022 auf www.journalistenwatch.com veröffentlicht wurde.",
+      "missing_elements": [],
+      "rationale": "S. 168 (PDF 77): Höchst ausdrücklich als rheinland-pfälzische AfD-Bundestagsabgeordnete benannt; Beitrag vom 27.11.2022 (FN 522) mit übereinstimmendem Zitat (Fortsetzung auf S. 169). Vollkette im selben Evidenzkontext belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Nicole Höchst",
+        "role_at_event": "rheinland-pfälzische AfD-Bundestagsabgeordnete",
+        "action": "Beitrag „Invasive Arten 2.0“ auf journalistenwatch.com: „Naturschutz ja, Menschenschutz nein. Als oberstes Ziel stehen immer Naturschutz und Tierschutz. …“",
+        "event_date": "27.11.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 168, PDF-S. 77",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3afb1ff5f8",
+    "candidate": {
+      "finding_id": "FIND-3afb1ff5f8",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3afb1ff5f8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0385.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0385.jpg"
+      ],
+      "evidence_quote": "Der stellvertretende AfD-Bundessprecher und Bundestagsabgeordnete Peter Boehringer (BY) kritisierte in einem Interview mit dem Freilich-Magazin die „Zuwanderung von bildungsfernsten Analphabeten und kulturell kaum kompatiblen Menschen“:",
+      "missing_elements": [],
+      "rationale": "S. 385 (PDF 94): Boehringer ausdrücklich als stellvertretender AfD-Bundessprecher und Bundestagsabgeordneter benannt; Freilich-Interview vom 08.01.2023 (FN 1122) mit wörtlich übereinstimmendem Zitat. Vollkette belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Peter Boehringer",
+        "role_at_event": "stellvertretender AfD-Bundessprecher und Bundestagsabgeordneter (BY)",
+        "action": "kritisierte im Freilich-Magazin-Interview: „Hier wurde natürlich seit Jahrzehnten unglaublich viel kaputtgeschlagen - ich unterstelle hier ganz klar ABSICHT der linken Kulturmarxisten …“",
+        "event_date": "08.01.2023",
+        "pinpoint": "BfV-Gutachten Druckseite 385, PDF-S. 94",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-24307b73e4",
+    "candidate": {
+      "finding_id": "FIND-24307b73e4",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-24307b73e4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0884.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0884.jpg"
+      ],
+      "evidence_quote": "Ronald Gläser (zum damaligen Zeitpunkt MdA und stellvertretender AfD-Landesvorsitzender, seit der Bundestagswahl 2025 MdB, BR) äußerte sich auf der Veranstaltung am 8. Januar 2025 in ähnlicher Weise über die Straftaten in der Silvesternacht",
+      "missing_elements": [],
+      "rationale": "BfV-Gutachten S. 884 (PDF-S. 85, Teil B) enthaelt die volle Kette im selben Evidenzkontext: Ronald Gläser, zum Ereigniszeitpunkt 'MdA und stellvertretender AfD-Landesvorsitzender (BR)', Rede auf der Veranstaltung am 08.01.2025 (Buergerdialog Marzahn-Hellersdorf, Fußnote 2860, YouTube-Kanal Beatrix von Storch), Zitat woertlich uebereinstimmend, Pinpoint Druckseite 884/PDF-S. 85 mit Fusszeile. Direkte Funktionskante zur AfD-Gliederung.",
+      "review_method": "Fallakte gelesen; footer-verifizierte OCR (Text-Hash gegen cited-ocr-v2-Datei abgeglichen) und Seitenbild (image_path) direkt gesichtet; Pinpoint-Mapping (printed = pdf + Offset) und Fusszeile geprueft; die fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext der Seite geprueft, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Ronald Gläser",
+        "role_at_event": "MdA und stellvertretender AfD-Landesvorsitzender (BR) zum Zeitpunkt der Veranstaltung",
+        "action": "Rede auf Veranstaltung/Bürgerdialog Marzahn-Hellersdorf am 08.01.2025; Zitat zu Silvesternacht-Straftaten (Fußnote 2860)",
+        "event_date": "2025-01-08",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 884, PDF-Seite 85 (Teil B_pages_301_to_400.pdf, printed = pdf + 799)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-010.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9550edc1f6",
+    "candidate": {
+      "finding_id": "FIND-9550edc1f6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9550edc1f6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0413.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0413.jpg"
+      ],
+      "evidence_quote": "Ähnlich apodiktisch äußerte sich Tomasz Froelich (damals stellvertretender JA-Bundesvorsitzender und seit Juni 2024 MdEP, HH) in einem Tweet vom 26. Dezember 2023",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 413 belegt (am Seitenbild verifiziert, OCR-Text linksseitig defekt): Tomasz Froelich, 'damals stellvertretender JA-Bundesvorsitzender', Tweet vom 26.12.2023 mit Zitat „Will?' Muss! #Remigration“ (Fn 1203), woertlich dossierkonform; Rohdatum 26.12.2023 konsistent. JA-Funktion = direkte Gliederungskante. Fn 1203 druckt den Abruf als 17.01.2023 (vor Tweet-Datum, Druckfehler), das Ereignisdatum ist davon unberuehrt.",
+      "review_method": "Falldatei und OCR-Text page-0413.txt gelesen (SHA-256 abgeglichen; Text linksseitig verstuemmelt); Kette am hash-verifizierten Seitenbild page-0413.jpg mit Zuordnungssatz, Zitat und Fn 1203 verifiziert; Dossier-Rohdatum abgeglichen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Tomasz Froelich",
+        "role_at_event": "stellvertretender JA-Bundesvorsitzender (damals)",
+        "action": "Tweet vom 26.12.2023: „Will?' Muss! #Remigration“ als Kommentar zur BILD-Schlagzeile",
+        "event_date": "26.12.2023",
+        "pinpoint": "Gutachten S. 413, PDF-S. 22 (Teil A), Fn 1203",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f859a6df0d",
+    "candidate": {
+      "finding_id": "FIND-f859a6df0d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f859a6df0d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.jpg"
+      ],
+      "evidence_quote": "Ebenfalls anlässlich der Debatte um die Fußball-WM in Katar kommentierte das Mitglied des Berliner Abgeordnetenhauses Thorsten Weiß am 23. November 2022 Faesers Armbinde auf ähnliche Weise in einem Tweet:",
+      "missing_elements": [],
+      "rationale": "Kette auf S. 578 am Seitenbild vollstaendig verifiziert (OCR-Text linksseitig defekt): Thorsten Weiß, 'Mitglied des Berliner Abgeordnetenhauses', Tweet vom 23.11.2022 mit Zitat „Nach 80 Jahren tragen deutsche Minister im Ausland wieder Armbinde. #OneLove #Faeser“ (Fn 1589), woertlich dossierkonform (Rohdatum 11/23/22). AfD-Kante aus dem Gutachten-Kontext (BfV-Gutachten ueber die AfD; S. 578 nennt explizit 'AfD-Bundestagsabgeordneter' Karsten Hilse).",
+      "review_method": "Falldatei und OCR-Text page-0578.txt gelesen (SHA-256 abgeglichen; Text linksseitig verstuemmelt); Kette am hash-verifizierten Seitenbild page-0578.jpg mit Zuordnungssatz, Zitat und Fn 1589 verifiziert; Dossier-Rohdatum abgeglichen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Thorsten Weiß",
+        "role_at_event": "Mitglied des Berliner Abgeordnetenhauses (MdA)",
+        "action": "Tweet vom 23.11.2022: „Nach 80 Jahren tragen deutsche Minister im Ausland wieder Armbinde. #OneLove #Faeser“",
+        "event_date": "23.11.2022",
+        "pinpoint": "Gutachten S. 578, PDF-S. 79 (Teil B), Fn 1589",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0bd6c9e712",
+    "candidate": {
+      "finding_id": "FIND-0bd6c9e712",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0bd6c9e712.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0927.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0927.jpg"
+      ],
+      "evidence_quote": "Thorsten Weiß (MdA) schrieb am 22. Januar 2025 auf X: „Der Täter ist Afghane! Abgeschlachtet hat er einen 2-jährigen Jungen. Millionenfache Remigration jetzt! #Aschaffenburg“",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 927 in OCR-Text und Seitenbild deckungsgleich belegt: Thorsten Weiß (MdA), Tweet vom 22.01.2025 mit woertlich uebereinstimmendem Zitat (Fn 2949), Dossier-Rohdatum 1/22/25 konsistent. Mandatsrolle zum Ereigniszeitpunkt genannt; AfD-Kante aus dem Gutachten-Kontext (BfV-Gutachten ueber die AfD; gleiche Seite fuehrt u. a. 'Bundesvorstandsmitglied' Heiko Scholz).",
+      "review_method": "Falldatei, OCR-Text page-0927.txt und hash-verifiziertes Seitenbild page-0927.jpg gelesen (SHA-256 abgeglichen, Text vollstaendig lesbar); Zitat gegen Dossier-Proofexzerpt woertlich abgeglichen; Fn 2949 mit Datum geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Thorsten Weiß",
+        "role_at_event": "MdA (Mitglied des Abgeordnetenhauses)",
+        "action": "Tweet auf X vom 22.01.2025: „Der Täter ist Afghane! Abgeschlachtet hat er einen 2-jährigen Jungen. Millionenfache Remigration jetzt! #Aschaffenburg“",
+        "event_date": "22.01.2025",
+        "pinpoint": "Gutachten S. 927, PDF-S. 28 (Teil B), Fn 2949",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9b1aeebe26",
+    "candidate": {
+      "finding_id": "FIND-9b1aeebe26",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9b1aeebe26.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0685.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0685.jpg"
+      ],
+      "evidence_quote": "Der Co-AfD-Bundessprecher Tino Chrupalla äußerte in einem Interview mit Götz Kubitschek und Erik Lehnert für die rechtsextremistische Zeitschrift Sezession am 11. Mai 2023:",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 685 in OCR-Text und Seitenbild deckungsgleich: Co-AfD-Bundessprecher Tino Chrupalla, Interview in der Sezession am 11.05.2023, Zitat „Wir leben in einer Zeit großer Umbrüche. Historische Schuld sollte unser Handeln nicht länger bestimmen. …“ woertlich dossierkonform (Fn 1878); Rohdatum 5/11/23 konsistent.",
+      "review_method": "Falldatei, OCR-Text page-0685.txt und hash-verifiziertes Seitenbild page-0685.jpg gelesen (SHA-256 abgeglichen, Text vollstaendig lesbar); Zitat gegen Dossier-Proofexzerpt woertlich abgeglichen; Fn 1878 mit Datum und Fundstelle geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Tino Chrupalla",
+        "role_at_event": "Co-AfD-Bundessprecher",
+        "action": "Interview-Aussage in der Zeitschrift Sezession am 11.05.2023 (Zitat belegt)",
+        "event_date": "11.05.2023",
+        "pinpoint": "Gutachten S. 685, PDF-S. 86 (Teil B), Fn 1878",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e0a209b2b3",
+    "candidate": {
+      "finding_id": "FIND-e0a209b2b3",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e0a209b2b3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0173.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0173.jpg"
+      ],
+      "evidence_quote": "Der Bundesvorsitzende der Christen in der AfD, Ulrich Oehme, warnte in einem Facebook-Post vom Oktober 2023 vor der „Aufweichung unserer deutschen Kultur und Identität“",
+      "missing_elements": [],
+      "rationale": "Kette auf S. 173 am Seitenbild vollstaendig verifiziert (OCR-Text linksseitig defekt): Ulrich Oehme, 'Bundesvorsitzender der Christen in der AfD', Facebook-Post vom Oktober 2023 mit Remigrations-Forderung, Zitat dossierkonform (Fn 530). Fn 530 druckt das Datum verstuemmelt ('04.10.202,'); der Zeitraum Oktober 2023 ist im Text eindeutig belegt und dossierkonform (04.10.2023).",
+      "review_method": "Falldatei und OCR-Text page-0173.txt gelesen (SHA-256 abgeglichen; Text linksseitig verstuemmelt); Kette am hash-verifizierten Seitenbild page-0173.jpg mit Zuordnungssatz, Zitat und Fn 530 verifiziert; Dossier-Rohdatum 04.10.2023 abgeglichen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Ulrich Oehme",
+        "role_at_event": "Bundesvorsitzender der Christen in der AfD",
+        "action": "Facebook-Post mit Remigrations-Forderung zum Schutz der 'ethnokulturellen Identität' (Zitat belegt)",
+        "event_date": "Oktober 2023 (Fn 530: 04.10.2023, Jahresziffer im Druck verstümmelt)",
+        "pinpoint": "Gutachten S. 173, PDF-S. 82 (Teil A), Fn 530",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7e45891b10",
+    "candidate": {
+      "finding_id": "FIND-7e45891b10",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7e45891b10.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0235.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0235.jpg"
+      ],
+      "evidence_quote": "Auch Dennis Hohloch (MdL BB und Bundesschriftführer der AfD) warnte auf einer Veranstaltung am 25. August 2024 in Brandenburg an der Havel (BB) vor einem zu großen Migrantenanteil, indem er ein Bedrohungsszenario aufstellte:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 235 (footer_verified, Hashes geprueft, Seitenbild voll lesbar): Dennis Hohloch (MdL BB und Bundesschriftführer der AfD), Veranstaltung in Brandenburg (Havel) am 25.08.2024 mit Zitat 'Vielfalt bedeutet [...] Multikulti ... Gruppenvergewaltigungen' (Fn. 747). Pinpoint Drucks. 235 = PDF-S. 44 (Teil A 201-300). Dossier-Datum deckungsgleich. Alle fuenf Elemente im selben eigenen Evidenzkontext → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "MdL BB und Bundesschriftführer der AfD",
+        "action": "Warnung vor 'zu großem Migrantenanteil' auf Veranstaltung in Brandenburg (Havel) mit Zitat 'Vielfalt bedeutet [...] Multikulti ... Mord, Totschlag, Raub und Gruppenvergewaltigungen' (Fn. 747)",
+        "event_date": "25.08.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 235 = PDF-S. 44 (Geheimgutachten_Teil A_pages_201_to_300.pdf), Fn. 747",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-45362f1e7c",
+    "candidate": {
+      "finding_id": "FIND-45362f1e7c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-45362f1e7c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0392.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0392.jpg"
+      ],
+      "evidence_quote": "Dennis Hohloch (MdL BB, Bundesschriftführer) sprach sich auf einer Veranstaltung am 25. August 2024 in Brandenburg an der Havel (BB) für eine Ungleichbehandlung hinsichtlich der Bildung nicht-deutscher Kinder aus",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 392 (footer_verified, Hashes geprueft; OCR-Text linksseitig verstuemmelt, Seitenbild voll lesbar): Dennis Hohloch (MdL BB, Bundesschriftführer) auf dem AfD-Familienfest Brandenburg (Havel) am 25.08.2024 mit Zitat 'Kein Schüler, der kein Deutsch kann ...' (Fn. 1139). Pinpoint Drucks. 392 = PDF-S. 1 (Teil A 401-500). Dossier-Datum deckungsgleich; alle fuenf Elemente im selben Kontext → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "MdL BB, Bundesschriftführer der AfD",
+        "action": "Äußerung auf dem AfD-Familienfest in Brandenburg (Havel) mit Zitat zur Bildung nicht-deutscher Kinder ('Kein Schüler, der kein Deutsch kann ...') (Fn. 1139)",
+        "event_date": "25.08.2024",
+        "pinpoint": "Druckseite 392 = PDF-S. 1 (Geheimgutachten_Teil A_pages_401_to_500.pdf), Fn. 1139",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e310689b28",
+    "candidate": {
+      "finding_id": "FIND-e310689b28",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e310689b28.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0907.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0907.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12828.html"
+      ],
+      "evidence_quote": "Das AfD-Bundesvorstandsmitglied Dennis Hohloch (MdL BB) kommentierte in einem Videobeitrag vom 27. Dezember 2024 die Debatte nach der Amokfahrt auf dem Magdeburger Weihnachtsmarkt mit sechs Todesopfern",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 907 (footer_verified, Bild voll lesbar): Dennis Hohloch (AfD-Bundesvorstandsmitglied, MdL BB), Videobeitrag vom 27.12.2024 mit wörtlich übereinstimmendem Zitat (Fn. 2905), Pinpoint Drucks. 907 = PDF-S. 8 (Teil B 401-500). Dossier-Rohdatum '12/27/25' formatdefekt (läge nach Dossier-Erfassung 28.07.2025) und als unverifiziert markiert; Evidenzdatum 27.12.2024 maßgeblich. Alle fuenf Elemente im selben Kontext → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "AfD-Bundesvorstandsmitglied, MdL BB",
+        "action": "Videobeitrag zur Magdeburg-Debatte mit Zitat 'Liebe Freunde, schaut euch mal an, was die Berliner Polizeipräsidentin hier geschrieben hat ...' (Fn. 2905)",
+        "event_date": "27.12.2024",
+        "pinpoint": "Druckseite 907 = PDF-S. 8 (Geheimgutachten_Teil B_pages_401_to_500.pdf), Fn. 2905",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4df439af3c",
+    "candidate": {
+      "finding_id": "FIND-4df439af3c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4df439af3c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0260.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0260.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0261.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0261.jpg"
+      ],
+      "evidence_quote": "Lena Kotré (MdL BB) unterstellte in einem Tweet vom 31. Oktober 2024 ebenfalls bestimmten Migrantengruppen aufgrund ihrer Herkunft pauschal eine Neigung zu Kriminalität und Terrorismus:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 260 f. (footer_verified, Bild voll lesbar; OCR-Text linksseitig verstuemmelt): Lena Kotré (MdL BB), Tweet vom 31.10.2024 mit Zitat 'RACIAL PROFILING KANN LEBEN RETTEN! ...' über den Seitenumbruch 260/261, Fn. 805 (S. 261): 'Kotré, Lena: Tweet vom 31.10.2024'. Pinpoint Drucks. 260 f. = PDF-S. 69 f. (Teil A 201-300). Dossier-Datum deckungsgleich; alle fuenf Elemente im selben Kontext → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Lena Kotré",
+        "role_at_event": "MdL BB",
+        "action": "Tweet 'RACIAL PROFILING KANN LEBEN RETTEN! ... nur der Wille, die eigene Bevölkerung zu schützen.' (Fn. 805)",
+        "event_date": "31.10.2024",
+        "pinpoint": "Druckseiten 260 f. = PDF-S. 69 f. (Geheimgutachten_Teil A_pages_201_to_300.pdf), Fn. 805 auf S. 261",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1e470c3e4c",
+    "candidate": {
+      "finding_id": "FIND-1e470c3e4c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1e470c3e4c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0367.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0367.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0368.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0368.jpg"
+      ],
+      "evidence_quote": "Am 11. August 2024 fand in Zossen (BB) eine Wahlkampfveranstaltung der AfD Brandenburg statt. Der Spitzenkandidat Hans-Christoph Berndt (MdL BB, Fraktionsvorsitzender) äußerte dort:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 367 f. (footer_verified, Bild voll lesbar): Hans-Christoph Berndt (Spitzenkandidat, MdL BB, Fraktionsvorsitzender), Rede auf AfD-Wahlkampfveranstaltung in Zossen am 11.08.2024 mit wörtlich übereinstimmendem Zitat (Seitenumbruch 367/368), Fn. 1067 (S. 368): 'Berndt, Hans-Christoph: Redebeitrag am 11.08.2024 in Zossen (BB)'. Pinpoint Drucks. 367 f. = PDF-S. 76 f. (Teil A 301-400). Dossier deckungsgleich; alle fuenf Elemente im selben Kontext → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hans-Christoph Berndt",
+        "role_at_event": "Spitzenkandidat, MdL BB, Fraktionsvorsitzender",
+        "action": "Redebeitrag auf AfD-Wahlkampfveranstaltung in Zossen (BB) mit Zitat 'Wir wissen, dass wir die Schönheit unseres Landes ...' (Fn. 1067)",
+        "event_date": "11.08.2024",
+        "pinpoint": "Druckseiten 367 f. = PDF-S. 76 f. (Geheimgutachten_Teil A_pages_301_to_400.pdf), Fn. 1067 auf S. 368",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-633a52b15e",
+    "candidate": {
+      "finding_id": "FIND-633a52b15e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-633a52b15e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0427.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0427.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0428.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0428.jpg"
+      ],
+      "evidence_quote": "Darin schrieben Hans-Christoph Berndt (Fraktionsvorsitzender BB), Björn Höcke (Fraktionsvorsitzender TH), Oliver Kirchner (Fraktionsvorsitzender ST), Nikolaus Kramer (Fraktionsvorsitzender MV) und Jörg Urban (Fraktionsvorsitzender SN):",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 427 f. (footer_verified, Bild lesbar): 'Stellungnahme der Fraktionsvorsitzenden Ost zur #REMIGRATION' - Hans-Christoph Berndt (Fraktionsvorsitzender BB) als Mitverfasser genannt, Zitat übereinstimmend (Seitenumbruch 427/428), Datum 15.01.2024 (Fn. 1246: Tweet vom 15.01.2024; Dossier deckungsgleich), Pinpoint Drucks. 427 f. = PDF-S. 36 f. Kollektivstatement fünfer AfD-Fraktionsvorsitzender; Fn. 1246 nennt den Höcke-Tweet als Quelle → direkt.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hans-Christoph Berndt (Mitverfasser)",
+        "role_at_event": "Fraktionsvorsitzender BB (AfD-Landtagsfraktion Brandenburg)",
+        "action": "Mitverfasser der 'Stellungnahme der Fraktionsvorsitzenden Ost zur #REMIGRATION' mit Zitat 'Wir, die Fraktionsvorsitzenden Ost, erklären: Remigration ist das Gebot der Stunde ...' (Fn. 1246)",
+        "event_date": "15.01.2024",
+        "pinpoint": "Druckseiten 427 f. = PDF-S. 36 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf), Fn. 1246 auf S. 428",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-cf04a3b343",
+    "candidate": {
+      "finding_id": "FIND-cf04a3b343",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cf04a3b343.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0619.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0619.jpg"
+      ],
+      "evidence_quote": "So bekundete der brandenburgische AfD-Landtagsabgeordnete Andreas Galau auf einer AfD-Wahlkampfveranstaltung am 7. September 2021 in Hennigsdorf (BB): „Trotz aller Diktatur-Erfahrungen im vergangenen Jahrhundert ignoriert man die",
+      "missing_elements": [],
+      "rationale": "Drucks. 619 (PDF-S. 20, Fußzeile verifiziert) enthaelt im selben Kontext die volle Kette: Andreas Galau, brandenburgischer AfD-Landtagsabgeordneter, Bekundung auf einer AfD-Wahlkampfveranstaltung mit Zitatzuordnung ('Trotz aller Diktatur-Erfahrungen ... Nürnberger Kodex'), Datum 07.09.2021 (Text + Fn 1712), Pinpoint S. 619. Dossier (9/7/21, S. 619) deckungsgleich; alle fuenf Elemente verifiziert.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Andreas Galau",
+        "role_at_event": "brandenburgischer AfD-Landtagsabgeordneter",
+        "action": "Bekundung auf AfD-Wahlkampfveranstaltung in Hennigsdorf (BB) mit Zitat 'Trotz aller Diktatur-Erfahrungen ... spuckt auf den daraus entstandenen Nürnberger Kodex' (Fn 1712)",
+        "event_date": "2021-09-07",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 619, PDF-Seite 20 (Teil B_pages_101_to_200), Fußzeile verifiziert, Fn 1712",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-54313c4986",
+    "candidate": {
+      "finding_id": "FIND-54313c4986",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-54313c4986.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.jpg"
+      ],
+      "evidence_quote": "Der stellvertretende AfD-Landesvorsitzende und Landtagsabgeordnete Oliver Kirchner (ST) äußerte in seinem Redebeitrag auf dem Landesparteitag des Landesverbandes Sachsen-Anhalt am 28. August 2022 in Magdeburg (ST):",
+      "missing_elements": [],
+      "rationale": "Drucks. 130 (PDF-S. 39, Fußzeile verifiziert) belegt die volle Kette im selben Kontext: Oliver Kirchner, stellvertretender AfD-Landesvorsitzender und Landtagsabgeordneter (ST), Redebeitrag auf dem Landesparteitag der AfD Sachsen-Anhalt mit Zitat (Fn 430), Datum 28.08.2022, Pinpoint S. 130. Dossier (28.08.2022, S. 130) deckungsgleich.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Oliver Kirchner",
+        "role_at_event": "stellvertretender AfD-Landesvorsitzender und Landtagsabgeordneter (ST)",
+        "action": "Redebeitrag auf dem Landesparteitag der AfD Sachsen-Anhalt in Magdeburg mit Zitat 'Ich möchte, dass Deutschland und ich möchte, dass Sachsen-Anhalt deutsch bleibt! ...' (Fn 430)",
+        "event_date": "2022-08-28",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 130, PDF-Seite 39 (Teil A_pages_101_to_200), Fußzeile verifiziert, Fn 430",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-fbe7c5c0c4",
+    "candidate": {
+      "finding_id": "FIND-fbe7c5c0c4",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-fbe7c5c0c4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0278.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0278.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0279.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0279.jpg"
+      ],
+      "evidence_quote": "Der sachsen-anhaltische AfD-Co-Fraktionsvorsitzende und stellvertretende AfD-Landesvorsitzende Oliver Kirchner forderte am 3. Januar 2023 als Konsequenz auf die Ausschreitungen in der Silvesternacht:",
+      "missing_elements": [],
+      "rationale": "Drucks. 278 f. (PDF-S. 87 f., Fußzeilen verifiziert) belegen die volle Kette: Oliver Kirchner, sachsen-anhaltischer AfD-Co-Fraktionsvorsitzender und stellvertretender AfD-Landesvorsitzender, Facebook-Eintrag mit Zitat über den Seitenumbruch 278/279 (Fn 840: 03.01.2023), Pinpoint S. 278 f. Dossier (03.01.2023, S. 278 f.) deckungsgleich.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Oliver Kirchner",
+        "role_at_event": "sachsen-anhaltischer AfD-Co-Fraktionsvorsitzender und stellvertretender AfD-Landesvorsitzender",
+        "action": "Facebook-Eintrag als Konsequenz auf die Silvesternacht-Ausschreitungen mit Zitat 'Zu feige die Täter klar beim Namen zu nennen ... abschieben, abschieben, abschieben' (Fn 840)",
+        "event_date": "2023-01-03",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseiten 278 f., PDF-Seiten 87 f. (Teil A_pages_201_to_300), Fußzeilen verifiziert, Fn 840",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-da01389e2b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eric Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-da01389e2b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38418",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf das Wahlrecht und Verstoß gegen Grund- und Menschenrechte",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00809-da01389e2b",
+    "source_medium": "Website: Onlinereports",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00809.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00809.md",
+      "local_preamble_categories": "Angriff auf das Wahlrecht, Verstoß gegen Grund- und Menschenrechte",
+      "local_proof_sha256": "8690d0a20410d2011ea4c7dc3629813bf7462740fad4650c77f191f24d5dc02c",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=176",
+      "catalog_page": 176,
+      "catalog_row_sha256": "a8cf73e9793c208cc1adb08e9dcee6197e992dde8380bf36aa6ed48c7547e0d6",
+      "catalog_quote_sha256": "8690d0a20410d2011ea4c7dc3629813bf7462740fad4650c77f191f24d5dc02c",
+      "proof_url": "https://afd-verbot.de/beweise/38418",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-da01389e2b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00809.md",
+    "handakte": "38418",
+    "recovered_actor_label": "Eric Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "7cf47767b597c89f3ab07fff4290933d433c95a1d1c7b4b709d25fd4fc00061f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00809.md",
+  "proof_excerpt": "Handakte 38418 In der Sache gegen Eric Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf das Wahlrecht, Verstoß gegen Grund- und Menschenrechte. Beweisstück Wurde wegen Wahlbestechung, versuchter Wahlfälschung und Drohung zu Geldstrafen von 180 Tagessätzen zu 30 Franken verurteilt. Quelle: Website: Onlinereports Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38418.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38418 | Eric Weber",
+    "description": "Eric Weber sagte: Wurde wegen Wahlbestechung, versuchter Wahlfälschung und Drohung zu Geldstrafen von 180 Tagessätze...“",
+    "url": "https://afd-verbot.de/beweise/38418",
+    "og:title": "AfD-Akten: Beweis #38418 | Eric Weber",
+    "og:description": "Eric Weber sagte: Wurde wegen Wahlbestechung, versuchter Wahlfälschung und Drohung zu Geldstrafen von 180 Tagessätze...“"
+  },
+  "handakte_sha256": "ec20f27fe2c061deef5b5d8d23752ee9df9a5957d5c496a1112d7834beead1f7",
+  "profiles": [
+    {
+      "slug": "eric-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eric Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eric Weber belegen.",
+        "url": "https://afd-verbot.de/personen/eric-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Eric Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eric Weber belegen."
+      },
+      "fields": {
+        "Name": "Eric Weber",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "48a72846b39da090559a14f2cf4d74ad63c31fc703c1d567776a7923ebc6d190",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

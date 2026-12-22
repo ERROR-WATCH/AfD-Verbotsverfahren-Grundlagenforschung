@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8d75dd4c19",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Gröger",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8d75dd4c19",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99557",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01877-8d75dd4c19",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01877.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8d75dd4c19",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01877.md",
+    "handakte": "99557",
+    "recovered_actor_label": "Thomas Gröger",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "876afd2bd635a2b230bb7b0b760540e802ef330bbe9d591a6a164b1dc6613f7d",
+    "proof_block_sha256": "25465e7766e7a2fcd2ab61db927851bb4299a6fa4f1d19cc80a3345444a3c38c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01877.md",
+  "proof_excerpt": "Handakte 99557 In der Sache gegen Thomas Gröger wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Der Multi-Kulti-Traum platzt derzeit wie eine Seifenblase, es wurde der Hass auf unsere Werte und Lebensweise in unser Land gelassen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99557.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99557 | Thomas Gröger",
+    "description": "Thomas Gröger sagte: „Der Multi-Kulti-Traum platzt derzeit wie eine Seifenblase, es wurde der Hass auf unsere Werte und...“",
+    "url": "https://afd-verbot.de/beweise/99557",
+    "og:title": "AfD-Akten: Beweis #99557 | Thomas Gröger",
+    "og:description": "Thomas Gröger sagte: „Der Multi-Kulti-Traum platzt derzeit wie eine Seifenblase, es wurde der Hass auf unsere Werte und...“"
+  },
+  "handakte_sha256": "9ef154a69cc4e1d4162af54f28a32734da422d76a4b3bc4ee2e2b28f4b50bb42",
+  "profiles": [
+    {
+      "slug": "thomas-groeger",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Gröger",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Gröger belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-groeger",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Gröger",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Gröger belegen."
+      },
+      "fields": {
+        "Name": "Thomas Gröger",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "732ee974035659083966c2c599d3cd964c6c99ebe28d3f37b7475457b9025c81",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

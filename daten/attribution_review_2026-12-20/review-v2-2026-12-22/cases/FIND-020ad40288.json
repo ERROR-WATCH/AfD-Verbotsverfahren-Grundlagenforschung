@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-020ad40288",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Paul",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-020ad40288",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18265",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00129-020ad40288",
+    "source_medium": "Kommentar auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00129.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-020ad40288",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00129.md",
+    "handakte": "18265",
+    "recovered_actor_label": "Andreas Paul",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.10.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "81347cc151854e17201a659d0b39eaf3f7eb35c5ab79e0e4fa49c00d5c052165",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00129.md",
+  "proof_excerpt": "Handakte 18265 In der Sache gegen Andreas Paul wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.10.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der NS-Verbrechen. Beweisstück „Erinnert stark an 1934, als es hieß: ‘Kauft nicht beim Juden!‘ Nun sind die wahren Faschisten zurück und fordern: ‘Kauft nicht bei der AfD!‘ Quelle: Kommentar auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18265.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18265 | Andreas Paul",
+    "description": "Andreas Paul sagte: „Erinnert stark an 1934, als es hieß: ‘Kauft nicht beim Juden!‘ Nun sind die wahren Faschiste...“",
+    "url": "https://afd-verbot.de/beweise/18265",
+    "og:title": "AfD-Akten: Beweis #18265 | Andreas Paul",
+    "og:description": "Andreas Paul sagte: „Erinnert stark an 1934, als es hieß: ‘Kauft nicht beim Juden!‘ Nun sind die wahren Faschiste...“"
+  },
+  "handakte_sha256": "938dcca57685817f4a39428a890f8020f28c8ec552d857adeccf91f1e3ac013c",
+  "profiles": [
+    {
+      "slug": "andreas-paul",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Paul",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Paul belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-paul",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Paul",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Paul belegen."
+      },
+      "fields": {
+        "Name": "Andreas Paul",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Deutschen Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "02647e9a023b17deb7b7bb995844daea9f67c965c09c00b0fc361cbe06f67f2f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

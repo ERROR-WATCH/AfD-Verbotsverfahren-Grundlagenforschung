@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f04abca1b0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kay-Uwe Ziegler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f04abca1b0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "87444",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02392-f04abca1b0",
+    "source_medium": "Artikel auf FinanzNachrichten.de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02392.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f04abca1b0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02392.md",
+    "handakte": "87444",
+    "recovered_actor_label": "Kay-Uwe Ziegler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Januar 2024",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "f9d3f2463e7275b22dc08bf9ba4d83cc808864bcb911561d5087aa23f6e07f77",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02392.md",
+  "proof_excerpt": "Handakte 87444 In der Sache gegen Kay-Uwe Ziegler wird in diesem Zusammenhang der Verdacht erhoben, am/im Januar 2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück Wurde rechtskräftig zu 60 Tagessätzen verurteilt, weil er unrechtmäßig Corona-Soforthilfen beantragt und erhalten hat. Quelle: Artikel auf FinanzNachrichten.de Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/87444.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #87444 | Kay-Uwe Ziegler",
+    "description": "Kay-Uwe Ziegler sagte: Wurde rechtskräftig zu 60 Tagessätzen verurteilt, weil er unrechtmäßig Corona-Soforthilfen beant...“",
+    "url": "https://afd-verbot.de/beweise/87444",
+    "og:title": "AfD-Akten: Beweis #87444 | Kay-Uwe Ziegler",
+    "og:description": "Kay-Uwe Ziegler sagte: Wurde rechtskräftig zu 60 Tagessätzen verurteilt, weil er unrechtmäßig Corona-Soforthilfen beant...“"
+  },
+  "handakte_sha256": "2d56ce6bc0e4b225e09d91774fe09ebc2b48cb5d301c6c63e73c0ec7e0344237",
+  "profiles": [
+    {
+      "slug": "kay-uwe-ziegler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kay-Uwe Ziegler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay-Uwe Ziegler belegen.",
+        "url": "https://afd-verbot.de/personen/kay-uwe-ziegler",
+        "og:title": "AfD-Verbot: Beweise gegen Kay-Uwe Ziegler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay-Uwe Ziegler belegen."
+      },
+      "fields": {
+        "Name": "Kay-Uwe Ziegler",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4b8299372bbcb283e8c60217557364457702cffeaa0d0179639b92a0dc4f73be",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

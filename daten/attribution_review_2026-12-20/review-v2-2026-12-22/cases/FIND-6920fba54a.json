@@ -1,0 +1,123 @@
+{
+  "finding_id": "FIND-6920fba54a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nikolaus Kramer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 300",
+    "finding_id": "FIND-6920fba54a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46319",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03074-6920fba54a",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 300 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03074.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6920fba54a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03074.md",
+    "handakte": "46319",
+    "recovered_actor_label": "Nikolaus Kramer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c02c62466e5e306049d1e71ff37d11d6eecf08b9460ba0d5365fa4137daf801b",
+    "proof_block_sha256": "a00ae7ff289ecdca6fff3e3698116a1ec601583f94cdc8fc96355b76e3096e10",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03074.md",
+  "proof_excerpt": "Handakte 46319 In der Sache gegen Nikolaus Kramer wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Schon wieder tötet ein Asylbewerber einen unschuldigen Menschen, ein 14-jähriges Mädchen, das nur zur Schule gehen wollte. [...] Statt harter, konsequenter Bestrafung und Abschiebung erörtern unsere Innenexperten im Bund ein Gesetz zur einfacheren Einbürgerung, welches es Messermännern noch leichter macht, schwere Straftaten auf deutschem Boden zu verüben. Schämen Sie sich dafür!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 300 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46319.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46319 | Nikolaus Kramer",
+    "description": "Nikolaus Kramer sagte: „Schon wieder tötet ein Asylbewerber einen unschuldigen Menschen, ein 14-jähriges Mädchen, das ...“",
+    "url": "https://afd-verbot.de/beweise/46319",
+    "og:title": "AfD-Akten: Beweis #46319 | Nikolaus Kramer",
+    "og:description": "Nikolaus Kramer sagte: „Schon wieder tötet ein Asylbewerber einen unschuldigen Menschen, ein 14-jähriges Mädchen, das ...“"
+  },
+  "handakte_sha256": "e00d84169da184a6b66c39c7a179970a3142cc40f815268f6cfb670326818abb",
+  "profiles": [
+    {
+      "slug": "nikolaus-kramer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen.",
+        "url": "https://afd-verbot.de/personen/nikolaus-kramer",
+        "og:title": "AfD-Verbot: Beweise gegen Nikolaus Kramer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nikolaus Kramer belegen."
+      },
+      "fields": {
+        "Name": "Nikolaus Kramer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "10b1ba51383189764638049cb6d6edfc131e3b14ed6b1a884ed8079099fe2bfe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 300,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 9,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0300.txt",
+      "image_path": null,
+      "text_sha256": "a37a9135ba6f2c0079c16649aa8289a29779dd6f314139bc3f5a12520dbe1f83",
+      "image_sha256": "402379d90a80df612c10cb5dd51d5ef8f5ef908df6541e6c5d76cfe4f4f70f7f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 301,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 10,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0301.txt",
+      "image_path": null,
+      "text_sha256": "7c08eb1c836e56fc687cfb243150511b63a39cb766d13446069fd0413c829e5c",
+      "image_sha256": "4cac97db2561fcb4e48a550ec2f5a72f51c2559f04615a8b90d757f0ccba951f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

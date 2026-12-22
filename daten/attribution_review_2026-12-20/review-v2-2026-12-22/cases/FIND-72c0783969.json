@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-72c0783969",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Julian Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-72c0783969",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22501",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00697-72c0783969",
+    "source_medium": "Artikel in: Der Tagesspiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00697.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-72c0783969",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00697.md",
+    "handakte": "22501",
+    "recovered_actor_label": "Julian Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "21.09.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "86124a52550292a21eca1102c8a61787ddacdde0477ce642381305e0b6519c0b",
+    "proof_block_sha256": "b95ec146ddf6b0e1b20c9bccdeede9f1ede13810758c0d6f538bba149e221f50",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00697.md",
+  "proof_excerpt": "Handakte 22501 In der Sache gegen Julian Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 21.09.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „[Der] ganz große Teil der Wehrmachtsoldaten [sei] nicht Täter, sondern Opfer.“ Quelle: Artikel in: Der Tagesspiegel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22501.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22501 | Julian Schmidt",
+    "description": "Julian Schmidt sagte: „[Der] ganz große Teil der Wehrmachtsoldaten [sei] nicht Täter, sondern Opfer.“",
+    "url": "https://afd-verbot.de/beweise/22501",
+    "og:title": "AfD-Akten: Beweis #22501 | Julian Schmidt",
+    "og:description": "Julian Schmidt sagte: „[Der] ganz große Teil der Wehrmachtsoldaten [sei] nicht Täter, sondern Opfer.“"
+  },
+  "handakte_sha256": "ca19a08f15752f96cafb6d10476681045f671e7b4c4c8fa7f7c145d5d5148932",
+  "profiles": [
+    {
+      "slug": "julian-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Julian Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Julian Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/julian-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Julian Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Julian Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Julian Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "32b2612e759e2bf4eadd14489c384c8cd59272a226c045cba68b2c3cf1c47f54",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

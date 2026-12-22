@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-ed1c9403cd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Michael Adam",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 155",
+    "finding_id": "FIND-ed1c9403cd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73092",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03209-ed1c9403cd",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 155",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03209.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ed1c9403cd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03209.md",
+    "handakte": "73092",
+    "recovered_actor_label": "Michael Adam",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6de97402ed4b3403a34ff3ccd1a0304fc3515aabf7ee11903e113490f323a122",
+    "proof_block_sha256": "d965c9313d1e80a6dc2b7c6d49462fbb21395177c17c5d95fa033c20929dbb40",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03209.md",
+  "proof_excerpt": "Handakte 73092 In der Sache gegen Michael Adam wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Folge all dessen ist, das Kulturangehörige, die die Mehrheitsgesellschaft bilden, sich gegenüber kulturfremden und kulturfremd blebend wollenden Staatbürgern selbst als Fremde empfinden. [...] Diese Situation gibt den Nährboden für Spannungen, wie sie sonst nur von Apartheidsystemen hervorgerufen werden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 155",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73092.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73092 | Michael Adam",
+    "description": "Michael Adam sagte: „Folge all dessen ist, das Kulturangehörige, die die Mehrheitsgesellschaft bilden, sich gegenübe...“",
+    "url": "https://afd-verbot.de/beweise/73092",
+    "og:title": "AfD-Akten: Beweis #73092 | Michael Adam",
+    "og:description": "Michael Adam sagte: „Folge all dessen ist, das Kulturangehörige, die die Mehrheitsgesellschaft bilden, sich gegenübe...“"
+  },
+  "handakte_sha256": "ca5ab6286c072efb37c87a7d0a27b1f131d02c56cbe14211b0ce7a2eda1684a4",
+  "profiles": [
+    {
+      "slug": "michael-adam",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Michael Adam",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Adam belegen.",
+        "url": "https://afd-verbot.de/personen/michael-adam",
+        "og:title": "AfD-Verbot: Beweise gegen Michael Adam",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Adam belegen."
+      },
+      "fields": {
+        "Name": "Michael Adam",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "791abea70181c5fb3c2a8b9080b19f462b2f1abe6ff7f16095835b316afdd18c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 155,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 64,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0155.txt",
+      "image_path": null,
+      "text_sha256": "9bcb78bd120ce9489be98faf0bb3dea928cdc7fa99a04e4213516516b1c07866",
+      "image_sha256": "a5d1890e08a1aef67279a57e8d623c4139e4f1e3d25f178e93fed2669d59581c",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 154,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 63,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0154.txt",
+      "image_path": null,
+      "text_sha256": "fb52abf57db73d73c2e8e8cef671cfb3bc79a31f4ed9fe1d897feb880ed7f18b",
+      "image_sha256": "801610cbbc26d3f9b6f52829afadde65575cd9fe0f6088e4925f8db1e32c7d9a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

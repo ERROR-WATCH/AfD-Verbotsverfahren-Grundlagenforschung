@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4b1fbd7dfc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4b1fbd7dfc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15968",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02645-4b1fbd7dfc",
+    "source_medium": "Website: Amadeu Antonio Stiftung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02645.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4b1fbd7dfc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02645.md",
+    "handakte": "15968",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "236dd1a8f2a7934c8001b47f6155eba976e56f5698be9aed9051fe79420ff8ee",
+    "proof_block_sha256": "fd5500276a37ca4effb54557a3ee9c5fd0470cd46ed55c5ed473e252e232ad32",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02645.md",
+  "proof_excerpt": "Handakte 15968 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Bundeskanzlerin will vollendete Tatsachen schaffen, bevor sie abtritt. Sie will den Bevölkerungsaustausch unumkehrbar machen. Wir sollen als Volk und als Nation allmählich absterben.“ Quelle: Website: Amadeu Antonio Stiftung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15968.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15968 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Die Bundeskanzlerin will vollendete Tatsachen schaffen, bevor sie abtritt. Sie will den Bevölker...“",
+    "url": "https://afd-verbot.de/beweise/15968",
+    "og:title": "AfD-Akten: Beweis #15968 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Die Bundeskanzlerin will vollendete Tatsachen schaffen, bevor sie abtritt. Sie will den Bevölker...“"
+  },
+  "handakte_sha256": "7ba168edf6d8c733e5b4b6a4f0f6fb1df0ec551e9cf2f63bbc3c02fd8ae87d11",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

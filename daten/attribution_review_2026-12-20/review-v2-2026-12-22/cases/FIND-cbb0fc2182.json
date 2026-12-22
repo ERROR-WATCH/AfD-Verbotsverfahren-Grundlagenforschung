@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-cbb0fc2182",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 682",
+    "finding_id": "FIND-cbb0fc2182",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74545",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Billigen der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00098-cbb0fc2182",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 682",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00098.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Billigen der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cbb0fc2182",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00098.md",
+    "handakte": "74545",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/10/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "83588fd6abf0085a79ad099596e4fb924f4c4b212b52cdb5dbffc194878ff35e",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00098.md",
+  "proof_excerpt": "Handakte 74545 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/10/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Billigen der NS-Verbrechen. Beweisstück „Das mag vielleicht für Schuldkult-Boomer gelten, die von dieser Episode besessen sind. Für mich als Millenial ist das hingegen alter Kaffee und genau so relevant wie Nero, Atila der Hunnenkönig und die Hottentot.“ (Antwort auf den Beitrag eines X-Nutzers, dass die NS-Zeit „kein Uraltkapitel, sondern das Zentrum des geistigen Koordinatensystems im heutigen Deutschland“ sei) Quelle: Verfassungsschutz-Gutachten April 2025, S. 682",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74545.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74545 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Das mag vielleicht für Schuldkult-Boomer gelten, die von dieser Episode besessen sind. Für mich...“",
+    "url": "https://afd-verbot.de/beweise/74545",
+    "og:title": "AfD-Akten: Beweis #74545 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Das mag vielleicht für Schuldkult-Boomer gelten, die von dieser Episode besessen sind. Für mich...“"
+  },
+  "handakte_sha256": "dd4d3f4ff21b8e9d18342773d2cb578bdb473a628ac75fe92792babd0997f6b6",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 682,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 83,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0682.txt",
+      "image_path": null,
+      "text_sha256": "6c2cff169ae719130e6aa42e8657b11a260af7f775bbbb9869070b64dd5fdb22",
+      "image_sha256": "b17040bfaeee490384f7e6e8729d2ecca7f5c2c1fea663cd6a0243f54ecc09a5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 681,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 82,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0681.txt",
+      "image_path": null,
+      "text_sha256": "666e8147c774ef371bd3a3a84eae2a5c9f443425972c6f982144ca4bc1ac5e88",
+      "image_sha256": "0dd8f2cb727e685bcae0e335000253d54bf588831bc41b86966d20823bbb9d43",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

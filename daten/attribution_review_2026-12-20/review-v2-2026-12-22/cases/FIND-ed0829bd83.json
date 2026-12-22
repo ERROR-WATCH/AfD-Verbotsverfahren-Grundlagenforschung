@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ed0829bd83",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Franz Schmid",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ed0829bd83",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56351",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wenn die AfD regiert werden wieder unsere Kinder lächeln und nicht ihre migrantischen Mörder.",
+    "originaltext_auszug": "Wenn die AfD regiert werden wieder unsere Kinder lächeln und nicht ihre migrantischen Mörder.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01142-ed0829bd83",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01142.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ed0829bd83",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01142.md",
+    "handakte": "56351",
+    "recovered_actor_label": "Franz Schmid",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/17/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4463742b475dc2597cecf8e4af6c8e9720d90daf76163d20889bcbd7f2f07a0c",
+    "proof_block_sha256": "c321d7ce96bff2595b8b46ef7b0cd89a81396aeb53dfb538bb1efdcabfe19eea",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01142.md",
+  "proof_excerpt": "Handakte 56351 In der Sache gegen Franz Schmid wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/17/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wenn die AfD regiert werden wieder unsere Kinder lächeln und nicht ihre migrantischen Mörder.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56351.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56351 | Franz Schmid",
+    "description": "Franz Schmid sagte: „Wenn die AfD regiert werden wieder unsere Kinder lächeln und nicht ihre migrantischen Mörder.\"",
+    "url": "https://afd-verbot.de/beweise/56351",
+    "og:title": "AfD-Akten: Beweis #56351 | Franz Schmid",
+    "og:description": "Franz Schmid sagte: „Wenn die AfD regiert werden wieder unsere Kinder lächeln und nicht ihre migrantischen Mörder.\""
+  },
+  "handakte_sha256": "19e24e0227a4cf603225a5d8fc4daf850a09d21bccb4e864c70963e63e34ea3d",
+  "profiles": [
+    {
+      "slug": "franz-schmid",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Franz Schmid",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Franz Schmid belegen.",
+        "url": "https://afd-verbot.de/personen/franz-schmid",
+        "og:title": "AfD-Verbot: Beweise gegen Franz Schmid",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Franz Schmid belegen."
+      },
+      "fields": {
+        "Name": "Franz Schmid",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3b5cd54690cfaa120ea98ac6e5d25455397cefc4a8a4d24a0a1d1b67b0fb85bb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

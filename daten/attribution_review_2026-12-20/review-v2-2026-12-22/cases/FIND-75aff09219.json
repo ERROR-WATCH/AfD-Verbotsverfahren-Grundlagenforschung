@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-75aff09219",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Oliver Kirchner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 339",
+    "finding_id": "FIND-75aff09219",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62423",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03071-75aff09219",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 339",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03071.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-75aff09219",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03071.md",
+    "handakte": "62423",
+    "recovered_actor_label": "Oliver Kirchner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.07.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ce283c54a4508cccbded05a8400b7df96181f1905a905f1879b6590efe556339",
+    "proof_block_sha256": "a404f308e09a02d1be4275f1ca48448d6b88dff3bec0b32fd41794a4701278a7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03071.md",
+  "proof_excerpt": "Handakte 62423 In der Sache gegen Oliver Kirchner wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.07.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ganz weltoffen haben sie Kriminalität und Terrorismus ins Land geholt. Ohne jegliche Kontrolle, illegal und verfassungsgefährdend.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 339",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62423.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62423 | Oliver Kirchner",
+    "description": "Oliver Kirchner sagte: „Ganz weltoffen haben sie Kriminalität und Terrorismus ins Land geholt. Ohne jegliche Kontrolle, ...“",
+    "url": "https://afd-verbot.de/beweise/62423",
+    "og:title": "AfD-Akten: Beweis #62423 | Oliver Kirchner",
+    "og:description": "Oliver Kirchner sagte: „Ganz weltoffen haben sie Kriminalität und Terrorismus ins Land geholt. Ohne jegliche Kontrolle, ...“"
+  },
+  "handakte_sha256": "c95687c73ca15ef15d3c13f735fe2d43862b7ca499003b6afcac47db378bd2aa",
+  "profiles": [
+    {
+      "slug": "oliver-kirchner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Oliver Kirchner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Oliver Kirchner belegen.",
+        "url": "https://afd-verbot.de/personen/oliver-kirchner",
+        "og:title": "AfD-Verbot: Beweise gegen Oliver Kirchner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Oliver Kirchner belegen."
+      },
+      "fields": {
+        "Name": "Oliver Kirchner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "46c9fd0cd5e2c412bf803988d87d5f8516ca0dcb2998df31aaed93fcdd18f293",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 339,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 48,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0339.txt",
+      "image_path": null,
+      "text_sha256": "af090099dbe639eca20619dac4424c6e048c0402c40220be44505973a93d7ca6",
+      "image_sha256": "e633bcf33ab254c739a0ee0b9be31798c417941473eb6ee2b83460654451e80b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 338,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 47,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0338.txt",
+      "image_path": null,
+      "text_sha256": "40667c603a3aa07954d8643c535318f32ecc3b24e02a5d152075d2513a0bc7ce",
+      "image_sha256": "1f7b8def69bbc981b48f0ee4b24a28a3471b0fd197fac58aaa5b509f62c2ed93",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

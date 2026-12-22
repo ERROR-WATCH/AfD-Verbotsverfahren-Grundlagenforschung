@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-60d3bea6a1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Benjamin Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-60d3bea6a1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90971",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00067-60d3bea6a1",
+    "source_medium": "Belegsammlung 1 Bl. 2618, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00067.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-60d3bea6a1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00067.md",
+    "handakte": "90971",
+    "recovered_actor_label": "Benjamin Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.06.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f9d875c17352e9a44d6fd144079fc67d1462431dc85f108dfe9c831858deefcd",
+    "proof_block_sha256": "824a62ceb8d403b6d71973ebb3dcc73d7153fdd5352a4cb6cd4037ddebb6df80",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00067.md",
+  "proof_excerpt": "Handakte 90971 In der Sache gegen Benjamin Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.06.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Deutschland den Deutschen.“ Quelle: Belegsammlung 1 Bl. 2618, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90971.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90971 | Benjamin Nolte",
+    "description": "Benjamin Nolte sagte: „Deutschland den Deutschen.“",
+    "url": "https://afd-verbot.de/beweise/90971",
+    "og:title": "AfD-Akten: Beweis #90971 | Benjamin Nolte",
+    "og:description": "Benjamin Nolte sagte: „Deutschland den Deutschen.“"
+  },
+  "handakte_sha256": "07b202326548fd8cb99036d1b12c1541ee0a49d5c23b3d6d58ea65f32d516a7f",
+  "profiles": [
+    {
+      "slug": "benjamin-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Benjamin Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Benjamin Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/benjamin-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Benjamin Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Benjamin Nolte belegen."
+      },
+      "fields": {
+        "Name": "Benjamin Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa87fe5da16d770b69f1532d8d77f031d146fa365c572e39fe17fdd9c4641e1f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

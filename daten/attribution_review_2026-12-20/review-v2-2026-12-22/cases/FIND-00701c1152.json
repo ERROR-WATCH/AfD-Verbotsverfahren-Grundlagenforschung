@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-00701c1152",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Protschka",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-00701c1152",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50494",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00866-00701c1152",
+    "source_medium": "Rede am Politischen Aschermittwoch, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00866.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00701c1152",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00866.md",
+    "handakte": "50494",
+    "recovered_actor_label": "Stephan Protschka",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.03.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6fc8e9201b18bb5c794fb6de9824961e4b3e9fbea29353cf3ff3841666f67064",
+    "proof_block_sha256": "ae23b76186258434eb74a42b66bfcfb11e7383353227028786584bb07bd3d31b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00866.md",
+  "proof_excerpt": "Handakte 50494 In der Sache gegen Stephan Protschka wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.03.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Rechtsextremismus. Beweisstück „Egal, ob Flügel oder AM [Anm. Alternative Mitte]. Wir stehen geschlossen zusammen und holen uns unser Land wieder zurück.“ Quelle: Rede am Politischen Aschermittwoch, Videomitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50494.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50494 | Stephan Protschka",
+    "description": "Stephan Protschka sagte: „Egal, ob Flügel oder AM [Anm. Alternative Mitte]. Wir stehen geschlossen zusammen und holen uns ...“",
+    "url": "https://afd-verbot.de/beweise/50494",
+    "og:title": "AfD-Akten: Beweis #50494 | Stephan Protschka",
+    "og:description": "Stephan Protschka sagte: „Egal, ob Flügel oder AM [Anm. Alternative Mitte]. Wir stehen geschlossen zusammen und holen uns ...“"
+  },
+  "handakte_sha256": "c1b039b3d5225f232f253420664ca72018a4ccb643cb3b4be1a7ba10c9db667d",
+  "profiles": [
+    {
+      "slug": "stephan-protschka",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-protschka",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen."
+      },
+      "fields": {
+        "Name": "Stephan Protschka",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "19bafa8cc805a60d70235a0dd87171d3f7c5149fe19993ed328b728a14c9ffa9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

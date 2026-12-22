@@ -1,0 +1,734 @@
+[
+  {
+    "finding_id": "FIND-23ca06a963",
+    "prior_result": {
+      "finding_id": "FIND-23ca06a963",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-23ca06a963.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0675.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0675.jpg"
+      ],
+      "evidence_quote": "Gunnar Lindemann (Landesvorstandsmitglied BR und MdA) verglich in einem Facebook-Post vom 16. November 2021 die Politik der Bundesregierung zur Eindammung der COVID-19-Pandemie mit der Entrechtung der Juden im Nationalsozialismus:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 675 (OCR + hash-verifiziertes Bild) belegt Zitat, Datum 16.11.2021 (FN 1858) und Pinpoint fuer Gunnar Lindemann, nennt seine Rolle aber nur als \"Landesvorstandsmitglied BR und MdA\" ohne AfD-Zuordnung auf der Seite (das AfD-Label auf der Seite betrifft nur Thomas Prantl). role_at_event fehlt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Quelle mit expliziter AfD-Rollennennung fuer Gunnar Lindemann zum 16.11.2021 beschaffen (z. B. Mandatsprofil mit Fraktionsangabe oder fruehere Gutachtensseite mit AfD-Label).",
+      "chain": {
+        "actor": "Gunnar Lindemann",
+        "role_at_event": "Landesvorstandsmitglied BR und MdA (AfD-Zuordnung auf der Evidenzseite nicht dokumentiert)",
+        "action": "Facebook-Post, Zitat zugeordnet (FN 1858)",
+        "event_date": "2021-11-16",
+        "pinpoint": "Druckseite 675, PDF-S. 76 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e85addd4d5",
+    "prior_result": {
+      "finding_id": "FIND-e85addd4d5",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e85addd4d5.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0665.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0665.jpg"
+      ],
+      "evidence_quote": "Ostermair sei zu dem Schluss gekommen: „Ohne Umsturz und Revolution erreichen wir hier keinen Kurswechsel mehr.“",
+      "missing_elements": [
+        "event_date"
+      ],
+      "rationale": "Eigene primary_evidence S. 665 (footer_verified, SHA-256 geprueft, Bild gegengeprueft) belegt Akteur (Alois Ostermair), Rolle ('seinerzeit AfD-Kreisvorsitzender'), Handlung+Zitat ('Ohne Umsturz und Revolution erreichen wir hier keinen Kurswechsel mehr.', Fn. 1826) und Pinpoint (Drucks. 665 / PDF Teil B S. 66). Aber: kein Datum zum Ostermair-Chatbeitrag im Evidenzkontext - Fn. 1826 datiert nur den BR-Bericht (01.12.2021), Dossier-Datum ist null. Datum-Element fehlt, daher unklar.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (OCR-Text + Seitenbild page-0665.jpg) per SHA-256 verifiziert und bildlich fußzeilengeprueft (Fn. 1826-1830); 5-Elemente-Gate angewendet: event_date im eigenen Kontext nicht belegt. Codebook angewendet. Read-only.",
+      "needs_procurement": true,
+      "procurement_target": "BR-Artikel 'AfD Bayern: Interner Chat zeigt Radikalitaet' vom 01.12.2021 (www.br.de, Fn. 1826) mit dem konkreten Datum des Ostermair-Chatbeitrags beschaffen oder eine BfV-Gutachtenstelle mit Datumsangabe zu Ostermair als fall-eigene primary_evidence hinterlegen.",
+      "chain": {
+        "actor": "Alois Ostermair",
+        "role_at_event": "AfD-Kreisvorsitzender ('seinerzeit', Gutachten S. 665)",
+        "action": "Chatbeitrag: Deutschland als 'Bananenland' bezeichnet; Zitat 'Ohne Umsturz und Revolution erreichen wir hier keinen Kurswechsel mehr.' (Fn. 1826)",
+        "event_date": null,
+        "pinpoint": "BfV-Gutachten Drucksache S. 665, Fn. 1826; Geheimgutachten_Teil B_pages_101_to_200.pdf, PDF-S. 66",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-002.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4f751d920b",
+    "prior_result": {
+      "finding_id": "FIND-4f751d920b",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4f751d920b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0382.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0382.jpg"
+      ],
+      "evidence_quote": "In seiner Rede zum Wahlkampfabschluss der AfD Thüringen im Rahmen des Landtagswahlkampfs 2024 am 31. August 2024 in Erfurt (TH) bezeichnete Höcke die Migration als „Mutter aller Krisen“:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Akteur (Höcke), wortgleiches Zitat (Bild lesbar „50 Prozent“, OCR irrt „80“), Datum 31.08.2024 und Pinpoint S. 382/PDF 91 (Fn 1116) belegt; eine Rollenangabe zu Höcke fehlt auf der Seite vollstaendig; zusaetzlich Kanal-Diskrepanz (Dossier: Weichreite TV, Fn 1116: „AfD TV“).",
+      "review_method": "OCR-Text und Seitenbild S. 382 (Hashes verifiziert) gelesen; Zitat zeichenweise abgeglichen; Seite nach Rollenparenthese zu Höcke durchsucht – nicht vorhanden; Footer 382 geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Evidenzstelle mit Rollenangabe zu Björn Höcke zum 31.08.2024 (z.B. Gutachten-Passage mit Funktionsparenthese wie „MdL TH“/„Fraktionsvorsitzender TH“) sowie Klaerung der Kanalangabe (Weichreite TV vs. AfD TV, Fn 1116).",
+      "chain": {
+        "actor": "Björn Höcke",
+        "role_at_event": null,
+        "action": "Rede zum Wahlkampfabschluss der AfD Thüringen in Erfurt mit Zitat ‚Mutter aller Krisen‘",
+        "event_date": "31.08.2024",
+        "pinpoint": "Druckseite 382, PDF-S. 91 (Fn 1116)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-591e92703b",
+    "prior_result": {
+      "finding_id": "FIND-591e92703b",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-591e92703b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0499.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0499.jpg"
+      ],
+      "evidence_quote": "Anderson sprach weiterhin in einem Facebook-Eintrag vom 15. April 2023 im Hinblick auf die Migrationspolitik von einem „Ansturm auf die Sozialsysteme“ und erklärte",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Zitat wortgleich, Datum 15.04.2023 (Fn 1405) und Pinpoint S. 499/PDF-S. 8 verifiziert (Fußzeile 499 an PDF-S. 8 gerendert gegengeprueft). Auf S. 499 fehlt jede Rollenangabe zu Anderson („sprach weiterhin“ verweist auf die nicht beigefuegte S. 498); zusaetzlich Quellen-Diskrepanz: Dossier nennt Artikel auf christineanderson.eu, Evidenz einen Facebook-Eintrag vom 15.04.2023. Daher unklar.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": true,
+      "procurement_target": "Drucks. 498 (PDF-S. 7) mit Rollenkontext zu Christine Anderson als fall-eigene Evidenz beifuegen; Quelle klaeren (Artikel christineanderson.eu vs. Facebook-Eintrag vom 15.04.2023) und Originalbeleg beschaffen.",
+      "chain": {
+        "actor": "Christine Anderson (Fn 1405)",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit dem zitierten Text („Es ist nicht Deutschlands Aufgabe, alle Mittellosen dieser Welt …“)",
+        "event_date": "15.04.2023 (Fn 1405; Dossier 4/15/23)",
+        "pinpoint": "Drucks. 499, PDF-S. 8 (Geheimgutachten_Teil A_pages_501_to_508.pdf; Fußzeile 499 an PDF-S. 8 verifiziert)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a4305c7bd6",
+    "prior_result": {
+      "finding_id": "FIND-a4305c7bd6",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a4305c7bd6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0421.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0422.txt"
+      ],
+      "evidence_quote": "nauck (damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundes-",
+      "missing_elements": [
+        "actor"
+      ],
+      "rationale": "BfV-OCR S. 421 f. (PDF 30 f.): Rolle ('damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundes[vorstand]'), Rede, Zitat und Fussnote 'Hannes: Rede ... Neuruppin vom 15.09.2024' lesbar. Der Name ist am Zuordnungssatz aber nur als Fragment 'nauck' lesbar (Anfang links abgeschnitten); der volle Name kommt in der eigenen Evidenz nicht vor. Actor-Element nicht belegt, OCR-Luecke nicht ergaenzt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 421 f. (Teil A, PDF-S. 30 f.) mit linkem Rand beschaffen, um den vollstaendigen Namen des Redehalters vom 15.09.2024 (Familienfest Neuruppin) zu belegen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": "damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundesvorstand",
+        "action": "Rede auf dem Familienfest in Neuruppin (BB) mit Zitat (Obergrenze 'minus eine halbe Million im Jahr')",
+        "event_date": "2024-09-15",
+        "pinpoint": "Druckseite 421 f., PDF-Seite 30 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7c9b01e2be",
+    "prior_result": {
+      "finding_id": "FIND-7c9b01e2be",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7c9b01e2be.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0519.txt"
+      ],
+      "evidence_quote": "neider, Hans-Thomas: Facebook-Eintrag vom 18.09.2023, abgerufen am 19.09.2023.",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "BfV-OCR S. 519 (Teil B, PDF 20): 'Tillschneider' im Analysesatz zum Flugblatt-Zitat lesbar, Fussnote 'neider, Hans-Thomas: Facebook-Eintrag vom 18.09.2023'. Aber: keine AfD-/JA-Rolle auf der Seite; das Datum ist nicht eindeutig dem Flugblatt-Zitat zuordenbar (zwei Zitate auf der Seite, nur eine lesbare Fussnote, Einleitungssatz fehlt). Dossier-Datum 9/18/23 nur Metadatum.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 518 f. (Teil B, PDF-S. 19 f.) mit linkem Rand beschaffen: Einleitungssatz zum Flugblatt-Zitat mit AfD-Rolle und Datum sowie eindeutige Fussnotenzuordnung.",
+      "chain": {
+        "actor": "Hans-Thomas Tillschneider",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit Flugblatt-Zitat (KZ-Phantasie als 'jugendliche Verirrung' verharmlost)",
+        "event_date": null,
+        "pinpoint": "Druckseite 519, PDF-Seite 20 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-54a7f58f30",
+    "prior_result": {
+      "finding_id": "FIND-54a7f58f30",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-54a7f58f30.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0519.txt"
+      ],
+      "evidence_quote": "ben Post äußerte sich Tillschneider, beworben mit einem Meme mit dem Text",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "BfV-OCR S. 519 (Teil B, PDF 20): '[Face]ben Post ausserte sich Tillschneider' mit Schuldkult-Zitat lesbar. Keine AfD-/JA-Rolle auf der Seite. Datum unsicher: die einzige lesbare Fussnote datiert auf 18.09.2023 (Abruf 19.09.2023), das Dossier nennt 9/19/23; die Fussnotenzuordnung zum Schuldkult-Zitat ist bei zwei Zitaten auf der Seite nicht eindeutig.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 519 f. (Teil B, PDF-S. 20 f.) mit linkem Rand beschaffen: AfD-Rollenangabe und eindeutige Datums-Fussnote zum Schuldkult-Post (18.09. vs. 19.09.2023).",
+      "chain": {
+        "actor": "Hans-Thomas Tillschneider",
+        "role_at_event": null,
+        "action": "Facebook-Post mit Meme und Schuldkult-Zitat",
+        "event_date": null,
+        "pinpoint": "Druckseite 519, PDF-Seite 20 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a675a40b21",
+    "prior_result": {
+      "finding_id": "FIND-a675a40b21",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a675a40b21.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0427.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0428.txt"
+      ],
+      "evidence_quote": "Nikolaus Kramer (Fraktionsvorsitzender MV) und Jörg Urban (Frakti-",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "BfV-OCR S. 427 f. (PDF 36 f.): 'Joerg Urban' in der Unterzeichnerliste lesbar, Zitat deckt sich mit proof_excerpt. Rollenklammer aber verstuemmelt ('(Frakti- / r:SN)'), AfD-Bezug nur aus Kontextsatz; Datum fehlt am Zitat - Fussnote '...itt \"7 Punkte zur Remigration\" vom Januar 2024' verstuemmelt, Fussnote S. 428 ': Tweet vom 15.01.2024' ohne lesbaren Namen. Rolle und Datum nicht belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 427 f. (Teil A, PDF-S. 36 f.) mit linkem Rand beschaffen, um Urbans Rollenangabe (AfD-Fraktionsvorsitzender SN) und das Datum der Stellungnahme (15.01.2024) zu belegen.",
+      "chain": {
+        "actor": "Jörg Urban",
+        "role_at_event": null,
+        "action": "Mitautor der 'Stellungnahme der Fraktionsvorsitzenden Ost' mit Remigrations-Zitat",
+        "event_date": null,
+        "pinpoint": "Druckseite 427 f., PDF-Seite 36 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7f323530f9",
+    "prior_result": {
+      "finding_id": "FIND-7f323530f9",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7f323530f9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0582.txt"
+      ],
+      "evidence_quote": "en: Redebeitrag in Bernsdorf (SN) am 19.06.2021; veröffentlicht in: www.youtube.com",
+      "missing_elements": [
+        "actor",
+        "role_at_event",
+        "action",
+        "event_date"
+      ],
+      "rationale": "BfV-OCR S. 582 (Teil B, PDF 83): Das Zitat ('Zwei sozialistische Diktaturen ...') steht oben als Fortsetzung von S. 581; der Zuordnungssatz fehlt. 'Hilse' kommt auf der Seite nicht vor; die Fussnote lautet nur 'en: Redebeitrag in Bernsdorf (SN) am 19.06.2021' (Name abgeschnitten). Weder Akteur noch AfD-Rolle noch Zitatzuordnung/Datum belegt; Dossier-Angaben nicht verwendet.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 581 f. (Teil B, PDF-S. 82 f.) mit linkem Rand beschaffen: Einleitungssatz mit Autorenname und AfD-Rolle sowie vollstaendige Fussnote zum Redebeitrag Bernsdorf vom 19.06.2021.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": "Druckseite 582, PDF-Seite 83 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e18df90cfd",
+    "prior_result": {
+      "finding_id": "FIND-e18df90cfd",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e18df90cfd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0633.txt"
+      ],
+      "evidence_quote": ") Hilse (MdB, SN) schrieb im Juli 2024 auf Facebook:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "BfV-OCR S. 633 (Teil B, PDF 34): ') Hilse (MdB, SN) schrieb im Juli 2024 auf Facebook:' mit Zitat lesbar; Fussnote 'arsten: Facebook-Eintrag vom 02.07.2024'. Rollenangabe nur '(MdB, SN)' ohne Parteiangabe; AfD wird auf der Seite nur bei anderen Akteuren (Bergmueller/Rosenheim) genannt. Zitat spaltenweise verstuemmelt. AfD-Rolle nicht belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seite 633 (Teil B, PDF-S. 34) mit linkem Rand und intaktem Spaltensatz beschaffen, um Hilse-Rolle (z.B. 'AfD-MdB') und Zitatzuordnung zum Facebook-Post vom 02.07.2024 zu belegen.",
+      "chain": {
+        "actor": "Hilse (Vorname nur als Fragment 'arsten:' in Fussnote)",
+        "role_at_event": null,
+        "action": "Facebook-Post im Juli 2024 (Zitat Messermorde/Einheitspartei)",
+        "event_date": "2024-07",
+        "pinpoint": "Druckseite 633, PDF-Seite 34 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4b01287d52",
+    "prior_result": {
+      "finding_id": "FIND-4b01287d52",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4b01287d52.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0494.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0495.txt"
+      ],
+      "evidence_quote": "ar 2024 veröffentlichte Karsten Hilse (MdB, SN) in dem von der AfD Bautzen",
+      "missing_elements": [
+        "role_at_event",
+        "event_date"
+      ],
+      "rationale": "BfV-OCR S. 494 f. (PDF 3 f.): 'veroeffentlichte Karsten Hilse (MdB, SN) in dem von der AfD Bautzen herausgegebenen Mitgliedermagazin Blaue Post Bautzen folgenden Beitrag' mit Zitat lesbar. Aber: eigene AfD-Rolle nur '(MdB, SN)' ohne Partei - AfD-Bezug allein ueber das Veroeffentlichungsorgan; Datum im Text nur '...ar 2024' (Monat abgeschnitten), 'Februar 2024' nur in Fussnote mit verstuemmeltem Namen ('sten:'). Rolle und Datum nicht belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence geprueft und die zugehoerigen BfV-OCR-Textdateien unter /tmp/afd-review/cited-ocr-v2 vollstaendig gelesen (Fusszeile/Seitenzahl gegengeprueft); Positiv-Gate (Akteur, AfD-/JA-Rolle, Handlung mit Zitatzuordnung, Datum, Pinpoint im eigenen Evidenzkontext) angewendet; proof_excerpt/Handakte/Profil nur als Dossier-Metadaten gewertet, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Intakte OCR/Original der BfV-Seiten 494 f. (Teil A, PDF-S. 3 f.) mit linkem Rand beschaffen, um Hilse-Rolle (z.B. 'AfD-MdB') und Ausgabedatum der Blaue Post Bautzen (Februar 2024) eindeutig zu belegen.",
+      "chain": {
+        "actor": "Karsten Hilse",
+        "role_at_event": null,
+        "action": "Beitrag im Mitgliedermagazin 'Blaue Post Bautzen' mit Great-Reset-Zitat",
+        "event_date": null,
+        "pinpoint": "Druckseite 494 f., PDF-Seite 3 f. (Geheimgutachten_Teil A_pages_501_to_508.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-007.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-cdb0d7dd6b",
+    "prior_result": {
+      "finding_id": "FIND-cdb0d7dd6b",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cdb0d7dd6b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0266.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0266.jpg"
+      ],
+      "evidence_quote": "Mariana Harder-Kühnel (zum damaligen Zeitpunkt MdB, HE) ging in ihrer Pauschalisierung von Migranten in ihrer Rede auf dem „Politischen Ascherfreitag“ der AfD Rhein-Berg am 16. Februar 2024 in Kürten (NW) noch weiter und tätigte folgende Aussagen:",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "BfV S. 266 (OCR+Bild geprueft, Fn 815: 'Rede am 16.02.2024' - OCR-Lesart '18.02.' im Bild als 16.02. verifiziert, kein Datums-Widerspruch): Zitat und Datum deckungsgleich mit Befund, Rede bei AfD Rhein-Berg belegt. Rolle jedoch nur 'MdB, HE' ohne Parteiangabe - eigene AfD-Rolle nicht belegt, Gate-Element 2 fehlt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence geprueft (OCR-Text und Seitenbild cited-ocr-v2/page-0266.*, SHA-256 von Text/Bild gegen Falldatei verifiziert, Fusszeile/Seitennummer im Bild kontrolliert). Positiv-Gate (Akteur, AfD-/JA-/Gliederungs-Rolle, Handlung/Zitat, Datum, Pinpoint im selben Evidenzkontext) fallbezogen angewandt; Dossier-Metadaten (proof_excerpt, Handakte, Profil) nicht als Primaerquelle gewertet; Zitat gegen Seitenbild verifiziert.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachten-Stelle mit expliziter AfD-Zugehoerigkeit/Funktion von Mariana Harder-Kuehnel zum 16.02.2024 (z. B. Kapitel-Einleitung oder Personenregister); auf S. 266 nur 'MdB, HE' ohne Parteiangabe belegt",
+      "chain": {
+        "actor": "Mariana Harder-Kühnel",
+        "role_at_event": "MdB, HE (zum damaligen Zeitpunkt, ohne Parteiangabe)",
+        "action": "Rede auf dem Politischen Ascherfreitag der AfD Rhein-Berg in Kürten (NW)",
+        "event_date": "2024-02-16",
+        "pinpoint": "Druckseite 266, PDF-Seite 75 (Geheimgutachten Teil A pages 201_to_300)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-008.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9ade2f43f3",
+    "prior_result": {
+      "finding_id": "FIND-9ade2f43f3",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9ade2f43f3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0979.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0979.jpg"
+      ],
+      "evidence_quote": "Matthias Helferich (zum damaligen Zeitpunkt fraktionsloser MdB, nach der Bundestagswahl 2025 Mitglied der AfD-Bundestagsfraktion, NW) hielt am 8. Februar 2025 in Paderborn (NW) eine Wahlkampfrede",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 979 (PDF 80) belegt Rede, Zitat und Datum (08.02.2025, FN 3041), nennt Helferich zum Redezeitpunkt aber nur „fraktionsloser MdB“; die Mitgliedschaft in der AfD-Bundestagsfraktion gilt laut Seite erst nach der Bundestagswahl 2025. AfD-Rolle zum Ereigniszeitpunkt fehlt, die spätere Profilrolle ersetzt sie nicht.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Beleg der AfD-Mitgliedschaft/Gliederungsrolle von Matthias Helferich zum Redezeitpunkt 08.02.2025 beschaffen (z. B. weitere Gutachtstelle mit Rollenparenthese oder Parteimitgliedsnachweis); S. 979 belegt zum Ereigniszeitpunkt nur fraktionsloser MdB.",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": null,
+        "action": "Wahlkampfrede in Paderborn: „Und ich bin froh, dass diese Menschen sich zu uns stellen … ‘Kämpft um unsere gemeinsame Heimat. Wir stehen an eurer Seite.’“",
+        "event_date": "08.02.2025",
+        "pinpoint": "BfV-Gutachten Druckseite 979, PDF-S. 80",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-398e4980b9",
+    "prior_result": {
+      "finding_id": "FIND-398e4980b9",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-398e4980b9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0494.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0494.jpg"
+      ],
+      "evidence_quote": "Krah kommentierte außerdem einen in der WELT erschienenen Gastbeitrag von George Soros mit dem Titel „Die größte Bedrohung der freien Gesellschaft ist China“ in einem Tweet vom 1. Februar 2022 folgendermaßen: „Die größte Bedrohung der freien Gesellschaft ist George Soros“",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 494 (PDF 3) belegt Krah als Autor des Tweets vom 01.02.2022 (FN 1392) mit wörtlich übereinstimmendem Zitat, enthält aber keine Rollenangabe zu Krah; die AfD-/Gliederungsrolle zum Ereigniszeitpunkt fehlt auf der eigenen Evidenzseite (Kreuzfall-Evidenz anderer Seiten ist nicht verwertbar).",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtstelle mit Rollenparenthese zu Maximilian Krah zum Tweet-Zeitpunkt 01.02.2022 beschaffen (z. B. Vorsseite 493, PDF-S. 2, oder andere Stelle mit ausdrücklicher AfD-Funktionsangabe).",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": null,
+        "action": "Tweet: „Die größte Bedrohung der freien Gesellschaft ist George Soros.“",
+        "event_date": "01.02.2022",
+        "pinpoint": "BfV-Gutachten Druckseite 494, PDF-S. 3",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a94628f956",
+    "prior_result": {
+      "finding_id": "FIND-a94628f956",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a94628f956.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0897.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0897.jpg"
+      ],
+      "evidence_quote": "Vordergründig akzeptiert Krah damit eine partielle Zusammenarbeit mit Menschen mit Migrationsgeschichte.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 897 (PDF 98) enthält das wörtlich übereinstimmende Zitat (FN 2888: COMPACT 3/2025) und schreibt es Krah im Kommentar zu, doch die einordnende Rollenparenthese steht nicht auf dieser Seite (Seite beginnt mid-quote, Zuordnung auf Vorsseite); AfD-Rolle zum Ereigniszeitpunkt fehlt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Vorsseite 896 (PDF-S. 97) des Gutachtens mit Einleitungsformel und Rollenparenthese zum COMPACT-Interview (Ausgabe 3/2025) beschaffen, um Akteur, Rolle und genaues Datum zu verifizieren.",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": null,
+        "action": "Zitat aus COMPACT-Interview (Ausgabe 3/2025, FN 2888): „Wenn wir uns wirklich nur auf ein rein ethnisches Prinzip beschränken würden …“",
+        "event_date": "März 2025 (COMPACT-Ausgabe 3/2025)",
+        "pinpoint": "BfV-Gutachten Druckseite 897, PDF-S. 98",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-72b809181f",
+    "prior_result": {
+      "finding_id": "FIND-72b809181f",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-72b809181f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0981.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0981.jpg"
+      ],
+      "evidence_quote": "Einen weiteren geschichtsrelativierenden Aspekt greift ein von Maximilian Krah (zum damaligen Zeitpunkt MdEP, ab Februar 2025 MdB, SN) am 9. November 2024 geteilter Tweet mit folgendem Inhalt auf:",
+      "missing_elements": [
+        "event_date",
+        "role_at_event"
+      ],
+      "rationale": "S. 981 (PDF 82) datiert den Krah-Tweet auf den 09.11.2024 (Text und FN 3046); das Dossier nennt 11/9/25 - Datumswiderspruch, Ereignisdatum damit unsicher. Zudem nennt die Seite nur das Mandat „MdEP“ ohne AfD-Attribut; AfD-Rolle zum Ereigniszeitpunkt nicht belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Ereignisdatum klären (Evidence: Retweet vom 09.11.2024, FN 3046; Dossier: 11/9/25) und Gutachtstelle mit ausdrücklicher AfD-Rollenangabe zu Krah zum Tweet-Zeitpunkt beschaffen.",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": null,
+        "action": "geteilter Tweet: „Am 9. November, diesem geschichtsträchtigen Gedenktag, geht einem auf, dass es gar keinen Gedenktag für die größte ethnische Säuberung aller Zeiten gibt … #Ostpreußen #Schlesien“",
+        "event_date": "09.11.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 981, PDF-S. 82",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4f9048998d",
+    "prior_result": {
+      "finding_id": "FIND-4f9048998d",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4f9048998d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0281.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0281.jpg"
+      ],
+      "evidence_quote": "René Springer (MdB, BB) veröffentlichte am 14. Juni 2023 einen Beitrag mit folgendem Wortlaut: „Das effektivste Mittel gegen gewalttätige Übergriffe in Zügen ist kein #Messerverbot, sondern #Remigration!“",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 281 (PDF 90) belegt Springer, Zitat und Datum (14.06.2023, FN 850) wörtlich übereinstimmend, nennt ihn aber ausschließlich „(MdB, BB)“ - eine AfD-/JA-/Gliederungsrolle zum Ereigniszeitpunkt ist auf der Seite nicht dokumentiert (reine Mandatsangabe).",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtstelle mit ausdrücklicher AfD-/Gliederungsrollenangabe zu René Springer zum 14.06.2023 beschaffen (S. 281 enthält nur die Mandatsangabe „MdB, BB“).",
+      "chain": {
+        "actor": "René Springer",
+        "role_at_event": null,
+        "action": "Facebook-Beitrag: „Das effektivste Mittel gegen gewalttätige Übergriffe in Zügen ist kein #Messerverbot, sondern #Remigration!“",
+        "event_date": "14.06.2023",
+        "pinpoint": "BfV-Gutachten Druckseite 281, PDF-S. 90",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a600d5b83a",
+    "prior_result": {
+      "finding_id": "FIND-a600d5b83a",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a600d5b83a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0419.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0419.jpg"
+      ],
+      "evidence_quote": "„Remigration oder Bürgerkrieg auf Raten. Das sind die einzigen zwei Optionen, für England wie für uns. Deshalb: Mut zu Deutschland, Mut zur millionenfachen Remigration!“",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "S. 419 (PDF 28) belegt das Zitat (FN 1222 verweist auf FN 1221: Tweet vom 03.08.2024) und nennt Springer, jedoch nur als „(MdB, BB)“; eine AfD-Rolle zum Ereigniszeitpunkt ist auf der Seite nicht dokumentiert.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr, footer_verified=true) mit OCR-Textfeld und zugehoerigem Seitenbild geprueft (SHA-256 im Fall hinterlegt); OCR-Textfeld ist linksseitig beschnitten, entscheidender Wortlaut zusaetzlich am Seitenbild verifiziert; Zitatabgleich mit Dossier-proovexcerpt; Positiv-Gate (5 Elemente im selben eigenen Evidenzkontext) geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachtstelle mit ausdrücklicher AfD-/Gliederungsrollenangabe zu René Springer zum 03.08.2024 beschaffen (S. 419 enthält nur die Mandatsangabe „MdB, BB“).",
+      "chain": {
+        "actor": "René Springer",
+        "role_at_event": null,
+        "action": "Tweet: „Remigration oder Bürgerkrieg auf Raten. Das sind die einzigen zwei Optionen, für England wie für uns. Deshalb: Mut zu Deutschland, Mut zur millionenfachen Remigration!“",
+        "event_date": "03.08.2024",
+        "pinpoint": "BfV-Gutachten Druckseite 419, PDF-S. 28",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-009.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-68c38f64a4",
+    "prior_result": {
+      "finding_id": "FIND-68c38f64a4",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-68c38f64a4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0277.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0277.jpg"
+      ],
+      "evidence_quote": "Ähnliche rhetorische Mittel verwendet auch Roger Beckamp (zum damaligen Zeitpunkt MdB, NW). Auf Instagram äußerte er über die Silvesternacht 2022:",
+      "missing_elements": [
+        "afd_rolle_zum_ereigniszeitpunkt (Rolle nur 'MdB, NW' ohne Parteiangabe belegt)"
+      ],
+      "rationale": "BfV-Gutachten S. 277 (PDF-S. 86): Zitat und Fußnote 838 (Instagram-Beitrag vom 20.11.2023) sind lesbar, Akteur Beckamp benannt, Pinpoint geprueft. Die Rolle lautet nur 'zum damaligen Zeitpunkt MdB, NW' – ohne Parteiangabe (Harder-Kühnel auf derselben Seite explizit 'AfD-Bundessprecherin'). AfD-Rolle zum Ereigniszeitpunkt unsicher.",
+      "review_method": "Fallakte gelesen; footer-verifizierte OCR (Text-Hash gegen cited-ocr-v2-Datei abgeglichen) und Seitenbild (image_path) direkt gesichtet; Pinpoint-Mapping (printed = pdf + Offset) und Fusszeile geprueft; die fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext der Seite geprueft, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Beleg der AfD-Parteizugehörigkeit von Roger Beckamps Mandat zum 20.11.2023 beschaffen (z. B. Kontextkapitel des BfV-Gutachtens Teil A oder amtliche Mandatsdokumentation).",
+      "chain": {
+        "actor": "Roger Beckamp",
+        "role_at_event": "zum damaligen Zeitpunkt MdB, NW (Partei im Evidenztext nicht benannt)",
+        "action": "Instagram-Beitrag über die Silvesternacht 2022 (Zitat S. 277, Fußnote 838)",
+        "event_date": "2023-11-20",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 277, PDF-Seite 86 (Teil A_pages_201_to_300.pdf, printed = pdf + 191)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-010.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8b8bfd9242",
+    "prior_result": {
+      "finding_id": "FIND-8b8bfd9242",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8b8bfd9242.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0777.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0777.jpg"
+      ],
+      "evidence_quote": "Im März 2023 fand Beckamp lobende Worte für eine Aktion der Revolte Rheinland: „Gute Arbeit, Revolte Rheinland: REMIGRATION STATT UNTERWERFUNG!",
+      "missing_elements": [
+        "rolle_zum_ereigniszeitpunkt (Rollenzeile bereits im Scan abgeschnitten: 'geordnete Roger Beckamp (NW)')"
+      ],
+      "rationale": "BfV-Gutachten S. 777 (PDF-S. 78): Revolte-Rheinland-Zitat mit Fußnote 2334 (Facebook-Eintrag vom 27.03.2023) voll lesbar, Akteur und Pinpoint belegt. Die Rollenzeile ist bereits im Seitenbild abgeschnitten ('geordnete Roger Beckamp (NW)'); AfD-Rolle zum Ereigniszeitpunkt nicht lesbar – keine OCR-Luecke ergaenzt.",
+      "review_method": "Fallakte gelesen; footer-verifizierte OCR (Text-Hash gegen cited-ocr-v2-Datei abgeglichen) und Seitenbild (image_path) direkt gesichtet; Pinpoint-Mapping (printed = pdf + Offset) und Fusszeile geprueft; die fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext der Seite geprueft, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": true,
+      "procurement_target": "Vollstaendiger Scan der BfV-Gutachten-Seite 777 (Teil B) inklusive linkem Textrand bzw. angrenzende Seite 776 mit dem Einleitungssatz zur Rolle Roger Beckamps beschaffen.",
+      "chain": {
+        "actor": "Roger Beckamp",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit lobenden Worten zu einer Aktion der Revolte Rheinland (Zitat S. 777, Fußnote 2334)",
+        "event_date": "2023-03-27",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 777, PDF-Seite 78 (Teil B_pages_201_to_300.pdf, printed = pdf + 699)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-010.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-19736eb0f9",
+    "prior_result": {
+      "finding_id": "FIND-19736eb0f9",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-19736eb0f9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.jpg"
+      ],
+      "evidence_quote": "Chrupalla, Tino: Videostatement; veröffentlicht in: Facebook-Eintrag vom 26.11.2022, Kanal: „Tino Chrupalla“, abgerufen am 29.11.2022.",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Zitat (Armbinden-Videostatement) und Fn 1588 mit Akteursname und Datum 26.11.2022 stehen auf S. 578 und sind dossierkonform (Rohdatum 11/26/22). Der Zuordnungssatz mit Chrupallas Funktion steht jedoch auf der Vorseite 577 und fehlt im eigenen Evidenzkontext; das Rollen-Element ist damit nicht belegt.",
+      "review_method": "OCR-Text page-0578.txt linksseitig verstuemmelt (SHA-256 abgeglichen); Zitatfortsetzung und Fn 1588 am hash-verifizierten Seitenbild page-0578.jpg geprueft; festgestellt, dass das Zitat seitenuebergreifend aus S. 577 fortgesetzt wird und die Rollenzuordnung dort steht.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachten S. 577 (Teil B, PDF-S. 78) mit Zuordnungssatz und Funktionsangabe Tino Chrupallas zum Ereigniszeitpunkt beschaffen und der Fallakte beifuegen.",
+      "chain": {
+        "actor": "Tino Chrupalla (nur Fn 1588)",
+        "role_at_event": null,
+        "action": "Videostatement/Facebook-Eintrag mit Armbinden-Zitat (Zitat auf S. 578 belegt)",
+        "event_date": "26.11.2022",
+        "pinpoint": "Gutachten S. 578, PDF-S. 79 (Teil B), Fn 1588",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-011.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a6ccc7e7a3",
+    "prior_result": {
+      "finding_id": "FIND-a6ccc7e7a3",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a6ccc7e7a3.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0296.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0296.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14937.html"
+      ],
+      "evidence_quote": "S. 296: „Nichts ist bunt und schön an Messermännern, Islamisierung, Vergewaltigungen und Bürgergeldbetrügern.“ Fn. 889: „Springer, René: Retweet eines Tweets vom 31.07.2024, abgerufen am 01.08.2024.“",
+      "missing_elements": [
+        "Akteur: eigene Evidenz (Fn. 889, S. 296) nennt 'Springer, René' als Urheber des Zitats - Widerspruch zum Dossier-Akteur Dennis Hohloch (anderer Akteur)",
+        "Rolle zum Ereigniszeitpunkt im eigenen Evidenzkontext nicht belegt",
+        "Zitatanfang mit Akteursnennung liegt auf Druckseite 295 und ist nicht Teil der eigenen primary_evidence"
+      ],
+      "rationale": "Eigene primary_evidence S. 296 (footer_verified, Hashes geprueft, Bild gelesen) enthaelt nur das Zitatende; Fn. 889 lautet 'Springer, René: Retweet eines Tweets vom 31.07.2024' - die Evidenz nennt damit einen anderen Akteur als das Dossier-Subjekt Dennis Hohloch, das auf der Seite nicht vorkommt. Zitatanfang (S. 295) fehlt in der eigenen Evidenz. Widerspruch (anderer Akteur) → unklar.",
+      "review_method": "Read-only-Review nach /tmp/afd-review/REVIEW_V2_INSTRUCTIONS.md: eigene cases3-primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text- und Bilddatei; OCR-Text und Seitenbild auf die fuenf Gate-Elemente (Akteur, Rolle zum Ereigniszeitpunkt, Handlung/Zitatzuordnung, Datum, Pinpoint) inkl. Fussnoten geprueft; Dossier-Metadaten (Handakte/Profil/proof_excerpt) nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel angewendet.",
+      "needs_procurement": true,
+      "procurement_target": "Direct-OCR und Seitenbild der BfV-Druckseite 295 (Geheimgutachten_Teil A_pages_301_to_400.pdf, PDF-S. 4) mit Zitatanfang und Akteursnennung beschaffen; Urheberschaft klaeren (Fn. 889 S. 296: 'Springer, René' vs. Dossier-Akteur Dennis Hohloch, Handakte 14937).",
+      "chain": {
+        "actor": "René Springer (lt. Fn. 889, S. 296) - widerspricht Dossier-Angabe Dennis Hohloch",
+        "role_at_event": null,
+        "action": "Retweet eines Tweets vom 31.07.2024 mit Zitat (Fn. 889); Zitatanfang auf S. 295 nicht in eigener Evidenz",
+        "event_date": "31.07.2024 (Fn. 889)",
+        "pinpoint": "Druckseite 296 = PDF-S. 5 (Geheimgutachten_Teil A_pages_301_to_400.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-012.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9c95b11bc0",
+    "prior_result": {
+      "finding_id": "FIND-9c95b11bc0",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9c95b11bc0.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0525.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0525.jpg"
+      ],
+      "evidence_quote": "In dem zum Videobeitrag gehörigen Facebook-Post schrieb Jäger: „Im Herbst 1938 entlud sich in der Pogromnacht ein sogenannter Volkszorn gegen Juden im Deutschen Reich.\"",
+      "missing_elements": [
+        "role_at_event (AfD-Rolle zum Ereigniszeitpunkt 06.12.2021 im eigenen Evidenzkontext nicht benannt; Einleitungsseite 524 fehlt, einzige AfD-Nennung ist Merkur-Schlagzeile 'Ex-AfD-Bundestagsabgeordneter' von 2022)"
+      ],
+      "rationale": "Drucks. 525 (PDF-S. 26, Fußzeile verifiziert) belegt Akteur Jäger, Facebook-Post mit Zitat (Fn 1454: 06.12.2021) und Pinpoint. Die einleitende Rollenangabe steht nicht auf dieser Seite (Beginn mitten im Zitat, Seite 524 fehlt im Korpus); einzige AfD-Nennung ist die Merkur-Schlagzeile 'Ex-AfD-Bundestagsabgeordneter' (Fn 1455, 2022) - keine Rolle zum Ereigniszeitpunkt. Gate-Element 2 fehlt.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "BfV-Gutachten Druckseite 524 (PDF-S. 25, Geheimgutachten_Teil B_pages_1_to_100.pdf) mit der einleitenden AfD-Rollenangabe zu Florian Jäger zum Ereigniszeitpunkt 06.12.2021 beschaffen; alternativ amtlicher Beleg seiner AfD-Funktion/Mitgliedschaft am 06.12.2021.",
+      "chain": {
+        "actor": "Florian Jäger",
+        "role_at_event": null,
+        "action": "Facebook-Post zum Videobeitrag mit Zitat 'Im Herbst 1938 entlud sich in der Pogromnacht ein sogenannter Volkszorn ...' (Fn 1454)",
+        "event_date": "2021-12-06",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 525, PDF-Seite 26 (Teil B_pages_1_to_100), Fußzeile verifiziert, Fn 1454",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e3809985eb",
+    "prior_result": {
+      "finding_id": "FIND-e3809985eb",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e3809985eb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0906.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0906.jpg"
+      ],
+      "evidence_quote": "Die nordrhein-westfälische Landtagsabgeordnete Enxhi Seli-Zacharias äußerte sich anlässlich der Gewalttat in Aschaffenburg (BY) folgendermaßen: „Schon wieder Messertote.\"",
+      "missing_elements": [
+        "role_at_event (AfD-Zugehörigkeit im Evidenzkontext nicht benannt; Seite nennt nur 'nordrhein-westfälische Landtagsabgeordnete' ohne Partei)"
+      ],
+      "rationale": "Drucks. 906 (PDF-S. 7, Fußzeile verifiziert) belegt Akteurin, Tweet mit Zitat (Fn 2902: 20.01.2025) und Pinpoint. Rollenangabe nur 'nordrhein-westfälische Landtagsabgeordnete' ohne Partei; das einzige 'AfD' auf der Seite steht in Kotres Zitat, nicht als Zuschreibung an Seli-Zacharias. Profilrolle ('Im Landtag') = Dossier-Metadatum. Gate-Element 2 nicht erfuellt.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "BfV-Gutachten Druckseite 905 (PDF-S. 6, Geheimgutachten_Teil B_pages_401_to_500.pdf) mit einleitender AfD-Rollenangabe zu Enxhi Seli-Zacharias beschaffen; alternativ amtlicher Beleg ihrer AfD-Landtagsfraktionszugehörigkeit zum 20.01.2025.",
+      "chain": {
+        "actor": "Enxhi Seli-Zacharias",
+        "role_at_event": "nordrhein-westfälische Landtagsabgeordnete (Partei im Evidenzkontext nicht benannt)",
+        "action": "Tweet mit Zitat 'Schon wieder Messertote. Schon wieder ein afghanischer Täter ...' (Fn 2902)",
+        "event_date": "2025-01-20",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 906, PDF-Seite 7 (Teil B_pages_401_to_500), Fußzeile verifiziert, Fn 2902",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-6ad9664ba4",
+    "prior_result": {
+      "finding_id": "FIND-6ad9664ba4",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6ad9664ba4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0914.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0914.jpg"
+      ],
+      "evidence_quote": "Oliver Kirchner (MdL ST) sprach im Rahmen eines Wahlkampfabends in Merseburg (ST) am 7. Februar 2025 sogar von „Messer-Fachmännern“ und „Messer-Dschihad“.",
+      "missing_elements": [
+        "role_at_event (AfD-Zugehörigkeit im Evidenzkontext nicht benannt; Seite nennt nur 'Oliver Kirchner (MdL ST)' ohne Partei)"
+      ],
+      "rationale": "Drucks. 914 (PDF-S. 15, Fußzeile verifiziert) belegt Akteur, Wahlkampfrede in Merseburg mit Zitat (Fn 2924: 07.02.2025) und Pinpoint. Rollenangabe nur 'Oliver Kirchner (MdL ST)' ohne Partei; 'AfD Kompakt' auf der Seite betrifft einen anderen Text. AfD-Rollen aus anderen Findings (S. 130, 278 f.) sind Kreuzfall-Evidenz und nicht verwertbar. Gate-Element 2 nicht erfuellt.",
+      "review_method": "Fallakte vollstaendig gelesen; primary_evidence (bfv_original_pdf_direct_ocr) mit Druckseite/PDF-Seite, Mapping-Regel und Text-/Bild-SHA256 gegen /tmp/afd-review/cited-ocr-v2/ verifiziert (footer_verified=true); OCR-Text und fusszeilenverifiziertes Seitenbild gelesen (OCR links geclippt, Wortlaut am Bild abgelesen); fuenf Gate-Elemente einzeln gegen den eigenen Evidenzkontext geprueft, Dossier-Angaben auf Deckung/Widerspruch geprueft.",
+      "needs_procurement": true,
+      "procurement_target": "BfV-Gutachten Druckseite 913 (PDF-S. 14, Geheimgutachten_Teil B_pages_401_to_500.pdf) mit AfD-Rollenangabe zu Oliver Kirchner beschaffen; alternativ amtlicher Beleg seiner AfD-Funktion zum 07.02.2025.",
+      "chain": {
+        "actor": "Oliver Kirchner",
+        "role_at_event": "MdL ST (Partei im Evidenzkontext nicht benannt)",
+        "action": "Redebeitrag auf dem Wahlkampfabend in Merseburg (ST) mit Zitat '... Messer-Dschihad ... Messer-Fachmännern' (Fn 2924)",
+        "event_date": "2025-02-07",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 914, PDF-Seite 15 (Teil B_pages_401_to_500), Fußzeile verifiziert, Fn 2924",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-013.jsonl"
+    }
+  }
+]

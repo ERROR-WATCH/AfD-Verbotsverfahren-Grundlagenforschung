@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d6e2138943",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kai Borrmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d6e2138943",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "45262",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02038-d6e2138943",
+    "source_medium": "Artikel in: Süddeutsche Zeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02038.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02038.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "7a042eca4251b963e3b05eaddf62ffc5028a4ac7c0878778ddfcd5e86f2c74c6",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=286",
+      "catalog_page": 286,
+      "catalog_row_sha256": "e64cf5cf255b7a533bad8455c389277f0cab63f817ee01b318a51bc0e1ecb985",
+      "catalog_quote_sha256": "7a042eca4251b963e3b05eaddf62ffc5028a4ac7c0878778ddfcd5e86f2c74c6",
+      "proof_url": "https://afd-verbot.de/beweise/45262",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d6e2138943",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02038.md",
+    "handakte": "45262",
+    "recovered_actor_label": "Kai Borrmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "acd89309a5afff4cc456de8088912addf28745cf92dde614fe46a98ce8552200",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02038.md",
+  "proof_excerpt": "Handakte 45262 In der Sache gegen Kai Borrmann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden. Beweisstück Wurde wegen Beleidigung und vorsätzlicher Körperverletzung zu einer Geldstrafe von 10800 Euro verurteilt. Quelle: Artikel in: Süddeutsche Zeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/45262.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #45262 | Kai Borrmann",
+    "description": "Kai Borrmann sagte: Wurde wegen Beleidigung und vorsätzlicher Körperverletzung zu einer Geldstrafe von 10800 Euro veru...“",
+    "url": "https://afd-verbot.de/beweise/45262",
+    "og:title": "AfD-Akten: Beweis #45262 | Kai Borrmann",
+    "og:description": "Kai Borrmann sagte: Wurde wegen Beleidigung und vorsätzlicher Körperverletzung zu einer Geldstrafe von 10800 Euro veru...“"
+  },
+  "handakte_sha256": "289b10aec47b1e1cf95d50359df70b3f96786dca4295f604136f717db3b38ce7",
+  "profiles": [
+    {
+      "slug": "kai-borrmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kai Borrmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kai Borrmann belegen.",
+        "url": "https://afd-verbot.de/personen/kai-borrmann",
+        "og:title": "AfD-Verbot: Beweise gegen Kai Borrmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kai Borrmann belegen."
+      },
+      "fields": {
+        "Name": "Kai Borrmann",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f77acf6828a102b28f1943a86230b75526aecbe4915ee10af6b8f75739dfb7d9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

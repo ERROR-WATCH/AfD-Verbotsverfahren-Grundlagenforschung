@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-5fa433b91f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 583",
+    "finding_id": "FIND-5fa433b91f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21196",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00927-5fa433b91f",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 583",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00927.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5fa433b91f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00927.md",
+    "handakte": "21196",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/1/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5b085c8056e302a1ce7148f8a2d6e862bd433d2f7f133fd25295736e64941d69",
+    "proof_block_sha256": "be12706f7656b37bda2ad5b6b237fb334b5930c7d276ccd59ee148b5bab302f2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00927.md",
+  "proof_excerpt": "Handakte 21196 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/1/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Rechtsextremismus. Beweisstück „Unsere Junge Alternative Sachen — das sind fleißige, fröhliche, feine junge Leute. Der Extremismus-Vorwurf der neuen Stasi-Behörde ist absurd […]“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 583",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21196.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21196 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Unsere Junge Alternative Sachen — das sind fleißige, fröhliche, feine junge Leute. Der Extrem...“",
+    "url": "https://afd-verbot.de/beweise/21196",
+    "og:title": "AfD-Akten: Beweis #21196 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Unsere Junge Alternative Sachen — das sind fleißige, fröhliche, feine junge Leute. Der Extrem...“"
+  },
+  "handakte_sha256": "9986cc4a7d7edccc2bdec4c6c2507baa00e8cf8ecc1379481b798afca886430f",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 583,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 84,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0583.txt",
+      "image_path": null,
+      "text_sha256": "9f8312de8acbd5e6926c18278dec2043b14214b48cb52aff1cbe925133dd4125",
+      "image_sha256": "b836fc3d86f6205559a35de93b7a055f44e317338fcc4114691b0480c33e6f04",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

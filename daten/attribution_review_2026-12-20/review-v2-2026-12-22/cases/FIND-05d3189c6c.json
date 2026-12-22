@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-05d3189c6c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hanno Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-05d3189c6c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "87591",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02982-05d3189c6c",
+    "source_medium": "Artikel in: Blauer Bote",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02982.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-05d3189c6c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02982.md",
+    "handakte": "87591",
+    "recovered_actor_label": "Hanno Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "dc2a509a4886d97fdcff6e268197a924d2d8ab7bc345bcc78b143ef57f45de6b",
+    "proof_block_sha256": "c741cd7d1c614fed4380f6dd07a119a8df44c9b68fc8547d77386d24fb143062",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02982.md",
+  "proof_excerpt": "Handakte 87591 In der Sache gegen Hanno Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Gerade erst hat der Senat unter dem absurden Vorwand, in Moldawien sei Winter, die Abschiebung von über 3.000 ausreisepflichtigen Moldawiern ausgesetzt. (Selbst Räuberbanden aus Moldawien können sich hier ungehindert festsetzen.)“ Quelle: Artikel in: Blauer Bote",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/87591.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #87591 | Hanno Bachmann",
+    "description": "Hanno Bachmann sagte: „Gerade erst hat der Senat unter dem absurden Vorwand, in Moldawien sei Winter, die Abschiebung vo...“",
+    "url": "https://afd-verbot.de/beweise/87591",
+    "og:title": "AfD-Akten: Beweis #87591 | Hanno Bachmann",
+    "og:description": "Hanno Bachmann sagte: „Gerade erst hat der Senat unter dem absurden Vorwand, in Moldawien sei Winter, die Abschiebung vo...“"
+  },
+  "handakte_sha256": "fa230033c2db3b31ca9ce2e120adb6bb08587b530ae9c6b5dbdee18fea7003f7",
+  "profiles": [
+    {
+      "slug": "hanno-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hanno Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hanno Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/hanno-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Hanno Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hanno Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Hanno Bachmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2c8f996dfc6c143e6787dc5ad94f3160f00abb898a5ce121fe711c83fa1710f8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

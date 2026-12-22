@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5b59f98748",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Ziegler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5b59f98748",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "71904",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01953-5b59f98748",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01953.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5b59f98748",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01953.md",
+    "handakte": "71904",
+    "recovered_actor_label": "Eugen Ziegler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "28cbb0a819dce7e946fd1de98208049b4ed2c967a793327a1458035798ba63fe",
+    "proof_block_sha256": "c409ebabb4bba899d9188149ef6e9d41814b54247c2c73e4d03f46cc76a78919",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01953.md",
+  "proof_excerpt": "Handakte 71904 In der Sache gegen Eugen Ziegler wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Deutschland muss Deutschland bleiben! Gewalttätige Migrantenmobs machen zusammen mit Linksextremisten deutsche Innenstädte zu einem Schlachtfeld. Dagegen müssen und werden wir uns wehren. Und zwar: DURCHGREIFEN - BESTRAFEN - ABSCHIEBEN“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/71904.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #71904 | Eugen Ziegler",
+    "description": "Eugen Ziegler sagte: „Deutschland muss Deutschland bleiben! Gewalttätige Migrantenmobs machen zusammen mit Linksextrem...“",
+    "url": "https://afd-verbot.de/beweise/71904",
+    "og:title": "AfD-Akten: Beweis #71904 | Eugen Ziegler",
+    "og:description": "Eugen Ziegler sagte: „Deutschland muss Deutschland bleiben! Gewalttätige Migrantenmobs machen zusammen mit Linksextrem...“"
+  },
+  "handakte_sha256": "fb0fe795b2edebfa2d605287ccca9ead923a2e48c19d53d1862a920df1a3d38c",
+  "profiles": [
+    {
+      "slug": "eugen-ziegler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Ziegler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Ziegler belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-ziegler",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Ziegler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Ziegler belegen."
+      },
+      "fields": {
+        "Name": "Eugen Ziegler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemalis im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "6429967558ca5cebd1aab097ba1107d2e3c04b6164c61959ffbeb27794ff4e60",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

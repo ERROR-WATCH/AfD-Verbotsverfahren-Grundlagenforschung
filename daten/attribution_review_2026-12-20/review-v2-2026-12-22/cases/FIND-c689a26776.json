@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c689a26776",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c689a26776",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72406",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Alte deutsche Tradition. Gestapo und Stasi waren ja auch geheim. 🤡 #Verfassungsschutz",
+    "originaltext_auszug": "Alte deutsche Tradition. Gestapo und Stasi waren ja auch geheim. 🤡 #Verfassungsschutz",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00329-c689a26776",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00329.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c689a26776",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00329.md",
+    "handakte": "72406",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/5/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "aed4bec6dc98d60fb0aee083fb3473ba12769ee7659843c574e19ceba3d7e25c",
+    "proof_block_sha256": "89a55c6a5becf7190b233989d5274e089419b9fc806fee7dc9053b71472b8c92",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00329.md",
+  "proof_excerpt": "Handakte 72406 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/5/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Verharmlosung des Holocaust. Beweisstück „Alte deutsche Tradition. Gestapo und Stasi waren ja auch geheim. 🤡 #Verfassungsschutz\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72406.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72406 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „Alte deutsche Tradition. Gestapo und Stasi waren ja auch geheim. 🤡#Verfassungsschutz\"",
+    "url": "https://afd-verbot.de/beweise/72406",
+    "og:title": "AfD-Akten: Beweis #72406 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „Alte deutsche Tradition. Gestapo und Stasi waren ja auch geheim. 🤡#Verfassungsschutz\""
+  },
+  "handakte_sha256": "474ae4f50de039e55019a8e09cb83e0df8b538f293065fa6b213d973716da3ba",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

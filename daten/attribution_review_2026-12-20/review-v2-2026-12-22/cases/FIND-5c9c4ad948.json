@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5c9c4ad948",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5c9c4ad948",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "64526",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01289-5c9c4ad948",
+    "source_medium": "Artikel, in PI-News",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01289.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5c9c4ad948",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01289.md",
+    "handakte": "64526",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10/3/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3f3f085dc3c6da5f475a11354da7aac02f4367476c754096ffcf35bfd93562fd",
+    "proof_block_sha256": "20612385724e88ffd6c41f265781dc328f2f415c5f46ac1601068ad6f95f9631",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01289.md",
+  "proof_excerpt": "Handakte 64526 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 10/3/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Warum hacken westliche Politiker, westliche Medien [...] regelmäßig auf Ländern wie Rußland, Ungarn und Serbien herum? [...] liegt es vielleicht daran, daß sich diese Länder und ihre Staatslenker gegen die Veralberung der Tradition und sich diese Länder und ihre Staatslenker gegen die Veralberung der Tradition und Geschichte entschieden haben, gegen die ungebremste Einwanderung, gegen Geschichte entschieden haben, gegen die ungebremste Einwanderung, gegen die Transformation ihrer Völker in eine gesichtslose Masse von perfekt durchmaterialisierten die Transformation ihrer Völker in eine gesichtslose Masse von perfekt durchmaterialisierten Konsumfaschisten? Ist es dieser Widerstand, der den 'neuen Westen', Konsumfaschisten? Ist es dieser Widerstand, der den 'neuen Westen', den alten klassisch-liberalen gibt es zu meinem Leidwesen nicht mehr, so den alten klassisch-liberalen gibt es zu meinem Leidwesen nicht mehr, so provoziert?“ Quelle: Artikel, in PI-News",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/64526.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #64526 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Warum hacken westliche Politiker, westliche Medien [...] regelmäßig auf Ländern wie Rußland, ...“",
+    "url": "https://afd-verbot.de/beweise/64526",
+    "og:title": "AfD-Akten: Beweis #64526 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Warum hacken westliche Politiker, westliche Medien [...] regelmäßig auf Ländern wie Rußland, ...“"
+  },
+  "handakte_sha256": "efe2e585f1397a4f740144647263ccd137bac3fd98ed1fb198a778dc4a2a5d0a",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-63d097dedf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans Peter Stauch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-63d097dedf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94044",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01663-63d097dedf",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01663.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-63d097dedf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01663.md",
+    "handakte": "94044",
+    "recovered_actor_label": "Hans Peter Stauch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4c0a7dff291a90bf3551b361e52bbd914b180156936ab5227bc4853853bab60c",
+    "proof_block_sha256": "8dea89532116b8122769b241827757edec98a29043e5da3bd19a54004d202583",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01663.md",
+  "proof_excerpt": "Handakte 94044 In der Sache gegen Hans Peter Stauch wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der große Volksaustausch kommt. Verstärkt strömt fremdes Blut und fremde Kultur im Rahmen der unkontrollierten Massenmigration über viele Länder hinweg, aber auch durch junge Studenten nach Europa – Hauptziel Deutschland. Multikulturelle Volksmischung. Der hellbraune, afroasiatischmitteleuropäische Menschentyp ist das Wunschbild und soll mit der Durchmischung geschaffen werden. Menschen mit niederem bis mittlerem IQ sollen vermutlich als eine willige Arbeiterklasse zur Verfügung stehen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94044.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94044 | Hans Peter Stauch",
+    "description": "Hans Peter Stauch sagte: „Der große Volksaustausch kommt. Verstärkt strömt fremdes Blut und fremde Kultur im Rahmen der ...“",
+    "url": "https://afd-verbot.de/beweise/94044",
+    "og:title": "AfD-Akten: Beweis #94044 | Hans Peter Stauch",
+    "og:description": "Hans Peter Stauch sagte: „Der große Volksaustausch kommt. Verstärkt strömt fremdes Blut und fremde Kultur im Rahmen der ...“"
+  },
+  "handakte_sha256": "4d8163219cf3360b68bc06152e797d6090355fec812669967186a8a88f770ee6",
+  "profiles": [
+    {
+      "slug": "hans-peter-stauch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans Peter Stauch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans Peter Stauch belegen.",
+        "url": "https://afd-verbot.de/personen/hans-peter-stauch",
+        "og:title": "AfD-Verbot: Beweise gegen Hans Peter Stauch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans Peter Stauch belegen."
+      },
+      "fields": {
+        "Name": "Hans Peter Stauch",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca4c60cfe5e329230d443df64cac424527e43930d05a7ab1c65d636490bfb40d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

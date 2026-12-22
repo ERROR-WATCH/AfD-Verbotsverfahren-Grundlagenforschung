@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d8f808a274",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d8f808a274",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40808",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02478-d8f808a274",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02478.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d8f808a274",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02478.md",
+    "handakte": "40808",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f21081aa6213f84cf365cc2f48c96daec96348476b39d2815ec25a9272d29c3a",
+    "proof_block_sha256": "4b5867aeec4292c1adcca1aa13ac7d254f7c6dc573a3cbb624fa609edb667876",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02478.md",
+  "proof_excerpt": "Handakte 40808 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Wer in diesem Land von Umvolkung spricht, gerät ins Visier des Verfassungsschutzes, und wer Zuwanderung bis zum Volkstod fordert, der darf den Verfassungsschutz beaufsichtigen. Da muss man sich nicht wundern, dass hier auch im Bereich der Vielehe und des Kinderkopftuchs keine vernünftigen Entscheidungen von Ihnen zu erwarten sind.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40808.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40808 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Wer in diesem Land von Umvolkung spricht, gerät ins Visier des Verfassungsschutzes, und wer Zuwa...“",
+    "url": "https://afd-verbot.de/beweise/40808",
+    "og:title": "AfD-Akten: Beweis #40808 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Wer in diesem Land von Umvolkung spricht, gerät ins Visier des Verfassungsschutzes, und wer Zuwa...“"
+  },
+  "handakte_sha256": "ddab2d7fdc605bc6a44e731e0ca161f68b5192b13fe339c3e175b71c765a0a35",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

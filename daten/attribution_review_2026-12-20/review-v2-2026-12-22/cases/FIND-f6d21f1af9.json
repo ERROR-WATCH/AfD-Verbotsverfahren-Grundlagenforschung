@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f6d21f1af9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f6d21f1af9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20639",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00662-f6d21f1af9",
+    "source_medium": "Rede beim Politischen Aschermittwoch",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00662.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f6d21f1af9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00662.md",
+    "handakte": "20639",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "152797fe5d6a2638e1f0afadb72fd22cf204ab96ed0c81cddcc69506bc79f525",
+    "proof_block_sha256": "04bd08a412980c6e03e6e5b059e3496a80d76e42138c1d9cc68e797fc77a5fad",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00662.md",
+  "proof_excerpt": "Handakte 20639 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Mut und Glück auf, Deutschland. Mut und Glück auf, du Land der Bayern. Setze ein Zeichen für die Beendigung der Herrschaft des Unrechts, setze ein Zeichen an den Iden des März, setzt das Erwachen in Gange, be­freit das Land!“ Quelle: Rede beim Politischen Aschermittwoch",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20639.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20639 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Mut und Glück auf, Deutschland. Mut und Glück auf, du Land der Bayern. Setze ein Zeichen für d...“",
+    "url": "https://afd-verbot.de/beweise/20639",
+    "og:title": "AfD-Akten: Beweis #20639 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Mut und Glück auf, Deutschland. Mut und Glück auf, du Land der Bayern. Setze ein Zeichen für d...“"
+  },
+  "handakte_sha256": "b96f5323c163a636897eb5900903e85fd7205b79f0a367a0efee5c672e223b3c",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-bc2df4579b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 68",
+    "finding_id": "FIND-bc2df4579b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79868",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01384-bc2df4579b",
+    "source_medium": "OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 68",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01384.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01384.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "995bbf2d57b9719575f837385448d556fff2fd298608a3db3c53ab56fa57ed9f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=482",
+      "catalog_page": 482,
+      "catalog_row_sha256": "0cbfb5a777d533f5ac4287f9366b853e3ea64bd816b155e3c80f06a6449a426d",
+      "catalog_quote_sha256": "995bbf2d57b9719575f837385448d556fff2fd298608a3db3c53ab56fa57ed9f",
+      "proof_url": "https://afd-verbot.de/beweise/79868",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bc2df4579b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01384.md",
+    "handakte": "79868",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "55e7c62fd37e44e64f85c23c2f880d1d6415e46a8d8ee2b54c6772588726c9a1",
+    "proof_block_sha256": "1507f8f4d29c9212d8f339ef5b26f0e813d329e0c78f61092d845665d99d395a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01384.md",
+  "proof_excerpt": "Handakte 79868 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Passdeutsche Fußballnationalmannschaft“ Quelle: OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 68",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79868.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79868 | Christina Baum",
+    "description": "Christina Baum sagte: „Passdeutsche Fußballnationalmannschaft“",
+    "url": "https://afd-verbot.de/beweise/79868",
+    "og:title": "AfD-Akten: Beweis #79868 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Passdeutsche Fußballnationalmannschaft“"
+  },
+  "handakte_sha256": "944d8191728ff21ee0ded0579aa3de105c6007921f87407b8710e6d629ed7ef9",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 143,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 52,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0143.txt",
+      "image_path": null,
+      "text_sha256": "4e891fd2e5946fc3f43327e12696661db4980fd7402b7bfbde1eaeb7cdce7fa6",
+      "image_sha256": "19cd3b7f7bb9dd3a8c7ea1c0a786eb6330873a2cd63c21c886111aba7f730a60",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 97.3,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

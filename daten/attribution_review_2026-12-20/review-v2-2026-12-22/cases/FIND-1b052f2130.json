@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-1b052f2130",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1b052f2130",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15927",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02042-1b052f2130",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02042.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02042.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "c0721fe7ceae1f05b146fcd210edc6bd281c478fa7fe3f06bd36d60fbcf701f0",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=286",
+      "catalog_page": 286,
+      "catalog_row_sha256": "efbde85b14403767d0cb914e48a7e24d599793f32da92116ac4e4a84c9a2aa1d",
+      "catalog_quote_sha256": "c0721fe7ceae1f05b146fcd210edc6bd281c478fa7fe3f06bd36d60fbcf701f0",
+      "proof_url": "https://afd-verbot.de/beweise/15927",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1b052f2130",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02042.md",
+    "handakte": "15927",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "6f70e77a29fd9f13a27e7442ac350aa6e76e5311dcc76dffa6bb5e18c19c6443",
+    "proof_block_sha256": "cbff1f5acf1ae822d474787fcbf19f5660f5f03ff120eaebf85336f67e00acde",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02042.md",
+  "proof_excerpt": "Handakte 15927 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Macht Deutschland wieder großartig - diesen Satz werden wir von einem der hier schon länger Herumsitzenden niemals hören [...]. Sie möchten nicht, dass Deutschland großartig ist. Sie alle möchten, dass Deutschland über kurz oder lang von der Landkarte verschwindet und aufgeht in einer sozialistisch geprägten Union europäischen Räterepublik, zentral geführt, aller kulturellen und wirtschaftlichen Unterschiede, aller Vielfältigkeit und aller Verschiedenartigkeit beraubt. Die einzige im Bundestag vertretende Partei, die sich die Erhaltung und Bewahrung des Nationalstaates Deutschland, unseres Vaterlandes, auf die Fahne geschrieben hat, die die Interessen des deutschen Volkes ohne Wenn und Aber vertritt, ist die Alternative für Deutschland.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15927.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15927 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Macht Deutschland wieder großartig - diesen Satz werden wir von einem der hier schon länger Her...“",
+    "url": "https://afd-verbot.de/beweise/15927",
+    "og:title": "AfD-Akten: Beweis #15927 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Macht Deutschland wieder großartig - diesen Satz werden wir von einem der hier schon länger Her...“"
+  },
+  "handakte_sha256": "4850b7f3f6a87bd85e546bf9a5a3a5653daeb53356f11a0217de5868ac337d2b",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

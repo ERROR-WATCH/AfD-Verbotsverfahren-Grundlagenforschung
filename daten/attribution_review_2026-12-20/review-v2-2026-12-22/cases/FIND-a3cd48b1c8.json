@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a3cd48b1c8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andy Schöngarth",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a3cd48b1c8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69407",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00052-a3cd48b1c8",
+    "source_medium": "Website: Mannsichten",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00052.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00052.md",
+      "local_preamble_categories": "Sexismus, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "df19200b70cd7a967efd871f0b750d3c69852c88f311851b482ad9ae3d894b8e",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=7",
+      "catalog_page": 7,
+      "catalog_row_sha256": "64051c55005eb10f2ac08e78da8e1695086295baa9bd06d2e3626c2c5c575c1c",
+      "catalog_quote_sha256": "df19200b70cd7a967efd871f0b750d3c69852c88f311851b482ad9ae3d894b8e",
+      "proof_url": "https://afd-verbot.de/beweise/69407",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a3cd48b1c8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00052.md",
+    "handakte": "69407",
+    "recovered_actor_label": "Andy Schöngarth",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ab3a6e70057ce4ee8387f9e0b95814b405791e446f4bfda7ec811d89c681f43b",
+    "proof_block_sha256": "25e1ab119651de63fcc88303495440ead20e9b4c43cc43b941f3104b1dcec95a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00052.md",
+  "proof_excerpt": "Handakte 69407 In der Sache gegen Andy Schöngarth wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Verachtung von Andersdenkenden. Beweisstück „Hoffentlich wird Dich mal ein Schwarzer so richtig drannehmen, ohne dass du das möchtest. Dann wirst du vielleicht normal im Hirn.“ Quelle: Website: Mannsichten Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69407.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69407 | Andy Schöngarth",
+    "description": "Andy Schöngarth sagte: „Hoffentlich wird Dich mal ein Schwarzer so richtig drannehmen, ohne dass du das möchtest. Dann w...“",
+    "url": "https://afd-verbot.de/beweise/69407",
+    "og:title": "AfD-Akten: Beweis #69407 | Andy Schöngarth",
+    "og:description": "Andy Schöngarth sagte: „Hoffentlich wird Dich mal ein Schwarzer so richtig drannehmen, ohne dass du das möchtest. Dann w...“"
+  },
+  "handakte_sha256": "4174b30fed639d9d54d371a4ba8f7dd5851c1e55f60e8af0717408a15466b502",
+  "profiles": [
+    {
+      "slug": "andy-schoengarth",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andy Schöngarth",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andy Schöngarth belegen.",
+        "url": "https://afd-verbot.de/personen/andy-schoengarth",
+        "og:title": "AfD-Verbot: Beweise gegen Andy Schöngarth",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andy Schöngarth belegen."
+      },
+      "fields": {
+        "Name": "Andy Schöngarth",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bd91bad88d4b34fd57a9dbfeb00f5c4b1b86a8bf68cb7014bcadcff899759092",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

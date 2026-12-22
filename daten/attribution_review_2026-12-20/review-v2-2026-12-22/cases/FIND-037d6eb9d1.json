@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-037d6eb9d1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Prophet",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-037d6eb9d1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61027",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust, Billigen der NS- Verbrechen, Bekenntnis zum Nationalsozialismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00062-037d6eb9d1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00062.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust, Billigen der NS- Verbrechen, Bekenntnis zum Nationalsozialismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-037d6eb9d1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00062.md",
+    "handakte": "61027",
+    "recovered_actor_label": "Jörg Prophet",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "14.02.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5c5edce35bd47d6817b2295fc1d733ac0ba2051d770f079c585f0ddd5505dffc",
+    "proof_block_sha256": "370dcfb91f7512fd38a44f249c9010da7fcd584e4897af2671eab5a64f8b4b4b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00062.md",
+  "proof_excerpt": "Handakte 61027 In der Sache gegen Jörg Prophet wird in diesem Zusammenhang der Verdacht erhoben, am/im 14.02.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust, Billigen der NS- Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „Dem Sozialisten ist es der Tag der Befreiung, dem Staatsbürger ist es zunächst der Tag der bedingungslosen Kapitulation.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61027.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61027 | Jörg Prophet",
+    "description": "Jörg Prophet sagte: „Dem Sozialisten ist es der Tag der Befreiung, dem Staatsbürger ist es zunächst der Tag der bedi...“",
+    "url": "https://afd-verbot.de/beweise/61027",
+    "og:title": "AfD-Akten: Beweis #61027 | Jörg Prophet",
+    "og:description": "Jörg Prophet sagte: „Dem Sozialisten ist es der Tag der Befreiung, dem Staatsbürger ist es zunächst der Tag der bedi...“"
+  },
+  "handakte_sha256": "bb12b1f7049488a00772d5b912104d2dd68df140db4b3e4217c2e2b862027c9c",
+  "profiles": [
+    {
+      "slug": "joerg-prophet",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Prophet",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Prophet belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-prophet",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Prophet",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Prophet belegen."
+      },
+      "fields": {
+        "Name": "Jörg Prophet",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "992b5d0ad38a7ac490c17f248ec4365961a5acb559d74a7509cc1dfdda97cabc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

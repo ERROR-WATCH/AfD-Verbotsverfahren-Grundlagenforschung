@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-5460b64715",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5460b64715",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18501",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00673-5460b64715",
+    "source_medium": "Belegsammlung 1 Bl. 4415, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00673.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5460b64715",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00673.md",
+    "handakte": "18501",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd5aeb5b894ba902b3af10521f54a2587b867aacadea6b6870a9bb85647779a8",
+    "proof_block_sha256": "1e2133804c40cb25e6eaa1abe7793024665f7032286c251a88807319f8fc8906",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00673.md",
+  "proof_excerpt": "Handakte 18501 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Ich habe mehr Respekt vor der russischen Nationalmannschaft, die noch eine echte Nationalmannschaft ist. Mehr Respekt als vor dieser bunt zusammengewürfelten Söldnertruppe der Deutschland-AG. [...] Es ist mittlerweile so weit gekommen, dass auch der Fußball zu einem abgehobenen Stelldichein internationaler Vagabunden verkommen ist.“ Quelle: Belegsammlung 1 Bl. 4415, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18501.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18501 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Ich habe mehr Respekt vor der russischen Nationalmannschaft, die noch eine echte Nationalmannscha...“",
+    "url": "https://afd-verbot.de/beweise/18501",
+    "og:title": "AfD-Akten: Beweis #18501 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Ich habe mehr Respekt vor der russischen Nationalmannschaft, die noch eine echte Nationalmannscha...“"
+  },
+  "handakte_sha256": "862e95e2444c0147e03ff1a48a3e04dd7caf62d30780aae5dee4cbd2a7b555da",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 96.43,
+      "matched_text": "e mehr Respekt vor der russischen Nationalmannschaft, die noch eine echte Nationalmannschaft ist. Mehr Respekt als vor dieser bunt zusammengewürfelten Söldnertruppe der Deutschland-AG.\n\n\n643\n[...] Es ist mittlerweile so weit gekommen, dass auch der Fußball zu einer ... zu einem abgehobenen Stelldichein internationaler Vagabunden verkommen",
+      "context": "en und sieht im Falle der Zuwanderung das Land in Gefahr.\n\n\n638\nIn einer Rede am 30. Juni 2019 wiederholte und präzisierte er seine Auffassung, dass er deutsche Staatsangehörige mit Migrationshintergrund nicht als vollwertige Mitglieder des deutschen Volkes sieht, und trennt erneut zwischen den Begriffen der Bevölkerung und dem Volk:\n\n\n639\n„Und ich rede bewusst in dem Kontext von Bevölkerung und nicht vom Volk. Die Zahl der Migranten im Land nimmt gegenüber der angestammten deutschen Bevölkerung nicht nur durch zugewanderte, sondern auch durch Geburten drastisch zu. Von den rund 782.000 Kindern haben etwa 607.000 der Neugeborenen deutsche Mütter, das ist ein kleines Plus von 3 Prozent. Was heißt das aber? Zu beachten ist, hier fallen - das muss man auch dazu sagen - da fallen ja auch statistisch alle darunter, die eine deutsche Staatsangehörigkeit haben, ja, also auch Eingebürgerte mit Migrationshintergrund.“ (Belegsammlung II Bl. 1780, 1786)\n\n\n640\nEin völkisches Verständnis kommt auch in der Kyffhäuserrede Tillschneiders im Jahr 2018 zum Ausdruck:\n\n\n641\n„Liebe Kameraden, als wir zusammensaßen, um das heutige Flügeltreffen vorzubereiten, kam die Idee auf, man müsse für die Fußballfans unter uns eine Leinwand besorgen. Ich hatte dafür kein Verständnis und war strikt dagegen. Wer unter uns will sich denn dieses Mannschaft-gewordene Elend der Merkel-Republik anschauen? [...] Eine Mannschaft, zu der Türken mit deutschem Pass gehören, die Erdogan huldigen, die nach Mekka pilgerten und die sich weigern, auch nur die dritte Strophe unserer Nationalhymne zu singen - von der ersten rede ich gar nicht - eine solche Mannschaft, liebe Freunde, ist keine Nationalmannschaft, sondern ein gescheitertes Integrationsprojekt.\n\n\n642\nUnd deshalb... und deshalb sage ich ganz ehrlich: Ich habe mehr Respekt vor der russischen Nationalmannschaft, die noch eine echte Nationalmannschaft ist. Mehr Respekt als vor dieser bunt zusammengewürfelten Söldnertruppe der Deutschland-AG.\n\n\n643\n[...] Es ist mittlerweile so weit gekommen, dass auch der Fußball zu einer ... zu einem abgehobenen Stelldichein internationaler Vagabunden verkommen ist.“ (Belegsammlung I Bl. 4415, 23. Juni 2018)\n\n\n644\nEr schloss sich zudem in einem Facebook-Eintrag vom 21. September 2018 ausdrücklich dem ethnokulturellen Konzept der „Identitären Bewegung Deutschlands“ an und bekundete, die Klägerin setze sich dafür ein, das deutsche Volk als „ethnokulturelle Einheit“ zu erhalten.\n\n\n645\n„Immer wieder taucht in Erklärungen der Verfassungsschutzämter zur Identitären Bewegung der Begriff ‚Ethnopluralismus‘ auf. ‚Ethnopluralismus‘ bezeichnet den Umstand, daß die Menschheit in Völker gegliedert ist, und verbindet damit die Wertung, daß diese Völker mit ihrer je eigenen Kultur erhaltenswert sind - eine in höchsten Maß vernünftige, wirklichkeitsbezogene Ansicht. Nichts anderes ist auch das Leitmotiv des AfD-Programms. [...] [W]ir setzen wir uns auf allen Gebieten dafür ein, die ethnokulturelle Einheit, die sich deutsches Volk nennt, zu erhalten.“ (Gutachten I, S. 220)\n\n\n646\n„Wenn wir angesichts dieses Szenarios von einer Zusammenarbeit mit der IB vorerst Abstand nehmen, erfüllen wir damit nicht das Kalkül des Verfassungsschutzes, wir durchkreuzen es. ‚Projekthygiene‘ hat Götz Kubitschek es einmal genannt. Wir lösen eine Verbindung, die der IB nichts nützt, uns aber schadet. Trotz einer strukturellen Entflechtung halten wir aber selbstverständlich an allem fest, wofür wir stehen und wofür auch die IB steht.“ (Belegsammlung I Bl. 3040 f., 21. September 2018)\n\n\n647\nDas von der Identitären Bewegung verfolgte Konzept der „ethnokulturellen Identität“ stellt nach Auffassung mehrerer Gerichte einen Verstoß gegen die Menschenwürde dar.\n\n\n648\nvgl. VG Ansbach, Urteil vom 25. April 2019 - AN 16 K 17.01038 -, juris Rn. 39 ff.; VG München, Beschluss vom 27. Juli 2017 - M 22 E 17.1861 -, juris Rn. 63 ff.; OVG Berlin-Brandenburg, Beschluss vom 28. Novem",
+      "dossier_pinpoint": "Belegsammlung 1 Bl. 4415, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

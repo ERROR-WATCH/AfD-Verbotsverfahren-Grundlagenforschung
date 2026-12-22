@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-881be43766",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Reichardt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 354",
+    "finding_id": "FIND-881be43766",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23125",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00981-881be43766",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 354",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00981.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-881be43766",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00981.md",
+    "handakte": "23125",
+    "recovered_actor_label": "Martin Reichardt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b80758325cfa8411845265b860cc4b3eee127e5eff5bafe6f4e3f7b3bf0ea701",
+    "proof_block_sha256": "e0a662fe0f526b45fe9736474c367b626ac23b05c04b81f13981d88f710cf35c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00981.md",
+  "proof_excerpt": "Handakte 23125 In der Sache gegen Martin Reichardt wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Die linke Utopie des friedlichen Multikulturistan wurde schon 2015 in Köln vergewaltigt! In Berlin hat sie #Silvester2022 gebrannt! Immer waren die Haupttäter importierte Kriminelle!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 354",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23125.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23125 | Martin Reichardt",
+    "description": "Martin Reichardt sagte: „Die linke Utopie des friedlichen Multikulturistan wurde schon 2015 in Köln vergewaltigt! In Berl...“",
+    "url": "https://afd-verbot.de/beweise/23125",
+    "og:title": "AfD-Akten: Beweis #23125 | Martin Reichardt",
+    "og:description": "Martin Reichardt sagte: „Die linke Utopie des friedlichen Multikulturistan wurde schon 2015 in Köln vergewaltigt! In Berl...“"
+  },
+  "handakte_sha256": "bcdfcf6316d57a475ba66c16c2536c705fe713cde7d8fbd25ba3eb8f0aa3d923",
+  "profiles": [
+    {
+      "slug": "martin-reichardt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen.",
+        "url": "https://afd-verbot.de/personen/martin-reichardt",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Reichardt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Reichardt belegen."
+      },
+      "fields": {
+        "Name": "Martin Reichardt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3448a9e134c147359f62334b85f85ba48f99ae55bb95c1a4cedae7ccd03c985e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 354,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 63,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0354.txt",
+      "image_path": null,
+      "text_sha256": "399335ab7d3e2012a9113738b31a88b398bcb2d1e73e974777c1789f24be277c",
+      "image_sha256": "3d079d07b8f8a9bfa60aeb03da561478c86a5bdf84cba79691306c962bee6846",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

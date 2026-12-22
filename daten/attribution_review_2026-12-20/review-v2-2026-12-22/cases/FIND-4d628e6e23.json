@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4d628e6e23",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enxhi Seli-Zacharias",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4d628e6e23",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88273",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03526-4d628e6e23",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03526.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4d628e6e23",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03526.md",
+    "handakte": "88273",
+    "recovered_actor_label": "Enxhi Seli-Zacharias",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.12.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "92d322c0887b61b9bfed6442cda51573bde579a39e017f8984081ff5f5f679ef",
+    "proof_block_sha256": "9aae17758c20950a7e90fee58c183d21d976ca15970715d2bd95410df84289d1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03526.md",
+  "proof_excerpt": "Handakte 88273 In der Sache gegen Enxhi Seli-Zacharias wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.12.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „#Massenmigration bringt keine 'Bereicherung', sondern unvorstellbare #Kosten. Dahinter steckt eine skrupellose #Asylindustrie, die sich mit #Steuergeld die Taschen vollstopft. Und die Verantwortlichen kriegen den Hals nicht voll!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88273.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88273 | Enxhi Seli-Zacharias",
+    "description": "Enxhi Seli-Zacharias sagte: „#Massenmigration bringt keine 'Bereicherung', sondern unvorstellbare #Kosten. Dahinter steckt ein...“",
+    "url": "https://afd-verbot.de/beweise/88273",
+    "og:title": "AfD-Akten: Beweis #88273 | Enxhi Seli-Zacharias",
+    "og:description": "Enxhi Seli-Zacharias sagte: „#Massenmigration bringt keine 'Bereicherung', sondern unvorstellbare #Kosten. Dahinter steckt ein...“"
+  },
+  "handakte_sha256": "29c0d75a29326f47f635f254b10afc0c496b51d169892c7e13719c6a404bd00c",
+  "profiles": [
+    {
+      "slug": "enxhi-seli-zacharias",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen.",
+        "url": "https://afd-verbot.de/personen/enxhi-seli-zacharias",
+        "og:title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen."
+      },
+      "fields": {
+        "Name": "Enxhi Seli-Zacharias",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "32af5c2769024614240443911843611017a9d624ccbaf1736a8d0f6986b920fe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

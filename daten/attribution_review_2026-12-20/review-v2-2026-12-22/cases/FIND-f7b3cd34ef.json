@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f7b3cd34ef",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Athanasios Robert Lambrou",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f7b3cd34ef",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88392",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03578-f7b3cd34ef",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03578.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f7b3cd34ef",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03578.md",
+    "handakte": "88392",
+    "recovered_actor_label": "Athanasios Robert Lambrou",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.12.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8ce7f2e26b262c7c3b477317477d5fbaba617d12d17e2a1d2bbe9870de4d7ad5",
+    "proof_block_sha256": "73028ab0f621c06dcf5ac4810e765312abeb3cd876ab8254208b8aec7930c88c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03578.md",
+  "proof_excerpt": "Handakte 88392 In der Sache gegen Athanasios Robert Lambrou wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.12.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „ALLTAGSISLAMISIERUNG IM SUPERMARKT – Heute Morgen an einer Supermarktkasse in Wiesbaden. Wer meint, es handele sich hier ‘lediglich‘ um ein Kopftuch in Kombination mit einem Mundschutz sollte genauer hinschauen. Es ist kein Mundschutz, sondern ein Nikab. Der schwarze Stoff ist nämlich auch auf der Stirn sichtbar. [...] Mir wurde gesagt, dass man religiöse Kleidung beim Kassenpersonal ablehnen und sich sofort um die Sache kümmern würde. Das bezog sich übrigens auch auf das Kopftuch. Die Kleidung dieser Kassiererin sei der Marktleitung bis eben nicht bekannt gewesen. Immerhin, eine gute Reaktion des Verantwortlichen am Telefon. Die Bürger sollten aber halt nicht nur diese Kasse meiden, sondern sie müssen sich vor allem in vernünftiger Form bei der Marktleitung melden. Das hatte anscheinend leider noch niemand getan. Wenn die Bürger sich nicht zu Wort melden, werden halt von Anhängern des politischen Islams im deutschen Alltag einfach Fakten geschaffen und Grenzen scheibchenweise versetzt.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88392.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88392 | Athanasios Robert Lambrou",
+    "description": "Athanasios Robert Lambrou sagte: „ALLTAGSISLAMISIERUNG IM SUPERMARKT – Heute Morgen an einer Supermarktkasse in Wiesbaden. Wer me...“",
+    "url": "https://afd-verbot.de/beweise/88392",
+    "og:title": "AfD-Akten: Beweis #88392 | Athanasios Robert Lambrou",
+    "og:description": "Athanasios Robert Lambrou sagte: „ALLTAGSISLAMISIERUNG IM SUPERMARKT – Heute Morgen an einer Supermarktkasse in Wiesbaden. Wer me...“"
+  },
+  "handakte_sha256": "3dc44295266951319dedd6468b87ce0caf8f7cdbfe598361005a9c5733804a14",
+  "profiles": [
+    {
+      "slug": "athanasios-robert-lambrou",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Athanasios Robert Lambrou",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Athanasios Robert Lambrou belegen.",
+        "url": "https://afd-verbot.de/personen/athanasios-robert-lambrou",
+        "og:title": "AfD-Verbot: Beweise gegen Athanasios Robert Lambrou",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Athanasios Robert Lambrou belegen."
+      },
+      "fields": {
+        "Name": "Athanasios Robert Lambrou",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f237225f8133875a21751d25f1ded530d105e9f8c1057db69e0a596ed98da6b3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

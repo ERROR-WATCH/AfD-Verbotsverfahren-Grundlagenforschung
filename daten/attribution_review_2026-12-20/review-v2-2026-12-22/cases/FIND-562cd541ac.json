@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-562cd541ac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hannes Gnauck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-562cd541ac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "66306",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02492-562cd541ac",
+    "source_medium": "Rede auf Parteitag, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02492.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-562cd541ac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02492.md",
+    "handakte": "66306",
+    "recovered_actor_label": "Hannes Gnauck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c5cd766af1b8caf68c23b54200a29f28d7c05d64eb89e6ecddbb5f0527766506",
+    "proof_block_sha256": "315da3dde32e70a337e42f0b4183c4676de3507e3a4c8f62e5a08219d330a12f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02492.md",
+  "proof_excerpt": "Handakte 66306 In der Sache gegen Hannes Gnauck wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Die SPD ist eben zu den falschen Menschen sozial, nämlich zu irgendwelchen illegalen Migranten, die hier ins Land kommen.“ Quelle: Rede auf Parteitag, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/66306.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #66306 | Hannes Gnauck",
+    "description": "Hannes Gnauck sagte: „Die SPD ist eben zu den falschen Menschen sozial, nämlich zu irgendwelchen illegalen Migranten, ...“",
+    "url": "https://afd-verbot.de/beweise/66306",
+    "og:title": "AfD-Akten: Beweis #66306 | Hannes Gnauck",
+    "og:description": "Hannes Gnauck sagte: „Die SPD ist eben zu den falschen Menschen sozial, nämlich zu irgendwelchen illegalen Migranten, ...“"
+  },
+  "handakte_sha256": "fbd57529783135a7e58740340eb70b6111d3600844bc6048700e5352caba9b7d",
+  "profiles": [
+    {
+      "slug": "hannes-gnauck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hannes Gnauck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hannes Gnauck belegen.",
+        "url": "https://afd-verbot.de/personen/hannes-gnauck",
+        "og:title": "AfD-Verbot: Beweise gegen Hannes Gnauck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hannes Gnauck belegen."
+      },
+      "fields": {
+        "Name": "Hannes Gnauck",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e3e5163e5b6070a1929eaf14c7678834af706f378be3c3869ada44cf36e76302",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

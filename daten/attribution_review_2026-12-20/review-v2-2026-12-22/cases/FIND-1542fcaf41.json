@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1542fcaf41",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1542fcaf41",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30656",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01580-1542fcaf41",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01580.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1542fcaf41",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01580.md",
+    "handakte": "30656",
+    "recovered_actor_label": "Schleswig-Holstein Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2022",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f2001316abbb5d04a4a2210b1b73567e220b03c73b626ed7ee2b5c991469db84",
+    "proof_block_sha256": "15be76c0b86f8e83cec07801256c7f9baabfc37be06c22922540e174f5f2a233",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01580.md",
+  "proof_excerpt": "Handakte 30656 In der Sache gegen Schleswig-Holstein Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir werden das schleichende Aussterben der deutschen Bevölkerung nicht altpolitisch beschönigen, sondern es als das bezeichnen, was es ist.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30656.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30656 | Schleswig-Holstein Landesvorstand",
+    "description": "Schleswig-Holstein Landesvorstand sagte: „Wir werden das schleichende Aussterben der deutschen Bevölkerung nicht altpolitisch beschönigen...“",
+    "url": "https://afd-verbot.de/beweise/30656",
+    "og:title": "AfD-Akten: Beweis #30656 | Schleswig-Holstein Landesvorstand",
+    "og:description": "Schleswig-Holstein Landesvorstand sagte: „Wir werden das schleichende Aussterben der deutschen Bevölkerung nicht altpolitisch beschönigen...“"
+  },
+  "handakte_sha256": "5eff82efe6b4dbce47d354ff8706867e5dfeac9e231a4ab35f36520beef49e04",
+  "profiles": [
+    {
+      "slug": "schleswig-holstein-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/schleswig-holstein-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Schleswig-Holstein Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "157a328e26c2ea69d5b8ae9f1497618236700e06b7b3d8a35fab1458ffb9a718",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

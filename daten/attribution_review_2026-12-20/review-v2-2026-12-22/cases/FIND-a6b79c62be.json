@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a6b79c62be",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Kay-Uwe Ziegler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a6b79c62be",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40707",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00101-a6b79c62be",
+    "source_medium": "Rede, Artikel auf Spiegel.de vom 21.11.2020",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00101.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a6b79c62be",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00101.md",
+    "handakte": "40707",
+    "recovered_actor_label": "Kay-Uwe Ziegler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2983eff2853210c2d8a6cbce0ac79f1d12ff4ed1de492e60af96df25d53e06a4",
+    "proof_block_sha256": "b687c8222a7d17d39d101fce93fb99bbbdc39a1c6d535b8ba4c2bf915c7c2463",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00101.md",
+  "proof_excerpt": "Handakte 40707 In der Sache gegen Kay-Uwe Ziegler wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „Alles für Deutschland!“ Quelle: Rede, Artikel auf Spiegel.de vom 21.11.2020 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40707.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40707 | Kay-Uwe Ziegler",
+    "description": "Kay-Uwe Ziegler sagte: „Alles für Deutschland!“",
+    "url": "https://afd-verbot.de/beweise/40707",
+    "og:title": "AfD-Akten: Beweis #40707 | Kay-Uwe Ziegler",
+    "og:description": "Kay-Uwe Ziegler sagte: „Alles für Deutschland!“"
+  },
+  "handakte_sha256": "ec1332b33db70e7c4aa7834165416a945d8a2e1e66e14c85955079507de97440",
+  "profiles": [
+    {
+      "slug": "kay-uwe-ziegler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Kay-Uwe Ziegler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay-Uwe Ziegler belegen.",
+        "url": "https://afd-verbot.de/personen/kay-uwe-ziegler",
+        "og:title": "AfD-Verbot: Beweise gegen Kay-Uwe Ziegler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Kay-Uwe Ziegler belegen."
+      },
+      "fields": {
+        "Name": "Kay-Uwe Ziegler",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4b8299372bbcb283e8c60217557364457702cffeaa0d0179639b92a0dc4f73be",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

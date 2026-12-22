@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-579697cd7a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tomasz Froelich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-579697cd7a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76497",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01128-579697cd7a",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01128.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-579697cd7a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01128.md",
+    "handakte": "76497",
+    "recovered_actor_label": "Tomasz Froelich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/13/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ea1caeeca7d47902e1dd26c26547f3c91a273751628e102488d1ca4739abbe49",
+    "proof_block_sha256": "c1f2024939d4d2093cfb0c47efbeb6a42d4a5dab0f7bf7c7d28bab4c9560e27a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01128.md",
+  "proof_excerpt": "Handakte 76497 In der Sache gegen Tomasz Froelich wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/13/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen. Beweisstück „Das BRD-Sprachregime mag keine Begriffe, die an die Existenz von Abstammungsdeutschen erinnern. Nicht sonderlich überraschend, aber wieder symptomatisch für einen ethnozidal-antideutsch ausgearteten Verfassungspluralismus. “ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76497.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76497 | Tomasz Froelich",
+    "description": "Tomasz Froelich sagte: „Das BRD-Sprachregime mag keine Begriffe, die an die Existenz von Abstammungsdeutschen erinnern. N...“",
+    "url": "https://afd-verbot.de/beweise/76497",
+    "og:title": "AfD-Akten: Beweis #76497 | Tomasz Froelich",
+    "og:description": "Tomasz Froelich sagte: „Das BRD-Sprachregime mag keine Begriffe, die an die Existenz von Abstammungsdeutschen erinnern. N...“"
+  },
+  "handakte_sha256": "5fe61aaf598626688e1a82f919272442386bb4798a29fac517829c218f9b7a0e",
+  "profiles": [
+    {
+      "slug": "tomasz-froelich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tomasz Froelich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tomasz Froelich belegen.",
+        "url": "https://afd-verbot.de/personen/tomasz-froelich",
+        "og:title": "AfD-Verbot: Beweise gegen Tomasz Froelich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tomasz Froelich belegen."
+      },
+      "fields": {
+        "Name": "Tomasz Froelich",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f93d35204370679a231e6ae0e1e3b2a1e2e4047e26eba1e0b0874239247850ba",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 966,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 67,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0966.txt",
+      "image_path": null,
+      "text_sha256": "a39924bbd6ed1bd14efbd96aeb8c6fa4ede158a74a03147ec9f81714c4731ee1",
+      "image_sha256": "6f4fe21b444fe2216c3245e0e89a76ea2445d971b72a8b3e0dbd3c644561a617",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 100.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 965,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 66,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0965.txt",
+      "image_path": null,
+      "text_sha256": "975a2bda67b245b48b3c0ec07a2ac355b7f3da6b71c2a1ddcaa1fa7379916592",
+      "image_sha256": "da5033d5a0723ce64e9f8c0ceeaa8a3906289af968e67f8fcc990ff4606333ba",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-e1f04137ee",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 135",
+    "finding_id": "FIND-e1f04137ee",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85883",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00465-e1f04137ee",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 135",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00465.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e1f04137ee",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00465.md",
+    "handakte": "85883",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.07.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "2dd59ece150649a73bab3fe204c860e8abe53cfa7b7ad6b106dd8fa447e34e30",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00465.md",
+  "proof_excerpt": "Handakte 85883 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.07.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück Kommentierte eine Schlagzeile, 'Österreicher singen: Deutschland den Deutschen, Ausländer raus' mit: „Österreicher sind auch Deutsche. Aber das wissen nicht-Deutsche und erst recht nicht-Europäer wie sie ja offenbar nicht.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 135",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85883.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85883 | Fabian Küble",
+    "description": "Fabian Küble sagte: Kommentierte eine Schlagzeile, 'Österreicher singen: Deutschland den Deutschen, Ausländer raus' mi...“",
+    "url": "https://afd-verbot.de/beweise/85883",
+    "og:title": "AfD-Akten: Beweis #85883 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: Kommentierte eine Schlagzeile, 'Österreicher singen: Deutschland den Deutschen, Ausländer raus' mi...“"
+  },
+  "handakte_sha256": "899200b6b5d9b4ba47d442af0d3467a2c49eff87cf543c44126be8240626fc18",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 135,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 44,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0135.txt",
+      "image_path": null,
+      "text_sha256": "e8821883abd943330b94ea8da9fd6eca3d24118de7d8bc266e837cf5643b5e60",
+      "image_sha256": "4535fba11bdca26d66ee9752913274a1033026240b062168fc934048d1662bd5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

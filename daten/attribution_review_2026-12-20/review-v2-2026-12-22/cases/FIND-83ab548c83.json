@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-83ab548c83",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Rinck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-83ab548c83",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33477",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03609-83ab548c83",
+    "source_medium": "Links anzeigen",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03609.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03609.md",
+      "local_preamble_categories": "Demokratiefeindlichkeit",
+      "local_proof_sha256": "a68509ff09e8a11106e9cbf23678bdd5e9a878bfe4b2602136d227a170e09222",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=563",
+      "catalog_page": 563,
+      "catalog_row_sha256": "f5e920ea6f7f4ed74d62164f5dc8c7297812c4dae90f2ab8aece453dfcfac26d",
+      "catalog_quote_sha256": "a68509ff09e8a11106e9cbf23678bdd5e9a878bfe4b2602136d227a170e09222",
+      "proof_url": "https://afd-verbot.de/beweise/33477",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-83ab548c83",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03609.md",
+    "handakte": "33477",
+    "recovered_actor_label": "Frank Rinck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "30991a0e12edfda472695858a80c6b06f6a5f41972f2eb7031fc64b216785d39",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03609.md",
+  "proof_excerpt": "Handakte 33477 In der Sache gegen Frank Rinck wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück Wurde wegen mehrfachen Fahrens ohne Fahrerlaubnis zu einer Geldstrafe von 8100 Euro verurteilt. Quelle: Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33477.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33477 | Frank Rinck",
+    "description": "Frank Rinck sagte: Wurde wegen mehrfachen Fahrens ohne Fahrerlaubnis zu einer Geldstrafe von 8100 Euro verurteilt.",
+    "url": "https://afd-verbot.de/beweise/33477",
+    "og:title": "AfD-Akten: Beweis #33477 | Frank Rinck",
+    "og:description": "Frank Rinck sagte: Wurde wegen mehrfachen Fahrens ohne Fahrerlaubnis zu einer Geldstrafe von 8100 Euro verurteilt."
+  },
+  "handakte_sha256": "f4d8f6d4097d065b65240c75ad1b6401f5e8ee07ea13fe7aa2a466cedbf886f3",
+  "profiles": [
+    {
+      "slug": "frank-rinck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Rinck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Rinck belegen.",
+        "url": "https://afd-verbot.de/personen/frank-rinck",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Rinck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Rinck belegen."
+      },
+      "fields": {
+        "Name": "Frank Rinck",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "972c0c7b729669cd532a08f88ae74e1736e87ff8d502751b4816054d61a6dd75",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

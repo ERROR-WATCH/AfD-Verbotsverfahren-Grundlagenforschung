@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-754654425a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-754654425a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73450",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03330-754654425a",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03330.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03330.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "01c628026e6b3fa377094619a2a479f9ffd932c12aa3e2905e250d49933c99c2",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=534",
+      "catalog_page": 534,
+      "catalog_row_sha256": "149c8e8fddc5ed59cdc92383f477106e90a46c8e22aefc0a430a5b9d828eb3e8",
+      "catalog_quote_sha256": "01c628026e6b3fa377094619a2a479f9ffd932c12aa3e2905e250d49933c99c2",
+      "proof_url": "https://afd-verbot.de/beweise/73450",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-754654425a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03330.md",
+    "handakte": "73450",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "a95cd7b09ff6d0cf20e6814876893ed36b2ae1511ca655c517a189250a03f453",
+    "proof_block_sha256": "82a331b15b224c3b370fc0c80ae8d743a69612d0c9b2e7eb24376e77c1db2658",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03330.md",
+  "proof_excerpt": "Handakte 73450 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wie ich in meiner ersten Rede andeutete, zeigen die Ansiedlung der Wölfe und die Migrationskrise Parallelen. Yaschka Mounk ließ am 20. Februar 2018 in den Tagesthemen die Katze aus dem Sack, indem er sagte: 'Wie sehen hier ein einzigartiges Experiment, nämlich die Umwandlung einer monotheistischen, monokulturellen Demokratie in eine multiethnische.' [...] Was sind jetzt aber die Parallelen zur Neuansiedlung des Wolfes? Es ist die Vorgehensweise. [...] Der überwiegende Teil lebt vom Sozialstaat. Genauso läuft es beim Wolf. [...] Ohne die Menschen zu fragen, was Sie davon hielten, wohl wissend, dass es durch die Neuansiedlung Probleme mit der Landbevölkerung geben würde, haben Sie das Experiment Wolf begonnen. [...] Aber sie sind nicht niedlich. Sie sind Raubtiere.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73450.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73450 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Wie ich in meiner ersten Rede andeutete, zeigen die Ansiedlung der Wölfe und die Migrationskrise...“",
+    "url": "https://afd-verbot.de/beweise/73450",
+    "og:title": "AfD-Akten: Beweis #73450 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Wie ich in meiner ersten Rede andeutete, zeigen die Ansiedlung der Wölfe und die Migrationskrise...“"
+  },
+  "handakte_sha256": "7263c3ee5aeacfb56af16945706fd5d7288719dc61c0500cdae4065db92796cb",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

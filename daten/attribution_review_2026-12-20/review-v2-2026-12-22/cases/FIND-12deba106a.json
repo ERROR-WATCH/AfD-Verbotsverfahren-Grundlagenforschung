@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-12deba106a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Tassis",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-12deba106a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "66534",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Verstoß gegen Grund- und Menschenrechte",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02674-12deba106a",
+    "source_medium": "Beitrag in: WDR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02674.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02674.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte",
+      "local_proof_sha256": "83d4f0640ec5638bec21cb17933baa88281cbf2a7f446d06b768f1ec6c34ed84",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=423",
+      "catalog_page": 423,
+      "catalog_row_sha256": "eccc5046f8b728848b6b68dd5cc67187f99481b41db39674fafea15b57d7c0a7",
+      "catalog_quote_sha256": "83d4f0640ec5638bec21cb17933baa88281cbf2a7f446d06b768f1ec6c34ed84",
+      "proof_url": "https://afd-verbot.de/beweise/66534",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-12deba106a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02674.md",
+    "handakte": "66534",
+    "recovered_actor_label": "Alexander Tassis",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "acfceb754554d0795d068e1ddd564489fc9e5e6af81890591444231cb78762d7",
+    "proof_block_sha256": "ed500db004d7275ae7dc50c71794ae9647518d3102a96dc693ac5195fdb13e4e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02674.md",
+  "proof_excerpt": "Handakte 66534 In der Sache gegen Alexander Tassis wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Necla Kelek hat gesagt, wir haben uns eine Armee in dieses Land geholt [...] und ja also eine Armee muss man ja bekämpfen.“ Quelle: Beitrag in: WDR Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/66534.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #66534 | Alexander Tassis",
+    "description": "Alexander Tassis sagte: „Necla Kelek hat gesagt, wir haben uns eine Armee in dieses Land geholt [...] und ja also eine Arm...“",
+    "url": "https://afd-verbot.de/beweise/66534",
+    "og:title": "AfD-Akten: Beweis #66534 | Alexander Tassis",
+    "og:description": "Alexander Tassis sagte: „Necla Kelek hat gesagt, wir haben uns eine Armee in dieses Land geholt [...] und ja also eine Arm...“"
+  },
+  "handakte_sha256": "b6a54cc7879385791ee56a0a0cf5e67df20858f1b8685d39055860dee7a53d40",
+  "profiles": [
+    {
+      "slug": "alexander-tassis",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Tassis",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Tassis belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-tassis",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Tassis",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Tassis belegen."
+      },
+      "fields": {
+        "Name": "Alexander Tassis",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "1ac7afd5705b33467102a29168d883a8f64fdbc0970ba4a1ce0281db77096018",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

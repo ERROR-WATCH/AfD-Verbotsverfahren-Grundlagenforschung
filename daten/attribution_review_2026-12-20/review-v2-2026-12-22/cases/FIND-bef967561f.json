@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-bef967561f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 371",
+    "finding_id": "FIND-bef967561f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69154",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00990-bef967561f",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 371",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00990.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bef967561f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00990.md",
+    "handakte": "69154",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.11.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d5d8ae047dc89e7d76ad7985ef2a48ebd7cfc8186250567ff109c70a14a61f1a",
+    "proof_block_sha256": "3e4b5824b13aa6c515120f2ca2b4ee015f42e73cebfdb14c6cd0bd2f92740780",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00990.md",
+  "proof_excerpt": "Handakte 69154 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.11.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die heutigen Politiker - obwohl schon lange vom wahren christlichen Glauben abgefallen - benutzen regelmäßig die Mantelteilung des Heiligen um Barmherzigkeit und Nächstenliebe gegenüber den in unser Land hereinbrechenden Migranten von den Bürgern einzufordern. Aber dieser Ansatz ist grundsätzlich verlogen, schief und in die Irre führend. [...] Auch und gerade in Zeiten der Invasoren-Problematik der neuerlich hierher Hereindrängenden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 371",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69154.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69154 | Martin Renner",
+    "description": "Martin Renner sagte: „Die heutigen Politiker - obwohl schon lange vom wahren christlichen Glauben abgefallen - benutzen...“",
+    "url": "https://afd-verbot.de/beweise/69154",
+    "og:title": "AfD-Akten: Beweis #69154 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Die heutigen Politiker - obwohl schon lange vom wahren christlichen Glauben abgefallen - benutzen...“"
+  },
+  "handakte_sha256": "f000fffe8b158877fb90e8880e48555dfd72fdf1660f04f561ca601e1e94471c",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 371,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 80,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0371.txt",
+      "image_path": null,
+      "text_sha256": "c803b1fbc9cd1fa0d163a6cbdf6cceb18e7ba44af9ea822094d9864a4a729bc8",
+      "image_sha256": "07b66e789dd52788bbca467116ff5c07148d7ae7cd7761fd9e756eae1bf223c1",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

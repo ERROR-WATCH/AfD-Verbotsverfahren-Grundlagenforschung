@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-67d8516841",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Meuthen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-67d8516841",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70655",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03375-67d8516841",
+    "source_medium": "Bundesparteitag 2017",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03375.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03375.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "8801deff07ecac6390830e374e183338070711bd392768f164fcf2154087c775",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=539",
+      "catalog_page": 539,
+      "catalog_row_sha256": "9308e84f0230180bf88922664bf063f22fe38d00d837426dc255f5720b25987f",
+      "catalog_quote_sha256": "8801deff07ecac6390830e374e183338070711bd392768f164fcf2154087c775",
+      "proof_url": "https://afd-verbot.de/beweise/70655",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-67d8516841",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03375.md",
+    "handakte": "70655",
+    "recovered_actor_label": "Jörg Meuthen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c7849d8bc12b5ea7b20ad0f96382816e294feb7025b3744fc4b882b928a32766",
+    "proof_block_sha256": "61631bf222a338f7f12192daba2d403f0020b1815cfb7aa0280df5dfda3d76c7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03375.md",
+  "proof_excerpt": "Handakte 70655 In der Sache gegen Jörg Meuthen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Deutschland ist unser Land. Es ist das Land unserer Großeltern und Eltern, und es ist unsere Bürgerpflicht, es auch noch das Land unserer Kinder und Enkel sein zu lassen. Dazu müssen wir es uns inzwischen schon zurückerobern.“ Quelle: Bundesparteitag 2017 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70655.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70655 | Jörg Meuthen",
+    "description": "Jörg Meuthen sagte: „Deutschland ist unser Land. Es ist das Land unserer Großeltern und Eltern, und es ist unsere Bü...“",
+    "url": "https://afd-verbot.de/beweise/70655",
+    "og:title": "AfD-Akten: Beweis #70655 | Jörg Meuthen",
+    "og:description": "Jörg Meuthen sagte: „Deutschland ist unser Land. Es ist das Land unserer Großeltern und Eltern, und es ist unsere Bü...“"
+  },
+  "handakte_sha256": "8b313189d9d282193d30bb4ddd263d77af88b04d5cebf26bd60d479785009d93",
+  "profiles": [
+    {
+      "slug": "joerg-meuthen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Meuthen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Meuthen belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-meuthen",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Meuthen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Meuthen belegen."
+      },
+      "fields": {
+        "Name": "Jörg Meuthen",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3d509c7e2bac4c830d81050578e3fcd0cb2b0d1cf7b878a24b9d172ec5654a1f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

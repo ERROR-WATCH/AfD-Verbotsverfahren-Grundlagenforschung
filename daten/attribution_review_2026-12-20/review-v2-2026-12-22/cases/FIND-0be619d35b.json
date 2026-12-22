@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-0be619d35b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0be619d35b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31093",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02280-0be619d35b",
+    "source_medium": "Website: archive.today",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02280.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02280.md",
+      "local_preamble_categories": "Verharmlosung des Holocaust",
+      "local_proof_sha256": "b02ca70b61435b1f19dd2f69affaa4935f3d95912ed40ed3a2f0bc57d6658ca2",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=310",
+      "catalog_page": 310,
+      "catalog_row_sha256": "1b480fa20dab59652d9ff8b86a6099402ea63ad88aaf9c317eede134dbf039a8",
+      "catalog_quote_sha256": "b02ca70b61435b1f19dd2f69affaa4935f3d95912ed40ed3a2f0bc57d6658ca2",
+      "proof_url": "https://afd-verbot.de/beweise/31093",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0be619d35b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02280.md",
+    "handakte": "31093",
+    "recovered_actor_label": "Stephan Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2d3f2f2b95c7172206381411595dd3b1fc5e87d4fbe3200a6b4f1d102ba660a9",
+    "proof_block_sha256": "ab0d5ea19d301bf5076f7e517360f6aefad956f98d7ac151faa0a0ae5aae9c7f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02280.md",
+  "proof_excerpt": "Handakte 31093 In der Sache gegen Stephan Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Weil ich ein Andersdenkender bin. Eine Tradition aus den dunkelsten Zeiten Deutschlands scheint wieder aufzuleben: 'Juden werden hier nicht bedient'. Am Samstagabend wollte ich mit Freunden in Rostock in einer Bar (b sieben), den Abend ausklingen lassen. Wir waren eine 'bunte' Truppe. Ein Grieche, ein Russe, ein weiterer Freund und ich. Doch daraus wurde erstmal nichts. Bereits am Eingang wurden wir abgefangen und uns wurde unmissverständlich klar gemacht: 'Menschen, die für die AfD oder einen AfD-Abgeordneten arbeiten, haben hier keinen Zutritt.' Auch das Wort 'Extremist' ist gefallen. Wow, dachte ich. Sowas kannte ich bisher nur aus Geschichtsbüchern. Doch diese Leute haben entweder im Geschichtsunterricht geschlafen oder haben mit echten Nazis mehr gemeinsam, als wir alle für möglich halten. Was wäre eigentlich der logische nächste Schritt? … Ja, dieses anfängliche Verhalten kann einem Angst machen. Die, die sich als moralisch auf der richtigen Seite sehen, haben jegliche Kontrolle über ihr Verhalten verloren.“ Quelle: Website: archive.today Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31093.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31093 | Stephan Schmidt",
+    "description": "Stephan Schmidt sagte: „Weil ich ein Andersdenkender bin. Eine Tradition aus den dunkelsten Zeiten Deutschlands scheint w...“",
+    "url": "https://afd-verbot.de/beweise/31093",
+    "og:title": "AfD-Akten: Beweis #31093 | Stephan Schmidt",
+    "og:description": "Stephan Schmidt sagte: „Weil ich ein Andersdenkender bin. Eine Tradition aus den dunkelsten Zeiten Deutschlands scheint w...“"
+  },
+  "handakte_sha256": "a9b4ecf38d7076ae7b319d0ca64ca9e278637bb89bf1bae2b8bd4833fc41a689",
+  "profiles": [
+    {
+      "slug": "stephan-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Stephan Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "20e867f18289edb921d74fb08f5fd530a15c887afed6f685d81da710001d9599",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

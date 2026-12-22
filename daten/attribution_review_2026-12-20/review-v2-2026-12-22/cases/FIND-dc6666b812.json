@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-dc6666b812",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Winhart",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-dc6666b812",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19788",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00587-dc6666b812",
+    "source_medium": "Youtube, Kanal: Rederei FM",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00587.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dc6666b812",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00587.md",
+    "handakte": "19788",
+    "recovered_actor_label": "Andreas Winhart",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c748879c778f0f8785ec6bac47905468c79f0cae5cb773e9d51a5cf6a99be1e5",
+    "proof_block_sha256": "8828687cca590d35749529e568b40421861279891385fb9a3e5590e3b74a42fe",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00587.md",
+  "proof_excerpt": "Handakte 19788 In der Sache gegen Andreas Winhart wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Wenn mich in der Nachbarschaft ein N**** [...] anhustet, dann muss ich wissen, ist er krank oder ist er nicht krank.“ Quelle: Youtube, Kanal: Rederei FM",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19788.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19788 | Andreas Winhart",
+    "description": "Andreas Winhart sagte: „Wenn mich in der Nachbarschaft ein N**** [...] anhustet, dann muss ich wissen, ist er krank oder ...“",
+    "url": "https://afd-verbot.de/beweise/19788",
+    "og:title": "AfD-Akten: Beweis #19788 | Andreas Winhart",
+    "og:description": "Andreas Winhart sagte: „Wenn mich in der Nachbarschaft ein N**** [...] anhustet, dann muss ich wissen, ist er krank oder ...“"
+  },
+  "handakte_sha256": "4a4fbab27a3bf83f2ad7079428d955e1b306dc7fbac0993edae06ff4f6ff3daa",
+  "profiles": [
+    {
+      "slug": "andreas-winhart",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Winhart",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Winhart belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-winhart",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Winhart",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Winhart belegen."
+      },
+      "fields": {
+        "Name": "Andreas Winhart",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a7c5f696b58fdc31ea08f9038e86828d7d9dbfb093217911cec922c6ef0e2b1a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

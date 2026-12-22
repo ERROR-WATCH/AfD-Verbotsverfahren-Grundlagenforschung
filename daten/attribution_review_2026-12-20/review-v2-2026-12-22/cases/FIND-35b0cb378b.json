@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-35b0cb378b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-35b0cb378b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18665",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus und Glorifizierung der NS-Verbrechen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00631-35b0cb378b",
+    "source_medium": "Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00631.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00631.md",
+      "local_preamble_categories": "Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Glorifizierung der NS-Verbrechen",
+      "local_proof_sha256": "a1e72f55ee63197e9d50c2d55ff923971dec8641b3b7449a977cd637095c6cbc",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=60",
+      "catalog_page": 60,
+      "catalog_row_sha256": "ba759e3826bbd8c3d4e2e6a9204536fc35095abe6a59b66ed95392b0e76c6b03",
+      "catalog_quote_sha256": "a1e72f55ee63197e9d50c2d55ff923971dec8641b3b7449a977cd637095c6cbc",
+      "proof_url": "https://afd-verbot.de/beweise/18665",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-35b0cb378b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00631.md",
+    "handakte": "18665",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "bd0ac271d64af95609817fa6e5d8d6809bed6b1e0810125908fff37dd4cffb3b",
+    "proof_block_sha256": "1cf99ca3139a867af3d9d567f04b01edce957d2320e9d0ccbc5c6434dd7a91dd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00631.md",
+  "proof_excerpt": "Handakte 18665 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verschweigen der Menschheitsverbrechen des Nationalsozialismus, Glorifizierung der NS-Verbrechen. Beweisstück „Die Sehnsucht der Deutschen nach einer geschichtlichen Figur, welche einst die Wunden im Volk wieder heilt, die Zerrissenheit überwindet und die Dinge in Ordnung bringt, ist tief in unserer Seele verankert, davon bin ich überzeugt.“ Quelle: Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18665.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18665 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die Sehnsucht der Deutschen nach einer geschichtlichen Figur, welche einst die Wunden im Volk wie...“",
+    "url": "https://afd-verbot.de/beweise/18665",
+    "og:title": "AfD-Akten: Beweis #18665 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die Sehnsucht der Deutschen nach einer geschichtlichen Figur, welche einst die Wunden im Volk wie...“"
+  },
+  "handakte_sha256": "3559b8ae085a7c6aebdfb4155e81ca9f48451dcd5867a4459895412d892cace8",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

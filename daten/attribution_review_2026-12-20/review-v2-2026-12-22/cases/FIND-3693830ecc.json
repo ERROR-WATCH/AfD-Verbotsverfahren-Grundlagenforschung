@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3693830ecc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enxhi Seli-Zacharias",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3693830ecc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39055",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03516-3693830ecc",
+    "source_medium": "Facebook, Enxhi Seli-Zacharias",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03516.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3693830ecc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03516.md",
+    "handakte": "39055",
+    "recovered_actor_label": "Enxhi Seli-Zacharias",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5e27f63b1171ea7cccd8fefa3e699ae6893a0641a82646037ff0a905b1ea0d2c",
+    "proof_block_sha256": "316167ddd5db169d5d4923d86129328b216d58e2566024ea84eeffbdd1846b1a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03516.md",
+  "proof_excerpt": "Handakte 39055 In der Sache gegen Enxhi Seli-Zacharias wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Ein Land, das sämtliche Massstäbe hinsichtlich der Vergabe der Staatsangehörigkeit aufgibt, begräbt sich lebendig. Und eine Innenministerin, die dieses Vorhaben energisch vorantreibt, verfolgt nur ein Ziel. Sie lässt dieses Land implodieren.“ Quelle: Facebook, Enxhi Seli-Zacharias Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39055.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39055 | Enxhi Seli-Zacharias",
+    "description": "Enxhi Seli-Zacharias sagte: „Ein Land, das sämtliche Massstäbe hinsichtlich der Vergabe der Staatsangehörigkeit aufgibt, be...“",
+    "url": "https://afd-verbot.de/beweise/39055",
+    "og:title": "AfD-Akten: Beweis #39055 | Enxhi Seli-Zacharias",
+    "og:description": "Enxhi Seli-Zacharias sagte: „Ein Land, das sämtliche Massstäbe hinsichtlich der Vergabe der Staatsangehörigkeit aufgibt, be...“"
+  },
+  "handakte_sha256": "2b036bdf51e021f819043e301840b19cfe056ba3e40cd2051a99d437b7d954df",
+  "profiles": [
+    {
+      "slug": "enxhi-seli-zacharias",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen.",
+        "url": "https://afd-verbot.de/personen/enxhi-seli-zacharias",
+        "og:title": "AfD-Verbot: Beweise gegen Enxhi Seli-Zacharias",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enxhi Seli-Zacharias belegen."
+      },
+      "fields": {
+        "Name": "Enxhi Seli-Zacharias",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "32af5c2769024614240443911843611017a9d624ccbaf1736a8d0f6986b920fe",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

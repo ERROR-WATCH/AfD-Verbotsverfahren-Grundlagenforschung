@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b8e8bba21c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Udo Stein",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b8e8bba21c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68624",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Bedrohung der Zivilgesellschaft",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03195-b8e8bba21c",
+    "source_medium": "Instagram.com",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03195.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03195.md",
+      "local_preamble_categories": "Bedrohung der Zivilgesellschaft",
+      "local_proof_sha256": "82c4fad63c32068307a836ccf86dbc1fdfa480910101e07de2e8829daf42222c",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=557",
+      "catalog_page": 557,
+      "catalog_row_sha256": "56abdfba9fe040f39b844845031b2e5655db316a30d665e159dc4f51b1397eeb",
+      "catalog_quote_sha256": "82c4fad63c32068307a836ccf86dbc1fdfa480910101e07de2e8829daf42222c",
+      "proof_url": "https://afd-verbot.de/beweise/68624",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b8e8bba21c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03195.md",
+    "handakte": "68624",
+    "recovered_actor_label": "Udo Stein",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "f8a0e775be6b5bbfaa694476f1a0261340efbaa9f75b3b2393d28a7f7c8b6140",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03195.md",
+  "proof_excerpt": "Handakte 68624 In der Sache gegen Udo Stein wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Bedrohung der Zivilgesellschaft. Beweisstück Brach aus einer Psychiatrie aus, nachdem er aufgrund der Bedrohung von Bargästen mit einer Softair-Pistole eingewiesen wurde. Quelle: Instagram.com Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68624.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68624 | Udo Stein",
+    "description": "Udo Stein sagte: Brach aus einer Psychiatrie aus, nachdem er aufgrund der Bedrohung von Bargästen mit einer Softair-...“",
+    "url": "https://afd-verbot.de/beweise/68624",
+    "og:title": "AfD-Akten: Beweis #68624 | Udo Stein",
+    "og:description": "Udo Stein sagte: Brach aus einer Psychiatrie aus, nachdem er aufgrund der Bedrohung von Bargästen mit einer Softair-...“"
+  },
+  "handakte_sha256": "9ad7d66e4be13ce5c313e920faf22921941ae003ad41b8fb31268c52738a65be",
+  "profiles": [
+    {
+      "slug": "udo-stein",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Udo Stein",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Stein belegen.",
+        "url": "https://afd-verbot.de/personen/udo-stein",
+        "og:title": "AfD-Verbot: Beweise gegen Udo Stein",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Udo Stein belegen."
+      },
+      "fields": {
+        "Name": "Udo Stein",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c12245b2bd4b47c490591470e50129ae8a79d2127d5f983100d2863d7bcfbed6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

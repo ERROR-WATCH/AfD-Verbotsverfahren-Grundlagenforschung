@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5792e8eba4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5792e8eba4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "77974",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Eine einfache Frage: Untergang oder Remigration?",
+    "originaltext_auszug": "Eine einfache Frage: Untergang oder Remigration?",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00372-5792e8eba4",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00372.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5792e8eba4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00372.md",
+    "handakte": "77974",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/18/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "563ebc4e5497a926e036daea9b4ba78ae48e53b6d584d06644d473ce25c3d1e4",
+    "proof_block_sha256": "b2c50a04087ac8307ae6bab1b1cc914561dbb11576d3cccf10ff5861780f8cdb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00372.md",
+  "proof_excerpt": "Handakte 77974 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/18/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Eine einfache Frage: Untergang oder Remigration?\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/77974.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #77974 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Eine einfache Frage: Untergang oder Remigration?\"",
+    "url": "https://afd-verbot.de/beweise/77974",
+    "og:title": "AfD-Akten: Beweis #77974 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Eine einfache Frage: Untergang oder Remigration?\""
+  },
+  "handakte_sha256": "eb738398b8ae65f529726aa63e61f170df0dfd594ac2587a0f9148737bb51a47",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

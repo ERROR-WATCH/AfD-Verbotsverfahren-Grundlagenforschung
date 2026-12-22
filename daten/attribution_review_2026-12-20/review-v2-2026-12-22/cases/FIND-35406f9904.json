@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-35406f9904",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-35406f9904",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30832",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02930-35406f9904",
+    "source_medium": "Rede bei einer Kundgebung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02930.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-35406f9904",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02930.md",
+    "handakte": "30832",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "17.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4249158b701686a77ccfaae4e6ef8ba9dfa161fcfd9d27d7597d4a337cff2d58",
+    "proof_block_sha256": "bc816a35a08166a0979658a05ca4130c7a66eb4b62ce7bd7bd87be4791d12ad2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02930.md",
+  "proof_excerpt": "Handakte 30832 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im 17.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Die kommen zu uns, um hier in die Sozialsysteme einzuwandern und unser hart erkämpftes, hart erarbeitetes Geld für ihre Familien zu Hause zu verwenden.“ Quelle: Rede bei einer Kundgebung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30832.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30832 | Enrico Komning",
+    "description": "Enrico Komning sagte: „Die kommen zu uns, um hier in die Sozialsysteme einzuwandern und unser hart erkämpftes, hart era...“",
+    "url": "https://afd-verbot.de/beweise/30832",
+    "og:title": "AfD-Akten: Beweis #30832 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: „Die kommen zu uns, um hier in die Sozialsysteme einzuwandern und unser hart erkämpftes, hart era...“"
+  },
+  "handakte_sha256": "00f363c2fea2797b7dc3778e92fc392dd0baa95a3ea24547e71073170625f5f0",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

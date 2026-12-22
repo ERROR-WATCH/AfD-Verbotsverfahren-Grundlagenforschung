@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-cbf3e88fbc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Michael Klonovsky",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-cbf3e88fbc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23067",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02484-cbf3e88fbc",
+    "source_medium": "Gemeinsame Erklärung 2018, Artikel auf Tagesspiegel.de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02484.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cbf3e88fbc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02484.md",
+    "handakte": "23067",
+    "recovered_actor_label": "Michael Klonovsky",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "März 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f34f5d06523aa969de53daadfb430c4107028e3ee2fbf1b163539c44c39c7696",
+    "proof_block_sha256": "45e3bc91bcad218b371cd36b785ef5c2f0320469aef774e368a9d33ed3be9513",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02484.md",
+  "proof_excerpt": "Handakte 23067 In der Sache gegen Michael Klonovsky wird in diesem Zusammenhang der Verdacht erhoben, am/im März 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Mit wachsendem Befremden beobachten wir, wie Deutschland durch die illegale Masseneinwanderung beschädigt wird. Wir solidarisieren uns mit denjenigen, die friedlich dafür demonstrieren, dass die rechtsstaatliche Ordnung an den Grenzen unseres Landes wiederhergestellt wird.“ Quelle: Gemeinsame Erklärung 2018, Artikel auf Tagesspiegel.de Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23067.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23067 | Michael Klonovsky",
+    "description": "Michael Klonovsky sagte: „Mit wachsendem Befremden beobachten wir, wie Deutschland durch die illegale Masseneinwanderung be...“",
+    "url": "https://afd-verbot.de/beweise/23067",
+    "og:title": "AfD-Akten: Beweis #23067 | Michael Klonovsky",
+    "og:description": "Michael Klonovsky sagte: „Mit wachsendem Befremden beobachten wir, wie Deutschland durch die illegale Masseneinwanderung be...“"
+  },
+  "handakte_sha256": "fa77096f15389c38745dd64874377aa89de2a872cf0847b453abc78ffb26d0ac",
+  "profiles": [
+    {
+      "slug": "michael-klonovsky",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen.",
+        "url": "https://afd-verbot.de/personen/michael-klonovsky",
+        "og:title": "AfD-Verbot: Beweise gegen Michael Klonovsky",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Michael Klonovsky belegen."
+      },
+      "fields": {
+        "Name": "Michael Klonovsky",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "167e63db2c6f88006891330d1f06a2c70280c492a76fc6ace3d18b6ff9be6b06",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

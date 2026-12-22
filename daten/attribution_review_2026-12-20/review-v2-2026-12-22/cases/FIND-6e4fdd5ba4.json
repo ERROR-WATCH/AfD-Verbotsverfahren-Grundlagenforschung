@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6e4fdd5ba4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6e4fdd5ba4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86307",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01020-6e4fdd5ba4",
+    "source_medium": "YouTube-Kanal: Utopia TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01020.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6e4fdd5ba4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01020.md",
+    "handakte": "86307",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/8/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5ed0059beaddfb83e66cc9f5bfee08f9d7c39fe35a8125bcac5488bb62fb9477",
+    "proof_block_sha256": "c731ef244dbd6623783ac3c80e302327eacf899f1dcf48ddba0c6e56db6164a3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01020.md",
+  "proof_excerpt": "Handakte 86307 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/8/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Und auch wenn wir uns überlegen, dass die Staatsangehörigkeit schon nach fünf Jahren übertragen werden soll. [...] Und natürlich führt das dazu, dass sich der Charakter unseres Volkes verändert. Aber ich glaube, das wollen die etablierten Parteien. Sie wissen, dass wir sie nicht mehr wählen werden, und deshalb wollen sie uns austauschen. Und das werden wir nicht zulassen. “ Quelle: YouTube-Kanal: Utopia TV",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86307.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86307 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Und auch wenn wir uns überlegen, dass die Staatsangehörigkeit schon nach fünf Jahren über...“",
+    "url": "https://afd-verbot.de/beweise/86307",
+    "og:title": "AfD-Akten: Beweis #86307 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Und auch wenn wir uns überlegen, dass die Staatsangehörigkeit schon nach fünf Jahren über...“"
+  },
+  "handakte_sha256": "66cd6ce482197b6ba85097ce43303dbb31161dec905d9482bc956c0561840389",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

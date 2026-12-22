@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8220a6ef9e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8220a6ef9e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69614",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02193-8220a6ef9e",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02193.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02193.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "4d622a7a8c222602b68a4d20342678b3ba205da58203dcb79bc1a00c6e42f56b",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=301",
+      "catalog_page": 301,
+      "catalog_row_sha256": "184e0e6095172456661e9d4bb6acca762047eca67f0946d06e9acf2c62e8c260",
+      "catalog_quote_sha256": "4d622a7a8c222602b68a4d20342678b3ba205da58203dcb79bc1a00c6e42f56b",
+      "proof_url": "https://afd-verbot.de/beweise/69614",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8220a6ef9e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02193.md",
+    "handakte": "69614",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "baf3599c67011dbe3f9ed88d7d43b68df5916d1c93d8400f48c9477d89f12e08",
+    "proof_block_sha256": "52c5974ba6344ee526046f0ff9da6cd69feffd4aacb46bf346acdc79b7d2b8be",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02193.md",
+  "proof_excerpt": "Handakte 69614 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Sie liefern uns aus der Geschlechtertrennung und der systematischen, strukturell in dieser sogenannten Religion angelegten Benachteiligung von Frauen. Sie hinterlassen unseren Töchtern und Enkelinnen einen islamisierten Bundesstaat Deutschland in einem zentral regierten islamischen Europa.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69614.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69614 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Sie liefern uns aus der Geschlechtertrennung und der systematischen, strukturell in dieser sogena...“",
+    "url": "https://afd-verbot.de/beweise/69614",
+    "og:title": "AfD-Akten: Beweis #69614 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Sie liefern uns aus der Geschlechtertrennung und der systematischen, strukturell in dieser sogena...“"
+  },
+  "handakte_sha256": "f3324573c22c4bc30cdab4564e311482fd6390e1b3cab6138b57830d3490592c",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

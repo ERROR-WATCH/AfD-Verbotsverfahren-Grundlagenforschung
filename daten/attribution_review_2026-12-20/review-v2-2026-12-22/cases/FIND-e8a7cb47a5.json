@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e8a7cb47a5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e8a7cb47a5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80415",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02283-e8a7cb47a5",
+    "source_medium": "Landtagsrede, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02283.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e8a7cb47a5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02283.md",
+    "handakte": "80415",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "aac3d6fbfcda8559560a20bd155566c6334c60a0a70665d42fd5beb67b93aae7",
+    "proof_block_sha256": "4383db69481b61d482ae3c7651e4c24dee4a020bfec6efd5b620c2c3a117259c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02283.md",
+  "proof_excerpt": "Handakte 80415 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Angesichts dieser und anderer Vorhaben mit Ihrer Billigung oder ausdrücklichen Unterstützung, meine Damen und Herren von der FDP, muss man den Eindruck gewinnen, Sie wollen das deutsche Volk nicht nur aus der Landesverfassung streichen, sondern am liebsten gleich ganz.“ Quelle: Landtagsrede, Videomitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80415.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80415 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „Angesichts dieser und anderer Vorhaben mit Ihrer Billigung oder ausdrücklichen Unterstützung, m...“",
+    "url": "https://afd-verbot.de/beweise/80415",
+    "og:title": "AfD-Akten: Beweis #80415 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „Angesichts dieser und anderer Vorhaben mit Ihrer Billigung oder ausdrücklichen Unterstützung, m...“"
+  },
+  "handakte_sha256": "d334fa0ca040a9d3f4f356c802f054ec6f48b060f4607b1699fa7bfffe08346f",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

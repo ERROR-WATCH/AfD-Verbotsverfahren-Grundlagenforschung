@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-aa6514bbc7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hansjörg Müller",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-aa6514bbc7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42625",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01706-aa6514bbc7",
+    "source_medium": "Rede auf Demonstration, Videomitschnitt auf Youtube, Kanal: Kim Winkler",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01706.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-aa6514bbc7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01706.md",
+    "handakte": "42625",
+    "recovered_actor_label": "Hansjörg Müller",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.11.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "485e4fe5c8cb668020f2e8cedd72db237b7a154370d5c862c173b532b30259d4",
+    "proof_block_sha256": "efed0ae7d88f73bd411551be7f46c6ed6620c7ad0c0d81030a361392fd3311e4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01706.md",
+  "proof_excerpt": "Handakte 42625 In der Sache gegen Hansjörg Müller wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.11.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Wir hatten schon mal eine Situation in der deutschen Geschichte wie heute, als am Parlament vorbei, am Volk vorbei, am Souverän vorbei ein totalitäres System errichtet worden ist. Wir hatten es schon einmal 1933 und wir brauchen es nicht mehr 2020. Wir brauchen kein zweites Ermächtigungsgesetz! Das ist die Lehre aus der deutschen Geschichte. Wir brauchen es nicht.“ Quelle: Rede auf Demonstration, Videomitschnitt auf Youtube, Kanal: Kim Winkler",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42625.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42625 | Hansjörg Müller",
+    "description": "Hansjörg Müller sagte: „Wir hatten schon mal eine Situation in der deutschen Geschichte wie heute, als am Parlament vorbe...“",
+    "url": "https://afd-verbot.de/beweise/42625",
+    "og:title": "AfD-Akten: Beweis #42625 | Hansjörg Müller",
+    "og:description": "Hansjörg Müller sagte: „Wir hatten schon mal eine Situation in der deutschen Geschichte wie heute, als am Parlament vorbe...“"
+  },
+  "handakte_sha256": "5ff02efce871dde5cfd5a724e80931027a7827aab352f3a6499d0ee639083eec",
+  "profiles": [
+    {
+      "slug": "hansjoerg-mueller",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen.",
+        "url": "https://afd-verbot.de/personen/hansjoerg-mueller",
+        "og:title": "AfD-Verbot: Beweise gegen Hansjörg Müller",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hansjörg Müller belegen."
+      },
+      "fields": {
+        "Name": "Hansjörg Müller",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "42629fac7dd4822502c6a46ab93d4c9de7483ea5b5116cc6c79bcd968d291668",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-dbd56ff5ef",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 67",
+    "finding_id": "FIND-dbd56ff5ef",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83764",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02421-dbd56ff5ef",
+    "source_medium": "OVG NWR, Urteil vom 13.05.2024, S. 67",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02421.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02421.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "2603a3e1d114ad05094fb24d5a0aa74acef813052c315c3a1f7ae8f94df898e2",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=368",
+      "catalog_page": 368,
+      "catalog_row_sha256": "2ba3ffe4cf27204dd6d0c60c594bb068da7223cbaeccdefbc2fac01ab22006f2",
+      "catalog_quote_sha256": "2603a3e1d114ad05094fb24d5a0aa74acef813052c315c3a1f7ae8f94df898e2",
+      "proof_url": "https://afd-verbot.de/beweise/83764",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-dbd56ff5ef",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02421.md",
+    "handakte": "83764",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e8f9051783cceb82636896bc40166d5e4c51c07766edce19a3d31100128e0b99",
+    "proof_block_sha256": "5448465f7c14840b96f2b06536bb9384f9ed1a0c93b7163680dd2d3220caa019",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02421.md",
+  "proof_excerpt": "Handakte 83764 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „[Eine] gewisse ʹDe-Islamisierungʹ wäre angesichts der religiösen Migrantenstruktur mit einer solchen verfassungskonformen Remigration automatisch verbunden.“ Quelle: OVG NWR, Urteil vom 13.05.2024, S. 67",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83764.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83764 | Björn Höcke",
+    "description": "Björn Höcke sagte: „[Eine] gewisse ʹDe-Islamisierungʹ wäre angesichts der religiösen Migrantenstruktur mit einer ...“",
+    "url": "https://afd-verbot.de/beweise/83764",
+    "og:title": "AfD-Akten: Beweis #83764 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „[Eine] gewisse ʹDe-Islamisierungʹ wäre angesichts der religiösen Migrantenstruktur mit einer ...“"
+  },
+  "handakte_sha256": "8ec2f0b4841c150b4c2b7b368935d7648fc83c3c94e85efe511c0c072ff8ba08",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

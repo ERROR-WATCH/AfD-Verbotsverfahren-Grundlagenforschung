@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b3e94f7ca2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b3e94f7ca2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57561",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01837-b3e94f7ca2",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01837.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b3e94f7ca2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01837.md",
+    "handakte": "57561",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.04.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b8b20b25198ec8332a5b200faa2ad2e9b0549e5043cef5ac46b53f5ce565361f",
+    "proof_block_sha256": "ba796888515c6da89b72a22a8197d1e68d41e053ed431f32ec780b7668a6a047",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01837.md",
+  "proof_excerpt": "Handakte 57561 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.04.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Diskussion über die Spaltung unserer Partei in eine West- und in eine Ost-AfD, in eine Flügel- und Nicht-Flügel-AfD ist überflüssig. [...] Wir sind die politische Kraft, die ohne Wenn und Aber an dieser Einheit festhalten will, die Ja sagt zur Nation, weil sie weiß, daß Identität, Solidarität und Demokratie nur im Rahmen der Nation gelebt werden kann. Wir setzen gegen die vereinten Kräfte des Establishments alles daran, unser Land Heimat der Deutschen in Einheit zu bewahren. Deswegen wäre das Abspalten von relevanten Gruppen oder gar die Spaltung der Partei ein fatales Zeichen, es wäre ein Zeichen des Scheiterns.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57561.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57561 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die Diskussion über die Spaltung unserer Partei in eine West- und in eine Ost-AfD, in eine Flüg...“",
+    "url": "https://afd-verbot.de/beweise/57561",
+    "og:title": "AfD-Akten: Beweis #57561 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die Diskussion über die Spaltung unserer Partei in eine West- und in eine Ost-AfD, in eine Flüg...“"
+  },
+  "handakte_sha256": "09aec5373e8f82d365cc8977fd5d0afbd1156e1c97918a03c6a1751295bc4bdb",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

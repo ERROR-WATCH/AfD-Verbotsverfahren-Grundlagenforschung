@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-929d5a828b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Wilhelm von Gottberg",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-929d5a828b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19431",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01923-929d5a828b",
+    "source_medium": "Tagesspiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01923.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-929d5a828b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01923.md",
+    "handakte": "19431",
+    "recovered_actor_label": "Wilhelm von Gottberg",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.09.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "81f58ca28a9026834b36834817cbb0210a4b7cb7cd5a9b2794f23e52d2936944",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01923.md",
+  "proof_excerpt": "Handakte 19431 In der Sache gegen Wilhelm von Gottberg wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.09.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der NS-Verbrechen. Beweisstück [Der Holocaust solle] „ein Mythos bleiben, ein Dogma, das jeder freien Geschichtsforschung entzogen bleibt.“ Quelle: Tagesspiegel Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19431.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19431 | Wilhelm von Gottberg",
+    "description": "Wilhelm von Gottberg sagte: [Der Holocaust solle] „ein Mythos bleiben, ein Dogma, das jeder freien Geschichtsforschung entzoge...“",
+    "url": "https://afd-verbot.de/beweise/19431",
+    "og:title": "AfD-Akten: Beweis #19431 | Wilhelm von Gottberg",
+    "og:description": "Wilhelm von Gottberg sagte: [Der Holocaust solle] „ein Mythos bleiben, ein Dogma, das jeder freien Geschichtsforschung entzoge...“"
+  },
+  "handakte_sha256": "1ca447e0b38876249b95d334e9cb77398cbe078d43d3b2d2b01eca34092b92cf",
+  "profiles": [
+    {
+      "slug": "wilhelm-von-gottberg",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Wilhelm von Gottberg",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wilhelm von Gottberg belegen.",
+        "url": "https://afd-verbot.de/personen/wilhelm-von-gottberg",
+        "og:title": "AfD-Verbot: Beweise gegen Wilhelm von Gottberg",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wilhelm von Gottberg belegen."
+      },
+      "fields": {
+        "Name": "Wilhelm von Gottberg",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "993a45dbf8d221ad07231005d0bade45d8f8c7f94252051d49116915b828a5b2",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

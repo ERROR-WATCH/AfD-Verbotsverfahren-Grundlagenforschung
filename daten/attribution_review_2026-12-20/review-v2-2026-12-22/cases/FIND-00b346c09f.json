@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-00b346c09f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Räpple",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-00b346c09f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69305",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02257-00b346c09f",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02257.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00b346c09f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02257.md",
+    "handakte": "69305",
+    "recovered_actor_label": "Stefan Räpple",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.12.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6471f0034085b6cc13cc75b75f2aaf51827b4b4227e489410008f5f37c2a31cd",
+    "proof_block_sha256": "9e9fab9895e6d923cf26d6245dde2a97b4a5dc695b1e035418f0df3e42280121",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02257.md",
+  "proof_excerpt": "Handakte 69305 In der Sache gegen Stefan Räpple wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.12.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Schwerwiegender Angriff auf die Pressefreiheit, Verharmlosung des Holocaust. Beweisstück „Wahlen sind nicht gleich Wahlen. Was aussieht wie Demokratie muss nicht gleich demokratisch sein. Egal ob auf Parteitagen oder zu Bundestags-, Landtags- oder sonstigen Wahlen. Eine Diktatur lässt sich auch über Wahlen errichten. Die Diktatur der knappen (durch die Medien manipulierten) Mehrheit eben. Oder die Diktatur gegen die gefrustete knappe Minderheit. Wie man es betrachtet. Einzelwahl ist KEINE Demokratie! Siehe Jamaica, siehe Merkel, siehe Ulbricht, siehe Hitler, etc. durch Einzelwahlen kommt nur Schrott heraus und ALLE leiden drunter. […] Von der Schweiz ging nie ein Krieg aus, es leben verschieden Kulturen mit verschiedenen Sprachen seit Jahrhunderten friedlich nebeneinander, und nie gab es Bürgerkrieg. Warum? Weil sich eine Seite nie unterdrückt gefühlt hat. Weil jeder wahrgenommen wurde. Jeder darf partizipieren und wird durch den Staatsapparat nicht unterdrückt oder durch die gelenkten Staatsmedien verleumdet.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69305.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69305 | Stefan Räpple",
+    "description": "Stefan Räpple sagte: „Wahlen sind nicht gleich Wahlen. Was aussieht wie Demokratie muss nicht gleich demokratisch sein....“",
+    "url": "https://afd-verbot.de/beweise/69305",
+    "og:title": "AfD-Akten: Beweis #69305 | Stefan Räpple",
+    "og:description": "Stefan Räpple sagte: „Wahlen sind nicht gleich Wahlen. Was aussieht wie Demokratie muss nicht gleich demokratisch sein....“"
+  },
+  "handakte_sha256": "4b1b7efd6bad0c1536b646f39283e743ef57a0d5d87081a200f1befda4137101",
+  "profiles": [
+    {
+      "slug": "stefan-raepple",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-raepple",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen."
+      },
+      "fields": {
+        "Name": "Stefan Räpple",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5acece636440f9087487f7ca0f46d55f1506d0a7ca8e35f7ac904ed038c378c9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

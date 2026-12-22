@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7f7e2a002c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petra Federau",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7f7e2a002c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99600",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01956-7f7e2a002c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01956.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7f7e2a002c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01956.md",
+    "handakte": "99600",
+    "recovered_actor_label": "Petra Federau",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.09.2014",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a01938fdf3308791bb7a154c2b829d200e52e4343d68fdb28792e68f24506762",
+    "proof_block_sha256": "2164e0f10f268788589047fa16e3028919ab4691b1cb5d7668d64def2471fa20",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01956.md",
+  "proof_excerpt": "Handakte 99600 In der Sache gegen Petra Federau wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.09.2014 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wir holen uns nicht nur die Religionskriege, sondern auch alle Krankheiten der Welt ins Land!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99600.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99600 | Petra Federau",
+    "description": "Petra Federau sagte: „Wir holen uns nicht nur die Religionskriege, sondern auch alle Krankheiten der Welt ins Land!“",
+    "url": "https://afd-verbot.de/beweise/99600",
+    "og:title": "AfD-Akten: Beweis #99600 | Petra Federau",
+    "og:description": "Petra Federau sagte: „Wir holen uns nicht nur die Religionskriege, sondern auch alle Krankheiten der Welt ins Land!“"
+  },
+  "handakte_sha256": "410ecb50f6700ab239f3cb4e89d9a233f992d50e04e4225dcc423aa200bd5a0a",
+  "profiles": [
+    {
+      "slug": "petra-federau",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petra Federau",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petra Federau belegen.",
+        "url": "https://afd-verbot.de/personen/petra-federau",
+        "og:title": "AfD-Verbot: Beweise gegen Petra Federau",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petra Federau belegen."
+      },
+      "fields": {
+        "Name": "Petra Federau",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9658176b9cef511307db1bf3ba45bf29e6852c36387a49090d00cc04af79c2bc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-093b7bd2ee",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-093b7bd2ee",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43155",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00280-093b7bd2ee",
+    "source_medium": "journalisten- watch.com, Artikel: Höchst brisant: Empathielose politische Geisterfahrer. Die Brandmauer des",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00280.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-093b7bd2ee",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00280.md",
+    "handakte": "43155",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9c995ad5998e926156e0da5e23c8f2e8a7c3a0652c084f35e386df6b0e70a7a3",
+    "proof_block_sha256": "a2d96a80c19d4051f939011b64c5c1e516a259771e48e2188a2e9ba64993b972",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00280.md",
+  "proof_excerpt": "Handakte 43155 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verachtung von Andersdenkenden. Beweisstück „Da schickst du dein kleinen zweijährigen Jungen morgens in die Kita und siehst ihn nicht lebend wieder, weil ein Monster, das nicht mehr hätte im Land sein dürfen, dein Augenlicht ausgelöscht hat. [...] Was für ein Skandal! Alle Menschen mit totrotgrüner Gesinnung heucheln nun wieder Anteilnahme und spucken den Opfern und ihren Familien im nächsten Augenblick ins Gesicht, indem Sie zu Demonstrationen gegen all die politischen Kräfte aufrufen, die die Menschen in diesem Land vor solchen monströsen Gewalttaten und die gegen das deutsche Volk gerichtete Migrationswaffe schützen wollen. Sie machen am Rande dieser Demos Selfies mit selbstzufriedenem Lächeln und sagen so jedem Menschen in Deutschland, dass Ihnen die Morde und das Metzeln völlig egal sind. Sie demonstrieren nicht gegen die Mörder oder die fehlgeleitete Migrationspolitik. Sie zeigen der großen Mehrheit der jüngst Befragten, die sich ein Ende der entztlichen und folgenschweren Migrationspolitik wünschen, den ausgestreckten Mittelfinger.“ Quelle: journalisten- watch.com, Artikel: Höchst brisant: Empathielose politische Geisterfahrer. Die Brandmauer des Grauens besteht allein zum Machterhalt einer Minderheit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43155.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43155 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Da schickst du dein kleinen zweijährigen Jungen morgens in die Kita und siehst ihn nicht lebend ...“",
+    "url": "https://afd-verbot.de/beweise/43155",
+    "og:title": "AfD-Akten: Beweis #43155 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Da schickst du dein kleinen zweijährigen Jungen morgens in die Kita und siehst ihn nicht lebend ...“"
+  },
+  "handakte_sha256": "82746295ef6ea119af12db5ea099425a62e7fef21406ed58673d92d9970652d6",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

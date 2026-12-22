@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-eb4adc8c16",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eb4adc8c16",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85396",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00666-eb4adc8c16",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00666.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00666.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus",
+      "local_proof_sha256": "62d8e91891b9a8dd16f0b6f67a17ccf6cd62f07b3b89656f1b2b875a9797d1fd",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=63",
+      "catalog_page": 63,
+      "catalog_row_sha256": "69b0b50a04cd81f4afd5a68d577e0ef387e84d6187686f272c20c2fe591cf809",
+      "catalog_quote_sha256": "62d8e91891b9a8dd16f0b6f67a17ccf6cd62f07b3b89656f1b2b875a9797d1fd",
+      "proof_url": "https://afd-verbot.de/beweise/85396",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eb4adc8c16",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00666.md",
+    "handakte": "85396",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2095cef01a03fc5225ee9761b4c0ad9422bad859719b14b92cdf297fd4c7f4ef",
+    "proof_block_sha256": "0a96a7c0132ecfa28f5bd9afa2a5429681ca6618d4b4c0eea6a613c6f42b9b76",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00666.md",
+  "proof_excerpt": "Handakte 85396 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus. Beweisstück „Gezielt wird die künstlich geschürrte Coronahysterie zur Installierung eines räuberischen EU-Molochs genutzt, wie Herr Schäuble offen zugibt. Deutschland wird um 133 Milliarden Euro bestohlen für die Brüsseler Zentrale, die anderen davon Geschenke macht - Milliarden, die gar nicht da sind. Merkel führt unsere Kinder und Kindeskinder in eine nachhaltige Schuldknechtschaft. Brüssel ist ein neues Versailles.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85396.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85396 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Gezielt wird die künstlich geschürrte Coronahysterie zur Installierung eines räuberischen EU-M...“",
+    "url": "https://afd-verbot.de/beweise/85396",
+    "og:title": "AfD-Akten: Beweis #85396 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Gezielt wird die künstlich geschürrte Coronahysterie zur Installierung eines räuberischen EU-M...“"
+  },
+  "handakte_sha256": "72aa2d24c8a40ae00a9281f84298f2c4df3fc0ee92276aed11743fadcb327135",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

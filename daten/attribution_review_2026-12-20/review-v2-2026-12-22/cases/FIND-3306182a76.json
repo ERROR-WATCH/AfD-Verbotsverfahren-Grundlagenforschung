@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3306182a76",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Harlaß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 78",
+    "finding_id": "FIND-3306182a76",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96917",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte und Verstoß gegen die ungestörte Religionsausübung",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02460-3306182a76",
+    "source_medium": "OVG NRW, Urteil vom 13.05.2024, S. 78",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02460.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02460.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte, Verstoß gegen die ungestörte Religionsausübung",
+      "local_proof_sha256": "13054b5a88bc586dde0a23babd1e307e6940f55a762e51273d4c29b894d67617",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=372",
+      "catalog_page": 372,
+      "catalog_row_sha256": "89a59a0ee2b40f593eb603d151999cad1b33d5ed7c4051a40fa7c63dd9a5f93d",
+      "catalog_quote_sha256": "13054b5a88bc586dde0a23babd1e307e6940f55a762e51273d4c29b894d67617",
+      "proof_url": "https://afd-verbot.de/beweise/96917",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3306182a76",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02460.md",
+    "handakte": "96917",
+    "recovered_actor_label": "Andreas Harlaß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "526e99a2ccfbc925252036af8d49467ae8169a85e7524066c7b21c37586a6fcf",
+    "proof_block_sha256": "e78ce5272425c9df8d75b2161ea8978b24fdc5cb8743d285081ef42326e8b3e5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02460.md",
+  "proof_excerpt": "Handakte 96917 In der Sache gegen Andreas Harlaß wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verstoß gegen Grund- und Menschenrechte, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Rushdie im Namen des Islam niedergestochen? Eine Religion, die so martialisch gegen Andersdenkende vorgeht, sollte als terroristische Vereinigung in der freien Welt eingestuft werden.“ Quelle: OVG NRW, Urteil vom 13.05.2024, S. 78",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96917.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96917 | Andreas Harlaß",
+    "description": "Andreas Harlaß sagte: „Rushdie im Namen des Islam niedergestochen? Eine Religion, die so martialisch gegen Andersdenkend...“",
+    "url": "https://afd-verbot.de/beweise/96917",
+    "og:title": "AfD-Akten: Beweis #96917 | Andreas Harlaß",
+    "og:description": "Andreas Harlaß sagte: „Rushdie im Namen des Islam niedergestochen? Eine Religion, die so martialisch gegen Andersdenkend...“"
+  },
+  "handakte_sha256": "c6fbe13cbb54fa3b26492c0773031680e135f8bf75f73b8f27a213c9347d385b",
+  "profiles": [
+    {
+      "slug": "andreas-harlass",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Harlaß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Harlaß belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-harlass",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Harlaß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Harlaß belegen."
+      },
+      "fields": {
+        "Name": "Andreas Harlaß",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "3e28f581da82ab2e252b1568291bd752fb75bbfbc3a04ec22f3552394b55f2aa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,140 @@
+{
+  "finding_id": "FIND-612f7cef8b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hess",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 78",
+    "finding_id": "FIND-612f7cef8b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27530",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00960-612f7cef8b",
+    "source_medium": "OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 78",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00960.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00960.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "3e424cf0b25cd05515fd973f380689b1bc4bfb5697506421dbdabc7f02fd6ec0",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=492",
+      "catalog_page": 492,
+      "catalog_row_sha256": "71f905bdc99b8f19b9e4787434c3eef7e62b8ed3a2538d9e02f08f475340b293",
+      "catalog_quote_sha256": "3e424cf0b25cd05515fd973f380689b1bc4bfb5697506421dbdabc7f02fd6ec0",
+      "proof_url": "https://afd-verbot.de/beweise/27530",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-612f7cef8b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00960.md",
+    "handakte": "27530",
+    "recovered_actor_label": "Martin Hess",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "93cb00f4efc58e5f27a7cf281eebd04cb0b1ab8771ef1c2f39d3c5094d5e21d2",
+    "proof_block_sha256": "136f6e0caff14bc13361530f5e80deec357d1f43fa008768a587ffd91fa049ab",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00960.md",
+  "proof_excerpt": "Handakte 27530 In der Sache gegen Martin Hess wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Deutschland ist keine frei verfügbare Siedlungsregion, die sich Migranten aus Afrika und Nahost straflos zur Beute machen dürfen.“ Quelle: OVG Nordrhein-Westfalen, Urteil vom 13.05.2024 - 5 A 1218/22, S. 78",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27530.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27530 | Martin Hess",
+    "description": "Martin Hess sagte: „Deutschland ist keine frei verfügbare Siedlungsregion, die sich Migranten aus Afrika und Nahost ...“",
+    "url": "https://afd-verbot.de/beweise/27530",
+    "og:title": "AfD-Akten: Beweis #27530 | Martin Hess",
+    "og:description": "Martin Hess sagte: „Deutschland ist keine frei verfügbare Siedlungsregion, die sich Migranten aus Afrika und Nahost ...“"
+  },
+  "handakte_sha256": "7d666a1556aeb18ba420feaac5553fc7cdb992d07997c718dafd73c98b997272",
+  "profiles": [
+    {
+      "slug": "martin-hess",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hess",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hess",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hess belegen."
+      },
+      "fields": {
+        "Name": "Martin Hess",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8bfdd26fc788a0aaeb0648256d55a329cfdfe8e09f43a2140d7dfd439d894c20",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 367,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 76,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0367.txt",
+      "image_path": null,
+      "text_sha256": "557f08c0932d5cd5e3c7f273305a8d176ce3c8937fae7a9703945e0b9d1bb38e",
+      "image_sha256": "a72c10cc8fbec882ee7c08632941c2d13f61cb217705fcb70d3b950d3650c867",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 87.27,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 366,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 75,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0366.txt",
+      "image_path": null,
+      "text_sha256": "8474db67f11c2b6e161531f4df8a5b499cd2c8048a0d51d3a99261bfce5e35ae",
+      "image_sha256": "a229b6c5168615eecfefc6c71101f7c1869642e56a61fadf394d943070957ca0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

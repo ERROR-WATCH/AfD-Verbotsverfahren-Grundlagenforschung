@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-320c50da9b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Frohnmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-320c50da9b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "87311",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02111-320c50da9b",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02111.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-320c50da9b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02111.md",
+    "handakte": "87311",
+    "recovered_actor_label": "Markus Frohnmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "19e0452fce31bf2e8fc1c546081a44bbf4de8ccb42b8a9dbd521433e0962474a",
+    "proof_block_sha256": "19eca01923c707d27e1f126462eb4af68897c734a5e4a4956eaf063b1d874d74",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02111.md",
+  "proof_excerpt": "Handakte 87311 In der Sache gegen Markus Frohnmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden. Beweisstück „Was die Regierung für den Dieselmotor ist, werden wir für die linke Helferindustrie sein. Wir werden sie abschaffen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/87311.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #87311 | Markus Frohnmaier",
+    "description": "Markus Frohnmaier sagte: „Was die Regierung für den Dieselmotor ist, werden wir für die linke Helferindustrie sein. Wir w...“",
+    "url": "https://afd-verbot.de/beweise/87311",
+    "og:title": "AfD-Akten: Beweis #87311 | Markus Frohnmaier",
+    "og:description": "Markus Frohnmaier sagte: „Was die Regierung für den Dieselmotor ist, werden wir für die linke Helferindustrie sein. Wir w...“"
+  },
+  "handakte_sha256": "bcd036bcf95805b086a5e85a2c69cfd04a011cdaa2e4da4064feade2fb92fedf",
+  "profiles": [
+    {
+      "slug": "markus-frohnmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen.",
+        "url": "https://afd-verbot.de/personen/markus-frohnmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen."
+      },
+      "fields": {
+        "Name": "Markus Frohnmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf606e35ff25cd63a41f7755500817bccb1e869ee9d2fcc88a2ea9ed04ff180a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

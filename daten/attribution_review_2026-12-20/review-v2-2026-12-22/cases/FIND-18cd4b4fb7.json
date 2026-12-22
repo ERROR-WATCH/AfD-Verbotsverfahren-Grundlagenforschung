@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-18cd4b4fb7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 233",
+    "finding_id": "FIND-18cd4b4fb7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60220",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01036-18cd4b4fb7",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 233",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01036.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-18cd4b4fb7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01036.md",
+    "handakte": "60220",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.05.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bc678dc0276c4bdab878be3c321d37532614e3c49417026ddb19bc7f02ec8ccd",
+    "proof_block_sha256": "8e9a4d37b565ff346559189bb2038c7a38e5846c8aea51e748c2caf51efed524",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01036.md",
+  "proof_excerpt": "Handakte 60220 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.05.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „4000 Afghanen monatlich — 48.000 im Jahr - zusätzlich zum Asylsystem, direkt eingeflogen, ausgewählt von NGOs, die nicht genannt werden. Das übertrifft jede Verschwörungstheorie. Die Grünen zerstören unser Land, planvoll, absichtlich und mit Komplizen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 233",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60220.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60220 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „4000 Afghanen monatlich — 48.000 im Jahr - zusätzlich zum Asylsystem, direkt eingeflogen, ausg...“",
+    "url": "https://afd-verbot.de/beweise/60220",
+    "og:title": "AfD-Akten: Beweis #60220 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „4000 Afghanen monatlich — 48.000 im Jahr - zusätzlich zum Asylsystem, direkt eingeflogen, ausg...“"
+  },
+  "handakte_sha256": "7986e26ec52c5d90e281e6ef9c652ec3de11566491b281e35a20948566d87b9f",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 233,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 42,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0233.txt",
+      "image_path": null,
+      "text_sha256": "f71096b281e7a971aeeac0c29dd2e73d75cc6598aadcdd28bb484bc11117ee71",
+      "image_sha256": "772339c01d0f6450f28e569411b77f9b2ecb84ae51028c5ba660e9bcc8ee4b31",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 232,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 41,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0232.txt",
+      "image_path": null,
+      "text_sha256": "dd7856bf72aa7a65f2497b32784c9b932747ed6cb1c383081ce6737a09be7344",
+      "image_sha256": "485d4763467e24df8f25bfe2808f23ae998e6eabb3299f46721138331512a87b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

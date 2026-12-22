@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-827125d1c6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Lars Steinke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-827125d1c6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "37924",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Anschlag auf das friedliche Miteinander der Völker, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00703-827125d1c6",
+    "source_medium": "Website: Der Rechte Rand",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00703.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Anschlag auf das friedliche Miteinander der Völker, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-827125d1c6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00703.md",
+    "handakte": "37924",
+    "recovered_actor_label": "Lars Steinke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e46e253dfb760da54ff320cf83b0bc0d2ec7c448ac39f94c907fc697036ddd67",
+    "proof_block_sha256": "2d82ff05321b60c02ebcf8ff98d353368eb8db102739475598dd26db676e9721",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00703.md",
+  "proof_excerpt": "Handakte 37924 In der Sache gegen Lars Steinke wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Anschlag auf das friedliche Miteinander der Völker, Rechtsextremismus. Beweisstück „Gerade in Böhmen und durch Prag gefahren! [...] Eine tolle, deutsche Stadt.“ Quelle: Website: Der Rechte Rand Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/37924.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #37924 | Lars Steinke",
+    "description": "Lars Steinke sagte: „Gerade in Böhmen und durch Prag gefahren! [...] Eine tolle, deutsche Stadt.“",
+    "url": "https://afd-verbot.de/beweise/37924",
+    "og:title": "AfD-Akten: Beweis #37924 | Lars Steinke",
+    "og:description": "Lars Steinke sagte: „Gerade in Böhmen und durch Prag gefahren! [...] Eine tolle, deutsche Stadt.“"
+  },
+  "handakte_sha256": "5aebb82b779472f69241967862ebfa0d7ab68f5496fb93d6bdfe879a6ecce1d2",
+  "profiles": [
+    {
+      "slug": "lars-steinke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Lars Steinke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Steinke belegen.",
+        "url": "https://afd-verbot.de/personen/lars-steinke",
+        "og:title": "AfD-Verbot: Beweise gegen Lars Steinke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Lars Steinke belegen."
+      },
+      "fields": {
+        "Name": "Lars Steinke",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f218ca1e89ae27c664b6ea42e7bd01c6555a33679416faf5321b57babfd38c87",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

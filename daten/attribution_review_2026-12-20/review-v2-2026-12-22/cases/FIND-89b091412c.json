@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-89b091412c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Miguel Klauß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 140",
+    "finding_id": "FIND-89b091412c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "95128",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02578-89b091412c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 140",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02578.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-89b091412c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02578.md",
+    "handakte": "95128",
+    "recovered_actor_label": "Miguel Klauß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8074538f141f493248573f8295795c81dc003ba65d2d073a42b5ec8ee35e5fb5",
+    "proof_block_sha256": "f499aad6b8c2fd66047b94f7c918a4c43c8f7853656e4692aba25e1d8521e2bf",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02578.md",
+  "proof_excerpt": "Handakte 95128 In der Sache gegen Miguel Klauß wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Sinan B. ist der Name des 'Deutschen', der seine Lehrerin getötet hat in Ibbenbühren bei Münster erstach ein Schüler seine Lehrerin. Als Motivation, warum der renitente 17-jährige 'Deutsche' Sinan B. seine Lehrkraft ein Messer rammte, wird Rache aufgrund eines Schulverweises vermutet. [...] Warum wird wieder nicht erwähnt, daß der Täter ein Migrationshintergrund hat? Schließlich interessiert das viele - inzwischen weiß jeder, wird die Nationalität von Tätern nicht genannt, gibt es immer ein Migrationshintergrund.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 140",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/95128.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #95128 | Miguel Klauß",
+    "description": "Miguel Klauß sagte: „Sinan B. ist der Name des 'Deutschen', der seine Lehrerin getötet hat in Ibbenbühren bei Münst...“",
+    "url": "https://afd-verbot.de/beweise/95128",
+    "og:title": "AfD-Akten: Beweis #95128 | Miguel Klauß",
+    "og:description": "Miguel Klauß sagte: „Sinan B. ist der Name des 'Deutschen', der seine Lehrerin getötet hat in Ibbenbühren bei Münst...“"
+  },
+  "handakte_sha256": "237c01ee1ef8defb43dbc6b369106fc9046c18b4b3c9ce8e6b9a1ee7696b4ddb",
+  "profiles": [
+    {
+      "slug": "miguel-klauss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen.",
+        "url": "https://afd-verbot.de/personen/miguel-klauss",
+        "og:title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen."
+      },
+      "fields": {
+        "Name": "Miguel Klauß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "273a085798c4b1e3ca1cb6d289a93c8b2a8c369ece5153c1bf46180ea1e5a39c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 140,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 49,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0140.txt",
+      "image_path": null,
+      "text_sha256": "f06cf5448e8e1357c57c8dd77904fbdf30fa90a3640003caca669bb7cd01390b",
+      "image_sha256": "6a2d864a177a4aff9a98df390d88d19603f005f3b0cddc481582db85d18463b8",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

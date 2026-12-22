@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0c6f4e09d0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0c6f4e09d0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "51654",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust, Billigen der NS- Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00562-0c6f4e09d0",
+    "source_medium": "Rede bei Kyffhäusertreffen, Artikel in: Netzpolitik",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00562.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust, Billigen der NS- Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0c6f4e09d0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00562.md",
+    "handakte": "51654",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2017",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e47a740eddde2c33168bb835a5c3b51a52f89c6df3e67885966675a0f0afc864",
+    "proof_block_sha256": "d1007d20af3cc1f31b1558ec6876152cd8882d585ba4af067e66af6bfd4ab776",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00562.md",
+  "proof_excerpt": "Handakte 51654 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust, Billigen der NS- Verbrechen. Beweisstück „Und deshalb, liebe Freunde, haben wir auch das Recht, uns nicht nur unser Land, sondern auch unsere Vergangenheit zurückzuholen. Wenn die Franzosen zu Recht auf ihren Kaiser stolz sind und die Briten auf Nelson und Churchill, haben wir das Recht, stolz zu sein auf die Leistungen deutscher Soldaten in zwei Weltkriegen. [Applaus, 'Gauland'- Rufe]“ Quelle: Rede bei Kyffhäusertreffen, Artikel in: Netzpolitik Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/51654.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #51654 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Und deshalb, liebe Freunde, haben wir auch das Recht, uns nicht nur unser Land, sondern auch unse...“",
+    "url": "https://afd-verbot.de/beweise/51654",
+    "og:title": "AfD-Akten: Beweis #51654 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Und deshalb, liebe Freunde, haben wir auch das Recht, uns nicht nur unser Land, sondern auch unse...“"
+  },
+  "handakte_sha256": "e031fff4b2c6e7819b548d03786213198f8a4f11dabb649a84438310e58e49bd",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

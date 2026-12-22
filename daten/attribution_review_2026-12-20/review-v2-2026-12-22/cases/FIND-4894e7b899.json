@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4894e7b899",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Moosdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 364",
+    "finding_id": "FIND-4894e7b899",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85456",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03153-4894e7b899",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 364",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03153.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4894e7b899",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03153.md",
+    "handakte": "85456",
+    "recovered_actor_label": "Matthias Moosdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ab931907b91cb834712c2396f615335e0ab62708d9cdb5ae3fb0288cc820888f",
+    "proof_block_sha256": "d5b0165ba8ce8c95b14d4bd5b109b66e91162a731dcdc453c213e6062de80bea",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03153.md",
+  "proof_excerpt": "Handakte 85456 In der Sache gegen Matthias Moosdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Deutschland auf dem Weg zum Shithole-country. Fachkräfte, das Gold aus den Schiffen, sucht man hier vergebens.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 364",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85456.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85456 | Matthias Moosdorf",
+    "description": "Matthias Moosdorf sagte: „Deutschland auf dem Weg zum Shithole-country. Fachkräfte, das Gold aus den Schiffen, sucht man h...“",
+    "url": "https://afd-verbot.de/beweise/85456",
+    "og:title": "AfD-Akten: Beweis #85456 | Matthias Moosdorf",
+    "og:description": "Matthias Moosdorf sagte: „Deutschland auf dem Weg zum Shithole-country. Fachkräfte, das Gold aus den Schiffen, sucht man h...“"
+  },
+  "handakte_sha256": "4f61a460cc0e0c60483807f3bd3bf4e73f22ea3cfb360aae66cc9eb390ec57f3",
+  "profiles": [
+    {
+      "slug": "matthias-moosdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-moosdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen."
+      },
+      "fields": {
+        "Name": "Matthias Moosdorf",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "109740fed71c4ad5a7ad2532d9e4e0e97a20e005079e874435ba43041cd9dd15",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 364,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 73,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0364.txt",
+      "image_path": null,
+      "text_sha256": "9f8e854b39730372f5613ddffaee7428314bb4bc51fabff6663d6e082ca2e381",
+      "image_sha256": "cf74a73aea7950c0e4c271b9313855f9a6de0e2a4d0abda385afb1fafb47ec48",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

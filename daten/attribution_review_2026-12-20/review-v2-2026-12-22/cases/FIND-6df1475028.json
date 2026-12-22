@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6df1475028",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carsten Hütter",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6df1475028",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68211",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02877-6df1475028",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02877.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6df1475028",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02877.md",
+    "handakte": "68211",
+    "recovered_actor_label": "Carsten Hütter",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.10.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7c2a1bb4dbc20980942e5b4673f8b90d6e3f7e4155e34303ee69afebbbaadab8",
+    "proof_block_sha256": "d483f167f25a9fbff46cde944a7e52ca5e5469a199f52e011a11d93fb5ad5e34",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02877.md",
+  "proof_excerpt": "Handakte 68211 In der Sache gegen Carsten Hütter wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.10.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Verharmlosung des Holocaust. Beweisstück „Merkel und ihre willfährigen Helfer basteln an einem Zensurstaat, der nicht nur Ähnlichkeiten mit der verblichenen DDR aufweist, sondern diese nahezu 1 : 1 kopiert – was hätte man von einer ehemaligen FDJ- Sekretärin und glühenden Anhängerin des SED-Unrechtsregimes auch anderes erwarten können. […] Denn wenn Merkel ihre Pläne erst einmal umgesetzt hat, ist es zu spät. Und dieses Mal kann niemand behaupten, er hätte von nichts gewusst. Wer in der Demokratie schläft, wacht in der Diktatur auf!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68211.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68211 | Carsten Hütter",
+    "description": "Carsten Hütter sagte: „Merkel und ihre willfährigen Helfer basteln an einem Zensurstaat, der nicht nur Ähnlichkeiten m...“",
+    "url": "https://afd-verbot.de/beweise/68211",
+    "og:title": "AfD-Akten: Beweis #68211 | Carsten Hütter",
+    "og:description": "Carsten Hütter sagte: „Merkel und ihre willfährigen Helfer basteln an einem Zensurstaat, der nicht nur Ähnlichkeiten m...“"
+  },
+  "handakte_sha256": "75862ebad60adc6468677d40593dbfed1c0c843c4b9d021e61780c6bace2757e",
+  "profiles": [
+    {
+      "slug": "carsten-huetter",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carsten Hütter",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Hütter belegen.",
+        "url": "https://afd-verbot.de/personen/carsten-huetter",
+        "og:title": "AfD-Verbot: Beweise gegen Carsten Hütter",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Hütter belegen."
+      },
+      "fields": {
+        "Name": "Carsten Hütter",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ef34470e16d5d7f33276cda1d0354b45e0cb30dff12d07ad8d51b9ed164fd0a7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,4 +1,4 @@
-# Attribution Review 20.12.2026 – Rekonstruktion, verifizierte Einzelfälle und offene Prüfliste
+# Attribution Review 20./22.12.2026 – Rekonstruktion, abgeschlossene Review v2 und historische Prüfliste
 
 ## Zweck und Grenze
 
@@ -6,7 +6,21 @@ Dieses Verzeichnis dokumentiert die Aufarbeitung der zuvor als `belegtes_akteurs
 
 Wichtig: `In der Sache gegen …` nennt das Dossier-Subjekt und beweist nicht automatisch, wer ein Zitat verfasst oder eine Handlung begangen hat. Portalprofile, Namensübereinstimmungen, Quote-Duplikate und Gerichtsregister mit gleichem Namen reichen für eine automatische Zurechnung nicht aus. Rolle, Handlung, Ereignisdatum, Organisationskante und Pinpoint müssen zusammenpassen.
 
-## Nachweisbarer Bestand
+## Aktueller Abschluss der Review v2 – 22.12.2026
+
+Die **2.728 zuvor technisch offenen Fälle** sind jetzt vollständig fallbezogen reviewt und produktiv migriert:
+
+- **250 `direkt`** nach unabhängiger Positivverifikation; **2.478 `unklar`** mit fallbezogenem Grund, fehlenden Kettenelementen und konkretem `procurement_target`.
+- **0 technisch `unresolved`**. Das bedeutet nicht, dass alle Fälle direkt zurechenbar sind: Die 2.478 fachlich ungeklärten Fälle wurden nicht geraten oder zur Statistik schöngefärbt.
+- Gesamtbestand der 3.868 Findings jetzt: **1.281 `direkt`, 25 `indirekt`, 2.562 `unklar`**.
+- Reviewumfang: 2.728 Erstreviews, 114 Vorseiten-Nachreviews und 296 unabhängige Positivverifikationen mit **250 accept / 46 reject**.
+- Evidenzpaket: 533 hash-verifizierte BfV-OCR-Seiten, davon 179 Vorseiten-Evidenzen in 178 Fällen, zwei GFF-Seiten für Kofner sowie der amtliche VG-Köln-Volltext. Alle 2.728 Fallakten verwenden repo-relative Pfade.
+- Migration: 2.728 Zeilen geändert, **1.140 unberührte Zeilen byte-identisch**; zweiter Lauf 0 Änderungen. **3.868/3.868 Zeilen** gegen Baseline `546f7ca3c220101d9a0934fe115a1262e1b10386` roundtrip-restaurierbar.
+- Schema-Validierung: 3.868 Findings und 10.864 Inventareinträge, jeweils 0 Fehler und 0 technisches `unresolved`. `source_master.jsonl` blieb mit SHA-256 `d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c` unverändert.
+
+Maschinenlesbare Ergebnisse: [Finale Resolution](attribution-resolutions-2026-12-22.json), [Review-Paket und Evidenz](review-v2-2026-12-22/README.md), [Finalreport](review-v2-2026-12-22/finalize-resolutions-report.json), [Schema-Report](../../reports/schema-validation.json) und [Roundtrip-Report](roundtrip-report.json). Das Haupt-Overlay enthält jetzt 2.736 Einträge; bei allen v2-Fällen bleiben `prior_attribution_review_status` und der neue Review-Status nachvollziehbar. Die älteren Zahlen unten sind als **historischer Stand vor Review v2** zu lesen. Auch der Abschluss ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.
+
+## Historischer Rekonstruktionsbestand
 
 - **2.692 Quote-Fälle** mit rekonstruierbarem Dossier-Akteurslabel; ein weiterer Medienkantfall wird gesondert geprüft.
 - **135 zuvor leere Akteursfelder** vollständig rekonstruiert: 31 Nordrhein-Westfalen Landesvorstand, 29 Sachsen-Anhalt Landesvorstand, 25 Baden-Württemberg Landesvorstand, 20 Schleswig-Holstein Landesvorstand, 17 Niedersachsen Landesvorstand, 10 Rheinland-Pfalz Landesvorstand, 3 Mecklenburg-Vorpommern Landesvorstand.
@@ -20,7 +34,7 @@ Der sequenzielle Abruf der für die Baseline erforderlichen numerischen Handakte
 
 Drei IDs bleiben als **dokumentierte HTTP-404-Lücken** bestehen: `25162`, `81044` und `93593`. Auch die sequenziellen Retry-Abrufe am 22.12.2026 lieferten jeweils `Not Found` mit identischem SHA-256; die Antworten und das Retry-Manifest sind im Paket erhalten. Das ist keine erfundene Volltextbeschaffung.
 
-Die Downloadabdeckung ändert **keine** fachliche Zurechnung. Die offene ereignisspezifische Prüfung und die unten ausgewiesenen `unresolved`-Fälle bleiben bestehen. Das Paket dupliziert nicht die großen Rohcache-Klassen `grid`, `profile` und `search`; der Katalog bleibt separat unter `catalog-2026-12-20/` versioniert.
+Die Downloadabdeckung allein ändert **keine** fachliche Zurechnung. Die anschließende ereignisspezifische Prüfung ist im oben ausgewiesenen Review-v2-Abschluss dokumentiert; die früher offenen `unresolved`-Fälle sind jetzt technisch abgeschlossen, bleiben aber soweit zutreffend fachlich `unklar`. Das Paket dupliziert nicht die großen Rohcache-Klassen `grid`, `profile` und `search`; der Katalog bleibt separat unter `catalog-2026-12-20/` versioniert.
 
 ## Sechs manuell verifizierte Direktzuordnungen
 
@@ -85,9 +99,11 @@ Die gezielte Nachprüfung hat alle vier zuvor im 563-Seiten-Katalog nicht gefund
 - Produktiv wurde `direkt` auf **`unklar`** zurückgestuft; Review-Status `unresolved_source_conflict`. Der WELT-Bericht vom 14.05.2018 betrifft einen anderen Forumseintrag aus 2010 und darf nicht mit der Chatpassage vermischt werden.
 - Beleg: `sources/web/afd-verbot/queer-de-arppe-verlaesst-afd-20170831-20261220.html`, SHA-256 `db62a2b26ce718e3508334693292a42c0eefa0fd8b655a269d7246480c86b922`; Online-Quelle `https://www.queer.de/detail.php?article_id=29584`, abgerufen am 20.12.2026. Der genaue Mitgliedschaftsverlauf bleibt gesondert zu prüfen.
 
-## Offene Prüfliste
+## Historischer Prüfstand vor Review v2
 
-`findings-overlay.json` enthält für jeden Fall `attribution_review_status`. Aktueller Overlay-Stand: **6 `verified_direct`**, **2 `unresolved_source_conflict`**, **2 `unresolved_identity_conflict`** und **2.685 `unresolved_pending_event_specific_chain`**. In den produktiven Findings verbleiben **2.709 technisch `unresolved`-Fälle** aus der größeren Ausgangsmenge einschließlich Kontext- und Mehrfachzuordnungen; zusätzlich sind 84 Fälle fachlich `unklar`, darunter die zwei neuen Quellenkonflikte. Das bedeutet nicht, dass keine Belege existieren, sondern dass die erforderliche ereignisspezifische Kette aus Urheber, Rolle zum Ereigniszeitpunkt, Handlung, Datum und Pinpoint noch nicht zuverlässig codiert ist.
+**Die folgenden Zahlen sind die Baseline vor der finalen Migration und nicht der aktuelle Stand.** Der aktuelle Stand steht oben im Abschnitt „Aktueller Abschluss der Review v2“.
+
+`findings-overlay.json` enthielt vor der Finalisierung für jeden Fall `attribution_review_status`. Historischer Overlay-Stand: **6 `verified_direct`**, **2 `unresolved_source_conflict`**, **2 `unresolved_identity_conflict`** und **2.685 `unresolved_pending_event_specific_chain`**. In den produktiven Findings verbleiben **2.709 technisch `unresolved`-Fälle** aus der größeren Ausgangsmenge einschließlich Kontext- und Mehrfachzuordnungen; zusätzlich sind 84 Fälle fachlich `unklar`, darunter die zwei neuen Quellenkonflikte. Das bedeutet nicht, dass keine Belege existieren, sondern dass die erforderliche ereignisspezifische Kette aus Urheber, Rolle zum Ereigniszeitpunkt, Handlung, Datum und Pinpoint noch nicht zuverlässig codiert ist.
 
 Besonders zu prüfende Konfliktklassen:
 
@@ -102,16 +118,18 @@ Besonders zu prüfende Konfliktklassen:
 
 ## Dateien
 
-- `acquisition-status.json`: maschinenlesbarer Stand des öffentlichen Abrufs. Katalog/Profile/Suchen sind vollständig erfasst; der numerische Pflicht-Handaktenabruf ist mit 2.692/2.692 IDs abgeschlossen, drei HTTP-404-Lücken sind ausgewiesen. Das ist weiterhin **keine** automatische oder abgeschlossene fachliche Zurechnung.
+- `attribution-resolutions-2026-12-22.json`: finale, repo-relative Resolution aller 2.728 v2-Fälle mit Code, Begründung, Evidenzpfaden, Kette und Procurement-Ziel.
+- `review-v2-2026-12-22/`: versionierte Fallakten, 533 BfV-OCR-Texte, zwei GFF-OCR-Texte, Indizes, Review-Anweisungen, finale Ergebniszeilen, Finalreport, README und SHA256SUMS.
+- `acquisition-status.json`: maschinenlesbarer Stand des öffentlichen Abrufs und der abgeschlossenen Review v2. Katalog/Profile/Suchen sind vollständig erfasst; der numerische Pflicht-Handaktenabruf ist mit 2.692/2.692 IDs abgeschlossen, drei HTTP-404-Lücken sind ausgewiesen. Das ist weiterhin **keine** automatische oder abgeschlossene fachliche Zurechnung.
 - `acquisition-2026-12-22/`: versioniertes, hash-verifiziertes Paket der 2.692 erforderlichen numerischen Handakten-Antworten einschließlich Manifest, Metadaten, SHA256SUMS und der drei Retry-Nachweise vom 22.12.2026.
 - `findings-overlay.json`: Review-Overlay je Finding mit Rohdaten, Hash-Art, Prüfstatus und den verifizierten Korrekturen.
 - `recovered-actors.json`: rekonstruierte Dossier-Akteurslabels.
 - `recovered-raw-dates.json`: unnormalisierte Rohdaten aus den Proof-Präambeln.
 - `summary.json`: aktuelle Zählwerte und Verteilungen.
-- `conflict-report.json`: maschinenlesbarer Konfliktbericht mit Status, Dossier-Akteur, Rohdatum und Review-Grund je offenem Fall.
+- `conflict-report.json`: **historischer** maschinenlesbarer Konfliktbericht vor Review v2 mit Status, Dossier-Akteur, Rohdatum und Review-Grund; für den aktuellen Stand sind Resolution und Finalreport maßgebend.
 - `four-recovered-handakten-2026-12-20.json`: Hash-, Text- und Kategorieabgleich der vier direkt gefundenen Handakten sowie Originalzeilen der Kategorie reparatur.
 - `four-attribution-outcomes-2026-12-20.json`: Vorher/nachher-Nachweis der vier produktiven Review-Entscheidungen.
-- `roundtrip-report.json`: **3.868/3.868 Zeilen** gegen die feste Baseline `546f7ca3c220101d9a0934fe115a1262e1b10386` mit SHA-256 `ac92c3666a94e83d29dac558ddd4fb7c7a43b1c1d819eed7f62363bb59307b51` restauriert, 0 Abweichungen; acht manuell geprüfte Fälle und alle 403 Kategoriefeld-Reparaturen eingeschlossen. Negative Tests manipulieren Kategorientexte, Review-Metadaten, Zurechnung, Akteur, Datum, Status und Zitat und müssen erkannt werden; eine falsche Baseline bricht mit Hash-Fehler ab.
+- `roundtrip-report.json`: **3.868/3.868 Zeilen** gegen die feste Baseline `546f7ca3c220101d9a0934fe115a1262e1b10386` mit SHA-256 `ac92c3666a94e83d29dac558ddd4fb7c7a43b1c1d819eed7f62363bb59307b51` restauriert, 0 Abweichungen; 2.728 v2-Resolutionen, acht ältere manuell geprüfte Fälle und alle 403 Kategoriefeld-Reparaturen eingeschlossen. Zusätzlich nachgewiesen: 1.140 unberührte Zeilen byte-identisch und zweiter Migrationslauf mit 0 Änderungen. Negative Tests manipulieren Kategorientexte, Review-Metadaten, Zurechnung, Akteur, Datum, Status und Zitat und müssen erkannt werden; eine falsche Baseline bricht mit Hash-Fehler ab.
 - `relevance-placeholder-repair.json`: 399 katalogbasierte Kategoriefeld-Reparaturen mit Vorher/nachher-Zeilen, Zitat-Hashes und Katalog-Pinpoints.
 - `catalog-2026-12-20/`: vollständiger versionierter Katalog-Snapshot mit 563 HTML-Seiten, `manifest.json` und `SHA256SUMS.txt`; unabhängig nachgezählt 5.629 Tabellenzeilen, 5.624 eindeutige Handakten-IDs und fünf identische Doppelzeilen. Das Reparatur-Skript verwendet standardmäßig diesen Repo-Pfad und benötigt keine `/tmp`-Dateien. Ein No-op überschreibt den Reparatur-Nachweis nicht; ein späterer Lauf mit abweichendem Ausgangsstand wird versionsgetrennt gespeichert.
 - `christina-baum-duplicate-review-2026-12-20.json`: Dublettenabgleich, vollständige Zitatfassung, 404-Nachweis und Vorher/nachher-Zeilen.
@@ -121,5 +139,7 @@ Besonders zu prüfende Konfliktklassen:
 ## Reproduktion und Leseregel
 
 Die Rekonstruktion erfolgt aus den lokalen Proof-Dateien mit whitespace-toleranter Präambelanalyse. OCR-Texte sind Arbeitsfassungen; Zitate sind gegen die PDF-Bildseite zu prüfen. Das Overlay verändert nicht die Beweiskraft einer Quelle und ist keine gerichtliche Feststellung. Eine Kategorie wird erst nach Prüfung der vollständigen Ereigniskette gesetzt. Ein technischer Migrationsstatus `unresolved` wird nicht mit der fachlichen Kategorie `unklar` gleichgesetzt; eine quellenbasierte Rückstufung auf `unklar` wird dagegen mit Originalwert, Grund und Gegenkontext dokumentiert.
+
+Die v2-Migration wird mit `npm run attribution:resolve` zunächst als Dry-run geprüft und erst mit `npm run attribution:resolve -- --apply` geschrieben. `npm run validate:schemas` validiert anschließend lesend; `node scripts/validate-schemas.mjs --report` erstellt ausdrücklich den Report. Ein wiederholter Migrationslauf muss 0 Änderungen und Byte-Identität melden.
 
 Der Roundtrip wird mit `node scripts/review-attribution-roundtrip.mjs --apply` wiederholt. Er liest standardmäßig die feste Baseline `546f7ca…` aus Git und prüft deren SHA-256; `ATTRIBUTION_BASELINE` ist nur für einen ausdrücklich angegebenen, hash-gleichen Ausgangsstand vorgesehen. Regressionstests einschließlich Manipulations-Negativfällen stehen in `tests/attribution-review.test.mjs`.

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6054b205f6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Frohnmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 649",
+    "finding_id": "FIND-6054b205f6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74438",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00957-6054b205f6",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 649",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00957.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6054b205f6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00957.md",
+    "handakte": "74438",
+    "recovered_actor_label": "Markus Frohnmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/8/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e16595c2fea1e24fcd3a9246f4fe1d5696f9b0e3a7f0165629fad8c6aee2be27",
+    "proof_block_sha256": "8eb1fec88e5ffaf431aee717b206f6ad28ad7f2d2b13265dd0c3f4d35858b891",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00957.md",
+  "proof_excerpt": "Handakte 74438 In der Sache gegen Markus Frohnmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/8/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Den Heizungs-Faschismus der Ampelregierung stoppen!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 649",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74438.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74438 | Markus Frohnmaier",
+    "description": "Markus Frohnmaier sagte: „Den Heizungs-Faschismus der Ampelregierung stoppen!“",
+    "url": "https://afd-verbot.de/beweise/74438",
+    "og:title": "AfD-Akten: Beweis #74438 | Markus Frohnmaier",
+    "og:description": "Markus Frohnmaier sagte: „Den Heizungs-Faschismus der Ampelregierung stoppen!“"
+  },
+  "handakte_sha256": "f1a076ac624a20fbd27ec881bb3ebb9e8351661e1aa44c9e55de455056ee40db",
+  "profiles": [
+    {
+      "slug": "markus-frohnmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen.",
+        "url": "https://afd-verbot.de/personen/markus-frohnmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen."
+      },
+      "fields": {
+        "Name": "Markus Frohnmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf606e35ff25cd63a41f7755500817bccb1e869ee9d2fcc88a2ea9ed04ff180a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 649,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 50,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0649.txt",
+      "image_path": null,
+      "text_sha256": "30fd2cafc26e0a3b560ff778a75fe974eac6aa1c46a70be4ba013df148ec7754",
+      "image_sha256": "41831b87db5fbe12748430ff9e0808e6f2f7adc9bc50e1268a14985848d5ac72",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

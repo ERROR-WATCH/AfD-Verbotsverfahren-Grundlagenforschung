@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f6faa532b0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernhard Zimniok",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f6faa532b0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86747",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02773-f6faa532b0",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02773.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f6faa532b0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02773.md",
+    "handakte": "86747",
+    "recovered_actor_label": "Bernhard Zimniok",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "215e6ad47cdd889be74cd619f7a3679007ddaf38ade48d3624f4565c829126fa",
+    "proof_block_sha256": "7aeeebcb7aa1bc8f951e5eea0683766d14da0ebcbebb64879838a83d058b09bd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02773.md",
+  "proof_excerpt": "Handakte 86747 In der Sache gegen Bernhard Zimniok wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Im vergangenen Jahr 2022 hat die Anzahl der Gruppenvergewaltigungen mit 789 Fällen ein neues Rekordhoch erreicht. Im Vorjahr waren es noch 677, das bedeutet einen Anstieg um 16,5%. Insgesamt gab es 11.900 'schwere Sexualdelikte'. 50% der Täter hatten einen deutschen Pass, die Täter ohne deutsche Staatsangehörigkeit kamen vor allem aus Syrien, Afghanistan, dem Irak und der Türkei – also den Hauptherkunftsländern von Asylbewerbern. Dass sich die Altparteien weiterhin weigern, den Migrationshintergrund bei Tätern mit deutschem Pass zu erfassen, spricht Bände. Die Altparteien verwandelten Deutschland in nicht einmal einem Jahrzehnt in ein Shithole, in dem Frauen nicht mehr sicher sind, in dem niemand mehr sicher ist. Nur die AfD wird diese dramatischen Entwicklungen stoppen und umkehren!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86747.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86747 | Bernhard Zimniok ",
+    "description": "Bernhard Zimniok  sagte: „Im vergangenen Jahr 2022 hat die Anzahl der Gruppenvergewaltigungen mit 789 Fällen ein neues Rek...“",
+    "url": "https://afd-verbot.de/beweise/86747",
+    "og:title": "AfD-Akten: Beweis #86747 | Bernhard Zimniok ",
+    "og:description": "Bernhard Zimniok  sagte: „Im vergangenen Jahr 2022 hat die Anzahl der Gruppenvergewaltigungen mit 789 Fällen ein neues Rek...“"
+  },
+  "handakte_sha256": "b2c3d27a7f73a4aa5252d17388cc3a01e835b8ee56fc64082c609e261c9fe1c8",
+  "profiles": [
+    {
+      "slug": "bernhard-zimniok",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen.",
+        "url": "https://afd-verbot.de/personen/bernhard-zimniok",
+        "og:title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen."
+      },
+      "fields": {
+        "Name": "Bernhard Zimniok",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6f463e6f5042681f7924b0e10baf8a3ae5d4b4217c357550ab0d20aac962c0d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

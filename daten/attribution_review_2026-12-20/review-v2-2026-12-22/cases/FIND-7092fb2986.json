@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7092fb2986",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Erika Steinbach",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 571",
+    "finding_id": "FIND-7092fb2986",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "24129",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03148-7092fb2986",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 571",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03148.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7092fb2986",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03148.md",
+    "handakte": "24129",
+    "recovered_actor_label": "Erika Steinbach",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/19/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3ff9f9ce9282bf065436ba2e70b4f83525c9203619eaf174caddc27c59a520fd",
+    "proof_block_sha256": "96a822fd0d06acf2796ee8dee5d41aa042c514ad2f288706ce19020fbe6cd74f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03148.md",
+  "proof_excerpt": "Handakte 24129 In der Sache gegen Erika Steinbach wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/19/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien. Beweisstück „Unsere Demokratie verkommt unter Beteiligung des Parteienkartells von CDU/CSU, SPD, Grünen, FDP und Linkspartei zusehends in atemberaubender Geschwindigkeit.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 571",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/24129.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #24129 | Erika Steinbach",
+    "description": "Erika Steinbach sagte: „Unsere Demokratie verkommt unter Beteiligung des Parteienkartells von CDU/CSU, SPD, Grünen, FDP ...“",
+    "url": "https://afd-verbot.de/beweise/24129",
+    "og:title": "AfD-Akten: Beweis #24129 | Erika Steinbach",
+    "og:description": "Erika Steinbach sagte: „Unsere Demokratie verkommt unter Beteiligung des Parteienkartells von CDU/CSU, SPD, Grünen, FDP ...“"
+  },
+  "handakte_sha256": "36e74b28e7648245537792e5d2a3d95678be87d4fdce62235a458134475f5ff6",
+  "profiles": [
+    {
+      "slug": "erika-steinbach",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen.",
+        "url": "https://afd-verbot.de/personen/erika-steinbach",
+        "og:title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen."
+      },
+      "fields": {
+        "Name": "Erika Steinbach",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b9ed9ae8396c74fd1aa15bfcd69248115d6d45975b25f052083067356e134e7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 571,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 72,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0571.txt",
+      "image_path": null,
+      "text_sha256": "59d85473b2d43144ee9da068a42eb9756e3f5ab8d04f438e6994fe4e5220f8aa",
+      "image_sha256": "368b0c0b3652dd0f2d209f076882e868d3f767339851163c345bb9902549f3f0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

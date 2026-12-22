@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-767ce0bc87",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Torsten Czuppon",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-767ce0bc87",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60025",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte und Bedrohung der Zivilgesellschaft",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00766-767ce0bc87",
+    "source_medium": "Artikel in: MDR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00766.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00766.md",
+      "local_preamble_categories": "Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft",
+      "local_proof_sha256": "8603b9952923e8c50fe5c823fe77f14ea61508c67baf64af7ecd9c76ec603832",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=73",
+      "catalog_page": 73,
+      "catalog_row_sha256": "75fb0cb1945b40c8fc529f4462c8b9813eaa3fd8517f05e6ea19f82ffa41c414",
+      "catalog_quote_sha256": "8603b9952923e8c50fe5c823fe77f14ea61508c67baf64af7ecd9c76ec603832",
+      "proof_url": "https://afd-verbot.de/beweise/60025",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-767ce0bc87",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00766.md",
+    "handakte": "60025",
+    "recovered_actor_label": "Torsten Czuppon",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "460af5d413da36d8194f21e6d0ca47a93e3530a18c5db996880dc2eaec38322b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00766.md",
+  "proof_excerpt": "Handakte 60025 In der Sache gegen Torsten Czuppon wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Übergriffige Machtausweitung der Exekutive, Aushebelung des Rechtsstaatsprinzips , Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft. Beweisstück Wurde in zwei Instanzen wegen der Verfolgung Unschuldiger zu einer Geldstrafe in Höhe von 30000 Euro verurteilt, weil er als Polizeibeamter zwei Unschuldige angezeigt und die Anzeige selbst bearbeitet hat. Quelle: Artikel in: MDR Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60025.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60025 | Torsten Czuppon",
+    "description": "Torsten Czuppon sagte: Wurde in zwei Instanzen wegen der Verfolgung Unschuldiger zu einer Geldstrafe in Höhe von 30000 Eur...“",
+    "url": "https://afd-verbot.de/beweise/60025",
+    "og:title": "AfD-Akten: Beweis #60025 | Torsten Czuppon",
+    "og:description": "Torsten Czuppon sagte: Wurde in zwei Instanzen wegen der Verfolgung Unschuldiger zu einer Geldstrafe in Höhe von 30000 Eur...“"
+  },
+  "handakte_sha256": "32c1dc1d2ca056e3fbcacb5a885983d00337259f1db5e8f308e85653332ac7aa",
+  "profiles": [
+    {
+      "slug": "torsten-czuppon",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Torsten Czuppon",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Torsten Czuppon belegen.",
+        "url": "https://afd-verbot.de/personen/torsten-czuppon",
+        "og:title": "AfD-Verbot: Beweise gegen Torsten Czuppon",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Torsten Czuppon belegen."
+      },
+      "fields": {
+        "Name": "Torsten Czuppon",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "959a28f17751eb77b93f1536c46642e1d960ab73c74202391e8c33e653862c24",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

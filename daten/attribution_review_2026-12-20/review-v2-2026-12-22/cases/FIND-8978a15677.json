@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8978a15677",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernd Baumann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8978a15677",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56542",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02530-8978a15677",
+    "source_medium": "Youtube: Dr. Bernd Baumann",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02530.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8978a15677",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02530.md",
+    "handakte": "56542",
+    "recovered_actor_label": "Bernd Baumann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.07.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d3d6fdfbb44c22a606592ed8f7039141f9d3f44f71b31d6eacea61148b68439c",
+    "proof_block_sha256": "93a5566fada59fd1109bf1612204e1eaef6c76cf0f86a87d9fc6ba564a6e2826",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02530.md",
+  "proof_excerpt": "Handakte 56542 In der Sache gegen Bernd Baumann wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.07.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Von den rund 26 Milliarden Euro die Bürgergeldempfänger hier zu Lande kassieren, geht bereits rund die Hälfte also 13 Milliarden Euro an Ausländer, an Nichtdeutsche und von der anderen Hälfte, die an deutsche Staatsbürger fließt, geht noch mal ein Großteil an solche mit Migrationshintergrund, auch eine Folge der Masseneinwanderung. Diese Ungleichbehandlung, diese Bevorzugung von Ausländern und Migranten zieht sich flächendeckend bis hinein in den Wohnungsmarkt.“ Quelle: Youtube: Dr. Bernd Baumann",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56542.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56542 | Bernd Baumann",
+    "description": "Bernd Baumann sagte: „Von den rund 26 Milliarden Euro die Bürgergeldempfänger hier zu Lande kassieren, geht bereits r...“",
+    "url": "https://afd-verbot.de/beweise/56542",
+    "og:title": "AfD-Akten: Beweis #56542 | Bernd Baumann",
+    "og:description": "Bernd Baumann sagte: „Von den rund 26 Milliarden Euro die Bürgergeldempfänger hier zu Lande kassieren, geht bereits r...“"
+  },
+  "handakte_sha256": "2cb6313922c7d6b7eef06d9c6ffbad731d0bcbfe3b0e78ea79d434aa36d0db22",
+  "profiles": [
+    {
+      "slug": "bernd-baumann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernd Baumann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Baumann belegen.",
+        "url": "https://afd-verbot.de/personen/bernd-baumann",
+        "og:title": "AfD-Verbot: Beweise gegen Bernd Baumann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Baumann belegen."
+      },
+      "fields": {
+        "Name": "Bernd Baumann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "fa883583a74679f66a50370f15aee72dc6f6ca510bb27cbb2318be8ae837b310",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

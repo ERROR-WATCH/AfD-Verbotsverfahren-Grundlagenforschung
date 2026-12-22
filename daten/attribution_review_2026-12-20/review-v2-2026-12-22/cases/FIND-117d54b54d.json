@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-117d54b54d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Oliver Kirchner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-117d54b54d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70933",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00847-117d54b54d",
+    "source_medium": "Landtagsrede, Videomittschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00847.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00847.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "47970ec76e8b156862e3cb68d43a783a712a6b766a979ef3d8515a269cb0156d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=180",
+      "catalog_page": 180,
+      "catalog_row_sha256": "51a89ccbafbb304197d5a48f513de010f3754bb8fc75ac836ec2cca0383fd228",
+      "catalog_quote_sha256": "47970ec76e8b156862e3cb68d43a783a712a6b766a979ef3d8515a269cb0156d",
+      "proof_url": "https://afd-verbot.de/beweise/70933",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-117d54b54d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00847.md",
+    "handakte": "70933",
+    "recovered_actor_label": "Oliver Kirchner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2fe03cff216744d57c0295b3ec13a6ec458cf350bb652875cdefb90c93f47bf4",
+    "proof_block_sha256": "e3c21c65fab66dd0cb6033d8f7d9ccd38e5da493ed216649441d4dbe0c086b85",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00847.md",
+  "proof_excerpt": "Handakte 70933 In der Sache gegen Oliver Kirchner wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Und das Problem mit der illegalen Zuwanderung und den Wohlstandsmigranten ist, dass sie die Kultur mitbringen, die bei ihnen zu Hause zu den Zuständen geführt hat, vor denen sie geflohen sind. Und diese Zustände wollen wir hier nicht haben.“ Quelle: Landtagsrede, Videomittschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70933.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70933 | Oliver Kirchner",
+    "description": "Oliver Kirchner sagte: „Und das Problem mit der illegalen Zuwanderung und den Wohlstandsmigranten ist, dass sie die Kultu...“",
+    "url": "https://afd-verbot.de/beweise/70933",
+    "og:title": "AfD-Akten: Beweis #70933 | Oliver Kirchner",
+    "og:description": "Oliver Kirchner sagte: „Und das Problem mit der illegalen Zuwanderung und den Wohlstandsmigranten ist, dass sie die Kultu...“"
+  },
+  "handakte_sha256": "8a723b684bb08234bebd9322c1b5abc803e8c6c5048012f8432c3920cb1c5996",
+  "profiles": [
+    {
+      "slug": "oliver-kirchner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Oliver Kirchner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Oliver Kirchner belegen.",
+        "url": "https://afd-verbot.de/personen/oliver-kirchner",
+        "og:title": "AfD-Verbot: Beweise gegen Oliver Kirchner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Oliver Kirchner belegen."
+      },
+      "fields": {
+        "Name": "Oliver Kirchner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "46c9fd0cd5e2c412bf803988d87d5f8516ca0dcb2998df31aaed93fcdd18f293",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

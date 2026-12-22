@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-684418340e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carsten Härle",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-684418340e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31003",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Leugnung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01713-684418340e",
+    "source_medium": "Kommentar auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01713.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Leugnung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-684418340e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01713.md",
+    "handakte": "31003",
+    "recovered_actor_label": "Carsten Härle",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.07.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b329ef4d30bea0fd60ee074b2921b65461dedf2c45b16d37ad888c9c62986cb3",
+    "proof_block_sha256": "d1728aa976f6fe20d17db985a0be59ee23417c48d34a2d0783e9f2211a7fde92",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01713.md",
+  "proof_excerpt": "Handakte 31003 In der Sache gegen Carsten Härle wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.07.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Leugnung der NS-Verbrechen. Beweisstück „Stauffenberg war nicht wirklich ein Held, was ständig so behauptet wird. Der Mythos ist Teil der Schuldkultpropaganda. Stauffenberg WOLLTE vielleicht etwas Positives, unterlag aber katastrophalen Fehleinschätzungen und der Erfolg seiner Tat hätte noch größeres Leid über Deutschland und Europa gebracht und ggf. sogar ganz Europa einer kommunistischen Herrschaft unterworfen.“ Quelle: Kommentar auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31003.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31003 | Carsten Härle",
+    "description": "Carsten Härle sagte: „Stauffenberg war nicht wirklich ein Held, was ständig so behauptet wird. Der Mythos ist Teil der...“",
+    "url": "https://afd-verbot.de/beweise/31003",
+    "og:title": "AfD-Akten: Beweis #31003 | Carsten Härle",
+    "og:description": "Carsten Härle sagte: „Stauffenberg war nicht wirklich ein Held, was ständig so behauptet wird. Der Mythos ist Teil der...“"
+  },
+  "handakte_sha256": "29cee54789b7c112c3960ab6a30093d8eb9f856605b36cee740577cf81ed0259",
+  "profiles": [
+    {
+      "slug": "carsten-haerle",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carsten Härle",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Härle belegen.",
+        "url": "https://afd-verbot.de/personen/carsten-haerle",
+        "og:title": "AfD-Verbot: Beweise gegen Carsten Härle",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Härle belegen."
+      },
+      "fields": {
+        "Name": "Carsten Härle",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "91892d23426cb279ef7f7da1e5c947b6742c9c7bdce9a3ebb7d63c2dc76b41b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

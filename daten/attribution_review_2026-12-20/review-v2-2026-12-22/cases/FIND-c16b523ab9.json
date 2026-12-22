@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c16b523ab9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Laatsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c16b523ab9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "45571",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00511-c16b523ab9",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00511.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c16b523ab9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00511.md",
+    "handakte": "45571",
+    "recovered_actor_label": "Harald Laatsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/14/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ff7dc61cb5b09f055137af2b45dd8dd42e9ec21dc9d1824d53e453dd8aa9e496",
+    "proof_block_sha256": "33be628e9087a6450a0606786e5eb823b3f42ba775801920dc4d010c19f2e78d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00511.md",
+  "proof_excerpt": "Handakte 45571 In der Sache gegen Harald Laatsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/14/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit, Verachtung von Andersdenkenden, Verharmlosung des Holocaust. Beweisstück „Das Mundtot machen soll nicht nur die AfD treffen sondern jeden der die Wahrheit sagt. Ich bin diesen Faschisten dankbar, dass sie sich so offen selbst entlarven. #Lanz #Maischberger #Illner #hartaberfair #presseclub #phönixrunde“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/45571.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #45571 | Harald Laatsch",
+    "description": "Harald Laatsch sagte: „Das Mundtot machen soll nicht nur die AfD treffen sondern jeden der die Wahrheit sagt. Ich bin di...“",
+    "url": "https://afd-verbot.de/beweise/45571",
+    "og:title": "AfD-Akten: Beweis #45571 | Harald Laatsch",
+    "og:description": "Harald Laatsch sagte: „Das Mundtot machen soll nicht nur die AfD treffen sondern jeden der die Wahrheit sagt. Ich bin di...“"
+  },
+  "handakte_sha256": "0c8961dfbcb72d7c663741032fc26a428a7f8f2fbf0f5283c87b46a3a4579e95",
+  "profiles": [
+    {
+      "slug": "harald-laatsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen.",
+        "url": "https://afd-verbot.de/personen/harald-laatsch",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Laatsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Laatsch belegen."
+      },
+      "fields": {
+        "Name": "Harald Laatsch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b52e7b484394674bb6c7ea17b8d5b1f728809633d8f9afd2f340703dc265127",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

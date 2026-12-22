@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1738423da1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1738423da1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27970",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00933-1738423da1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00933.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1738423da1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00933.md",
+    "handakte": "27970",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/23/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8b62e1b0505f3ca7c2f3f2079044d9ed829275d676d8889aa714ac3296a15c9a",
+    "proof_block_sha256": "a8d4ff6358b7dca74438e3638a30d3375e88757043ff88110c0c9dba614abb0d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00933.md",
+  "proof_excerpt": "Handakte 27970 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/23/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Er [der Verfassungsschutz] wird von den Altparteien gezielt eingesetzt, um die größte Oppositionspartei öffentlich zu diffamieren. Es geht dabei nicht um den Schutz der Sicherheit deutscher Bürger vor Terroranschlägen. Es geht um den Schutz der Diffamierungsbehörde Verfassungsschutz vor der parlamentarischen Kontrolle durch die Opposition. Dieser Verfassungsschutz muss abgeschafft werden!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27970.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27970 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Er [der Verfassungsschutz] wird von den Altparteien gezielt eingesetzt, um die größte Oppositio...“",
+    "url": "https://afd-verbot.de/beweise/27970",
+    "og:title": "AfD-Akten: Beweis #27970 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Er [der Verfassungsschutz] wird von den Altparteien gezielt eingesetzt, um die größte Oppositio...“"
+  },
+  "handakte_sha256": "537fb47f83e28c5a89a30261c3a3dbe5fb51c5762c159b772911f07b36726898",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

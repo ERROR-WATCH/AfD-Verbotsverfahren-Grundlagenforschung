@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-e2a7cf2728",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 245",
+    "finding_id": "FIND-e2a7cf2728",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58989",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01373-e2a7cf2728",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 245",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01373.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e2a7cf2728",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01373.md",
+    "handakte": "58989",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.03.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "778de2fa5eae902b863e8af40aa6e19425ce2c1d30f1c779aa77a325ee56cfca",
+    "proof_block_sha256": "8e29403913e77654725f538e31c1ad5b993babc66ded49e5fb083a31201336ca",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01373.md",
+  "proof_excerpt": "Handakte 58989 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.03.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir, die Deutschen, werden zur Minderheit im eigenen Land und dies in einer Geschwindigkeit, das einem schwindlig wird. Vom deutschen Schuldkult psychisch/ seelisch geschwächt und jahrzehntelang umerzogen, wird weiter darauf hin gearbeitet, unser Volk, unsere Kultur, unsere Sprache und unsere Traditionen langsam verschwinden zu lassen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 245",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58989.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58989 | Christina Baum",
+    "description": "Christina Baum sagte: „Wir, die Deutschen, werden zur Minderheit im eigenen Land und dies in einer Geschwindigkeit, das ...“",
+    "url": "https://afd-verbot.de/beweise/58989",
+    "og:title": "AfD-Akten: Beweis #58989 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Wir, die Deutschen, werden zur Minderheit im eigenen Land und dies in einer Geschwindigkeit, das ...“"
+  },
+  "handakte_sha256": "be415d1b710eb92681bb69ded042ab9a17563a45df71954c3cddd625c8626f3f",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 245,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 54,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0245.txt",
+      "image_path": null,
+      "text_sha256": "d6b9554e35d681b02e8575adbbb875591b35fb9dbc66ee5b3042b45f39e33274",
+      "image_sha256": "8c5908f584f4023bd124876ceea023b4298fe6f449a5dcf73159fcf1fe8582a7",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

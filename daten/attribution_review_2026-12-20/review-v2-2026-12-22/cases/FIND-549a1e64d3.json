@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-549a1e64d3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Urban",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-549a1e64d3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "26355",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01892-549a1e64d3",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01892.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-549a1e64d3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01892.md",
+    "handakte": "26355",
+    "recovered_actor_label": "Jörg Urban",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.02.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bfc80337d31f4cc8b883808550ae0bf7859fe184faa1bb3d08ab69e0c0feab39",
+    "proof_block_sha256": "48edb67a0764bb09408253e1a944564860c64e814671d13e11ad9c39f52da3cc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01892.md",
+  "proof_excerpt": "Handakte 26355 In der Sache gegen Jörg Urban wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.02.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Aber der Islam als archaische Wüstenregion mit politischem Geltungsanspruch gehört definitiv nicht zu Deutschland oder Europa. Deutschland ist geographisch und kulturell durch Christentum und Aufklärung geprägt worden und hat die mittelalterliche Zwangsjacke von religiösem Fanatismus, geistiger Unterdrückung, barbarischen Strafen und Frauenverachtung längst hinter sich gelassen. Anders der Islam: In keinem der über 50 muslimischen Länder gibt es eine funktionierende Demokratie. In vielen islamischen Ländern sind Kinderehen, Zwangsverheiratungen, Genitalverstümmelungen und Hass auf Christen und Ungläubige an der Tagesordnung. Die Unterwürfigkeit der CDU vor dem Islam ist nicht nur dumm, sondern vor allem feige. Die CDU lässt ihre fatale Einwanderungs-Politik einfach laufen nach dem Motto ihrer Kanzelerin: ‘Nun sind sie halt da‘.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/26355.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #26355 | Jörg Urban",
+    "description": "Jörg Urban sagte: „Aber der Islam als archaische Wüstenregion mit politischem Geltungsanspruch gehört definitiv ni...“",
+    "url": "https://afd-verbot.de/beweise/26355",
+    "og:title": "AfD-Akten: Beweis #26355 | Jörg Urban",
+    "og:description": "Jörg Urban sagte: „Aber der Islam als archaische Wüstenregion mit politischem Geltungsanspruch gehört definitiv ni...“"
+  },
+  "handakte_sha256": "e097ed99ae8ce826a25a714be4dedc6715a32b7815b1500c46cc019ab990d7d0",
+  "profiles": [
+    {
+      "slug": "joerg-urban",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-urban",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Urban",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Urban belegen."
+      },
+      "fields": {
+        "Name": "Jörg Urban",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b39308538ade99fd2675a822c7e54e679cca56ee4411ac710103dec6bbc2ef71",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-19f0edc9bd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Miguel Klauß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 413",
+    "finding_id": "FIND-19f0edc9bd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35015",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00478-19f0edc9bd",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 413",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00478.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-19f0edc9bd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00478.md",
+    "handakte": "35015",
+    "recovered_actor_label": "Miguel Klauß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.08.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b73aea5da8087384c1fdb2ca48a6adcf50b0daab45e44a0a27ded3808b3f649d",
+    "proof_block_sha256": "9e33d4fb2ad153041970ecef829f4c010996695bdb1279d469b9b3e8250d896d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00478.md",
+  "proof_excerpt": "Handakte 35015 In der Sache gegen Miguel Klauß wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.08.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Nach all den Milliarden Kosten für die arbeitende Bevölkerung muss man sich die Frage stellen, ob wir es uns noch leisten können, Milliarden € für Flüchtlinge im Hartz4 System auszugeben. #Remigration jetzt“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 413",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35015.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35015 | Miguel Klauß",
+    "description": "Miguel Klauß sagte: „Nach all den Milliarden Kosten für die arbeitende Bevölkerung muss man sich die Frage stellen, ...“",
+    "url": "https://afd-verbot.de/beweise/35015",
+    "og:title": "AfD-Akten: Beweis #35015 | Miguel Klauß",
+    "og:description": "Miguel Klauß sagte: „Nach all den Milliarden Kosten für die arbeitende Bevölkerung muss man sich die Frage stellen, ...“"
+  },
+  "handakte_sha256": "9aab90e8e99b5ed3196673170353c2102080a813d4e1ffb48e778e6f153f97d0",
+  "profiles": [
+    {
+      "slug": "miguel-klauss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen.",
+        "url": "https://afd-verbot.de/personen/miguel-klauss",
+        "og:title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen."
+      },
+      "fields": {
+        "Name": "Miguel Klauß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "273a085798c4b1e3ca1cb6d289a93c8b2a8c369ece5153c1bf46180ea1e5a39c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 413,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 22,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0413.txt",
+      "image_path": null,
+      "text_sha256": "b680285778d43de27e57977bb5bffa0d25369101ccbb212afeee91fbe700ebe6",
+      "image_sha256": "3138bad1ca68fe27236caa6711aaaa2bb0fe979a031e75cd51c60eb66c79aa54",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

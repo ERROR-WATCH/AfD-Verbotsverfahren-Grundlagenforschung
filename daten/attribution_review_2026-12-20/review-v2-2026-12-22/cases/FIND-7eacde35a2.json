@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7eacde35a2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hohmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7eacde35a2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82441",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03392-7eacde35a2",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03392.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03392.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "18342e07b2f1c36e7bc3253c7b2dd240d4f176112201266ff4fcc586d2991d91",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=540",
+      "catalog_page": 540,
+      "catalog_row_sha256": "57b7d30dbcb94584f218fdebb643018810ee81c981803871b6c1fde9bafb5645",
+      "catalog_quote_sha256": "18342e07b2f1c36e7bc3253c7b2dd240d4f176112201266ff4fcc586d2991d91",
+      "proof_url": "https://afd-verbot.de/beweise/82441",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7eacde35a2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03392.md",
+    "handakte": "82441",
+    "recovered_actor_label": "Martin Hohmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "73e3ff4eee52a5fc677bce87040da7c795f47e61b6a312ca64a1ae11c1ec421b",
+    "proof_block_sha256": "445240a59ae643cbce3ff5983a20d164b154ed5652311d07ef6617a8e03bbf11",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03392.md",
+  "proof_excerpt": "Handakte 82441 In der Sache gegen Martin Hohmann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Vergleich zwischen der Zuwanderung unangepasster junger Männer und Wölfen: In beiden Fällen wird das Gefahrenpotenzial von Politik und Medien kleingeredet. In beiden Fällen stehen die Kosten in keinem Verhältnis zum Nutzen. Und in beiden Fällen verachten die Herrschenden die, die schon länger hier leben. Zu denen, die schon länger hier leben, gehörte – ja, gehörte – ein kleines Wildschafvorkommen von 150 Tieren der Muskauer Heide. Kaum hatten die Wölfe die Grenze überschritten, waren diese Wildschafe durch die Wölfe nicht dezimiert, nein, ausgerottet. Was ist mit dem Lebensrecht der Wildschafe?“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82441.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82441 | Martin Hohmann",
+    "description": "Martin Hohmann sagte: „Vergleich zwischen der Zuwanderung unangepasster junger Männer und Wölfen: In beiden Fällen wi...“",
+    "url": "https://afd-verbot.de/beweise/82441",
+    "og:title": "AfD-Akten: Beweis #82441 | Martin Hohmann",
+    "og:description": "Martin Hohmann sagte: „Vergleich zwischen der Zuwanderung unangepasster junger Männer und Wölfen: In beiden Fällen wi...“"
+  },
+  "handakte_sha256": "ffa3c937d69a9d38d6602aba318de800cfb271e05405f60b0aa1ffd9b50636b9",
+  "profiles": [
+    {
+      "slug": "martin-hohmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hohmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hohmann belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hohmann",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hohmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hohmann belegen."
+      },
+      "fields": {
+        "Name": "Martin Hohmann",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bab69778e3b3522ffd0758adb406fdb551ae7100b6ff82e9e9a6de8668f493fb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

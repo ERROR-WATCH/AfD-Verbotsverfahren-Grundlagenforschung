@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3129921a10",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Kalbitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3129921a10",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30912",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02466-3129921a10",
+    "source_medium": "Rede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02466.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3129921a10",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02466.md",
+    "handakte": "30912",
+    "recovered_actor_label": "Andreas Kalbitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "29c424adeffc30c866cf428b514efcd8f270aed22215992056988c2a1bc952b6",
+    "proof_block_sha256": "2e433721c2880311454a09303f48486e364a8440506c107d03ccbad2ed97242f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02466.md",
+  "proof_excerpt": "Handakte 30912 In der Sache gegen Andreas Kalbitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verachtung von Andersdenkenden. Beweisstück „Wer Deutschland nicht liebt, soll Deutschland verlassen.“ Quelle: Rede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30912.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30912 | Andreas Kalbitz",
+    "description": "Andreas Kalbitz sagte: „Wer Deutschland nicht liebt, soll Deutschland verlassen.“",
+    "url": "https://afd-verbot.de/beweise/30912",
+    "og:title": "AfD-Akten: Beweis #30912 | Andreas Kalbitz",
+    "og:description": "Andreas Kalbitz sagte: „Wer Deutschland nicht liebt, soll Deutschland verlassen.“"
+  },
+  "handakte_sha256": "3de8d9219ad009b9149118a2e7c07760b670ca4ea261e7eb5e28c9fca54b7a65",
+  "profiles": [
+    {
+      "slug": "andreas-kalbitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-kalbitz",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen."
+      },
+      "fields": {
+        "Name": "Andreas Kalbitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5c0de99fcc94d1e71e9447eb00e79673c228161107a333aaed714429f7e4e551",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

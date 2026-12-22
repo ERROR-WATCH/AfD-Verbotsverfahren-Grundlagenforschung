@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b92139fd71",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hebner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b92139fd71",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74599",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01862-b92139fd71",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01862.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b92139fd71",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01862.md",
+    "handakte": "74599",
+    "recovered_actor_label": "Martin Hebner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.10.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8286deffc943af775a8daceae24db325957bdd12b5123ba681e5bf7fc9141f5d",
+    "proof_block_sha256": "473e751357930a2df7d30bdc83d630412b5fad1cd0d1696d4f8981712ce855f8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01862.md",
+  "proof_excerpt": "Handakte 74599 In der Sache gegen Martin Hebner wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.10.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Macron nannte 69 Attentate allein in Frankreich. Und was Macron in diesem Zusammenhang Islamismus nennt, ist nichts weiter als Islam.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74599.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74599 | Martin Hebner",
+    "description": "Martin Hebner sagte: „Macron nannte 69 Attentate allein in Frankreich. Und was Macron in diesem Zusammenhang Islamismus...“",
+    "url": "https://afd-verbot.de/beweise/74599",
+    "og:title": "AfD-Akten: Beweis #74599 | Martin Hebner",
+    "og:description": "Martin Hebner sagte: „Macron nannte 69 Attentate allein in Frankreich. Und was Macron in diesem Zusammenhang Islamismus...“"
+  },
+  "handakte_sha256": "989479c3572e6948813364035ae1e912ce1ced3e56c1760c2d3e449ab3e5e60e",
+  "profiles": [
+    {
+      "slug": "martin-hebner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hebner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen."
+      },
+      "fields": {
+        "Name": "Martin Hebner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd894e9934f7f39344d47780991bc00dea212737fdc072975f1fb23933478e19",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

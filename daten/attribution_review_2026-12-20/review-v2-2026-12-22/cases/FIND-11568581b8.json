@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-11568581b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-11568581b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88218",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00197-11568581b8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00197.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Homophobie, Transphobie, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-11568581b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00197.md",
+    "handakte": "88218",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.07.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f1cb3935b50462342dc23aa427050125ae6d97843df8fe3b585055e095c4557d",
+    "proof_block_sha256": "52dcfc7c3c8185ad27ba66134a8c26c5f11b829df176e7df652be1ad72eb66b6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00197.md",
+  "proof_excerpt": "Handakte 88218 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.07.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden. Beweisstück „Ich lehne jede Form von Homo-Propaganda und Frühsexualisierung ab. Wäre Homosexualität normal, wäre die Menschheit schon längst ausgestorben.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88218.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88218 | Christina Baum",
+    "description": "Christina Baum sagte: „Ich lehne jede Form von Homo-Propaganda und Frühsexualisierung ab. Wäre Homosexualität normal,...“",
+    "url": "https://afd-verbot.de/beweise/88218",
+    "og:title": "AfD-Akten: Beweis #88218 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Ich lehne jede Form von Homo-Propaganda und Frühsexualisierung ab. Wäre Homosexualität normal,...“"
+  },
+  "handakte_sha256": "833a0b863609b261053f73e10faef3c3fdc243c88e0baf95c7c1fdf2105074e0",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

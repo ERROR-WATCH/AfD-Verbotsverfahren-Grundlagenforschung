@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8a74b50703",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8a74b50703",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47230",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03608-8a74b50703",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03608.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03608.md",
+      "local_preamble_categories": "Schwerwiegender Angriff auf die Pressefreiheit",
+      "local_proof_sha256": "17ebf53947a8d007056263654f6135021c5c2b9aa5b429990ecfea90dff4f844",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=562",
+      "catalog_page": 562,
+      "catalog_row_sha256": "d730650a315f3e6ff5be24500ab205cea6e26cbec842793ec0343237ad6e6a0e",
+      "catalog_quote_sha256": "17ebf53947a8d007056263654f6135021c5c2b9aa5b429990ecfea90dff4f844",
+      "proof_url": "https://afd-verbot.de/beweise/47230",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8a74b50703",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03608.md",
+    "handakte": "47230",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e47b6dc965c88d834c81921b394bb9540fd8a114288e1a125fbbbb38d54b2c2f",
+    "proof_block_sha256": "aa1c188d4c0a8f8fc5fbeca3cb4325a2809c6c1af365dcd00e6905c930352222",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03608.md",
+  "proof_excerpt": "Handakte 47230 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Das #ZDF zahlt dem linksextremen Propagandisten und Regierungshetzer #Böhmermann, von unseren Zwangsgebühren, ernsthaft 651.000 Euro im Jahr! Dieser verfilzte Selbstbedienungsladen gehört endlich umfassend reformiert und die ganzen Polit-Denunzianten vor die Tür gesetzt.“ Quelle: Twitter Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47230.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47230 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „Das #ZDF zahlt dem linksextremen Propagandisten und Regierungshetzer #Böhmermann, von unseren Zw...“",
+    "url": "https://afd-verbot.de/beweise/47230",
+    "og:title": "AfD-Akten: Beweis #47230 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „Das #ZDF zahlt dem linksextremen Propagandisten und Regierungshetzer #Böhmermann, von unseren Zw...“"
+  },
+  "handakte_sha256": "dbc987a40864f6d2b15254e92acaacfbad8555ea1e4c6d97f4438025b2217d89",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

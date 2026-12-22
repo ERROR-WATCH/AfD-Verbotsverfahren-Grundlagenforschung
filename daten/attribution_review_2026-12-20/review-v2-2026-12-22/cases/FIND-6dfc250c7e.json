@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6dfc250c7e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jürgen Pohl",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6dfc250c7e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "10364",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03479-6dfc250c7e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03479.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6dfc250c7e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03479.md",
+    "handakte": "10364",
+    "recovered_actor_label": "Jürgen Pohl",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.11.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "91a6d8e04deaa9ac99d5060cb3078215a7c4120d229f5aecf2718730a4bfeb08",
+    "proof_block_sha256": "3e7601bca9d917e02da7ef5979ced4acf8e90b97486347dc1f75efb203bbf775",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03479.md",
+  "proof_excerpt": "Handakte 10364 In der Sache gegen Jürgen Pohl wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.11.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus. Beweisstück „Die Kanzlerin will ein #Ermächtigungsgesetz durch den #Bundestag peitschen und das Volk steht zurecht auf der Straße, weil es die Zeichen der Zeit erkannt hat.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/10364.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #10364 | Jürgen Pohl",
+    "description": "Jürgen Pohl sagte: „Die Kanzlerin will ein #Ermächtigungsgesetz durch den #Bundestag peitschen und das Volk steht zu...“",
+    "url": "https://afd-verbot.de/beweise/10364",
+    "og:title": "AfD-Akten: Beweis #10364 | Jürgen Pohl",
+    "og:description": "Jürgen Pohl sagte: „Die Kanzlerin will ein #Ermächtigungsgesetz durch den #Bundestag peitschen und das Volk steht zu...“"
+  },
+  "handakte_sha256": "d59d37aff85aa9eff0a3bf9c4459f9bf1526adca0bdd52a1eb3988f67e952f99",
+  "profiles": [
+    {
+      "slug": "juergen-pohl",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jürgen Pohl",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Pohl belegen.",
+        "url": "https://afd-verbot.de/personen/juergen-pohl",
+        "og:title": "AfD-Verbot: Beweise gegen Jürgen Pohl",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Pohl belegen."
+      },
+      "fields": {
+        "Name": "Jürgen Pohl",
+        "In welcher Institution sitzt er / sie?": "im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5278ab2f3b38aeac18b2326d584588a6ed2c8707339e77faa8eda9a309b50119",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-73bd011922",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicolas Seifert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-73bd011922",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "49976",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02187-73bd011922",
+    "source_medium": "Artikel in: Vice",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02187.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02187.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "9a2add61c1994634424a0cd40f7397d654a9c3613fd4d0192b96454491327cad",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=301",
+      "catalog_page": 301,
+      "catalog_row_sha256": "3c8fcbdb31f72c94e8efa580621ff99a554341f6b8afefcfa07342fc212c767b",
+      "catalog_quote_sha256": "9a2add61c1994634424a0cd40f7397d654a9c3613fd4d0192b96454491327cad",
+      "proof_url": "https://afd-verbot.de/beweise/49976",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-73bd011922",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02187.md",
+    "handakte": "49976",
+    "recovered_actor_label": "Nicolas Seifert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "a0e40eee7189f02233305104f26602a6c4a1343639541d6dffde9b1fd8226fc2",
+    "proof_block_sha256": "25bfdf6ad958b47fdb28cc9df3ff1fd914f0b8db1d2232c945d27ab0da3e6c46",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02187.md",
+  "proof_excerpt": "Handakte 49976 In der Sache gegen Nicolas Seifert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Remigration von ungefähr 4,5 Millionen nicht integrierten Nichtkultureuropäern ist zwingend erforderlich.“ Quelle: Artikel in: Vice Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/49976.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #49976 | Nicolas Seifert",
+    "description": "Nicolas Seifert sagte: „Die Remigration von ungefähr 4,5 Millionen nicht integrierten Nichtkultureuropäern ist zwingend...“",
+    "url": "https://afd-verbot.de/beweise/49976",
+    "og:title": "AfD-Akten: Beweis #49976 | Nicolas Seifert",
+    "og:description": "Nicolas Seifert sagte: „Die Remigration von ungefähr 4,5 Millionen nicht integrierten Nichtkultureuropäern ist zwingend...“"
+  },
+  "handakte_sha256": "9785daeff1516f8bd20ab23c2c43cf632d43ea7eca3065f4c4015687fe93b40c",
+  "profiles": [
+    {
+      "slug": "nicolas-seifert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicolas Seifert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolas Seifert belegen.",
+        "url": "https://afd-verbot.de/personen/nicolas-seifert",
+        "og:title": "AfD-Verbot: Beweise gegen Nicolas Seifert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolas Seifert belegen."
+      },
+      "fields": {
+        "Name": "Nicolas Seifert",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c46090957e76296a1a86b787e8bbaa2b12f9b92050dc86279d9a9e5d4015b795",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

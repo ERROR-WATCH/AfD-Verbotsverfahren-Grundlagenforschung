@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b05080a0a6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b05080a0a6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22707",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02959-b05080a0a6",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02959.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02959.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "a873432510f48e0f729af3cbb2477a105eaa2aae4a7fad6fcd0fba2f0696ca1d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=451",
+      "catalog_page": 451,
+      "catalog_row_sha256": "9511db0dbbfcf0fb6556bf266477f67b788404cde3422db22b816b29c5e7cf54",
+      "catalog_quote_sha256": "a873432510f48e0f729af3cbb2477a105eaa2aae4a7fad6fcd0fba2f0696ca1d",
+      "proof_url": "https://afd-verbot.de/beweise/22707",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b05080a0a6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02959.md",
+    "handakte": "22707",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "48197f679ac16a030a4f02caddfa7643dbbe81a9700b6fff0a9cb4b884efedf8",
+    "proof_block_sha256": "c21f2a6344409be767f73bc7d5baf69b3b0bc431a214538a149ebabfc05877a4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02959.md",
+  "proof_excerpt": "Handakte 22707 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wer illegal die Grenze übertritt, ist Betrüger; wer ohne Papiere kommt, will das deutsche Volk betrügen. Dieser Betrug ist Raub, ist Gewalt, ist Kriminalität. Und wer Leute ohne Papiere reinlässt, leistet Beihilfe, ist Mittäter. [...] Da wird ein Millionenheer archaisch geprägter junger Männer ins Land gelassen, denen Frauen als Schlampen und Übergriffsobjekte gelten, wenn sie sich nicht der islamischen Unterdrückungskultur anbequemen. Gelernte Frauenverachtung aber ist programmierter Frauenmord.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22707.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22707 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Wer illegal die Grenze übertritt, ist Betrüger; wer ohne Papiere kommt, will das deutsche Volk ...“",
+    "url": "https://afd-verbot.de/beweise/22707",
+    "og:title": "AfD-Akten: Beweis #22707 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Wer illegal die Grenze übertritt, ist Betrüger; wer ohne Papiere kommt, will das deutsche Volk ...“"
+  },
+  "handakte_sha256": "30d6ba00027bb8268956bf3a2461a5345a6e989ab9c8d28189835e73716b6593",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

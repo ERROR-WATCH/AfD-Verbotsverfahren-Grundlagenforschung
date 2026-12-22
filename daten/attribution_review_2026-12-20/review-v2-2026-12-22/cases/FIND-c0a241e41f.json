@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c0a241e41f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Zacharias Schalley",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c0a241e41f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "49571",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Glorifizierung der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00012-c0a241e41f",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00012.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Glorifizierung der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c0a241e41f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00012.md",
+    "handakte": "49571",
+    "recovered_actor_label": "Zacharias Schalley",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/13/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "957ffa6125b39cdb46d14a85f68cc28da4c7c17288ac1d9b07cef5cb2c9ceb3e",
+    "proof_block_sha256": "abe0f9b4faaf17a55d254e34b61b87d5ebb2eefac87bff9a280450e30a1ec648",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00012.md",
+  "proof_excerpt": "Handakte 49571 In der Sache gegen Zacharias Schalley wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/13/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Glorifizierung der NS-Verbrechen. Beweisstück „[...] da wir nicht nur Arbeiter der Stirn sind sondern auch Arbeiter der Faust, war es mir eine Freude am Grill selber zu stehen [...]“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/49571.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #49571 | Zacharias Schalley",
+    "description": "Zacharias Schalley sagte: „[...] da wir nicht nur Arbeiter der Stirn sind sondern auch Arbeiter der Faust, war es mir eine F...“",
+    "url": "https://afd-verbot.de/beweise/49571",
+    "og:title": "AfD-Akten: Beweis #49571 | Zacharias Schalley",
+    "og:description": "Zacharias Schalley sagte: „[...] da wir nicht nur Arbeiter der Stirn sind sondern auch Arbeiter der Faust, war es mir eine F...“"
+  },
+  "handakte_sha256": "07a51038ad4f6fde8bd1209634a4205f6d5aa9258d119d7676210c6a001ce91f",
+  "profiles": [
+    {
+      "slug": "zacharias-schalley",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Zacharias Schalley",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Zacharias Schalley belegen.",
+        "url": "https://afd-verbot.de/personen/zacharias-schalley",
+        "og:title": "AfD-Verbot: Beweise gegen Zacharias Schalley",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Zacharias Schalley belegen."
+      },
+      "fields": {
+        "Name": "Zacharias Schalley",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e18db9b4f9c7f86e44cda4ce28282a88f4250ad729b09469a5d59bc2f57a28ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

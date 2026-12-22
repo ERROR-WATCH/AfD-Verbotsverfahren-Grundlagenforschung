@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-93406748b3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-93406748b3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74588",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00103-93406748b3",
+    "source_medium": "Interview im Wallstreet Journal, Artikel in Süddeutsche Zeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00103.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-93406748b3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00103.md",
+    "handakte": "74588",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.03.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ff00415c02855d8964d89ea42fcddc4724e6ebf00e099f2c463820c29ccb394a",
+    "proof_block_sha256": "b344d38344be3696bb58e0f3d8bff926452206112bbfb94855f9e661c6d0c12f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00103.md",
+  "proof_excerpt": "Handakte 74588 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.03.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust, Billigen der NS-Verbrechen. Beweisstück „Das große Problem ist, dass Hitler als absolut böse dargestellt wird. Aber selbstverständlich wissen wir, dass es in der Geschichte kein Schwarz und Weiß gibt.“ Quelle: Interview im Wallstreet Journal, Artikel in Süddeutsche Zeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74588.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74588 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Das große Problem ist, dass Hitler als absolut böse dargestellt wird. Aber selbstverständlich ...“",
+    "url": "https://afd-verbot.de/beweise/74588",
+    "og:title": "AfD-Akten: Beweis #74588 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Das große Problem ist, dass Hitler als absolut böse dargestellt wird. Aber selbstverständlich ...“"
+  },
+  "handakte_sha256": "68fde61e065a812a2ca7c59b65ee5f108a81a458f51db6326d1c673229d4c4fb",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

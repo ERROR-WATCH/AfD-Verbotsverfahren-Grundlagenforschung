@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-39ce3d4299",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-39ce3d4299",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "13413",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02411-39ce3d4299",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02411.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-39ce3d4299",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02411.md",
+    "handakte": "13413",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "de6a21eac63fa798115add0f375d6ec2f69e73b34c98d4b9a4d957671f90d969",
+    "proof_block_sha256": "e278e7e8b181a04b8b0df8370325517224c2f44916261934f743b69ee81c9926",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02411.md",
+  "proof_excerpt": "Handakte 13413 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen. Beweisstück „Eine erfolgreiche Wohnungspolitik für unser Land heißt millionenfache Remigration.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/13413.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #13413 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Eine erfolgreiche Wohnungspolitik für unser Land heißt millionenfache Remigration.“",
+    "url": "https://afd-verbot.de/beweise/13413",
+    "og:title": "AfD-Akten: Beweis #13413 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Eine erfolgreiche Wohnungspolitik für unser Land heißt millionenfache Remigration.“"
+  },
+  "handakte_sha256": "fd2c4e5a14162420c779aae7ba3ade21b6284b01c79b4704ea8ec79e3d7a4b93",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

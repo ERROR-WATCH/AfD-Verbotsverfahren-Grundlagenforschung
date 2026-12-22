@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-eb9ec3fe48",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Wolfgang Gedeon",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eb9ec3fe48",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43653",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Antisemitismus, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00050-eb9ec3fe48",
+    "source_medium": "Buch: Wolfgang Gedeon, Christlich-europäische Leitkultur, Frankfurt, RG Fischer Verlag, 2009",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00050.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Antisemitismus, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eb9ec3fe48",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00050.md",
+    "handakte": "43653",
+    "recovered_actor_label": "Wolfgang Gedeon",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2009",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "dfbf2b5a20570e4b7e3a03077b3cc65e5f7a827dd2ff28589102ea44641d8a90",
+    "proof_block_sha256": "5e22a4d2659c07f5c08a63428e5da0a9f4f9942ebbc4bd9709795b49312dd820",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00050.md",
+  "proof_excerpt": "Handakte 43653 In der Sache gegen Wolfgang Gedeon wird in diesem Zusammenhang der Verdacht erhoben, am/im 2009 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Antisemitismus, Rechtsextremismus. Beweisstück „Die Zionisten brauchen den Islamismus als Massenwaffe zur Auflösung der christlichen (Rest)-Fundamente, die es in den westlichen Gesellschaften noch gibt; [...]. Deshalb kann man bei uns gegen Islamisierung nur etwas ausrichten, wenn man auch antizionistisch vorgeht.“ Quelle: Buch: Wolfgang Gedeon, Christlich-europäische Leitkultur, Frankfurt, RG Fischer Verlag, 2009",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43653.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43653 | Wolfgang Gedeon",
+    "description": "Wolfgang Gedeon sagte: „Die Zionisten brauchen den Islamismus als Massenwaffe zur Auflösung der christlichen (Rest)-Fund...“",
+    "url": "https://afd-verbot.de/beweise/43653",
+    "og:title": "AfD-Akten: Beweis #43653 | Wolfgang Gedeon",
+    "og:description": "Wolfgang Gedeon sagte: „Die Zionisten brauchen den Islamismus als Massenwaffe zur Auflösung der christlichen (Rest)-Fund...“"
+  },
+  "handakte_sha256": "13eeaa1b97449a7a8dc8de4722a25623355c28705feb7520ea400d68f748341d",
+  "profiles": [
+    {
+      "slug": "wolfgang-gedeon",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Wolfgang Gedeon",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wolfgang Gedeon belegen.",
+        "url": "https://afd-verbot.de/personen/wolfgang-gedeon",
+        "og:title": "AfD-Verbot: Beweise gegen Wolfgang Gedeon",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wolfgang Gedeon belegen."
+      },
+      "fields": {
+        "Name": "Wolfgang Gedeon",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "003351b2c734c5a59b9833ccfe97d17ba694a1f3da8c94b4aa3448c19004481c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

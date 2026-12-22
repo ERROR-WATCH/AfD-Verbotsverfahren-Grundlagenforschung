@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-79cf7aaf72",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carolin Bachmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-79cf7aaf72",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19136",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00790-79cf7aaf72",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00790.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-79cf7aaf72",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00790.md",
+    "handakte": "19136",
+    "recovered_actor_label": "Carolin Bachmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a0a414a7710167a3c8f3e45ad760b03c415c0e82194d0b962507f052c246550d",
+    "proof_block_sha256": "0d2277dab57383d5ffab90649e7567b4560cce1c2d5794b81c05dc6e88099f6c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00790.md",
+  "proof_excerpt": "Handakte 19136 In der Sache gegen Carolin Bachmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Es dürfte mittlerweile für alle offensichtlich sein. Jegliche Integration ist gescheitert, der Islam ist immer politisch und unseren Werten entgegenstehend, er ist bewusst deutschlandzersetzend und die deutsche Gastfreundschaft wird zum Großteil missbraucht!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19136.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19136 | Carolin Bachmann",
+    "description": "Carolin Bachmann sagte: „Es dürfte mittlerweile für alle offensichtlich sein. Jegliche Integration ist gescheitert, der ...“",
+    "url": "https://afd-verbot.de/beweise/19136",
+    "og:title": "AfD-Akten: Beweis #19136 | Carolin Bachmann",
+    "og:description": "Carolin Bachmann sagte: „Es dürfte mittlerweile für alle offensichtlich sein. Jegliche Integration ist gescheitert, der ...“"
+  },
+  "handakte_sha256": "a3010dfc7de55ff926d50b21c892be77e6a8557d1119441f0af1f98d55790f45",
+  "profiles": [
+    {
+      "slug": "carolin-bachmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen.",
+        "url": "https://afd-verbot.de/personen/carolin-bachmann",
+        "og:title": "AfD-Verbot: Beweise gegen Carolin Bachmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carolin Bachmann belegen."
+      },
+      "fields": {
+        "Name": "Carolin Bachmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "73decd8d8e71cad2807d52c61f85baa322168b7718d0fd43dd6c034c7365f6cc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

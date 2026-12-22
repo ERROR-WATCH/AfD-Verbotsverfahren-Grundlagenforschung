@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e44769cdb8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Wagner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e44769cdb8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48457",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02493-e44769cdb8",
+    "source_medium": "Rede auf Parteitag, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02493.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e44769cdb8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02493.md",
+    "handakte": "48457",
+    "recovered_actor_label": "Markus Wagner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "457f895ec1f3c45e4e2be654bc2a6b759603995035ccb9bb8370e58caa7eefc8",
+    "proof_block_sha256": "396db7a4f1d2e2d7cb8974b0a9b1ceb503a39da6615312fe7885d6b6078bc0de",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02493.md",
+  "proof_excerpt": "Handakte 48457 In der Sache gegen Markus Wagner wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Im Innenausschuss warf mir die grüne Vertreterin vor, alle außer ich wüssten doch, dass man nicht nach Syrien abschieben kann. Ich habe ihr geantwortet, warum kann denn dann Dänemark nach Syrien abschieben und ich will ihnen die Antwort gleich geben: Weil die Dänen den politischen Willen haben, ihr Volk zu schützen und diesen politischen Willen hat in Deutschland nur die AfD.“ Quelle: Rede auf Parteitag, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48457.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48457 | Markus Wagner",
+    "description": "Markus Wagner sagte: „Im Innenausschuss warf mir die grüne Vertreterin vor, alle außer ich wüssten doch, dass man ni...“",
+    "url": "https://afd-verbot.de/beweise/48457",
+    "og:title": "AfD-Akten: Beweis #48457 | Markus Wagner",
+    "og:description": "Markus Wagner sagte: „Im Innenausschuss warf mir die grüne Vertreterin vor, alle außer ich wüssten doch, dass man ni...“"
+  },
+  "handakte_sha256": "9fc4749312d75743daf6f50bf8f1d95e4c74273f6d453952a3658807db33876c",
+  "profiles": [
+    {
+      "slug": "markus-wagner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Wagner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Wagner belegen.",
+        "url": "https://afd-verbot.de/personen/markus-wagner",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Wagner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Wagner belegen."
+      },
+      "fields": {
+        "Name": "Markus Wagner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d4212da41565543ed46c4ec562e1f0451410d675dd5e7620809d5548e2c8f2a6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

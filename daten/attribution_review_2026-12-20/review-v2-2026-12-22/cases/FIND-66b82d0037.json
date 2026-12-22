@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-66b82d0037",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Herbert Gassen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-66b82d0037",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60713",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03017-66b82d0037",
+    "source_medium": "Website: Der Flügel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03017.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03017.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "364fd4e5ca830c5f397366ac7ec419c0b41bae6d06ad77c53e3f91a2dc4aabc7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=457",
+      "catalog_page": 457,
+      "catalog_row_sha256": "c9f4ed921a9a2ef87ac341ec7bccbb502850a361842d8340bf2cadd03d273d07",
+      "catalog_quote_sha256": "364fd4e5ca830c5f397366ac7ec419c0b41bae6d06ad77c53e3f91a2dc4aabc7",
+      "proof_url": "https://afd-verbot.de/beweise/60713",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-66b82d0037",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03017.md",
+    "handakte": "60713",
+    "recovered_actor_label": "Herbert Gassen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "62d460a7ee50945df69e25102ec2018d8ddba78bed63bbfecbffd65e56c23426",
+    "proof_block_sha256": "b90b51abaacd1c6da555eab4d35a7eee0252635e6bdfa08423b4f90642ad85cc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03017.md",
+  "proof_excerpt": "Handakte 60713 In der Sache gegen Herbert Gassen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Kanzlerin hat mit ihrem Umfeld das Endspiel Deutschlands eingeläutet. Sie startete mit ihrem Willkommensgruß an Millionen fremder Menschen die Umvolkung der Bundesrepublik. […] Das demokratische System der Bundesrepublik Deutschland ist von dieser politischen Kaste ad absurdum geführt worden. Deswegen sollten wir den heutigen Tag trotz aller Bedenken noch einmal fröhlich feiern. Genießen wir den Untergang, denn das Ende wird furchtbar. Alles für unser Deutschland in Gemeinschaft mit den Völkern Europas und der Welt.“ Quelle: Website: Der Flügel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60713.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60713 | Herbert Gassen",
+    "description": "Herbert Gassen sagte: „Die Kanzlerin hat mit ihrem Umfeld das Endspiel Deutschlands eingeläutet. Sie startete mit ihrem...“",
+    "url": "https://afd-verbot.de/beweise/60713",
+    "og:title": "AfD-Akten: Beweis #60713 | Herbert Gassen",
+    "og:description": "Herbert Gassen sagte: „Die Kanzlerin hat mit ihrem Umfeld das Endspiel Deutschlands eingeläutet. Sie startete mit ihrem...“"
+  },
+  "handakte_sha256": "77f7ec7efd1305540fbe643da0dc17b3ac9698ecb5573adb1123ccd74e32dd99",
+  "profiles": [
+    {
+      "slug": "herbert-gassen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Herbert Gassen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Herbert Gassen belegen.",
+        "url": "https://afd-verbot.de/personen/herbert-gassen",
+        "og:title": "AfD-Verbot: Beweise gegen Herbert Gassen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Herbert Gassen belegen."
+      },
+      "fields": {
+        "Name": "Herbert Gassen",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "489da4157bb83586cf70de75c1525d7cecaa3308bd84150c4c99a149cc5b5e90",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 99.1,
+      "matched_text": "57\n„Die Kanzlerin hat mit ihrem Umfeld das Endspiel Deutschlands eingeläutet. Sie startete mit ihrem Willkommensgruß an Millionen fremder Menschen die Umvolkung der Bundesrepublik [...] Das demokratische System der Bundesrepublik Deutschland ist von dieser politischen Kaste ad absurdum geführt worden. Deswegen sollten wir den heutigen Tag trotz aller Bedenken noch einmal fröhlich feiern. Genießen wir den Untergang, denn das Ende wird furchtbar. Alles unter Deutschland in Gemeinschaft mit den Völkern Europas und der Welt.“ (Gu",
+      "context": "lung von Ausländern als tödlicher Gefahr für das kollektive Überleben des deutschen Volkes beruht,\n\n\n551\nvgl. OLG München, Beschluss vom 21.03.2016 - 2 Ws 131/16 -, juris Rn. 16.\n\n\n552\nVorliegend finden sich diese Vokabeln von Vertretern des Flügels wiederholt und über einen langen Zeitraum und in offenkundiger Kenntnis des damit verbundenen Verständnisses und Kontexts. Besonders bezeichnend ist auch hier, dass die Begrifflichkeiten weiter verwendet werden, auch wenn das von dem Staatsrechtler Prof. Murswiek für die Klägerin im Oktober 2018 erstellte Gutachten ausdrücklich empfiehlt, solche extremistischen Reizwörter zu vermeiden,\n\n\n553\nvgl. Murswiek, Rechtliche Voraussetzungen für die Beobachtung einer politischen Partei durch den Verfassungsschutz. Kurzgutachten und Handlungsempfehlungen für die AfD, abrufbar unter https://www.afd.de/wp-content/uploads/sites/111/2019/01/2018-10-22_vs-kurzgutachten_prof-murswiek_voraussetzungen-allgemein.pdf, S. 41 [abgerufen am 7. März 2022].\n\n\n554\nAuch ist im jeweiligen Kontext klar erkennbar, dass der „Austausch“ der heimischen Bevölkerung durch außereuropäische Bevölkerung kritisiert und das Ziel des Erhalts der ethnisch deutschen Bevölkerung propagiert wird. Es geht vorliegend auch nicht um die Frage, ob die Verwendung dieser Begriffe eindeutig eine verfassungsfeindliche Zielrichtung belegt. Denn die Einstufung als Verdachtsfall und Beobachtungsobjekt erfordert allein einen Verdacht der verfassungsfeindlichen Bestrebung und das Vorliegen von (tatsächlichen) Anhaltspunkten.\n\n\n555\nDie genannten Begriffe werden von Vertretern des Flügels oder in den Verlautbarungen des Flügels selbst exemplarisch folgendermaßen verwendet:\n\n\n556\nAm 14. Oktober 2016 stellte der Flügel auf seine Homepage einen Beitrag des Kolumnisten Herbert Gassen:\n\n\n557\n„Die Kanzlerin hat mit ihrem Umfeld das Endspiel Deutschlands eingeläutet. Sie startete mit ihrem Willkommensgruß an Millionen fremder Menschen die Umvolkung der Bundesrepublik [...] Das demokratische System der Bundesrepublik Deutschland ist von dieser politischen Kaste ad absurdum geführt worden. Deswegen sollten wir den heutigen Tag trotz aller Bedenken noch einmal fröhlich feiern. Genießen wir den Untergang, denn das Ende wird furchtbar. Alles unter Deutschland in Gemeinschaft mit den Völkern Europas und der Welt.“ (Gutachten I, S. 344 f.)\n\n\n558\nDer Flügel veröffentlichte überdies am 9. März 2018 auf seiner Facebook-Seite einen Beitrag unter dem Titel „Merkel und der Volkstod“. Der Kanzlerin wurde dort vorgeworfen, sie unterstütze die „endgültige Auflösung der deutschen Identität“ (Gutachten I, S. 346).\n\n\n559\nBjörn Höcke, Mitbegründer des Flügels, spricht an einigen Stellen von der „Auflösung“ Deutschlands, dem „Volkstod“ und dem „Verschwinden“ und „Austausch“ des deutschen Volkes.\n\n\n560\n„Es kann kein Zweifel sein, die Altparteien, die lösen unser Deutschland auf, ob sie das willentlich machen oder weil sie einfach zu blöd sind, um Politik zu betreiben. Sie lösen unser Deutschland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl“ (Gutachten I, S. 77), 13. September 2017.\n\n\n561\n„Ich sage es in aller Deutlichkeit: Diese Regierung ist keine Regierung mehr, diese Regierung ist zu einem Regime mutiert! [...] Diese alten Kräfte, die ich gerade genannt habe, sie lösen unser liebes deutsches Vaterland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl. Aber wir, liebe Freunde, wir Patrioten werden diesen Wasserstrahl jetzt zu drehen, wir werden uns unser Deutschland Stück für Stück zurückholen!“ (Gutachten I, S. 368 f.), 17. Januar 2017.\n\n\n562\n„Diese auf Verantwortungsethik beruhende Einsicht existiert leider bei den Altparteienvertretern im Altparteienkartell nicht, dort will man, dass die Deutschen verschwinden, sie und ihre Kultur, denn das kann nicht anders erkannt werden.“ (Gutachten I, S. 77, 9. September 2017)\n\n\n563\n„Wir stehen vor einem Kultur- und Zivilisationsbruch historischen Ausmaßes, liebe Freunde, und es ist ein Faktum und es ist ein trauriger Befund. Deutschland, liebe Freunde, unser Deutschland, das wir lieben und das wir verteidigen wollen und das wir unse",
+      "dossier_pinpoint": "Website: Der Flügel"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

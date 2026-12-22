@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-978d748e66",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Scheer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-978d748e66",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52302",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Verfassung",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03389-978d748e66",
+    "source_medium": "Artikel in: Ruhrbarone",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03389.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03389.md",
+      "local_preamble_categories": "Angriff auf die Verfassung",
+      "local_proof_sha256": "f243e8063d357920c366fefc0158bd6e8a3125743c0889c6695ecefd867a3921",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=540",
+      "catalog_page": 540,
+      "catalog_row_sha256": "295d8f78dadefa2bd33899a5c17d5a3032f38c5eeba352e04c681f4eaf3b09ef",
+      "catalog_quote_sha256": "f243e8063d357920c366fefc0158bd6e8a3125743c0889c6695ecefd867a3921",
+      "proof_url": "https://afd-verbot.de/beweise/52302",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-978d748e66",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03389.md",
+    "handakte": "52302",
+    "recovered_actor_label": "Markus Scheer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "5c849fda063747f073d4c418cba2be8567c7a294aa3dffd19081ca0fa36f9e96",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03389.md",
+  "proof_excerpt": "Handakte 52302 In der Sache gegen Markus Scheer wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Verfassung. Beweisstück Wurde wegen Bilanzfälschung, Untreue und Betrug zu einer Freiheitsstrafe von 3 Jahren verurteilt. Quelle: Artikel in: Ruhrbarone Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52302.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52302 | Markus Scheer",
+    "description": "Markus Scheer sagte: Wurde wegen Bilanzfälschung, Untreue und Betrug zu einer Freiheitsstrafe von 3 Jahren verurteilt.",
+    "url": "https://afd-verbot.de/beweise/52302",
+    "og:title": "AfD-Akten: Beweis #52302 | Markus Scheer",
+    "og:description": "Markus Scheer sagte: Wurde wegen Bilanzfälschung, Untreue und Betrug zu einer Freiheitsstrafe von 3 Jahren verurteilt."
+  },
+  "handakte_sha256": "f83f1d15433b7fd659f10037db5ba2dde4496c35d673e68df8923c10772c8cc5",
+  "profiles": [
+    {
+      "slug": "markus-scheer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Scheer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Scheer belegen.",
+        "url": "https://afd-verbot.de/personen/markus-scheer",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Scheer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Scheer belegen."
+      },
+      "fields": {
+        "Name": "Markus Scheer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ccfc04bbd18db11bb2c454ed295e8a2bf3a5f065bb58b8ce5efec622698882b8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

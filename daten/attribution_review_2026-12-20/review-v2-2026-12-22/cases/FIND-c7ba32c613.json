@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-c7ba32c613",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c7ba32c613",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19404",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01382-c7ba32c613",
+    "source_medium": "Instagram",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01382.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c7ba32c613",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01382.md",
+    "handakte": "19404",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/6/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1978e2979fc0e4d96fffe54dab1d1ea97a11b9c99af0783902c24947f844c1fb",
+    "proof_block_sha256": "210f625cfe13d5767dc243d49d2381550478b73783cb30512e93ca2b5018ead8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01382.md",
+  "proof_excerpt": "Handakte 19404 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/6/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems, Rechtsextremismus. Beweisstück „Polizei stürmt erneut in voller Montur eine vollständig friedliche Veranstaltung. Liebe Polizisten, was ist mit euch los? Seid ihr nur noch Erfüllungsgehilfen dieser deutschlandfeindlichen autoritären Berliner Clique oder habt ihr auch noch ein Gewissen? [...] Der Aktivist Martin Sellner liest aus seinem Buch vor und wird plötzlich durch die Polizei aufgrund von staatlicher Willkür nicht nur des Saales, sondern der Gemeinde verwiesen.“ Quelle: Instagram",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19404.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19404 | Christina Baum",
+    "description": "Christina Baum sagte: „Polizei stürmt erneut in voller Montur eine vollständig friedliche Veranstaltung. Liebe Polizis...“",
+    "url": "https://afd-verbot.de/beweise/19404",
+    "og:title": "AfD-Akten: Beweis #19404 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Polizei stürmt erneut in voller Montur eine vollständig friedliche Veranstaltung. Liebe Polizis...“"
+  },
+  "handakte_sha256": "8a735478ba2e96c994101f9faaffac539481782edd85d99e7860c1d65a702c68",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 663,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 64,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0663.txt",
+      "image_path": null,
+      "text_sha256": "eb0962f0df2eb8c75f552b1963cd1b81747484111f8e5015ff6777860c181920",
+      "image_sha256": "109ebee631bb4b1a9ec5f6bca1247b8e11c35995c2404d4eabfb9f8feb401815",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 87.16,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 662,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 63,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0662.txt",
+      "image_path": null,
+      "text_sha256": "952b8a1b3cc8adc0f05b37ff42906e78da8ef08510faad5bbce7c3c48b3932f0",
+      "image_sha256": "fa2b269574f0c933ddba172a9a9cb953ad460500786b2e2c498a0c854416d719",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

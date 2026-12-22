@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e112201901",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Zacharias Schalley",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e112201901",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "71700",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": ".",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03518-e112201901",
+    "source_medium": "WDR",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03518.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": ".",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e112201901",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03518.md",
+    "handakte": "71700",
+    "recovered_actor_label": "Zacharias Schalley",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.03.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "4babe35623f0c109d7fdd00036d4193a1be31fdb43ba31be70114c66a58367c3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03518.md",
+  "proof_excerpt": "Handakte 71700 In der Sache gegen Zacharias Schalley wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.03.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: . Beweisstück Das Verwaltungsgericht Düsseldorf hat entschieden, dass Zacharias Schalley keine Waffen mehr besitzen darf. Quelle: WDR",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/71700.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #71700 | Zacharias Schalley",
+    "description": "Zacharias Schalley sagte: Das Verwaltungsgericht Düsseldorf hat entschieden, dass Zacharias Schalley keine Waffen mehr besitz...“",
+    "url": "https://afd-verbot.de/beweise/71700",
+    "og:title": "AfD-Akten: Beweis #71700 | Zacharias Schalley",
+    "og:description": "Zacharias Schalley sagte: Das Verwaltungsgericht Düsseldorf hat entschieden, dass Zacharias Schalley keine Waffen mehr besitz...“"
+  },
+  "handakte_sha256": "09adf2c4400dfc4ff55003394e56085239a0411fd931d3a4e2dc7dda7e778477",
+  "profiles": [
+    {
+      "slug": "zacharias-schalley",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Zacharias Schalley",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Zacharias Schalley belegen.",
+        "url": "https://afd-verbot.de/personen/zacharias-schalley",
+        "og:title": "AfD-Verbot: Beweise gegen Zacharias Schalley",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Zacharias Schalley belegen."
+      },
+      "fields": {
+        "Name": "Zacharias Schalley",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e18db9b4f9c7f86e44cda4ce28282a88f4250ad729b09469a5d59bc2f57a28ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

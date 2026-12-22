@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-93ccde3adb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-93ccde3adb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57025",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02679-93ccde3adb",
+    "source_medium": "Beitrag in: ZDF Morgenmagazin",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02679.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02679.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "0504817035956d1ec92aa972a5c11920fb378d249fa4db3c268939d2c44416a6",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=423",
+      "catalog_page": 423,
+      "catalog_row_sha256": "0ae377113c43edfdb18628728126c14facd7d645dbeb5b3d8f8749e54b371427",
+      "catalog_quote_sha256": "0504817035956d1ec92aa972a5c11920fb378d249fa4db3c268939d2c44416a6",
+      "proof_url": "https://afd-verbot.de/beweise/57025",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-93ccde3adb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02679.md",
+    "handakte": "57025",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "b123d32eeb3315106e28d5ce663cc03c771c33063ca5f107013c679cc3ad5a3c",
+    "proof_block_sha256": "196ff4713ee9d65e3465e5342110697b5b9fc7d3b33af55a11cf0a4cc73ec7ba",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02679.md",
+  "proof_excerpt": "Handakte 57025 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen. Beweisstück „Wenn er damit meine, Özoğuz gehöre zurück in die Türkei, 'kann ich das unter­schreiben.'“ Quelle: Beitrag in: ZDF Morgenmagazin Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57025.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57025 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Wenn er damit meine, Özoğuz gehöre zurück in die Türkei, 'kann ich das unter­schreiben.'“",
+    "url": "https://afd-verbot.de/beweise/57025",
+    "og:title": "AfD-Akten: Beweis #57025 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Wenn er damit meine, Özoğuz gehöre zurück in die Türkei, 'kann ich das unter­schreiben.'“"
+  },
+  "handakte_sha256": "cefce6109002be9a700fe2796ed20d2307d8bda678dd1d86d9a7604a92eae99c",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

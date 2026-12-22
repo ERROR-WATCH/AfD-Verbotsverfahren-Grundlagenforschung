@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-86c9df1f0a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dubravko Mandic",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-86c9df1f0a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86748",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03478-86c9df1f0a",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03478.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-86c9df1f0a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03478.md",
+    "handakte": "86748",
+    "recovered_actor_label": "Dubravko Mandic",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.01.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fd306099d6a2ab4b9810deb041e2f45a284013f0806d1f4d3f3cd2ebb42aab56",
+    "proof_block_sha256": "6284608d35a5fd668072a44fac8cc357096cd94e7ef4b2bdbb37057bf9b11d36",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03478.md",
+  "proof_excerpt": "Handakte 86748 In der Sache gegen Dubravko Mandic wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.01.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Da nunmehr Gauland und Meuthen unter das Visier des Verfassungsschutzes geraten sind, wäre es mE Zeit, sich im Rahmen der Identitären Bewegung für die peinliche Distanzeritis der letzten Jahre zu entschuldigen. Auch das OLG Graz bestätigt die einwandfreie Haltung der IB!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86748.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86748 | Dubravko Mandic",
+    "description": "Dubravko Mandic sagte: „Da nunmehr Gauland und Meuthen unter das Visier des Verfassungsschutzes geraten sind, wäre es mE...“",
+    "url": "https://afd-verbot.de/beweise/86748",
+    "og:title": "AfD-Akten: Beweis #86748 | Dubravko Mandic",
+    "og:description": "Dubravko Mandic sagte: „Da nunmehr Gauland und Meuthen unter das Visier des Verfassungsschutzes geraten sind, wäre es mE...“"
+  },
+  "handakte_sha256": "fc6c297393870b73e934c58232652474fd52fa664c8ea35bcddb2cd710ae48f9",
+  "profiles": [
+    {
+      "slug": "dubravko-mandic",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen.",
+        "url": "https://afd-verbot.de/personen/dubravko-mandic",
+        "og:title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen."
+      },
+      "fields": {
+        "Name": "Dubravko Mandic",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9ef828cb5b2f81c9f3da057a2cd476277eea7884b11b5fd3efadc0022647b8a8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

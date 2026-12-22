@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2d248a7e54",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Uwe Junge",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2d248a7e54",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56875",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00779-2d248a7e54",
+    "source_medium": "Website: Brigitte Zypries",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00779.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2d248a7e54",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00779.md",
+    "handakte": "56875",
+    "recovered_actor_label": "Uwe Junge",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.01.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "01d3c4667946dc775fa2df5f71a4ab0edf06573c4d3c240bf9b25de9e85be59f",
+    "proof_block_sha256": "cfa199835b303b195e890082f716b8c686fe33506fcb339f8c64fcae0bbd6b06",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00779.md",
+  "proof_excerpt": "Handakte 56875 In der Sache gegen Uwe Junge wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.01.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ungesteuerte Massenzuwanderung ist ein Verbrechen an unseren Kindern.“ Quelle: Website: Brigitte Zypries Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56875.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56875 | Uwe Junge",
+    "description": "Uwe Junge sagte: „Ungesteuerte Massenzuwanderung ist ein Verbrechen an unseren Kindern.“",
+    "url": "https://afd-verbot.de/beweise/56875",
+    "og:title": "AfD-Akten: Beweis #56875 | Uwe Junge",
+    "og:description": "Uwe Junge sagte: „Ungesteuerte Massenzuwanderung ist ein Verbrechen an unseren Kindern.“"
+  },
+  "handakte_sha256": "ce772b08a49826e0aaf1ca1f6ea48b665a03e1279d148cf9ba1d9be8e639ac77",
+  "profiles": [
+    {
+      "slug": "uwe-junge",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Uwe Junge",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Junge belegen.",
+        "url": "https://afd-verbot.de/personen/uwe-junge",
+        "og:title": "AfD-Verbot: Beweise gegen Uwe Junge",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Junge belegen."
+      },
+      "fields": {
+        "Name": "Uwe Junge",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8db1f51ce82cb69c4ce38086f9b1fa61df71c667d12e155700290ec06404aaa4",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

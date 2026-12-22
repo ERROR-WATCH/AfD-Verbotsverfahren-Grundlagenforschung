@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-2e1460fb73",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 219",
+    "finding_id": "FIND-2e1460fb73",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15555",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01035-2e1460fb73",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 219",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01035.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2e1460fb73",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01035.md",
+    "handakte": "15555",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "186b07de38ac32d191765e5f91ca6d5632a784d59cbfcedcc2ac5f58970761f0",
+    "proof_block_sha256": "57a1b4eddbbc128d7e8980b2110ae952ca19872eb29ad6e69114ac129e922691",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01035.md",
+  "proof_excerpt": "Handakte 15555 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Aber eine Einwanderung, wie sie jetzt die Grüne Katrin Göring-Eckardt fordert, von 400.000 Menschen pro Jahr, also 4,8 Millionen [...], das ist keine Einwanderung mehr, das ist Ersetzungsmigration, das ist Großer Austausch, das ist Umvolkung, das wollen wir nicht.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 219",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15555.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15555 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Aber eine Einwanderung, wie sie jetzt die Grüne Katrin Göring-Eckardt fordert, von 400.000 Mens...“",
+    "url": "https://afd-verbot.de/beweise/15555",
+    "og:title": "AfD-Akten: Beweis #15555 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Aber eine Einwanderung, wie sie jetzt die Grüne Katrin Göring-Eckardt fordert, von 400.000 Mens...“"
+  },
+  "handakte_sha256": "b566cb3c83902d0006e9a8ae97904c609db54a6bcb546bd34ca91b13f2b45082",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 219,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 28,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0219.txt",
+      "image_path": null,
+      "text_sha256": "593dcf8a03e92ac44d3fc9e64bcf545c3d767268973bf8038845ab1404f02a46",
+      "image_sha256": "b726dd8cca98a52e8f78e7290e1c910ff31b398eda18aea77a9547281e6413a6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

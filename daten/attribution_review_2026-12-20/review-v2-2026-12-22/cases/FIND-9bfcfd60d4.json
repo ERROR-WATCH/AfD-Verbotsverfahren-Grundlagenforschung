@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9bfcfd60d4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9bfcfd60d4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31873",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Remigration! Remigration! Remigration!",
+    "originaltext_auszug": "Remigration! Remigration! Remigration!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00370-9bfcfd60d4",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00370.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9bfcfd60d4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00370.md",
+    "handakte": "31873",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/8/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "89f28efff5a32b62a5995a637a7826d89db893bc68f03300ac9adb6afea971a9",
+    "proof_block_sha256": "592eb3f4f3af15292e41b605b14504db2de9a2e9feb2888651e3f3edb8b52971",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00370.md",
+  "proof_excerpt": "Handakte 31873 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/8/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Remigration! Remigration! Remigration!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31873.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31873 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Remigration! Remigration! Remigration!\"",
+    "url": "https://afd-verbot.de/beweise/31873",
+    "og:title": "AfD-Akten: Beweis #31873 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Remigration! Remigration! Remigration!\""
+  },
+  "handakte_sha256": "a377f9d62ea86acaaac4ac053b06c6a8d1ed66a53fcf1e417bef3bb42e590064",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

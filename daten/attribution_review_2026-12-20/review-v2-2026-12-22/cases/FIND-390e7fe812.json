@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-390e7fe812",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Springer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-390e7fe812",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42759",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00294-390e7fe812",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00294.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-390e7fe812",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00294.md",
+    "handakte": "42759",
+    "recovered_actor_label": "René Springer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/17/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a79d3545048ba5e0ef30685ab53b1734aafa30a80aaa513ae0260b6bca581eb1",
+    "proof_block_sha256": "86129f691fcfe1f144f67bc20b9e520cf75876752a292cf2b8b0072811850087",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00294.md",
+  "proof_excerpt": "Handakte 42759 In der Sache gegen René Springer wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/17/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden. Beweisstück „Hämische Apparatschiks, die sich an ihrer 'Bestrafung' von politischen Dissidenten oder auch einfach nur wütenden Mitbürgern erfreuen. Das sind die Leute, die @JDVance meinte, wenn er den Verlust der grundlegendsten Werte in Europa meinte. Ein Hauch später DDR schwingt bei diesen Aufnahmen mit. Es gruselt mich, wenn ich sehe, was aus diesem Land geworden ist. Und was für Leute es an oberster Stelle verwalten.“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42759.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42759 | René Springer",
+    "description": "René Springer sagte: „Hämische Apparatschiks, die sich an ihrer 'Bestrafung' von politischen Dissidenten oder auch ein...“",
+    "url": "https://afd-verbot.de/beweise/42759",
+    "og:title": "AfD-Akten: Beweis #42759 | René Springer",
+    "og:description": "René Springer sagte: „Hämische Apparatschiks, die sich an ihrer 'Bestrafung' von politischen Dissidenten oder auch ein...“"
+  },
+  "handakte_sha256": "5d0886543a051a2a17742ab8fc9878f7a0a4ed3248c4ad11676c45b37f4a9b57",
+  "profiles": [
+    {
+      "slug": "rene-springer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Springer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen.",
+        "url": "https://afd-verbot.de/personen/rene-springer",
+        "og:title": "AfD-Verbot: Beweise gegen René Springer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Springer belegen."
+      },
+      "fields": {
+        "Name": "René Springer",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Brandenburg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "54f12a03889e66c9054a138acac062ac9d94ab00ecfdc1fb2b26df6f0b06f57f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

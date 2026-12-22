@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-2e050074cb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Petersen-Brendel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2e050074cb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14962",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00861-2e050074cb",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00861.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2e050074cb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00861.md",
+    "handakte": "14962",
+    "recovered_actor_label": "Jan Petersen-Brendel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.11.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a00622e816c4c5243ba4d21701730e81a2e71f92591113302ee048aed11bf0d8",
+    "proof_block_sha256": "91f24dc9c6f24310d864b7306dc25a46608016b6b2505431149be6080081e2c8",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00861.md",
+  "proof_excerpt": "Handakte 14962 In der Sache gegen Jan Petersen-Brendel wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.11.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Deutsche Staatsbürgerschaft erst nach 20 Jahren, vollständig assimiliert, strafunauffällig und der deutschen Sprache in Wort und Schrift vollständig mächtig – sonst raus!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14962.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14962 | Jan Petersen-Brendel",
+    "description": "Jan Petersen-Brendel sagte: „Deutsche Staatsbürgerschaft erst nach 20 Jahren, vollständig assimiliert, strafunauffällig und...“",
+    "url": "https://afd-verbot.de/beweise/14962",
+    "og:title": "AfD-Akten: Beweis #14962 | Jan Petersen-Brendel",
+    "og:description": "Jan Petersen-Brendel sagte: „Deutsche Staatsbürgerschaft erst nach 20 Jahren, vollständig assimiliert, strafunauffällig und...“"
+  },
+  "handakte_sha256": "c7b2203b5fc4c85f4693e347a78d39fdcf6dfeaa09de192a7f06320949624663",
+  "profiles": [
+    {
+      "slug": "jan-petersen-brendel-2",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Petersen-Brendel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Petersen-Brendel belegen.",
+        "url": "https://afd-verbot.de/personen/jan-petersen-brendel-2",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Petersen-Brendel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Petersen-Brendel belegen."
+      },
+      "fields": {
+        "Name": "Jan Petersen-Brendel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9acd54cf9ef72dc7f2668dc5a1a8f41616b1756a267ee6055e27bdb4ced96914",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 156,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 65,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0156.txt",
+      "image_path": null,
+      "text_sha256": "b0f77208a6f1128e974509bbfc3321e37fc23e7f15a3168aa886ee8da7d4bdc2",
+      "image_sha256": "4ab234a416c6bee9b79838d8ba2806443d2a83540e339ccc820631ed1eaf935b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 88.97,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

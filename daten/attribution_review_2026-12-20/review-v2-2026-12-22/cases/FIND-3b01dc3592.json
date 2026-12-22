@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3b01dc3592",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Guido Reil",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3b01dc3592",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91416",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01769-3b01dc3592",
+    "source_medium": "Interview mit PI-News, Videomitschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01769.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3b01dc3592",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01769.md",
+    "handakte": "91416",
+    "recovered_actor_label": "Guido Reil",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.03.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "7646d6de9199d6f2f09ea8c933d6fc287b6b9b59a5611f95c61ce6803a50fc91",
+    "proof_block_sha256": "2f1be9997118b4b89a2fb24663b727c51578e1cf27177f51980cafb7f5b5527d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01769.md",
+  "proof_excerpt": "Handakte 91416 In der Sache gegen Guido Reil wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.03.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wenn sogar Karneval zensiert wird, wenn man sich überlegt, kann ich überhaupt noch als Indianer verkleidet zum Karneval gehen oder als N**** verkleidet?“ Quelle: Interview mit PI-News, Videomitschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91416.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91416 | Guido Reil ",
+    "description": "Guido Reil  sagte: „Wenn sogar Karneval zensiert wird, wenn man sich überlegt, kann ich überhaupt noch als Indianer...“",
+    "url": "https://afd-verbot.de/beweise/91416",
+    "og:title": "AfD-Akten: Beweis #91416 | Guido Reil ",
+    "og:description": "Guido Reil  sagte: „Wenn sogar Karneval zensiert wird, wenn man sich überlegt, kann ich überhaupt noch als Indianer...“"
+  },
+  "handakte_sha256": "9c712823c1cdf1ca0f281115b2cffc35f9527136db5bddb735d658072302bac4",
+  "profiles": [
+    {
+      "slug": "guido-reil",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen.",
+        "url": "https://afd-verbot.de/personen/guido-reil",
+        "og:title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen."
+      },
+      "fields": {
+        "Name": "Guido Reil",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4a520c62685070cba0b61c9e1b28b33ce1f5ba4840803eb7a4524e6582a630ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

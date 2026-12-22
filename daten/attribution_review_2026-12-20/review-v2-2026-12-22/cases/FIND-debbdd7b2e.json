@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-debbdd7b2e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-debbdd7b2e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "37467",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot und Abwertung, Diffamierung, Verleumdung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02685-debbdd7b2e",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02685.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02685.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen",
+      "local_proof_sha256": "d52903162848803e5a726f4f2136a299e53af816205de3037f5fa1514a8a9cbb",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=424",
+      "catalog_page": 424,
+      "catalog_row_sha256": "48498d1193a5c750925c0243826de2382d26623f0cec386517170c139b307256",
+      "catalog_quote_sha256": "d52903162848803e5a726f4f2136a299e53af816205de3037f5fa1514a8a9cbb",
+      "proof_url": "https://afd-verbot.de/beweise/37467",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-debbdd7b2e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02685.md",
+    "handakte": "37467",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "5b3f3d242d2218ef95e304f27c3c8bbdc53a7b35b8bffb811ad882a3fcc8e3ac",
+    "proof_block_sha256": "73c823de3e35de0d68e2a25cede4b239eaab7626393a5cea775f75db6fc98992",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02685.md",
+  "proof_excerpt": "Handakte 37467 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Wir benötigen systematische Einreisekontrollen an den Grenzen, die die Bundesregierung leider bis heute ablehnt. Österreich kann Züge stoppen, Italien kann Migrantenschiffe unter Quarantäne stellen; aber Deutschland lässt die Grenzen unkontrolliert. Die ungelöste Migrationskrise verschärft sich aktuell dramatisch. Im Nahen und Mittleren Osten wütet das Virus besonders heftig. Und ausgerechnet jetzt setzt die Türkei Zehntausende Migranten von dort nach Europa in Marsch. Trotzdem klammert sich die Bundesregierung an das Dogma der offenen Grenzen. Diese Starrsinnigkeit verschlimmert die Infektionsgefahr und kann Leben kosten.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/37467.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #37467 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Wir benötigen systematische Einreisekontrollen an den Grenzen, die die Bundesregierung leider bi...“",
+    "url": "https://afd-verbot.de/beweise/37467",
+    "og:title": "AfD-Akten: Beweis #37467 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Wir benötigen systematische Einreisekontrollen an den Grenzen, die die Bundesregierung leider bi...“"
+  },
+  "handakte_sha256": "e0b9cb6566af291b3cac8a17f61e9db4d4d2056771bf5f8927b2a6f92f506a5c",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

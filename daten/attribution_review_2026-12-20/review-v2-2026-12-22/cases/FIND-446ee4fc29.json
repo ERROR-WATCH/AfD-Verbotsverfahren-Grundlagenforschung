@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-446ee4fc29",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Georg Pazderski",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-446ee4fc29",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59988",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03488-446ee4fc29",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03488.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-446ee4fc29",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03488.md",
+    "handakte": "59988",
+    "recovered_actor_label": "Georg Pazderski",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ceed2996c28b35b2338ab4617d8e33e3ff23810a3896dd539736bdb59f788bb2",
+    "proof_block_sha256": "3f80598abdf0fa45f2207d7b78e55931535ad2bed00a3c3f99a3534e0c8b4825",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03488.md",
+  "proof_excerpt": "Handakte 59988 In der Sache gegen Georg Pazderski wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Fremde Kulturen und Bräuche erzeugen in Berlin ein Klima der Angst.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59988.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59988 | Georg Pazderski",
+    "description": "Georg Pazderski sagte: „Fremde Kulturen und Bräuche erzeugen in Berlin ein Klima der Angst.“",
+    "url": "https://afd-verbot.de/beweise/59988",
+    "og:title": "AfD-Akten: Beweis #59988 | Georg Pazderski",
+    "og:description": "Georg Pazderski sagte: „Fremde Kulturen und Bräuche erzeugen in Berlin ein Klima der Angst.“"
+  },
+  "handakte_sha256": "c043f985b5033b597eaf02204410f00e82860531730d8c8aa8ec289d50ee9be1",
+  "profiles": [
+    {
+      "slug": "georg-pazderski",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Georg Pazderski",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Georg Pazderski belegen.",
+        "url": "https://afd-verbot.de/personen/georg-pazderski",
+        "og:title": "AfD-Verbot: Beweise gegen Georg Pazderski",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Georg Pazderski belegen."
+      },
+      "fields": {
+        "Name": "Georg Pazderski",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7dd4c27f39a97db1a9d17d7f9dd4e43f67d27f6ed0cf6eac9d8fa4cf6691c542",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

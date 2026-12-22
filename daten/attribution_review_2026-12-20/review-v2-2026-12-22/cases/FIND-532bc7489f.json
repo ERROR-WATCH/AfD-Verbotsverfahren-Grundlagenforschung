@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-532bc7489f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-532bc7489f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82255",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Bedrohung der Zivilgesellschaft.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02805-532bc7489f",
+    "source_medium": "Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02805.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Bedrohung der Zivilgesellschaft.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-532bc7489f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02805.md",
+    "handakte": "82255",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd5d3eac9bc589a1e2960982f567df39bae3f34f28053db6ca5a189f96d76f2a",
+    "proof_block_sha256": "e56306c5a35e50e64e6759db830708bcbf3282cdf1a3fe618d443d06c990f6a8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02805.md",
+  "proof_excerpt": "Handakte 82255 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Bedrohung der Zivilgesellschaft. Beweisstück „Denken Sie an den Freiheitskampf Arminius' gegen das römische Imperium oder das Ringen der Stauferkaiser gegen die weltlichen Anmaßungen der Päpste, den Bauernaufstand im 16. Jahrhundert, die Befreiungskriege gegen Napoleon, den patriotischen Widerstand gegen Hitler, den nationalen Aufstand am 17. Juni gegen die sowjetische Besatzungsmacht, den gerade erwähnten deutschen Herbst 1989 und heute die Bürgerproteste gegen die Einwanderungspolitik – das alles spricht für einen Grundzug in unserem Nationalcharakter. In der Gesamtschau ist das beeindruckend. […] Auch wenn wir Patrioten bisweilen an der Widerstandskraft unseres Volkes zweifeln, ist auch heute noch lange nicht das letzte Wort gesprochen.“ Quelle: Buch: Sebastian Hennig/Björn Höcke, Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82255.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82255 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Denken Sie an den Freiheitskampf Arminius' gegen das römische Imperium oder das Ringen der Stauf...“",
+    "url": "https://afd-verbot.de/beweise/82255",
+    "og:title": "AfD-Akten: Beweis #82255 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Denken Sie an den Freiheitskampf Arminius' gegen das römische Imperium oder das Ringen der Stauf...“"
+  },
+  "handakte_sha256": "ab59208dd642347cddec8c7b41b8a7c40188026b6f25dd405c3ba624cc81ce47",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-65db73210b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hohmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-65db73210b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30713",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02126-65db73210b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02126.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-65db73210b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02126.md",
+    "handakte": "30713",
+    "recovered_actor_label": "Martin Hohmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.06.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4a41264c802c1b662bacf1952e233be13bb2405e2bbae31c7c95223067d3e54b",
+    "proof_block_sha256": "583bea162235f588c2efbf9d9bfb21d628458f8b6daa07bcff845cc465e153ec",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02126.md",
+  "proof_excerpt": "Handakte 30713 In der Sache gegen Martin Hohmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.06.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus. Beweisstück „Es waren Deutsche, die zu Deutschen kamen – mit gleicher Sprache, Kultur, Mentalität, christlich geprägt und dem willen, beim Aufbau des zerstörten Landes mitzuhelfen – heute kommen Menschen aus fremden Kulturkreisen, mehrheitlich islamisch geprägt, die keinen Trümmerstaat, sondern einen Sozialstaat vorfinden.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30713.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30713 | Martin Hohmann",
+    "description": "Martin Hohmann sagte: „Es waren Deutsche, die zu Deutschen kamen – mit gleicher Sprache, Kultur, Mentalität, christli...“",
+    "url": "https://afd-verbot.de/beweise/30713",
+    "og:title": "AfD-Akten: Beweis #30713 | Martin Hohmann",
+    "og:description": "Martin Hohmann sagte: „Es waren Deutsche, die zu Deutschen kamen – mit gleicher Sprache, Kultur, Mentalität, christli...“"
+  },
+  "handakte_sha256": "84f9d0deeb566ba372ddb410f49993568688f4bda979d0b58d971ba1ef03ff22",
+  "profiles": [
+    {
+      "slug": "martin-hohmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hohmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hohmann belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hohmann",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hohmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hohmann belegen."
+      },
+      "fields": {
+        "Name": "Martin Hohmann",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bab69778e3b3522ffd0758adb406fdb551ae7100b6ff82e9e9a6de8668f493fb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

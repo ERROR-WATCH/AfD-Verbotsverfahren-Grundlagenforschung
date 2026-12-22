@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-625feed704",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-625feed704",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91044",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02929-625feed704",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02929.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-625feed704",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02929.md",
+    "handakte": "91044",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.05.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "1a20dbd45e7186e5b3a2b8f8f613e6c3f90dafcb7b4764f17271c1a5e8271986",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02929.md",
+  "proof_excerpt": "Handakte 91044 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.05.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück Hielt bei der „Greifswalder Burschenschaft Rugia“ Vorträge, bei der er seit 1991 Mitglied ist. Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91044.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91044 | Enrico Komning",
+    "description": "Enrico Komning sagte: Hielt bei der „Greifswalder Burschenschaft Rugia“ Vorträge, bei der er seit 1991 Mitglied ist.",
+    "url": "https://afd-verbot.de/beweise/91044",
+    "og:title": "AfD-Akten: Beweis #91044 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: Hielt bei der „Greifswalder Burschenschaft Rugia“ Vorträge, bei der er seit 1991 Mitglied ist."
+  },
+  "handakte_sha256": "5817bd2c46b9910656fd9556e609e9796f20b08895297ed169ea478bcadf63ff",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

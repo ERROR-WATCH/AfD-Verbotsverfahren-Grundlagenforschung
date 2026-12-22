@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2043fcf34b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2043fcf34b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "51736",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01720-2043fcf34b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01720.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2043fcf34b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01720.md",
+    "handakte": "51736",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.11.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "84e40a0a83e7b89e1e930aef2267ce9155bb6a7749acbabf9df8d51a6502cf2d",
+    "proof_block_sha256": "7b1f9b6bc413b4e61d289e0e46cf77010b8c50c691723fd7f7c025891f61bd0e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01720.md",
+  "proof_excerpt": "Handakte 51736 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.11.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Keinen Fußbreit dem Transformationsterror der Grünen Khmer und deren Behüterin, Angela Merkel.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/51736.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #51736 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Keinen Fußbreit dem Transformationsterror der Grünen Khmer und deren Behüterin, Angela Merkel....“",
+    "url": "https://afd-verbot.de/beweise/51736",
+    "og:title": "AfD-Akten: Beweis #51736 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Keinen Fußbreit dem Transformationsterror der Grünen Khmer und deren Behüterin, Angela Merkel....“"
+  },
+  "handakte_sha256": "a4057072e2d8cfe0b74fffafecad685e831281a1071533a5b0672d6882ffa0e5",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

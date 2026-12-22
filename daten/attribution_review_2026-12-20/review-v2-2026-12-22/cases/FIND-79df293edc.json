@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-79df293edc",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-79df293edc",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36625",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00609-79df293edc",
+    "source_medium": "Belegsammlung 1 Bl. 2154, 2406, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00609.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-79df293edc",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00609.md",
+    "handakte": "36625",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fc076ea4c941ce81607c4ce266427364c686ce30a5d6e638956a9cb61be8df9a",
+    "proof_block_sha256": "3d77c16cada95ee7d681844ac20531d1933fae2c74d65f1ef4e5c0233f0e8a98",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00609.md",
+  "proof_excerpt": "Handakte 36625 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden. Beweisstück „Hierin liegt auch meine grundsätzliche Zuversicht und Gelassenheit, die über alle Schreckensszenarien hinausreichen. Ich bin sicher, dass - egal wie schlimm die Verhältnisse sich auch entwickeln mögen - am Ende noch genug Angehörige unseres Volkes vorhanden sein werden, mit denen wir ein neues Kapitel unserer Geschichte aufschlagen können. Auch wenn wir leider ein paar Volksteile verlieren werden, die zu schwach oder nicht willens sind, sich der fortschreitenden Afrikanisierung, Orientalisierung und Islamisierung zu widersetzen.“ Quelle: Belegsammlung 1 Bl. 2154, 2406, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36625.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36625 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Hierin liegt auch meine grundsätzliche Zuversicht und Gelassenheit, die über alle Schreckenssze...“",
+    "url": "https://afd-verbot.de/beweise/36625",
+    "og:title": "AfD-Akten: Beweis #36625 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Hierin liegt auch meine grundsätzliche Zuversicht und Gelassenheit, die über alle Schreckenssze...“"
+  },
+  "handakte_sha256": "ff029adde8e2d5fa7c6290f2abbecfc21068ffad1f26efda8c08eb3b035488c4",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 99.56,
+      "matched_text": "4\n„Hierin liegt auch meine grundsätzliche Zuversicht und Gelassenheit, die über alle Schreckensszenarien hinausreichen. Ich bin sicher, daß - egal wie schlimm die Verhältnisse sich auch entwickeln mögen - am Ende noch genug Angehörige unseres Volkes vorhanden sein werden, mit denen wir ein neues Kapitel unserer Geschichte aufschlagen können. Auch wenn wir leider ein paar Volksteile verlieren werden, die zu schwach oder nicht willens sind, sich der fortschreitenden Afrikanisierung, Orientalisierung und Islamisierung zu widersetzen. A",
+      "context": " Pluriversum ethnisch-kultureller Eigenständigkeiten mit Heimatrecht und Ansiedlungsmonopolen soll abgelöst werden durch eine neuartige Kosmospolis muiltitribaler Gesellschaften mit internationaler Niederlassungsfreiheit. Dieser Prozeß ist schon seit vielen Jahren im Gange, angetrieben von einem antinationalen Netzwerk aus privaten Stiftungen, NGOs und supranationalen Institutionen wie der EU. Das läuft auf eine Art. globale Freihandelszone mit entorteten und zersplitterten Menschengruppen hinaus, die dann umso leichter beherrschbar sind.“ (Gutachten I, S. 384)\n\n\n611\nHöcke schlägt als letzten Ausweg, wenn die Erhaltung eines nach seinen Vorstellungen ethnisch homogenen deutschen Volkes nicht gelingen sollte, den Rückzug autochthoner Deutscher in „ländliche Refugien“ vor, um dort als neue Keimzelle des deutschen Volkes zu überdauern, bis eine „Rückeroberung“ des Landes möglich sei:\n\n\n612\n„Dann haben wir immer noch die strategische Option der ‚gallischen Dörfer‘. Wenn alle Stricke reißen, ziehen wir uns wie einst die tapfer-fröhlichen Gallier in unsere ländlichen Refugien zurück und die neuen Römer, die in den verwahrlosten Städten residieren, können sich an den teutonischen Asterixen und Obelixen die Zähne ausbeißen! Die Re-Tribalisierung im Zuge des multikulturellen Umbaus wird aber so zu einer Auffangstellung und neuen Keimzelle des Volkes werden. Und eines Tages kann aus dieser Auffangstellung einer Ausfallstellung werden, von der eine Rückrückeroberung ihren Ausgang nimmt.“ (Belegsammlung I Bl. 2154, 2403)\n\n\n613\nVolksteile, die nicht im beschriebenen Sinne ethnisch rein geblieben seien, weil sie sich als zu schwach oder unwillens gezeigt hätten, sich der fortschreitenden Afrikanisierung, Orientalisierung und Islamisierung zu widersetzen, sind für ihn „verloren“.\n\n\n614\n„Hierin liegt auch meine grundsätzliche Zuversicht und Gelassenheit, die über alle Schreckensszenarien hinausreichen. Ich bin sicher, daß - egal wie schlimm die Verhältnisse sich auch entwickeln mögen - am Ende noch genug Angehörige unseres Volkes vorhanden sein werden, mit denen wir ein neues Kapitel unserer Geschichte aufschlagen können. Auch wenn wir leider ein paar Volksteile verlieren werden, die zu schwach oder nicht willens sind, sich der fortschreitenden Afrikanisierung, Orientalisierung und Islamisierung zu widersetzen. Aber abgesehen von diesem möglichen Aderlaß haben wir Deutschen in der Geschichte nach dramatischen Niedergängen eine außergewöhnliche Renovationskraft gezeigt. Denken sie an den 30-jährigen Krieg oder den Zusammenbruch 1945. Ob wir es noch einmal schaffen werden, ist nicht sicher, aber es gibt berechtigte Hoffnung auf eine Erneuerung.“ (Belegsammlung I Bl. 2154, 2406)\n\n\n615\nDamit bringt Höcke ersichtlich zum Ausdruck, dass er afrikanische, (nah-)östliche oder muslimische Zuwanderer ungeachtet ihrer Staatsangehörigkeit nicht als Deutsche ansieht, und auch nur die nicht „afrikanisierten, orientalisierten und islamisierten“ Volksteile als wirkliche Angehörige des deutschen Volkes begreift,\n\n\n616\nso auch VG Berlin Beschluss vom 28. Mai 2020 - VG 1 L 97.20, BeckRS 2020, 14940 Rn. 38-40, beck-online Rn. 38.\n\n\n617\nIn seiner Kyffhäuserrede 2018 plädierte er für eine Aufklärungskampagne im „arabisch-afrikanischen“ Raum, um dort jungen Männern unmissverständlich die Botschaft zu vermitteln:\n\n\n618\n„No way! Selbst wenn wir es wollten, es kann und wird für euch keine Heimat in Deutschland und Europa geben können!“ (Gutachten I, S. 328, 11. Juli 2018)\n\n\n619\nDarin kommt ein grundsätzlicher, naturgegebener Ausschluss, Menschen aus dem „arabisch-afrikanischen“ Raum aufzunehmen, zum Ausdruck.\n\n\n620\nDie von Höcke im Verfahren vorgetragene „Klarstellung“ ändert hieran nichts. Dass Höcke damit gemeint haben will, dass ein dauerhafter Aufenthalt in Deutschland an die Integration in die deutsche und europäische Kultur gekoppelt sein sollte (Anlage K9), verkehrt den Aussagegehalt ins Gegenteil. Dort ist gerade von einer ausnahmslosen Ablehnung des Aufenthalts die Rede.\n\n\n621\nHöcke sieht die von ihm ersehnte „neue politische Führung“ ausschließlich den Interessen der autochthonen Bevölkerung ve",
+      "dossier_pinpoint": "Belegsammlung 1 Bl. 2154, 2406, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-199182c845",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 141",
+    "finding_id": "FIND-199182c845",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70932",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01234-199182c845",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 141",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01234.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-199182c845",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01234.md",
+    "handakte": "70932",
+    "recovered_actor_label": "Schleswig-Holstein Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.09.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fb7471ff37c057fe001ece8f3ad4cafd7f497fc1f6940d573c3b6831553a18e0",
+    "proof_block_sha256": "439281ce38344bff213c85875202bae78b00cb136681a36608c3b9d1d5931b36",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01234.md",
+  "proof_excerpt": "Handakte 70932 In der Sache gegen Schleswig-Holstein Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.09.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Ein Blick nach Polen zeigt, wie es auch in Deutschland aussehen könnte, wenn eine verantwortungsvolle Politik umgesetzt würde. In Polen sieht man auf den Straßen überwiegend einheimische Bürger mit ihren Kindern ohne Sorgen vor gewalltätigen Übergriffen, Messerattacken, Vergewaltigungen - ein Straßenbild, das in deutschen Städten inzwischen immer seltener wird. Stattdessen prägen immer mehr 'Talahons' das Bild unserer Städte.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 141",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70932.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70932 | Schleswig-Holstein Landesvorstand",
+    "description": "Schleswig-Holstein Landesvorstand sagte: „Ein Blick nach Polen zeigt, wie es auch in Deutschland aussehen könnte, wenn eine verantwortungs...“",
+    "url": "https://afd-verbot.de/beweise/70932",
+    "og:title": "AfD-Akten: Beweis #70932 | Schleswig-Holstein Landesvorstand",
+    "og:description": "Schleswig-Holstein Landesvorstand sagte: „Ein Blick nach Polen zeigt, wie es auch in Deutschland aussehen könnte, wenn eine verantwortungs...“"
+  },
+  "handakte_sha256": "4d9e13808467d2a7b75cc94d3deefe5af03f26f3d212a57709b82afc45393995",
+  "profiles": [
+    {
+      "slug": "schleswig-holstein-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/schleswig-holstein-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Schleswig-Holstein Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "157a328e26c2ea69d5b8ae9f1497618236700e06b7b3d8a35fab1458ffb9a718",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 141,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 50,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0141.txt",
+      "image_path": null,
+      "text_sha256": "032282659558f6419c683f086bacc92a2e1db58198a7069e11514ab05c5a0f94",
+      "image_sha256": "81d4eaaa254c80bb9311f90c002e32b136a90c1412426f4bf7081e8d7994d26a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-81e461f07e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Wippel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 141",
+    "finding_id": "FIND-81e461f07e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63551",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01102-81e461f07e",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 141",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01102.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-81e461f07e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01102.md",
+    "handakte": "63551",
+    "recovered_actor_label": "Sebastian Wippel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "16d0a2bd10f39b670711bbafe50907b3e6e0ce292e76ddcfb44e37994078649e",
+    "proof_block_sha256": "9fc96405d02e4c4fe63104625eee8d2ff929a4ed893bc9c5bdddbcd4147f8734",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01102.md",
+  "proof_excerpt": "Handakte 63551 In der Sache gegen Sebastian Wippel wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Gewalt gegen Polizisten erreicht neues Allzeithoch - Ein importiertes Problem! [...] Insgesamt 30,1 Prozent aller Tatverdächtigen bei Gewalttaten gegen Polizisten waren Ausländer - passdeutsche Migrationshintergründler sind hierbei natürlich noch nicht miterfasst.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 141",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63551.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63551 | Sebastian Wippel",
+    "description": "Sebastian Wippel sagte: „Gewalt gegen Polizisten erreicht neues Allzeithoch - Ein importiertes Problem! [...] Insgesamt 30...“",
+    "url": "https://afd-verbot.de/beweise/63551",
+    "og:title": "AfD-Akten: Beweis #63551 | Sebastian Wippel",
+    "og:description": "Sebastian Wippel sagte: „Gewalt gegen Polizisten erreicht neues Allzeithoch - Ein importiertes Problem! [...] Insgesamt 30...“"
+  },
+  "handakte_sha256": "a64fea2d0b5bbd36f14c7748d1ae40be5e5141e23b153a85c9551618f5b0bbed",
+  "profiles": [
+    {
+      "slug": "sebastian-wippel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-wippel",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Wippel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Wippel belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Wippel",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a5f20d4753bd4006da48beca365fc870c0e315907e9d1d2e6aaadd88e7cb9736",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 141,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 50,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0141.txt",
+      "image_path": null,
+      "text_sha256": "032282659558f6419c683f086bacc92a2e1db58198a7069e11514ab05c5a0f94",
+      "image_sha256": "81d4eaaa254c80bb9311f90c002e32b136a90c1412426f4bf7081e8d7994d26a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

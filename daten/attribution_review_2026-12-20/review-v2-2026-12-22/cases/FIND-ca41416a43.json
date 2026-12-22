@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-ca41416a43",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Moosdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ca41416a43",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58978",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03090-ca41416a43",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03090.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ca41416a43",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03090.md",
+    "handakte": "58978",
+    "recovered_actor_label": "Matthias Moosdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/2/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d5c0709547cd2bfe3744d3f47005ea37521b39a51a5a0d9f906a83ca5c5686b0",
+    "proof_block_sha256": "bb01e246ffd4c9e8e16b9e9da94c94077898a0981d7e4f32884c50d05ac1a6d3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03090.md",
+  "proof_excerpt": "Handakte 58978 In der Sache gegen Matthias Moosdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/2/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Die Demokratieverächter wiegeln das halbe Land mit ihren Lügen auf und was? Die AfD verliert 1 Prozent in den Umfragen im Bund. In manchen Ländern gewinnt sie noch dazu? So ist es, die Menschen lassen sich von dieser Regierung und ihren Stasi-Helfern nicht mehr für dumm verkaufen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58978.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58978 | Matthias Moosdorf",
+    "description": "Matthias Moosdorf sagte: „Die Demokratieverächter wiegeln das halbe Land mit ihren Lügen auf und was? Die AfD verliert 1 ...“",
+    "url": "https://afd-verbot.de/beweise/58978",
+    "og:title": "AfD-Akten: Beweis #58978 | Matthias Moosdorf",
+    "og:description": "Matthias Moosdorf sagte: „Die Demokratieverächter wiegeln das halbe Land mit ihren Lügen auf und was? Die AfD verliert 1 ...“"
+  },
+  "handakte_sha256": "be1601aac0cc7d3db381b02d04724057dff24fc605d0e896a074ae7be034dc58",
+  "profiles": [
+    {
+      "slug": "matthias-moosdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-moosdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen."
+      },
+      "fields": {
+        "Name": "Matthias Moosdorf",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "109740fed71c4ad5a7ad2532d9e4e0e97a20e005079e874435ba43041cd9dd15",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 605,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 6,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0605.txt",
+      "image_path": null,
+      "text_sha256": "00ccce2a47573f54c885ce43240cd828dc80376d2b08e92705df9f9281ce6449",
+      "image_sha256": "383d84805310205ebee65c2f3023bc52874536edf2678444291167c1d92485fb",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 90.39,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

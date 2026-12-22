@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-225a31382f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "David Eckert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-225a31382f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73954",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02908-225a31382f",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02908.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-225a31382f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02908.md",
+    "handakte": "73954",
+    "recovered_actor_label": "David Eckert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.08.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "271bbd93ae6ae8f5ac7854cf4c6c0eed1156c600ad4d814152fb791f8420dba6",
+    "proof_block_sha256": "459644695af98840ec4b76f6ac2d29e67b89d5832fd12a7290380c3473b7ba89",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02908.md",
+  "proof_excerpt": "Handakte 73954 In der Sache gegen David Eckert wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.08.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Deutschland wird in einer Größenordnung ausgeplündert, wie man es nur aus Kriegszeiten kennt. Doch heute sitzt der Feind nicht außerhalb: Wir haben ihn gewählt!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73954.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73954 | David Eckert",
+    "description": "David Eckert sagte: „Deutschland wird in einer Größenordnung ausgeplündert, wie man es nur aus Kriegszeiten kennt. ...“",
+    "url": "https://afd-verbot.de/beweise/73954",
+    "og:title": "AfD-Akten: Beweis #73954 | David Eckert",
+    "og:description": "David Eckert sagte: „Deutschland wird in einer Größenordnung ausgeplündert, wie man es nur aus Kriegszeiten kennt. ...“"
+  },
+  "handakte_sha256": "a803d1866338750c9f8a9c701628a98529e309cb64b329ca90c42d87a79b0509",
+  "profiles": [
+    {
+      "slug": "david-eckert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen David Eckert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen.",
+        "url": "https://afd-verbot.de/personen/david-eckert",
+        "og:title": "AfD-Verbot: Beweise gegen David Eckert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David Eckert belegen."
+      },
+      "fields": {
+        "Name": "David Eckert",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bbd7d6888b072bf5fdcd6801d3d8bf310468240369e397da613e6bbf20b81fb7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

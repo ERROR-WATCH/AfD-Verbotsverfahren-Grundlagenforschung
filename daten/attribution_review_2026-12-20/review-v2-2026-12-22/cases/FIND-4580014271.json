@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4580014271",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4580014271",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72669",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02406-4580014271",
+    "source_medium": "Bundestagsrede, Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02406.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4580014271",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02406.md",
+    "handakte": "72669",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd108d2c8d822aba723cb940727e7c05d70061ae152fc25567dc9caf7dd2898d",
+    "proof_block_sha256": "1d5214c264377be51925112e1454c76b95e53cfbb1b4502d2292f6df91c7dff2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02406.md",
+  "proof_excerpt": "Handakte 72669 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Am vergangenen Freitag zogen Tausende von Arabern durch die Essener Innenstadt. Laute Allahu akbar Rufe schallen durch die Straßen. Riesige Fahnen, die stark an die Fahnen der Terrororganisation IS erinnern, bestimmen das Straßenbild. Marschiert wird streng getrennt nach Geschlechtern. Die Frauen sind voll verschleiert. Teilnehmer fordern die Ausrufung eines Kalifats in Deutschland und deutsche Anwohner trauen sich kaum mehr auf die Straße. Nur wenige Stunden später zieht ein weiterer Mob von über 8.000 Fremden in düsterer Kolonne durch Berlin. Der bekannte Neptunbrunnnen wird von mehreren Randalierern erklettert und wie bei Eroberungen üblich wird die Palästinaflagge auf der Spitze des Brunnes platziert. Jubelnde und feixende Ausländer, Polizei und Staat auf dem Rückzug, Bilder die um die Welt gehen.“ Quelle: Bundestagsrede, Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72669.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72669 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Am vergangenen Freitag zogen Tausende von Arabern durch die Essener Innenstadt. Laute Allahu akba...“",
+    "url": "https://afd-verbot.de/beweise/72669",
+    "og:title": "AfD-Akten: Beweis #72669 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Am vergangenen Freitag zogen Tausende von Arabern durch die Essener Innenstadt. Laute Allahu akba...“"
+  },
+  "handakte_sha256": "4c56fb293bcbb781bab1c97ab109c8d2709a4c35080a14b2f0ea5c52eb87cc86",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-546092211a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Protschka",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-546092211a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75794",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "[...] Vielleicht hilft es ja doch mehr, denjenigen, die hier nur Messer statt Pässe dabeihaben, die Tür zu zeigen. Grenzen zu, Kriminaltourismus stoppen [...]",
+    "originaltext_auszug": "[...] Vielleicht hilft es ja doch mehr, denjenigen, die hier nur Messer statt Pässe dabeihaben, die Tür zu zeigen. Grenzen zu, Kriminaltourismus stoppen [...]",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03078-546092211a",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03078.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-546092211a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03078.md",
+    "handakte": "75794",
+    "recovered_actor_label": "Stephan Protschka",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/5/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4491531bb5732eaddba3ec6eb5070177129e0eb479efe68313d7273e3966665b",
+    "proof_block_sha256": "991cf75038589019bcc0bf2173cff2afef797ce68e777f995f1885130023a5b3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03078.md",
+  "proof_excerpt": "Handakte 75794 In der Sache gegen Stephan Protschka wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/5/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „[...] Vielleicht hilft es ja doch mehr, denjenigen, die hier nur Messer statt Pässe dabeihaben, die Tür zu zeigen. Grenzen zu, Kriminaltourismus stoppen [...]\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75794.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75794 | Stephan Protschka",
+    "description": "Stephan Protschka sagte: „[...] Vielleicht hilft es ja doch mehr, denjenigen, die hier nur Messer statt Pässe dabeihaben, ...“",
+    "url": "https://afd-verbot.de/beweise/75794",
+    "og:title": "AfD-Akten: Beweis #75794 | Stephan Protschka",
+    "og:description": "Stephan Protschka sagte: „[...] Vielleicht hilft es ja doch mehr, denjenigen, die hier nur Messer statt Pässe dabeihaben, ...“"
+  },
+  "handakte_sha256": "e939a2bffa06f019d6e36ec36581dd94d62bf41f69f9df90121d0c0cc5f2b80d",
+  "profiles": [
+    {
+      "slug": "stephan-protschka",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-protschka",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen."
+      },
+      "fields": {
+        "Name": "Stephan Protschka",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "19bafa8cc805a60d70235a0dd87171d3f7c5149fe19993ed328b728a14c9ffa9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

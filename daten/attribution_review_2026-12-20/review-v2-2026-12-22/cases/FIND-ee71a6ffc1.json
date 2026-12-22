@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-ee71a6ffc1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Moosdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ee71a6ffc1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56826",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00400-ee71a6ffc1",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00400.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ee71a6ffc1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00400.md",
+    "handakte": "56826",
+    "recovered_actor_label": "Matthias Moosdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/22/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "498b58fd4b35b224ec554444419310a37f8f4d02dcc03ae5407aaecf5c12846c",
+    "proof_block_sha256": "7e145a686228b823aee041bac5222710d8c4eaab156f69454f45ec1bb2865cc9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00400.md",
+  "proof_excerpt": "Handakte 56826 In der Sache gegen Matthias Moosdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/22/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Magdeburg zeigt noch einmal deutlich, wie sehr diese Kartellparteien abgewirtschaftet haben. [...] Der ganze linke Verbrecherclan schaut weg. So lange bis sie ihre Krokodilstränen vergießen können. Diese gelten jedoch eher ihrem Kontroll- und damit Machtverlust als den Opfern ihrer Politik. Im Mittelalter hätte man Politiker mit diesem Karma nicht nur abgewählt. Einstweilen bleibt nur, die AfD zu wählen. Wir sind die einzige Partei, die die Verantwortlichen zur Rechenschaft ziehen wird - wenn wir dazu genügend Stimmen haben!“ Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56826.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56826 | Matthias Moosdorf",
+    "description": "Matthias Moosdorf sagte: „Magdeburg zeigt noch einmal deutlich, wie sehr diese Kartellparteien abgewirtschaftet haben. [......“",
+    "url": "https://afd-verbot.de/beweise/56826",
+    "og:title": "AfD-Akten: Beweis #56826 | Matthias Moosdorf",
+    "og:description": "Matthias Moosdorf sagte: „Magdeburg zeigt noch einmal deutlich, wie sehr diese Kartellparteien abgewirtschaftet haben. [......“"
+  },
+  "handakte_sha256": "2db7ac17731e04befc98c7437fe6c31b3721217761b6013172f4402d1a882748",
+  "profiles": [
+    {
+      "slug": "matthias-moosdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-moosdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Moosdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Moosdorf belegen."
+      },
+      "fields": {
+        "Name": "Matthias Moosdorf",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "109740fed71c4ad5a7ad2532d9e4e0e97a20e005079e874435ba43041cd9dd15",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 962,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 63,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0962.txt",
+      "image_path": null,
+      "text_sha256": "7e773611c224c16783b33296a0b1f588a97b5eeca252c2a942602fb780bede97",
+      "image_sha256": "2cc90f12cf4e8ffa3eff4a14578e83edc97a6bc24d7d01974cb5e48dbe79003b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 85.35,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 961,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_401_to_500.pdf",
+      "source_pdf_page": 62,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_401_to_500.pdf: printed = pdf + 899",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0961.txt",
+      "image_path": null,
+      "text_sha256": "97c2f85be8eded7233a6b7a9f32b0f44563cb5d5510679fa9e72cd007b1215ca",
+      "image_sha256": "cae7b09a72d4ffd45a543eb9b0f7007b6c330cc4017018b10857d150c11a5b88",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

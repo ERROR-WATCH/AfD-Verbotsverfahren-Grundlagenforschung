@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-987ef6f44f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "René Aust",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-987ef6f44f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36079",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wir brauchen eine alternative Migrationspolitik. Und diese lässt sich mit dem Wort Remigration überschreiben!",
+    "originaltext_auszug": "Wir brauchen eine alternative Migrationspolitik. Und diese lässt sich mit dem Wort Remigration überschreiben!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00289-987ef6f44f",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00289.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-987ef6f44f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00289.md",
+    "handakte": "36079",
+    "recovered_actor_label": "René Aust",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/18/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "52ed91f6aa7cb349cb258d5e798675813c56b8736c6d70f706ae5a7a46bb1f99",
+    "proof_block_sha256": "35139f2928349a1c9ef3cdac944b83ac97b1b827a5c388b53f030215cb4192b3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00289.md",
+  "proof_excerpt": "Handakte 36079 In der Sache gegen René Aust wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/18/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir brauchen eine alternative Migrationspolitik. Und diese lässt sich mit dem Wort Remigration überschreiben!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36079.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36079 | René Aust",
+    "description": "René Aust sagte: „Wir brauchen eine alternative Migrationspolitik. Und diese lässt sich mit dem Wort Remigration �...“",
+    "url": "https://afd-verbot.de/beweise/36079",
+    "og:title": "AfD-Akten: Beweis #36079 | René Aust",
+    "og:description": "René Aust sagte: „Wir brauchen eine alternative Migrationspolitik. Und diese lässt sich mit dem Wort Remigration �...“"
+  },
+  "handakte_sha256": "dbb80f304554649f0e9bf4db941987524102e0c17211558ec5ddc000adca26b8",
+  "profiles": [
+    {
+      "slug": "rene-aust",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen René Aust",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Aust belegen.",
+        "url": "https://afd-verbot.de/personen/rene-aust",
+        "og:title": "AfD-Verbot: Beweise gegen René Aust",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär René Aust belegen."
+      },
+      "fields": {
+        "Name": "René Aust",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e8c81c980a6329c3b810e46e5dc8f4cf0a90118b30efb267f25692d1355b1c6d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

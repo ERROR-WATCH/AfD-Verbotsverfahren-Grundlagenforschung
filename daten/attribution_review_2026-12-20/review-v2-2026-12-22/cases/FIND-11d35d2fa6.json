@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-11d35d2fa6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Uwe Detert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-11d35d2fa6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70547",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Bekenntnis zum Nationalsozialismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00027-11d35d2fa6",
+    "source_medium": "WELT AM SONNTAG, Artikel: Das Deutsche Reich ist da, es gehört uns",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00027.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Bekenntnis zum Nationalsozialismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-11d35d2fa6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00027.md",
+    "handakte": "70547",
+    "recovered_actor_label": "Uwe Detert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juli-24",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "05d722bd5c37151b9cd7fecf2fb63bb13c757ebcaea94d1134506d61b3cdc90c",
+    "proof_block_sha256": "cbc9a9e7dbf610044f22a31bf43c683292f9390ae95a91c12b3257f4ed2a5119",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00027.md",
+  "proof_excerpt": "Handakte 70547 In der Sache gegen Uwe Detert wird in diesem Zusammenhang der Verdacht erhoben, am/im Juli-24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Bekenntnis zum Nationalsozialismus. Beweisstück „Das Deutsche Reich ist da - Es ist nie untergegangen — Es war in kein Kriegsgeschehen verwickelt — Es gehört uns.“ Quelle: WELT AM SONNTAG, Artikel: Das Deutsche Reich ist da, es gehört uns",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70547.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70547 | Uwe Detert",
+    "description": "Uwe Detert sagte: „Das Deutsche Reich ist da - Es ist nie untergegangen — Es war in kein Kriegsgeschehen verwickel...“",
+    "url": "https://afd-verbot.de/beweise/70547",
+    "og:title": "AfD-Akten: Beweis #70547 | Uwe Detert",
+    "og:description": "Uwe Detert sagte: „Das Deutsche Reich ist da - Es ist nie untergegangen — Es war in kein Kriegsgeschehen verwickel...“"
+  },
+  "handakte_sha256": "71be66d4a0b56c50d4c34d71509013b0515856818de63730320865397b2cd60a",
+  "profiles": [
+    {
+      "slug": "uwe-detert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Uwe Detert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Detert belegen.",
+        "url": "https://afd-verbot.de/personen/uwe-detert",
+        "og:title": "AfD-Verbot: Beweise gegen Uwe Detert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Uwe Detert belegen."
+      },
+      "fields": {
+        "Name": "Uwe Detert",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a07696a7b7560e7ce5ce185a013fbfb08c93735d066dfa788646152176002e69",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

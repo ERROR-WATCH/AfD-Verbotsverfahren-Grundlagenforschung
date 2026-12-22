@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-40eda2dbf9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 541",
+    "finding_id": "FIND-40eda2dbf9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43567",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00939-40eda2dbf9",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 541",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00939.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-40eda2dbf9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00939.md",
+    "handakte": "43567",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/1/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "87af713fd6821182869f3271408f2e1636d1e9e39443117d5c64ca2bb4579401",
+    "proof_block_sha256": "d8162d3b26f0719f19fa06d9ee2a1f4878c080eb2add0c837f7aa96e07712580",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00939.md",
+  "proof_excerpt": "Handakte 43567 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/1/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus. Beweisstück „Und dann kann man schon sagen - ja, natürlich — sind wir besetzt. Wir könnten souverän sein, wenn es eine souverän denkende und souverän handelnde Regierung gäbe. Aber wir haben eben keine souverän handelnde Regierung. Schwachsinn. Also ich werde immer wieder mal zum Beispiel nach dem Morgenthau-Plan gefragt, ob der immernoch sozusagen gilt, ob das jetzt durchgezogen wird. [...] Und dann sag ich immer, diesen Morgenthau-Plan braucht es gar nicht bei dieser Regierung. Es braucht gar keinen Plan. Die sind einfach so, erstens verblödet, dumm und einen dummen Menschen kannst du natürlich viel, viel besser lenken. Und zweitens sind sie natürlich auch angetreten, um eben nicht deutsche Interessen, sondern amerikanische Interessen zu vertreten.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 541",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43567.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43567 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Und dann kann man schon sagen - ja, natürlich — sind wir besetzt. Wir könnten souverän sein...“",
+    "url": "https://afd-verbot.de/beweise/43567",
+    "og:title": "AfD-Akten: Beweis #43567 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Und dann kann man schon sagen - ja, natürlich — sind wir besetzt. Wir könnten souverän sein...“"
+  },
+  "handakte_sha256": "f1958f06f0944c3a7e749b43694c554f426f79a2238438aba177c67bd90d7f9f",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 541,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 42,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0541.txt",
+      "image_path": null,
+      "text_sha256": "976ce70d1fbbe8f1af74124881c0994d60bb5be938195f08e4e71d0faba76d2a",
+      "image_sha256": "bf3dbbf999ee274091eb8033afa338fdd5f9490febf67b7cccbeafbaa0f7008a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 540,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 41,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0540.txt",
+      "image_path": null,
+      "text_sha256": "005bc38cdba960eacbdef763b801cdb240cf432caa18c7125f971c7736504a96",
+      "image_sha256": "216beba6bc091ab65ef248724985e6226e24c1b4c92c557c978547250ee130a5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

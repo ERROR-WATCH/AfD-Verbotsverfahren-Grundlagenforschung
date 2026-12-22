@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-09c5820a8b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Horst Förster",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 128",
+    "finding_id": "FIND-09c5820a8b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19276",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02576-09c5820a8b",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 128",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02576.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-09c5820a8b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02576.md",
+    "handakte": "19276",
+    "recovered_actor_label": "Horst Förster",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.03.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1bced31f4f2f1fb2cb4160d610a9ee74f5adc49283562f325c7470bbbcd6cc03",
+    "proof_block_sha256": "066a2d3d6a93208268966b0cee960da39908ec2f59e0257aa8c2d47286acf2ee",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02576.md",
+  "proof_excerpt": "Handakte 19276 In der Sache gegen Horst Förster wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.03.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Das Urteil des Kölner Verwaltungsgerichts zum Verdachtsfall AfD fußt auf einer Fehlinterpretation des Grundgesetzes, indem es darauf abstellt, dass ein ethnischer Volksbegriff mit dem Grundgesetz nicht vereinbar sei. [...] Der ethnische Volksbegriff stört [...] auf dem Weg in die multikulturelle Gesellschaft, die mehr oder weniger zur Staatsdoktrin erhoben wird.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 128",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19276.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19276 | Horst Förster",
+    "description": "Horst Förster sagte: „Das Urteil des Kölner Verwaltungsgerichts zum Verdachtsfall AfD fußt auf einer Fehlinterpretati...“",
+    "url": "https://afd-verbot.de/beweise/19276",
+    "og:title": "AfD-Akten: Beweis #19276 | Horst Förster",
+    "og:description": "Horst Förster sagte: „Das Urteil des Kölner Verwaltungsgerichts zum Verdachtsfall AfD fußt auf einer Fehlinterpretati...“"
+  },
+  "handakte_sha256": "36c1b96e7a38dddb0a6b6da111cfec10ec28e68225a345d20661bb2bbcc22fba",
+  "profiles": [
+    {
+      "slug": "horst-foerster",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Horst Förster",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Horst Förster belegen.",
+        "url": "https://afd-verbot.de/personen/horst-foerster",
+        "og:title": "AfD-Verbot: Beweise gegen Horst Förster",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Horst Förster belegen."
+      },
+      "fields": {
+        "Name": "Horst Förster",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "09d2cb671628172f8dff1ea07552b5c26f249f80b8d843e4e40638905a0aaca4",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 128,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 37,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0128.txt",
+      "image_path": null,
+      "text_sha256": "6bdb335bbbcecda6bc933f3aa024f407b5d806925312d798106d4f979ea78757",
+      "image_sha256": "bb3ac8a7cef985793323b7837499e5bee80f2cf970492d8b28095c1562635f4a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

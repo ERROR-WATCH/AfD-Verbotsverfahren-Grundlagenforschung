@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0d90e40362",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0d90e40362",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57489",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Kann eine Partei ernsthaft volksverbunden und grundsätzlich oppositionell sein, ohne dass es vom volksfeindlichen Blockparteienkartell und seiner ihm unterstehenden Behörden verfolgt wird?",
+    "originaltext_auszug": "Kann eine Partei ernsthaft volksverbunden und grundsätzlich oppositionell sein, ohne dass es vom volksfeindlichen Blockparteienkartell und seiner ihm unterstehenden Behörden verfolgt wird?",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03207-0d90e40362",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03207.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0d90e40362",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03207.md",
+    "handakte": "57489",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/3/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "61b554e10b1d51ad87a0bb010882fd84eebdbfde6de34797fdc22a696fa32482",
+    "proof_block_sha256": "6dd7fc51df32d0b2a6dc35ec041af9ec8a90b153f66b7911d7c8dbdbc6ceb909",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03207.md",
+  "proof_excerpt": "Handakte 57489 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/3/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Kann eine Partei ernsthaft volksverbunden und grundsätzlich oppositionell sein, ohne dass es vom volksfeindlichen Blockparteienkartell und seiner ihm unterstehenden Behörden verfolgt wird?\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57489.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57489 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Kann eine Partei ernsthaft volksverbunden und grundsätzlich oppositionell sein, ohne dass es vom...“",
+    "url": "https://afd-verbot.de/beweise/57489",
+    "og:title": "AfD-Akten: Beweis #57489 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Kann eine Partei ernsthaft volksverbunden und grundsätzlich oppositionell sein, ohne dass es vom...“"
+  },
+  "handakte_sha256": "8910dca1f70510abb47d3c47e2b87d85e6cc3fabb6d90cb2f8f6e2b2d72e08f0",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

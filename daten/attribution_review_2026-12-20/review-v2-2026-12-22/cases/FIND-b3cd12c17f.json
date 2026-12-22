@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b3cd12c17f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dennis Hohloch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b3cd12c17f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30043",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Abwertung, Diffamierung, Verleumdung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02395-b3cd12c17f",
+    "source_medium": "Artikel auf pressereader.com vom 08.04.2024",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02395.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02395.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen",
+      "local_proof_sha256": "1448334afb8681d2c00f109e67ef9ae52adad9a13ef843b9106f2eb3f07101b2",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=365",
+      "catalog_page": 365,
+      "catalog_row_sha256": "a66fffbe878eb113c6f9a0e091d2fb3327ddb9d242c71e0f668e372161f69941",
+      "catalog_quote_sha256": "1448334afb8681d2c00f109e67ef9ae52adad9a13ef843b9106f2eb3f07101b2",
+      "proof_url": "https://afd-verbot.de/beweise/30043",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b3cd12c17f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02395.md",
+    "handakte": "30043",
+    "recovered_actor_label": "Dennis Hohloch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "843e6d3c611f8a79821b2edd7a78f0ebee4249c8bfe741839625e51bb0882b9f",
+    "proof_block_sha256": "09fd1b3a8d8f4b88ceafafe3b9d5c6773eaaf99d202beb15d48ade51cdec7213",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02395.md",
+  "proof_excerpt": "Handakte 30043 In der Sache gegen Dennis Hohloch wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Mit uns gibt es keinen Regierungsschutz mehr, der auf die Opposition losgelassen wird, mit uns gibt es keinen Staatsfunk mehr, der aus Wahrheit Lügen macht und aus Lügen Wahrheit und mit uns gibt es keine Masseneinwanderung mehr.“ Quelle: Artikel auf pressereader.com vom 08.04.2024 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30043.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30043 | Dennis Hohloch",
+    "description": "Dennis Hohloch sagte: „Mit uns gibt es keinen Regierungsschutz mehr, der auf die Opposition losgelassen wird, mit uns gi...“",
+    "url": "https://afd-verbot.de/beweise/30043",
+    "og:title": "AfD-Akten: Beweis #30043 | Dennis Hohloch",
+    "og:description": "Dennis Hohloch sagte: „Mit uns gibt es keinen Regierungsschutz mehr, der auf die Opposition losgelassen wird, mit uns gi...“"
+  },
+  "handakte_sha256": "9ab9895fa09c51475a9bbe57ff610cc6b38a8fefc177aab73e5a4e3570fcc284",
+  "profiles": [
+    {
+      "slug": "dennis-hohloch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dennis Hohloch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dennis Hohloch belegen.",
+        "url": "https://afd-verbot.de/personen/dennis-hohloch",
+        "og:title": "AfD-Verbot: Beweise gegen Dennis Hohloch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dennis Hohloch belegen."
+      },
+      "fields": {
+        "Name": "Dennis Hohloch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "004b9402c12ce7e48b6ef74d9448f16967960c536f97a97779fc8852a6cb438a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

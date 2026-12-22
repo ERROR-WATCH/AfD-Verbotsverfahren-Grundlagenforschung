@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0bdf23f782",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Bleck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0bdf23f782",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75797",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02425-0bdf23f782",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02425.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0bdf23f782",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02425.md",
+    "handakte": "75797",
+    "recovered_actor_label": "Andreas Bleck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "14c9c9fb7559c89d2cf56c4196c338b921eb76b7887364420316051eaefc6182",
+    "proof_block_sha256": "0f4b931b020decec0b64f19b4241cc8b117968dc8a767edcf6d8493bbcc4e530",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02425.md",
+  "proof_excerpt": "Handakte 75797 In der Sache gegen Andreas Bleck wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Faeser verschläft die Bedrohung durch extremistische Muslime, die das Kalifat ausrufen oder mit Macheten auf deutschen Straßen stolzieren. In der Pandemie wurden die Bürger zu Versuchskaninchen gemacht. Habeck testete mit dem Heizungsgesetz ein weiteres Gesellschaftsexperiment, um neue Belastungsgrenzen auszuloten. Empörung über diese Missstände gibt es kaum, stattdessen empören sich nun die Leitmedien über fünf Jugendliche, die betrunken ein provokantes und unappetitliches Lied aus der Meme-Sphäre grölen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75797.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75797 | Andreas Bleck",
+    "description": "Andreas Bleck sagte: „Faeser verschläft die Bedrohung durch extremistische Muslime, die das Kalifat ausrufen oder mit ...“",
+    "url": "https://afd-verbot.de/beweise/75797",
+    "og:title": "AfD-Akten: Beweis #75797 | Andreas Bleck",
+    "og:description": "Andreas Bleck sagte: „Faeser verschläft die Bedrohung durch extremistische Muslime, die das Kalifat ausrufen oder mit ...“"
+  },
+  "handakte_sha256": "204095768ec03fea839864ed3892867f84526fc32dc7c255614ba486b587df3b",
+  "profiles": [
+    {
+      "slug": "andreas-bleck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-bleck",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen."
+      },
+      "fields": {
+        "Name": "Andreas Bleck",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6c8e4c7fed7a44f19c74c4db65aec32a4e06174316b5359f9d1198743d4631b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

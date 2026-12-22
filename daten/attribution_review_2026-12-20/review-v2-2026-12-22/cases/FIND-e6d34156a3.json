@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e6d34156a3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e6d34156a3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43737",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus, Homophobie, Transphobie, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03182-e6d34156a3",
+    "source_medium": "Rede, Facebookpost vom 10.01.2024",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03182.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Sexismus, Homophobie, Transphobie, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e6d34156a3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03182.md",
+    "handakte": "43737",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.01.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c039939eef873d26b3f2a955a8af760f70449a5300fcd1b9e0ffe1b3665362cf",
+    "proof_block_sha256": "f74d5c9ac3cc1237eab96b586d6917e5475b798c8eb1a67d7736b5d45e69778d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03182.md",
+  "proof_excerpt": "Handakte 43737 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.01.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Homophobie, Transphobie, Verachtung von Andersdenkenden. Beweisstück „Es gibt nur 2 Geschlechter. Wer etwas anderes behauptet, ist ein Ideologe, ein Opportunist oder einfach ein Idiot.“ Quelle: Rede, Facebookpost vom 10.01.2024",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43737.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43737 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Es gibt nur 2 Geschlechter. Wer etwas anderes behauptet, ist ein Ideologe, ein Opportunist oder e...“",
+    "url": "https://afd-verbot.de/beweise/43737",
+    "og:title": "AfD-Akten: Beweis #43737 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Es gibt nur 2 Geschlechter. Wer etwas anderes behauptet, ist ein Ideologe, ein Opportunist oder e...“"
+  },
+  "handakte_sha256": "06b9c7068746d848e478d95b57b4e76434c3d0af624405e56c70512270b5cccb",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

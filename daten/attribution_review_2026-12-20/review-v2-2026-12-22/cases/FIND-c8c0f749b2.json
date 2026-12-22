@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c8c0f749b2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 115",
+    "finding_id": "FIND-c8c0f749b2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55296",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02337-c8c0f749b2",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 115",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02337.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02337.md",
+      "local_preamble_categories": "Sexismus, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "a08fb92487099f2b78f5ed04378f22d9c03ce322c73be63e3cf35a501c965176",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=359",
+      "catalog_page": 359,
+      "catalog_row_sha256": "b94410a6c5c919734bc51a096f579ec362ef50b76d4d4936f8e289e5321068ac",
+      "catalog_quote_sha256": "a08fb92487099f2b78f5ed04378f22d9c03ce322c73be63e3cf35a501c965176",
+      "proof_url": "https://afd-verbot.de/beweise/55296",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c8c0f749b2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02337.md",
+    "handakte": "55296",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "70fe040b356276011385a494552f6d4a643b42c79c3f7ecda28cbe3673aefdd4",
+    "proof_block_sha256": "d6b849daf8d36cd9aef683af317ba6d6588e7d8b9b8a44cfc867083775284f38",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02337.md",
+  "proof_excerpt": "Handakte 55296 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Homophobie, Transphobie, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Herkunft, Tradition, Abstammung, Volk, Religion dürfen keine Rolle mehr spielen, ja, sie belasten das Projekt sogar. Deshalb führt der Globalismus zur Zerstörung von Tradition und Natur, statt zweier biologischer Geschlechter soll es 52 konstruierte geben, statt kultureller Homogenität Multikulti, statt Mutter-Vater-Kinder-Familien Leihmutterschaft, Genmanipulation und Transhumanismus. Das Symbol dafür ist die Regenbogenfahne, die längst das Sternenbanner abgelöst hat.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 115",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55296.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55296 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Herkunft, Tradition, Abstammung, Volk, Religion dürfen keine Rolle mehr spielen, ja, sie belaste...“",
+    "url": "https://afd-verbot.de/beweise/55296",
+    "og:title": "AfD-Akten: Beweis #55296 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Herkunft, Tradition, Abstammung, Volk, Religion dürfen keine Rolle mehr spielen, ja, sie belaste...“"
+  },
+  "handakte_sha256": "fea37eede660f99e4ae8f67c057224916359c6797ede8fbae4b508ab1d06365c",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

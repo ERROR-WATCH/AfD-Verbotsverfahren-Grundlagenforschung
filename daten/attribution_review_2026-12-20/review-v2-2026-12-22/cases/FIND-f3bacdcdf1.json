@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f3bacdcdf1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Wendt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f3bacdcdf1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27345",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01793-f3bacdcdf1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01793.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f3bacdcdf1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01793.md",
+    "handakte": "27345",
+    "recovered_actor_label": "André Wendt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.01.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ca9277838a950380518dcee93356b67ed77cebdc05dbd1368af9ae50b16a62be",
+    "proof_block_sha256": "9681096c1b21b7af26dd3b6171bfa47c60c62a40fa45074220cbf1a6baeb6bd9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01793.md",
+  "proof_excerpt": "Handakte 27345 In der Sache gegen André Wendt wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.01.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wann hört das endlich auf? Fast jeden Tag solche Meldungen. [...] Haben wir uns tatsächlich schon an diese ‘Gäste‘ gewöhnt? An diese ‘Flüchtlinge‘, die das Messer in der Tasche genauso selbstverständlich mitführen wie unsereiner den Schlüsselbund? Wollen wir wirklich mit solchen Menschen zusammenleben? Mit Menschen, die Konflikte mit brutaler Gewalt lösen und für das deutsche Gemeinwesen keinerlei Bereicherung darstellen, die Kosten ohne Ende verursachen und es uns dann mit Gewalt und Aggressivität danken? Ich denke, die Antwort ist eindeutig: Nein, wir wollen das nicht. Über Dekaden haben wir eine Kultur aufgebaut, die auf Diskurs und Ausgleich und nicht auf dem Recht des Stärkeren beruht. Wir wollen uns diese Kultur nicht einreißen und zurück ins Mittelalter zerren lassen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27345.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27345 | André Wendt",
+    "description": "André Wendt sagte: „Wann hört das endlich auf? Fast jeden Tag solche Meldungen. [...] Haben wir uns tatsächlich sch...“",
+    "url": "https://afd-verbot.de/beweise/27345",
+    "og:title": "AfD-Akten: Beweis #27345 | André Wendt",
+    "og:description": "André Wendt sagte: „Wann hört das endlich auf? Fast jeden Tag solche Meldungen. [...] Haben wir uns tatsächlich sch...“"
+  },
+  "handakte_sha256": "7b2b2e764f1ac0df209cb3095e01138c99de7dcb8efc17af0cda62d6616fd895",
+  "profiles": [
+    {
+      "slug": "andre-wendt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Wendt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Wendt belegen.",
+        "url": "https://afd-verbot.de/personen/andre-wendt",
+        "og:title": "AfD-Verbot: Beweise gegen André Wendt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Wendt belegen."
+      },
+      "fields": {
+        "Name": "André Wendt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "d452e8eafda5d225d03dc53d9270b8f16fa0a598a212dd53025df0c788d14d0a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

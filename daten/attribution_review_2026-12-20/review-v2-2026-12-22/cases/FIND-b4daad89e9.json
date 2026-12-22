@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b4daad89e9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Yannick Noe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b4daad89e9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22703",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01922-b4daad89e9",
+    "source_medium": "Facebook, Yannick Noe",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01922.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b4daad89e9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01922.md",
+    "handakte": "22703",
+    "recovered_actor_label": "Yannick Noe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d3e78e7e4a1f0e538e861f8d31f873a3b88882b797ed131f719672ff11f0a39a",
+    "proof_block_sha256": "65a8db21825f8d41cb75484c371372cc8dd513842f6f591c7165568a01cdd530",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01922.md",
+  "proof_excerpt": "Handakte 22703 In der Sache gegen Yannick Noe wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Deutschland muss zur Festung werden! Deutschland und Europa werden überrollt! [...] Doch die Ampel will unser Land auch weiterhin auf Gedeih und Verderb fluten.“ Quelle: Facebook, Yannick Noe Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22703.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22703 | Yannick Noe",
+    "description": "Yannick Noe sagte: „Deutschland muss zur Festung werden! Deutschland und Europa werden überrollt! [...] Doch die Amp...“",
+    "url": "https://afd-verbot.de/beweise/22703",
+    "og:title": "AfD-Akten: Beweis #22703 | Yannick Noe",
+    "og:description": "Yannick Noe sagte: „Deutschland muss zur Festung werden! Deutschland und Europa werden überrollt! [...] Doch die Amp...“"
+  },
+  "handakte_sha256": "1aa0941c75ba8eac60922e352a87fbce336e8ff75d36e683be2f8934ac578175",
+  "profiles": [
+    {
+      "slug": "yannick-noe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Yannick Noe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yannick Noe belegen.",
+        "url": "https://afd-verbot.de/personen/yannick-noe",
+        "og:title": "AfD-Verbot: Beweise gegen Yannick Noe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Yannick Noe belegen."
+      },
+      "fields": {
+        "Name": "Yannick Noe",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "db41e7442f56aa4e565b982f88724c0bfe6729a6fbfa0d2205c12c492babce6f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

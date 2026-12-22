@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7f0dd01888",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "David S.",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7f0dd01888",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73828",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00058-7f0dd01888",
+    "source_medium": "Artikel in: TAZ",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00058.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00058.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "1e4be6b50c002e28b6abf639990bca29929a2e1cb618c7e02f0d6bec0539cccd",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=5",
+      "catalog_page": 5,
+      "catalog_row_sha256": "f3ab555b98c2e520c6424e4a105f71fc5447ab9273a6ec39a72eacae01f45300",
+      "catalog_quote_sha256": "1e4be6b50c002e28b6abf639990bca29929a2e1cb618c7e02f0d6bec0539cccd",
+      "proof_url": "https://afd-verbot.de/beweise/73828",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7f0dd01888",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00058.md",
+    "handakte": "73828",
+    "recovered_actor_label": "David S.",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "2f89101942f90fe1428e8d8a3b5c8b305a97d4f686ee398c51e0c476de93d09d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00058.md",
+  "proof_excerpt": "Handakte 73828 In der Sache gegen David S. wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Begang Suizid nachdem er als Amokläufer 9 Menschen ermordete. Quelle: Artikel in: TAZ Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73828.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73828 | David S.",
+    "description": "David S. sagte: Begang Suizid nachdem er als Amokläufer 9 Menschen ermordete.",
+    "url": "https://afd-verbot.de/beweise/73828",
+    "og:title": "AfD-Akten: Beweis #73828 | David S.",
+    "og:description": "David S. sagte: Begang Suizid nachdem er als Amokläufer 9 Menschen ermordete."
+  },
+  "handakte_sha256": "5e6a8c3dacb210c53aca14d57d7cd627bb6d5e932c85ac514dd963d4d9a56753",
+  "profiles": [
+    {
+      "slug": "david-s",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen David S.",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David S. belegen.",
+        "url": "https://afd-verbot.de/personen/david-s",
+        "og:title": "AfD-Verbot: Beweise gegen David S.",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär David S. belegen."
+      },
+      "fields": {
+        "Name": "David S.",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Anhänger",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "254bf49cccfa45ed773c865362b216b184cb2b4d1e3b7689eab24b6e43e2086f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

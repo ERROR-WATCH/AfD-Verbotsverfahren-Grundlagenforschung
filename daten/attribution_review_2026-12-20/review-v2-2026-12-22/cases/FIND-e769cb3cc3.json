@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e769cb3cc3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "André Ufer",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e769cb3cc3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48564",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02698-e769cb3cc3",
+    "source_medium": "Rede auf einer Demonstration, Videomitschnitt auf Youtube vom 25.03.2018, Kanal: Rabenfrau",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02698.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e769cb3cc3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02698.md",
+    "handakte": "48564",
+    "recovered_actor_label": "André Ufer",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.03.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "703d4c0ef6a94839bf3c910d5c0ea95f27ca8d0784329862523f05d187f267c0",
+    "proof_block_sha256": "550d53b8e31534878a21296b39ad3ba9c3869786ddce3b3f544c699eafa159d2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02698.md",
+  "proof_excerpt": "Handakte 48564 In der Sache gegen André Ufer wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.03.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Pauschale Agitation gegen Muslime, Verstoß gegen die ungestörte Religionsausübung. Beweisstück „Die AfD ist die einzige Partei, die ganz klar sagt, der Islam ist nicht mit unserem Grundgesetz vereinbar, der Islam gehört nicht zu Deutschland.“ Quelle: Rede auf einer Demonstration, Videomitschnitt auf Youtube vom 25.03.2018, Kanal: Rabenfrau",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48564.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48564 | André Ufer ",
+    "description": "André Ufer  sagte: „Die AfD ist die einzige Partei, die ganz klar sagt, der Islam ist nicht mit unserem Grundgesetz v...“",
+    "url": "https://afd-verbot.de/beweise/48564",
+    "og:title": "AfD-Akten: Beweis #48564 | André Ufer ",
+    "og:description": "André Ufer  sagte: „Die AfD ist die einzige Partei, die ganz klar sagt, der Islam ist nicht mit unserem Grundgesetz v...“"
+  },
+  "handakte_sha256": "ad27c93f7cdc4cd4a8c00f750d7134ce838c8b939bfa80ef248e919ec85294d2",
+  "profiles": [
+    {
+      "slug": "andre-ufer",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen André Ufer ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Ufer  belegen.",
+        "url": "https://afd-verbot.de/personen/andre-ufer",
+        "og:title": "AfD-Verbot: Beweise gegen André Ufer ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär André Ufer  belegen."
+      },
+      "fields": {
+        "Name": "André Ufer",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "976107bbfa1a50571a16526d01e0e068bf73c59c35419a3df089967c9a2a3a66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-591ada182b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Räpple",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-591ada182b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59012",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02258-591ada182b",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02258.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-591ada182b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02258.md",
+    "handakte": "59012",
+    "recovered_actor_label": "Stefan Räpple",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.12.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f156fdba5ca526bf842716f9d1387c1d0c0fc3c5a595514b36e457b2bff1a657",
+    "proof_block_sha256": "72779475bef3b9de8a1827606a93b952583568a7e906c213b5349a876a29a5ae",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02258.md",
+  "proof_excerpt": "Handakte 59012 In der Sache gegen Stefan Räpple wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.12.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Dagegen bomben deutsche Militärs fleißig in aller Welt mit, obwohl 'nie wieder Krieg von Deutschland ausgehen dürfe'. Die Wahlkämpfe sind immer mehr dem 'Führerprinzip' zugeschnitten (FÜR Kretschmann, FÜR Merkel, FÜR Schulz etc.) und wir rasseln durch EU- Zentralstaatsfantasien, Bargeldabschaffung, Überwachungsstaat, Internetzensur, TTIP etc. klar und deutlich in eine offene Diktatur hinein.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59012.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59012 | Stefan Räpple",
+    "description": "Stefan Räpple sagte: „Dagegen bomben deutsche Militärs fleißig in aller Welt mit, obwohl 'nie wieder Krieg von Deutsc...“",
+    "url": "https://afd-verbot.de/beweise/59012",
+    "og:title": "AfD-Akten: Beweis #59012 | Stefan Räpple",
+    "og:description": "Stefan Räpple sagte: „Dagegen bomben deutsche Militärs fleißig in aller Welt mit, obwohl 'nie wieder Krieg von Deutsc...“"
+  },
+  "handakte_sha256": "fa91e0f40ae6fe8c03f89554259a2eb8169be2d08a4cc6b9bf394989a6fdd0c6",
+  "profiles": [
+    {
+      "slug": "stefan-raepple",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-raepple",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen."
+      },
+      "fields": {
+        "Name": "Stefan Räpple",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5acece636440f9087487f7ca0f46d55f1506d0a7ca8e35f7ac904ed038c378c9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

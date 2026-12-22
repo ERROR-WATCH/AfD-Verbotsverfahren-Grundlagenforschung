@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-4dd317c6c7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4dd317c6c7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99676",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02795-4dd317c6c7",
+    "source_medium": "Belegsammlung 1 Bl. 4884, 4887, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02795.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4dd317c6c7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02795.md",
+    "handakte": "99676",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.05.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "174cf114fe0ca3759c64d16f17e2ad4de75cd62dbbcf0c0543ff90264ad9bffa",
+    "proof_block_sha256": "d170d569da262971419b44f25d7969aa8b13f9be85c716d07b0ba9a70558682f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02795.md",
+  "proof_excerpt": "Handakte 99676 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.05.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Ich will keine multikulturelle Gesellschaft, weil multikulturelle Gesellschaften multikriminelle Gesellschaften sind.“ Quelle: Belegsammlung 1 Bl. 4884, 4887, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99676.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99676 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Ich will keine multikulturelle Gesellschaft, weil multikulturelle Gesellschaften multikriminelle ...“",
+    "url": "https://afd-verbot.de/beweise/99676",
+    "og:title": "AfD-Akten: Beweis #99676 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Ich will keine multikulturelle Gesellschaft, weil multikulturelle Gesellschaften multikriminelle ...“"
+  },
+  "handakte_sha256": "842b97d8bfaf753dff972d17db1b4c707bc7e31f600cd6c32d28dabdcdb1be5a",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Ich will keine multikulturelle Gesellschaft, weil multikulturelle Gesellschaften multikriminelle Gesellschaften sind.“ (B",
+      "context": " Beschlüsse der Klägerin zu nehmen.\n\n\n667\nEs kann auch dahinstehen, ob es den einzelnen Akteuren des Flügels gerade auf den verfassungsfeindlichen Erfolg ankommt. Denn dies ist für eine Einstufung und Beobachtung - jedenfalls des Personenzusammenschlusses - nicht erforderlich. § 4 Abs. 1 BVerfSchG setzt selbst für die Beobachtung der Verhaltensweisen von Personen, die in einem oder für einen Personenzusammenschluss handeln oder die als Einzelpersonen tätig sind, keinen einschränkenden subjektiven Tatbestand voraus, sondern lässt die Verwirklichung des objektiven Tatbestands für die Beobachtung der Einzelperson genügen,\n\n\n668\nvgl. BVerwG, Urteil vom 21. Juli 2010 - 6 C 22.09 -, BVerwGE 137, 275 Rn. 69; OVG NRW, Urteil vom 13. Februar 2009 - 16 A 845/08 -, juris Rn. 108; VG München, Beschluss vom 27. Juli 2017 - M 22 E 17.1861 -, juris Rn. 71; Roth, a.a.O., BVerfSchG § 4 Rn. 39; a. A. Warg, a.a.O., S. 541.\n\n\n669\nNeben dem verfassungsfeindlichen Volksverständnis des Flügels ist in den Äußerungen der Repräsentanten des Flügels auch eine massive ausländerfeindliche Agitation festzustellen, die im Ergebnis Ausdruck einer Missachtung der Art. 1 Abs. 1 und Art. 3 Abs. 3 Satz 1 GG darstellt,\n\n\n670\nso auch VG Berlin, Beschluss vom 28. Mai 2020 - VG 1 L 97.20, beck-online Rn. 41.\n\n\n671\nDie von der Beklagten vorgelegten Belege enthalten Bekundungen, die im Hinblick auf die im Grundgesetz konkretisierten Menschenrechte, insbesondere die Menschenwürde und das Diskriminierungsverbot, den Verdacht einer verfassungswidrigen Bestrebung begründen.\n\n\n672\nEs ist zunächst eine pauschale Verdächtigung von Ausländern als Kriminellen und eine Verunglimpfung festzustellen.\n\n\n673\nAuf einer Kundgebung am 13. Mai 2016 verwendete Höcke die Gleichsetzung von multikulturell und multikriminell:\n\n\n674\n„Ich will keine multikulturelle Gesellschaft, weil multikulturelle Gesellschaften multikriminelle Gesellschaften sind.“ (Belegsammlung I Bl. 4884, 4887)\n\n\n675\nDie im Zuge der Flüchtlingskrise nach Deutschland gekommenen Menschen bezeichnet Höcke pauschal als „Wölfe“, die nun die zu „Schafen“ gemachte deutsche Jugend gefährdeten:\n\n\n676\n„Unsere Jugend haben die böswilligen Gutmenschen in den Kindergärten, Schulen und Universitäten zu Schafen gemacht, während sie jetzt dabei sind, die Wölfe ins Land zu lassen.“ (Belegsammlung I Bl. 1985, 1996, 17. Juni 2018)\n\n\n677\nJörg Urban warnte Mädchen davor, „eine Beziehung zu jungen Männern aus der Messerkultur einzugehen“ (Belegsammlung I Bl. 1836, 19. Februar 2018).\n\n\n678\nIn einem Facebook-Beitrag vom 11. Juni 2018 bezeichnet er muslimische Flüchtlinge pauschal als Vergewaltiger und Mörder:\n\n\n679\n„Junge Mädchen als Schlachtvieh\n\n\n680\nwieder wurde ein junges Mädchen ermordet. Wieder sind wir entsetzt, wohin sich unser Land entwickelt.\n\n\n681\nEs muss aber auch klar gesagt werden, dass viele junge Mädchen heute geradezu in die Arme ihrer Vergewaltiger und Mörder gedrängt werden. Politiker, Journalisten, Kirchen, Lehrer, Vereine - alle reden den Menschen ein, dass man ‚Flüchtlinge‘ nicht diskriminieren darf, sondern dass man sich um sie kümmern muss.\n\n\n682\nJede natürliche Vorsicht vor Fremden wird den Mädchen abtrainiert. Wobei Vorsicht mehr als angebracht wäre, bei Männern, die Frauen als minderwertig betrachten und europäisch gekleidete Mädchen als Huren.\n\n\n683\nDie verschiedensten Vertreter der Asylindustrie und des Gutmenschentums treiben unsere Mädchen zur Schlachtbank der Willkommenskultur.\n\n\n684\nLiebe Eltern! Macht das, was Schule, Kirche, Politik und Medien eigentlich tun müssten: Warnt Eure Mädchen eindringlich vor jedem Kontakt mit muslimischen Jungs und Männern! Und stellt die Verantwortlichen an den Pranger, die Kennenlern-Treffen organisieren u",
+      "dossier_pinpoint": "Belegsammlung 1 Bl. 4884, 4887, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

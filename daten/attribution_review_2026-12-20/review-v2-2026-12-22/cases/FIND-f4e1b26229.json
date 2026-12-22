@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f4e1b26229",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f4e1b26229",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "54092",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02548-f4e1b26229",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02548.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f4e1b26229",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02548.md",
+    "handakte": "54092",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "63a2f092fe33f320e7772b80bc673948d10f99c56ce0893d89efd412e54dc48b",
+    "proof_block_sha256": "471a7aa2bb6b50e9cfc1fca9d234e88a61288faedade9ed9164e9d571382752f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02548.md",
+  "proof_excerpt": "Handakte 54092 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Das Jugendstrafrecht gehört abgeschafft. Profiteure sind in der Regel die schwerstkriminellen Goldjungen-Importe der antideutschen und fremdbestimmen Kartellparteien, deren kriminellen Asylbetrüger sich mit Vollbart, grauen Schläfen und mutmaßlicher IS-Vergangenheit als Kinder ausgeben und für ihre kriegerischen Gewalttaten gegen die einheimische Bevölkerung wie neulich die Gruppenvergewaltigung einer jungen Frau im Hamburger Stadtpark zu Rasenmähen auf Bewährung verurteilt worden. Ein Rechtsstaat, der importierte Illegale schützt und auf uns Deutsche spuckt, ist ein schlechter Witz.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/54092.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #54092 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Das Jugendstrafrecht gehört abgeschafft. Profiteure sind in der Regel die schwerstkriminellen Go...“",
+    "url": "https://afd-verbot.de/beweise/54092",
+    "og:title": "AfD-Akten: Beweis #54092 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Das Jugendstrafrecht gehört abgeschafft. Profiteure sind in der Regel die schwerstkriminellen Go...“"
+  },
+  "handakte_sha256": "878b36060dd238a3f2fd1fe6e10b2f5f022d4c8972c0423a8bad5590ceae742f",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

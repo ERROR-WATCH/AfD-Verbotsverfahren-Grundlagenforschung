@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9e7b1462e8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 207",
+    "finding_id": "FIND-9e7b1462e8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31312",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03111-9e7b1462e8",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 207",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03111.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9e7b1462e8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03111.md",
+    "handakte": "31312",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.04.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "396ad6d3a8b43ae7d44d6562f5d4d3bf4cb3b1d5baecf44d5e7cd7d2a58a90ef",
+    "proof_block_sha256": "c4ced18d4f7445f2230bcaa438917bbec3950d51c8a8bf1e45f514225897fc0d",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03111.md",
+  "proof_excerpt": "Handakte 31312 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.04.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Arbeit des #Verfassungsschutzes richtet sich nicht gegen einzelne Organisationen, sondern gegen das Deutsche Volk. Jeglicher positive Bezug zum Eigenen wird kriminalisiert. So versucht man die Abwehrkräfte des Volkes gegen den stattfindenden Austausch zu schwächen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 207",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31312.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31312 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Die Arbeit des #Verfassungsschutzes richtet sich nicht gegen einzelne Organisationen, sondern geg...“",
+    "url": "https://afd-verbot.de/beweise/31312",
+    "og:title": "AfD-Akten: Beweis #31312 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Die Arbeit des #Verfassungsschutzes richtet sich nicht gegen einzelne Organisationen, sondern geg...“"
+  },
+  "handakte_sha256": "29ec88ec9e442c8f7f7ad19f285959ce7f29eefccec9a27c901187b83acec9b2",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 207,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 16,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0207.txt",
+      "image_path": null,
+      "text_sha256": "3a07e4694484c092643c745ad2cf8d969f9a24a1218cbbc44fdf57a9f55e11ba",
+      "image_sha256": "3830e428cb771d22b67bccd89cafe553ebab60fdf89b2117c55ac9d44d9e1209",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8f31371c10",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Heiko Scholz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8f31371c10",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52288",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02468-8f31371c10",
+    "source_medium": "Rede, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02468.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8f31371c10",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02468.md",
+    "handakte": "52288",
+    "recovered_actor_label": "Heiko Scholz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "544ef0b4a13d43a48bf8131771129b59c5919851cc2f07cdc256adfea7388699",
+    "proof_block_sha256": "5eac9c7aaedf15200e8ca2f2bac332476d45d47479f23d010d459441fbbb26e9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02468.md",
+  "proof_excerpt": "Handakte 52288 In der Sache gegen Heiko Scholz wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Es liegt also in der Verantwortung der Politik, unseren deutschen Kindern die besten Bildungsvoraussetzungen zu bieten und uns nicht darauf zu konzentrieren, Horden von Ungebildeten und Analphabeten in unser Land zu holen, von denen uns suggeriert wird, sie würden unser Ausbildungs- und Arbeitsmarktproblem lösen und unser Leben bereichern.“ Quelle: Rede, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52288.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52288 | Heiko Scholz",
+    "description": "Heiko Scholz sagte: „Es liegt also in der Verantwortung der Politik, unseren deutschen Kindern die besten Bildungsvora...“",
+    "url": "https://afd-verbot.de/beweise/52288",
+    "og:title": "AfD-Akten: Beweis #52288 | Heiko Scholz",
+    "og:description": "Heiko Scholz sagte: „Es liegt also in der Verantwortung der Politik, unseren deutschen Kindern die besten Bildungsvora...“"
+  },
+  "handakte_sha256": "48af87e0d805656d8beb7b6c8a436dd51c19806727bbcdbf253375b586ba6c13",
+  "profiles": [
+    {
+      "slug": "heiko-scholz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Heiko Scholz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Scholz belegen.",
+        "url": "https://afd-verbot.de/personen/heiko-scholz",
+        "og:title": "AfD-Verbot: Beweise gegen Heiko Scholz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Heiko Scholz belegen."
+      },
+      "fields": {
+        "Name": "Heiko Scholz",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "0ae6320e75daf362a8274eb038ac1cc16543d1322c360f20bf152a72689eca76",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-2482646029",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2482646029",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14235",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01019-2482646029",
+    "source_medium": "YouTube-Kanal: Utopia TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01019.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2482646029",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01019.md",
+    "handakte": "14235",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/8/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "de586b9dfc4a8ac4a4995e352ce97aaca5f89e6417cf501f9ffb096ae6893bcc",
+    "proof_block_sha256": "a8cd23db41367a3c0fe1674a06142b74656033c9ea4b23b2d5cf7cd4bee0e0e3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01019.md",
+  "proof_excerpt": "Handakte 14235 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/8/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Das Bundesamt für Verfassungsschutz diffamiert uns ja als rechtsextremistischen Verdachtsfall. Und wisst ihr, was man uns vormwirft? Dass wir den Erhalt des deutschen Staatsvolkes und Deutschlands als Land der Deutschen betreiben. Ja, wenn der Vorwurf ist, dass wir wollen, dass es auch in hundert Jahren noch ein deutsches Volk gibt, dann sind wir schuldig im Sinne der Anklage. Und das treibt uns heute auf die Straße. Wir wollen, dass unser Deutschland auch in hundert Jahren noch besteht. “ Quelle: YouTube-Kanal: Utopia TV",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14235.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14235 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Das Bundesamt für Verfassungsschutz diffamiert uns ja als rechtsextremistischen Verdachtsfall. ...“",
+    "url": "https://afd-verbot.de/beweise/14235",
+    "og:title": "AfD-Akten: Beweis #14235 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Das Bundesamt für Verfassungsschutz diffamiert uns ja als rechtsextremistischen Verdachtsfall. ...“"
+  },
+  "handakte_sha256": "1ec4c5898382e82cbfe25d79c0f7a77a0f7e36e68f3a865b91b735069d1c86e1",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 879,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_301_to_400.pdf",
+      "source_pdf_page": 80,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_301_to_400.pdf: printed = pdf + 799",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0879.txt",
+      "image_path": null,
+      "text_sha256": "550990ed80baa3bb3fd93327a1dbc6c713ed5a2d195bfa414cd641d47a227daa",
+      "image_sha256": "18097d301cc90d6a1c282db5054f97c4fbee1f345751ac2c65daf112645831b9",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 87.87,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 878,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_301_to_400.pdf",
+      "source_pdf_page": 79,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_301_to_400.pdf: printed = pdf + 799",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0878.txt",
+      "image_path": null,
+      "text_sha256": "6bfa4bd1bc50ba58f2547baf12553f4967c57df03197ada2eef025e63d69eb1d",
+      "image_sha256": "89af801c4789cef6faf118cb6ecc87c80ded575247dbb7bfa9d0ee3ac40ed5c2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

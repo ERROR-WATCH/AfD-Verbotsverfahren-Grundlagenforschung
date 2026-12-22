@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4123d08480",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Johannes Marxen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4123d08480",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "89899",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00791-4123d08480",
+    "source_medium": "Artikel in: Hessenschau",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00791.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00791.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "0d3186e8b99d06938bdfd759487121ad533beed6e59ba8b10d5f61bf6de94638",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=175",
+      "catalog_page": 175,
+      "catalog_row_sha256": "01c91fd1844a3b893da463d8ecf4c8e43b685cfa6550ad6e80c4f545466d550d",
+      "catalog_quote_sha256": "0d3186e8b99d06938bdfd759487121ad533beed6e59ba8b10d5f61bf6de94638",
+      "proof_url": "https://afd-verbot.de/beweise/89899",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4123d08480",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00791.md",
+    "handakte": "89899",
+    "recovered_actor_label": "Johannes Marxen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "e6c892a21dd153f630d5cb9a6aba899658563ba2592c66f1e95aa53cdc9bf91b",
+    "proof_block_sha256": "ba0b6ce2c065dee1b97c75755138a8033455b0ce3cde4c3b8658f53e0e0b31b6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00791.md",
+  "proof_excerpt": "Handakte 89899 In der Sache gegen Johannes Marxen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wir können uns nicht mehr gefallen lassen, dass hier Ausländer und Straftäter frei herumlaufen.“ Quelle: Artikel in: Hessenschau Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/89899.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #89899 | Johannes Marxen",
+    "description": "Johannes Marxen sagte: „Wir können uns nicht mehr gefallen lassen, dass hier Ausländer und Straftäter frei herumlaufen...“",
+    "url": "https://afd-verbot.de/beweise/89899",
+    "og:title": "AfD-Akten: Beweis #89899 | Johannes Marxen",
+    "og:description": "Johannes Marxen sagte: „Wir können uns nicht mehr gefallen lassen, dass hier Ausländer und Straftäter frei herumlaufen...“"
+  },
+  "handakte_sha256": "10db4aa35758537d5d4420451f75504346f440cb5a21bb9faf441f3882480799",
+  "profiles": [
+    {
+      "slug": "johannes-marxen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Johannes Marxen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Marxen belegen.",
+        "url": "https://afd-verbot.de/personen/johannes-marxen",
+        "og:title": "AfD-Verbot: Beweise gegen Johannes Marxen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Marxen belegen."
+      },
+      "fields": {
+        "Name": "Johannes Marxen",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "457a71987aa24b68b886da04e51bb9c5658aa70070e41677577f1ade9dc78089",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

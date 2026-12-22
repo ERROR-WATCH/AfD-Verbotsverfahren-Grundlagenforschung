@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7ec33c3146",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernhard Zimniok",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7ec33c3146",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "33372",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00843-7ec33c3146",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00843.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7ec33c3146",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00843.md",
+    "handakte": "33372",
+    "recovered_actor_label": "Bernhard Zimniok",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.10.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2693a1d81d838fb453c93fade7113366b2a8a04f40cf3bc01681754ba56b4e82",
+    "proof_block_sha256": "a5c2f8ea58fa860543447de07da483c27f0dbfdbb7b379bb1c0294bd1d891665",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00843.md",
+  "proof_excerpt": "Handakte 33372 In der Sache gegen Bernhard Zimniok wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.10.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Darf man angesichts der derzeitigen Entwicklungen mittlerweile eigentlich vor einer Islamisierung warnen, oder müssen wir erst die Einführung der Scharia abwarten?“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/33372.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #33372 | Bernhard Zimniok ",
+    "description": "Bernhard Zimniok  sagte: „Darf man angesichts der derzeitigen Entwicklungen mittlerweile eigentlich vor einer Islamisierung...“",
+    "url": "https://afd-verbot.de/beweise/33372",
+    "og:title": "AfD-Akten: Beweis #33372 | Bernhard Zimniok ",
+    "og:description": "Bernhard Zimniok  sagte: „Darf man angesichts der derzeitigen Entwicklungen mittlerweile eigentlich vor einer Islamisierung...“"
+  },
+  "handakte_sha256": "8967f3e208c13e8225cf5dcb3aacb34cefd1ef2e58cbbdbbb5cb95e65b3edc12",
+  "profiles": [
+    {
+      "slug": "bernhard-zimniok",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen.",
+        "url": "https://afd-verbot.de/personen/bernhard-zimniok",
+        "og:title": "AfD-Verbot: Beweise gegen Bernhard Zimniok ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernhard Zimniok  belegen."
+      },
+      "fields": {
+        "Name": "Bernhard Zimniok",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6f463e6f5042681f7924b0e10baf8a3ae5d4b4217c357550ab0d20aac962c0d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

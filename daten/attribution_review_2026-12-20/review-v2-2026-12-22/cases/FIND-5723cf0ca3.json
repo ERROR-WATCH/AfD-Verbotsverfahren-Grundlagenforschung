@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5723cf0ca3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5723cf0ca3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65928",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Diese Polit-Clique weiß sehr genau, was sie tut. [...] Einer strategischen Kommunikation, mit der man dem Volk und seinen Bürgern bewusst verschweigen wird, dass nicht fremde, dunkle Mächte, sondern die hier beschriebenen 'N-SED-Apparatschiks' für diese Zustände verantwortlich zu machen sind.",
+    "originaltext_auszug": "Diese Polit-Clique weiß sehr genau, was sie tut. [...] Einer strategischen Kommunikation, mit der man dem Volk und seinen Bürgern bewusst verschweigen wird, dass nicht fremde, dunkle Mächte, sondern die hier beschriebenen 'N-SED-Apparatschiks' für diese Zustände verantwortlich zu machen sind.",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01005-5723cf0ca3",
+    "source_medium": "Gettr",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01005.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5723cf0ca3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01005.md",
+    "handakte": "65928",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/8/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6318b2e664a112fb74a9f3ddbcd6e6d4c6863c78bff0587d9939eea234736ed3",
+    "proof_block_sha256": "1788556985ab28198ad53d0f200a667c27311ba57c018b2e77d437e36ecf7bed",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01005.md",
+  "proof_excerpt": "Handakte 65928 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/8/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Diese Polit-Clique weiß sehr genau, was sie tut. [...] Einer strategischen Kommunikation, mit der man dem Volk und seinen Bürgern bewusst verschweigen wird, dass nicht fremde, dunkle Mächte, sondern die hier beschriebenen 'N-SED-Apparatschiks' für diese Zustände verantwortlich zu machen sind.\" Quelle: Gettr",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65928.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65928 | Martin Renner",
+    "description": "Martin Renner sagte: „Diese Polit-Clique weiß sehr genau, was sie tut. [...] Einer strategischen Kommunikation, mit de...“",
+    "url": "https://afd-verbot.de/beweise/65928",
+    "og:title": "AfD-Akten: Beweis #65928 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Diese Polit-Clique weiß sehr genau, was sie tut. [...] Einer strategischen Kommunikation, mit de...“"
+  },
+  "handakte_sha256": "5ef4e94e484732c6b41c5976bda3af2245d669f47685f5047bd2af44bf478892",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

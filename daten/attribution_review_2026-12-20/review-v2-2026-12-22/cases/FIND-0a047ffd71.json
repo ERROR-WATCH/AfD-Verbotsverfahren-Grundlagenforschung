@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0a047ffd71",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0a047ffd71",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16456",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02657-0a047ffd71",
+    "source_medium": "Rede auf dem Marktplatz Elsterwerda, Artikel in: FAZ",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02657.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0a047ffd71",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02657.md",
+    "handakte": "16456",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d01404b9c3e5fec5443a4075498d7df66eb9d41857d938611e0cac976a9885a7",
+    "proof_block_sha256": "f3fa044ab82cfa203071b11b3d6668894f4cfaf1674b9f40f28477c504eeca01",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02657.md",
+  "proof_excerpt": "Handakte 16456 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Liebe Freunde, wenn man so spricht – das weiß ich auch –, wird man inzwischen verdächtigt, dass man die europäischen Werte nicht achtet. Ja. Dass man nicht gelernt hat aus der Geschichte. Ganz schnell kommt dann auch Auschwitz ins Spiel. Der moralische Hochmut, der aus diesem Unsinn spricht, könnte uns nochmal das Genick brechen. Denn alle anderen Völker Europas haben den moralischen Hochmut, der sich heute in der Noch-Kanzlerin-Diktatorin ausdrückt, bis oben hin satt.“ Quelle: Rede auf dem Marktplatz Elsterwerda, Artikel in: FAZ",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16456.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16456 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Liebe Freunde, wenn man so spricht – das weiß ich auch –, wird man inzwischen verdächtigt, ...“",
+    "url": "https://afd-verbot.de/beweise/16456",
+    "og:title": "AfD-Akten: Beweis #16456 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Liebe Freunde, wenn man so spricht – das weiß ich auch –, wird man inzwischen verdächtigt, ...“"
+  },
+  "handakte_sha256": "7d0da0606814da0a6f0f70464f2e00bec006001f1c8a9871d2b37ec1ef39709d",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

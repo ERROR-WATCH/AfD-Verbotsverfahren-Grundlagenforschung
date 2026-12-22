@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e5938821f8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e5938821f8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34640",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Rühre, wie die Trommel, unser nordisch' Blut\", „singe uns das völkisch' Lied, oh Geist, Du siegender",
+    "originaltext_auszug": "Rühre, wie die Trommel, unser nordisch' Blut\", „singe uns das völkisch' Lied, oh Geist, Du siegender",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01110-e5938821f8",
+    "source_medium": "RBB",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01110.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e5938821f8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01110.md",
+    "handakte": "34640",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d5acc338fa6d725d65c402203fa6848f61de8bc71855d1a28818e71d8f07ff2b",
+    "proof_block_sha256": "ea9abcc7f996fc9118bec419755da4f38a9f217cec9ed215be43653146bca984",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01110.md",
+  "proof_excerpt": "Handakte 34640 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Rühre, wie die Trommel, unser nordisch' Blut\", „singe uns das völkisch' Lied, oh Geist, Du siegender\" Quelle: RBB",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34640.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34640 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Rühre, wie die Trommel, unser nordisch' Blut\", „singe uns das völkisch' Lied, oh Geist, Du si...“",
+    "url": "https://afd-verbot.de/beweise/34640",
+    "og:title": "AfD-Akten: Beweis #34640 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Rühre, wie die Trommel, unser nordisch' Blut\", „singe uns das völkisch' Lied, oh Geist, Du si...“"
+  },
+  "handakte_sha256": "7ef71bbc26b9e5d3d89e14237db4d5fbf37664781d86954f787a953148e6a255",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

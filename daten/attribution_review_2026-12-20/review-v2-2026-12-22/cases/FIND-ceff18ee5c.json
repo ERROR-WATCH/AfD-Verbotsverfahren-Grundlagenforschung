@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-ceff18ee5c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Irmhild Boßdorf",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 247",
+    "finding_id": "FIND-ceff18ee5c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "71445",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03232-ceff18ee5c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 247",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03232.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ceff18ee5c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03232.md",
+    "handakte": "71445",
+    "recovered_actor_label": "Irmhild Boßdorf",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "24.06.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8a9678c85d00510b6914e07e348085e8e2be49296eab60a3043f210d461128c3",
+    "proof_block_sha256": "30d3a660a0ea713854d048e06cf6f2f57c76e1c0201a884e69f06b8d10df2d32",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03232.md",
+  "proof_excerpt": "Handakte 71445 In der Sache gegen Irmhild Boßdorf wird in diesem Zusammenhang der Verdacht erhoben, am/im 24.06.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wir wollen kein Heimweh in den eigenen Städten haben, wenn wir durch Köln, wenn wir durch Dortmund, Wiesbaden oder mittlerweile auch durch Dresden gehen. Wir wollen, dass unsere Heimat Deutschland das Land der Deutschen bleibt. Wir wollen, dass Europa der Kontinent der Europäer bleibt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 247",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/71445.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #71445 | Irmhild Boßdorf",
+    "description": "Irmhild Boßdorf sagte: „Wir wollen kein Heimweh in den eigenen Städten haben, wenn wir durch Köln, wenn wir durch Dortm...“",
+    "url": "https://afd-verbot.de/beweise/71445",
+    "og:title": "AfD-Akten: Beweis #71445 | Irmhild Boßdorf",
+    "og:description": "Irmhild Boßdorf sagte: „Wir wollen kein Heimweh in den eigenen Städten haben, wenn wir durch Köln, wenn wir durch Dortm...“"
+  },
+  "handakte_sha256": "09ace2d1daf76ae405de1d1c4714f952dadd75e394fe2e20af2a5efdbda8b790",
+  "profiles": [
+    {
+      "slug": "irmhild-bossdorf",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Irmhild Boßdorf",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Irmhild Boßdorf belegen.",
+        "url": "https://afd-verbot.de/personen/irmhild-bossdorf",
+        "og:title": "AfD-Verbot: Beweise gegen Irmhild Boßdorf",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Irmhild Boßdorf belegen."
+      },
+      "fields": {
+        "Name": "Irmhild Boßdorf",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dbdb597e8849ce4d6925f217110da1f20de890cc8c0ac14f1a3549063ac1cd2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 247,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 56,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0247.txt",
+      "image_path": null,
+      "text_sha256": "71a6b71a60975d5360ca41bbdcf600f933e3efec577c780af63fa3df0147c448",
+      "image_sha256": "7a995bbb8b0fdb088bbc5a48e0748a9175d7183027b3b47803d79b56c90c3240",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 248,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 57,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0248.txt",
+      "image_path": null,
+      "text_sha256": "87d7bc31abeed5586b06f815642125997329bc412befbc304b8eb7552597ce63",
+      "image_sha256": "1d162612ede5d8731ed008ba6e1756ed2c91a772a21a1441f6efb54bf3c6829f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 100.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

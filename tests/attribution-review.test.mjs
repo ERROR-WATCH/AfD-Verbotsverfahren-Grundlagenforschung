@@ -112,7 +112,7 @@ test('Roundtrip-Negativfaelle erkennen manipulierte Werte und Review-Metadaten',
   const mutations = [
     ['FIND-701c9f0eb7', row => { row.relevanzbegruendung = 'manipuliert'; }],
     ['FIND-701c9f0eb7', row => { row.relevanzbegruendung_review.proof_text_match = false; }],
-    ['FIND-f6d7729d20', row => { row.afd_zurechnung = 'direkt'; }],
+    ['FIND-f6d7729d20', row => { row.afd_zurechnung = row.afd_zurechnung === 'direkt' ? 'indirekt' : 'direkt'; }],
     ['FIND-70b5a187e2', row => { row.akteur = 'Manipulierte Person'; }],
     ['FIND-70b5a187e2', row => { row.zeitraum = '1999-01-01'; }],
     ['FIND-70b5a187e2', row => { row.attribution_review.status = 'unresolved_source_conflict'; }],

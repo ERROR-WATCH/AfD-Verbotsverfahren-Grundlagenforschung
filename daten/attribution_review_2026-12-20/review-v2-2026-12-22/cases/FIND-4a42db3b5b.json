@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4a42db3b5b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4a42db3b5b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53928",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02134-4a42db3b5b",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02134.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02134.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "781376feef06ce1403356003aec9e1bc0eb463869a04d09f88ce20b15123780d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=295",
+      "catalog_page": 295,
+      "catalog_row_sha256": "f41a581d551ce187dae0485b507f895d0bf89d1f99f00182f14b257acbf58496",
+      "catalog_quote_sha256": "781376feef06ce1403356003aec9e1bc0eb463869a04d09f88ce20b15123780d",
+      "proof_url": "https://afd-verbot.de/beweise/53928",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4a42db3b5b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02134.md",
+    "handakte": "53928",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "3ce30a6974249f400d21dcef779391eca7abca7da86337a15a74a8d02081615c",
+    "proof_block_sha256": "fd9b0376ac38bbfde177b1096c0d4dfd2265c136c1d5255a61a6e239a1f59075",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02134.md",
+  "proof_excerpt": "Handakte 53928 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wir haben, um das mal klar zu sagen, mit unseren Sozialleistungen Menschen nach Marxloh gelockt, die mit ihrem Verhalten dafür gesorgt haben, dass es dort nun Kakerlaken- und Rattenplagen gibt. Das ist nicht nur unsozial, sondern auch mit dem im Grundgesetz verankerten Recht auf Eigentum unvereinbar.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53928.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53928 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Wir haben, um das mal klar zu sagen, mit unseren Sozialleistungen Menschen nach Marxloh gelockt, ...“",
+    "url": "https://afd-verbot.de/beweise/53928",
+    "og:title": "AfD-Akten: Beweis #53928 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Wir haben, um das mal klar zu sagen, mit unseren Sozialleistungen Menschen nach Marxloh gelockt, ...“"
+  },
+  "handakte_sha256": "bfadcd425d5385bf4ec497f58e78531e94cef514cd0335d5cf6c5a02b1201e1e",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b2a2e805ec",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 142",
+    "finding_id": "FIND-b2a2e805ec",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88376",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01205-b2a2e805ec",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 142",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01205.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b2a2e805ec",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01205.md",
+    "handakte": "88376",
+    "recovered_actor_label": "Nordrhein-Westfalen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3ba350851402f99141b516dbbc4a79742fbc09b4bc1f3995322bbc297998035a",
+    "proof_block_sha256": "ad63d64ec441b4ea0c23998185f88b7c8a22c18737cdeb0c7330a0c90a34f8fe",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01205.md",
+  "proof_excerpt": "Handakte 88376 In der Sache gegen Nordrhein-Westfalen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir hatten bereits gemutmaßt die 'Deutschen' wären nicht alle so deutsch, wie die Behörden glauben machen möchten. Erstmal sind also von den 45 'Deutschen' 11 solche mit einem doppeltem Paß. Bleiben von 145 Tätern noch 34, die 'deutsch' sein sollen. Wir hatten auch schon überlegt, welche Vornamen die wohl haben. [...] Aber im Grunde steht es ja schon fest: Ganz überwiegend Ausländer, 77 % mindestens.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 142",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88376.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88376 | Nordrhein-Westfalen Landesvorstand",
+    "description": "Nordrhein-Westfalen Landesvorstand sagte: „Wir hatten bereits gemutmaßt die 'Deutschen' wären nicht alle so deutsch, wie die Behörden gla...“",
+    "url": "https://afd-verbot.de/beweise/88376",
+    "og:title": "AfD-Akten: Beweis #88376 | Nordrhein-Westfalen Landesvorstand",
+    "og:description": "Nordrhein-Westfalen Landesvorstand sagte: „Wir hatten bereits gemutmaßt die 'Deutschen' wären nicht alle so deutsch, wie die Behörden gla...“"
+  },
+  "handakte_sha256": "f9bfd747e655f8e0362f806969b06cfffc7d7bc43cfc1b0268db0ddeaaaabefd",
+  "profiles": [
+    {
+      "slug": "nordrhein-westfalen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/nordrhein-westfalen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Nordrhein-Westfalen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nordrhein-Westfalen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Nordrhein-Westfalen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b76e1646cda5a61a8b1f022177e5cbae785093b1c3a0cd1653852bc1ce84a43",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 142,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 51,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0142.txt",
+      "image_path": null,
+      "text_sha256": "2ebaf1614d0115094118d44fd37c76e847b7b64cbaa8862ce96b5b4185b62ce8",
+      "image_sha256": "5dffe075064ec9e185831d256a71a7873f326d842da6c3d7ca5e4c7af2f5f6a9",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

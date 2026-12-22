@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-90379aa754",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 618",
+    "finding_id": "FIND-90379aa754",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35279",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03125-90379aa754",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 618",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03125.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-90379aa754",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03125.md",
+    "handakte": "35279",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/6/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "eaa0dc26b21179230b564a153ad9d26db28ee6edb3eea4eee790eb0ee024df80",
+    "proof_block_sha256": "fcb65b75371532ba8c312d6cab1254114e7285666b7b5e33644e50cc03cfef51",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03125.md",
+  "proof_excerpt": "Handakte 35279 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/6/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verachtung von Andersdenkenden. Beweisstück „Wie demokratie-, verfassungsfeindlich, demagogisch, korrupt, korrumpiert, psychopathisch, totalitär und faschistoid die Regierungskaste in Deutschland ist, konnte jeder Bürger beim Impfzwang-Verbrechen während der der Willkürherrschaft der Altparteien in der Coronazeit sehen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 618",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35279.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35279 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Wie demokratie-, verfassungsfeindlich, demagogisch, korrupt, korrumpiert, psychopathisch, totalit...“",
+    "url": "https://afd-verbot.de/beweise/35279",
+    "og:title": "AfD-Akten: Beweis #35279 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Wie demokratie-, verfassungsfeindlich, demagogisch, korrupt, korrumpiert, psychopathisch, totalit...“"
+  },
+  "handakte_sha256": "21db4944a608cf81213df87b88baeb993c22474fce44c8b9e41df0f8d0e25e0c",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 618,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 19,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0618.txt",
+      "image_path": null,
+      "text_sha256": "829e6fb867b9b80132ef450c1a117fd4f8b6c9b49b08a8260c0cc9e47690480c",
+      "image_sha256": "12cd32a791ea76b62d76381ecbf78b2a348466bf75f26b8da5acc1bce7cb61b8",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 617,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 18,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0617.txt",
+      "image_path": null,
+      "text_sha256": "c2dcf541ccc8e1bc3662e130c240ad6fd3d9324eb3ecdd0db2cefc09c6634b48",
+      "image_sha256": "dadede6a64054759d8eb2e01d6dc98a4483456182ce378c1f8c0a7a167884e8a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

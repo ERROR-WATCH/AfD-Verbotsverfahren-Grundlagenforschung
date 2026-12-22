@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4ebdbb1ebf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jörg Meuthen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4ebdbb1ebf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63205",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01724-4ebdbb1ebf",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01724.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4ebdbb1ebf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01724.md",
+    "handakte": "63205",
+    "recovered_actor_label": "Jörg Meuthen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "21b992fcc41e217c06fb4ae0045f884db2eb5ba51ed5b90af37114f02dad6e2e",
+    "proof_block_sha256": "b8451085881de430c3688df34a4b090b00772e479481ff609bdc646d787ee5b1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01724.md",
+  "proof_excerpt": "Handakte 63205 In der Sache gegen Jörg Meuthen wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus. Beweisstück „Die CDU soll als bürgerliche Partei dazu gezwungen werden, nur noch links von sich um Mehrheiten zu werben, den Landeschef der Mauermörderpartei ins Amt zu heben und mit Hilfe von den immer noch 17.000 Stasi-Mitarbeitern in den öffentlichen Verwaltungen ein drittes Gesellschaftsexperiment auf deutschem Boden zu wagen. Das, meine Damen und Herren, ist der eigentliche Tabubruch in diesem Land.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63205.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63205 | Jörg Meuthen",
+    "description": "Jörg Meuthen sagte: „Die CDU soll als bürgerliche Partei dazu gezwungen werden, nur noch links von sich um Mehrheiten...“",
+    "url": "https://afd-verbot.de/beweise/63205",
+    "og:title": "AfD-Akten: Beweis #63205 | Jörg Meuthen",
+    "og:description": "Jörg Meuthen sagte: „Die CDU soll als bürgerliche Partei dazu gezwungen werden, nur noch links von sich um Mehrheiten...“"
+  },
+  "handakte_sha256": "2cd84804f6f441dc444d1f7b1d143a8cd9d6611cd927d457b5a80a27887368ab",
+  "profiles": [
+    {
+      "slug": "joerg-meuthen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jörg Meuthen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Meuthen belegen.",
+        "url": "https://afd-verbot.de/personen/joerg-meuthen",
+        "og:title": "AfD-Verbot: Beweise gegen Jörg Meuthen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jörg Meuthen belegen."
+      },
+      "fields": {
+        "Name": "Jörg Meuthen",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3d509c7e2bac4c830d81050578e3fcd0cb2b0d1cf7b878a24b9d172ec5654a1f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

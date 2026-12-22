@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8e69485ce5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ulrich Siegmund",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8e69485ce5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32483",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Rechtlosstellung vulnerabler Gruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03536-8e69485ce5",
+    "source_medium": "Rede im Landtag, Transkript",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03536.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03536.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen",
+      "local_proof_sha256": "5320961cf4ff1dfffd9296dc8124548d0f5cf79359aa1c9089db262382ec6ac7",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=522",
+      "catalog_page": 522,
+      "catalog_row_sha256": "60a9f712e6ddb26d681439ce228a87dab7e0f6651324aaccd64dfb60c774b1d3",
+      "catalog_quote_sha256": "5320961cf4ff1dfffd9296dc8124548d0f5cf79359aa1c9089db262382ec6ac7",
+      "proof_url": "https://afd-verbot.de/beweise/32483",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8e69485ce5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03536.md",
+    "handakte": "32483",
+    "recovered_actor_label": "Ulrich Siegmund",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "1226cbb01e9b6127aea2c10176cd16bde171e3537463c9e696332e380c37caf5",
+    "proof_block_sha256": "fa5d866df2803db4e4cb396da0f97cc707ee44f7b6c98dd15111698755c29fc8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03536.md",
+  "proof_excerpt": "Handakte 32483 In der Sache gegen Ulrich Siegmund wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Rechtlosstellung vulnerabler Gruppen. Beweisstück „Der erste Skandal ist: Es ist immer eine pauschale Betrachtung. Man muss doch unterscheiden zwischen jemandem, der vorher schon 30, 40 Jahre in dieses System eingezahlt hat und dann einen Schicksalsschlag erleidet und entsprechend betroffen ist, und jemandem, der aus der Ukraine mit der S Klasse nach Deutschland fährt.“ Quelle: Rede im Landtag, Transkript Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32483.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32483 | Ulrich Siegmund",
+    "description": "Ulrich Siegmund sagte: „Der erste Skandal ist: Es ist immer eine pauschale Betrachtung. Man muss doch unterscheiden zwisc...“",
+    "url": "https://afd-verbot.de/beweise/32483",
+    "og:title": "AfD-Akten: Beweis #32483 | Ulrich Siegmund",
+    "og:description": "Ulrich Siegmund sagte: „Der erste Skandal ist: Es ist immer eine pauschale Betrachtung. Man muss doch unterscheiden zwisc...“"
+  },
+  "handakte_sha256": "524ae3c336265523e42021745b654200cc9a0cff1b9d7b8310db88090cc671fe",
+  "profiles": [
+    {
+      "slug": "ulrich-siegmund",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen.",
+        "url": "https://afd-verbot.de/personen/ulrich-siegmund",
+        "og:title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen."
+      },
+      "fields": {
+        "Name": "Ulrich Siegmund",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ac63251f10b4fd32df838aa337f935f9f2cbcac6e63c7b7d53a251bef94d35fc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

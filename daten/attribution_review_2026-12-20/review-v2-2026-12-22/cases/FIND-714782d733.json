@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-714782d733",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Anne Cyron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-714782d733",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53117",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01940-714782d733",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01940.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-714782d733",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01940.md",
+    "handakte": "53117",
+    "recovered_actor_label": "Anne Cyron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d8a1234672acb6431618e7b462e168484bf6ce96fc4b1d0fbc9a9959e33990ce",
+    "proof_block_sha256": "7986f0861e1becc5d7b93467fac8724acdf02c0caecce3619a3abf3def1ea9e5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01940.md",
+  "proof_excerpt": "Handakte 53117 In der Sache gegen Anne Cyron wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Unter dem Deckmantel des Familiennachzuges drohen auch Hamas- Terroristen ihren Weg nach Deutschland zu finden. Die Mörder von Kindern, Senioren und ganzen unschuldigen Familien bald bei uns? Die Ampel will es anscheinend riskieren!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53117.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53117 | Anne Cyron",
+    "description": "Anne Cyron sagte: „Unter dem Deckmantel des Familiennachzuges drohen auch Hamas-Terroristen ihren Weg nach Deutschla...“",
+    "url": "https://afd-verbot.de/beweise/53117",
+    "og:title": "AfD-Akten: Beweis #53117 | Anne Cyron",
+    "og:description": "Anne Cyron sagte: „Unter dem Deckmantel des Familiennachzuges drohen auch Hamas-Terroristen ihren Weg nach Deutschla...“"
+  },
+  "handakte_sha256": "ab1d7b25c036ea89bdea21f37202841ddb6e9ecd05138566bf44849fbcf24970",
+  "profiles": [
+    {
+      "slug": "anne-cyron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen.",
+        "url": "https://afd-verbot.de/personen/anne-cyron",
+        "og:title": "AfD-Verbot: Beweise gegen Anne Cyron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Anne Cyron belegen."
+      },
+      "fields": {
+        "Name": "Anne Cyron",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "828efb9fcb307d6f04235b5d5f90a9c40a894ff84ff821512606c845bb77db61",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

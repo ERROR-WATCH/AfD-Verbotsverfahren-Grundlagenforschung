@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d4b7d1dafd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicole Höchst",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d4b7d1dafd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83286",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Sexismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02194-d4b7d1dafd",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02194.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02194.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Sexismus",
+      "local_proof_sha256": "97c2cce6c0d48939671511aaedaf6357d833cd2c356e4e7a02dc2eac084af23c",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=301",
+      "catalog_page": 301,
+      "catalog_row_sha256": "90d0bfd9d2d18c82e3b66a33d6ce7e7bda0b9d0a2bbd7597222103352db64a7e",
+      "catalog_quote_sha256": "97c2cce6c0d48939671511aaedaf6357d833cd2c356e4e7a02dc2eac084af23c",
+      "proof_url": "https://afd-verbot.de/beweise/83286",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d4b7d1dafd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02194.md",
+    "handakte": "83286",
+    "recovered_actor_label": "Nicole Höchst",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "40e1363af61e5a23b6fd196a72e37aba5b8eb322dfbc070b7652d0ceca7968ce",
+    "proof_block_sha256": "b0f2bb94502bc3c3dd6de5b264a546688835e221b700daf10fca33e602adb0e2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02194.md",
+  "proof_excerpt": "Handakte 83286 In der Sache gegen Nicole Höchst wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Sexismus. Beweisstück „Der Weg, der seit Jahrzehnten beschritten wurde, wird nun von der Realität bloßgestellt als das, was er ist: die drohende, durch die Pandemie vollendet Zersetzung von Familie, freiheitlicher Gesellschaft, Wirtschaft und Staat. - Die traurige Wahrheit ist doch, dass aus dem Luxus für Frauen, arbeiten gehen zu können und zu dürfen, längst eine Art Zwang zum Lohnerwerb für beide Elternteile geworden ist. [...] Die traditionelle Familie ist generationenfach erpobt pandemiekrisensicher; sonst würden wir alle nicht hier sitzen. Staatliche Kinderbetreuung wird diese niemals auch nur ansatzweise ersetzen können.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83286.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83286 | Nicole Höchst",
+    "description": "Nicole Höchst sagte: „Der Weg, der seit Jahrzehnten beschritten wurde, wird nun von der Realität bloßgestellt als das...“",
+    "url": "https://afd-verbot.de/beweise/83286",
+    "og:title": "AfD-Akten: Beweis #83286 | Nicole Höchst",
+    "og:description": "Nicole Höchst sagte: „Der Weg, der seit Jahrzehnten beschritten wurde, wird nun von der Realität bloßgestellt als das...“"
+  },
+  "handakte_sha256": "290bac9763935910b48cb6f4348b3e992433f9d7802413c9a9a9d93bb73cd5b2",
+  "profiles": [
+    {
+      "slug": "nicole-hoechst",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen.",
+        "url": "https://afd-verbot.de/personen/nicole-hoechst",
+        "og:title": "AfD-Verbot: Beweise gegen Nicole Höchst",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicole Höchst belegen."
+      },
+      "fields": {
+        "Name": "Nicole Höchst",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "26f7372c6efb34f7a6913d554ddc9e80ac81c394778079bcbf8f7e19812c20d3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

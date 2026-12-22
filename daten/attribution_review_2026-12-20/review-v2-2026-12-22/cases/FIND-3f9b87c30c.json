@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3f9b87c30c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Rainer Kraft",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3f9b87c30c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12603",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02222-3f9b87c30c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02222.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3f9b87c30c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02222.md",
+    "handakte": "12603",
+    "recovered_actor_label": "Rainer Kraft",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b0b667431bcd8589bf8ae00686f036aa1ded43da448eadcbe0c4635dd7dcdc79",
+    "proof_block_sha256": "d3557d19593c14b54dc85fb3c48f227e5a84518616a5bfb9099df38b59be6886",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02222.md",
+  "proof_excerpt": "Handakte 12603 In der Sache gegen Rainer Kraft wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Sie wollen ein Kalifat, schwenken Taliban-Fahnen und solidarisieren sich mit den Hamas-Terroristen. 3.000 Demonstranten haben in Essen gezeigt, was Multikulti bedeutet: Eine Kriegserklärung an uns alle.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12603.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12603 | Rainer Kraft",
+    "description": "Rainer Kraft sagte: „Sie wollen ein Kalifat, schwenken Taliban-Fahnen und solidarisieren sich mit den Hamas-Terroriste...“",
+    "url": "https://afd-verbot.de/beweise/12603",
+    "og:title": "AfD-Akten: Beweis #12603 | Rainer Kraft",
+    "og:description": "Rainer Kraft sagte: „Sie wollen ein Kalifat, schwenken Taliban-Fahnen und solidarisieren sich mit den Hamas-Terroriste...“"
+  },
+  "handakte_sha256": "5f2686c7e26cd76033ef93de11119d53d6b4c41ac76966bf77ace3671de71a01",
+  "profiles": [
+    {
+      "slug": "rainer-kraft",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Rainer Kraft",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Kraft belegen.",
+        "url": "https://afd-verbot.de/personen/rainer-kraft",
+        "og:title": "AfD-Verbot: Beweise gegen Rainer Kraft",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Rainer Kraft belegen."
+      },
+      "fields": {
+        "Name": "Rainer Kraft",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "111ae20de4ae6e49bd9a7844c457af0953f856660ecad04cc5dd96d7dc6ceb74",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

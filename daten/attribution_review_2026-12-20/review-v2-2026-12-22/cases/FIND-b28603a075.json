@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b28603a075",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b28603a075",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21791",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01872-b28603a075",
+    "source_medium": "Rede bei Zukunft Heimat, Videomitschnitt auf Youtube, Kanal: Für Gerechtigkeit",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01872.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b28603a075",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01872.md",
+    "handakte": "21791",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.10.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c4a0d163c3cd39c7ad4dfbb3f9f61fd4210ce17752cfda3fbe2ace8e4c1d31af",
+    "proof_block_sha256": null,
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01872.md",
+  "proof_excerpt": "Handakte 21791 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.10.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wenn es Macron, wenn es die Vertreter des Establishments in Frankreich und auch in Deutschland wirklich ernst meinen und jetzt wirklich glauben, erkannt zu haben, dass eine Veränderung notwendig wäre, dann müsste jetzt ein Dreistufenprogramm ablaufen. Die erste Stufe wäre das ernsthafte Eingeständnis von Macron und den anderen Globalisten, das besagt, dass die jahrzehntelange Einwanderung islamischer Bevölkerungsgruppen nach Europa ein schwerer, schwerer Fehler war und die Art, wie wir leben, gefährdet, liebe Freunde. [...] Der zweite Schritt wäre, dass die islamische Zuwanderung sofort, sofort gestoppt wird. Und der dritte und letzte Schritt wäre, liebe Freunde, langfristig ein Programm aufzustellen, auch mit finanziellen Anreizen, mit denen die Anzahl der Muslime in Europa friedlich verringert werden kann. [...] Der Islam hat eine Heimat und diese Heimat heißt nicht Frankreich, die heißt nicht Deutschland. Der Islam und Europa passen nicht zusammen. Sie müssen und sie werden getrennte Wege gehen.“ Quelle: Rede bei Zukunft Heimat, Videomitschnitt auf Youtube, Kanal: Für Gerechtigkeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21791.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21791 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Wenn es Macron, wenn es die Vertreter des Establishments in Frankreich und auch in Deutschland wi...“",
+    "url": "https://afd-verbot.de/beweise/21791",
+    "og:title": "AfD-Akten: Beweis #21791 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Wenn es Macron, wenn es die Vertreter des Establishments in Frankreich und auch in Deutschland wi...“"
+  },
+  "handakte_sha256": "efb5bf4d8e35f32f0dad17467c4d5ae1f09a95ef6487c8461845f19f8ea09951",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

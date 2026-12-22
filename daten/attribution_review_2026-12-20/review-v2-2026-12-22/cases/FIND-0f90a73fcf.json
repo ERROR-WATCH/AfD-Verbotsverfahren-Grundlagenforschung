@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0f90a73fcf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Franz Schmid",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Ethnischer Volksbegriff / Remigration",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Ethnischer Volksbegriff / Remigration",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0f90a73fcf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "36538",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "#Sozialpolitik statt #Bevölkerungsaustausch",
+    "originaltext_auszug": "#Sozialpolitik statt #Bevölkerungsaustausch",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01141-0f90a73fcf",
+    "source_medium": "YouTube-Kanal Franz Schmid: Short",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01141.md",
+    "thema": "Ethnischer Volksbegriff / Remigration",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0f90a73fcf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01141.md",
+    "handakte": "36538",
+    "recovered_actor_label": "Franz Schmid",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/8/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "65ba95f700829d7d5e84aaec6c171e24a9b12ba27c49d906a9e88516457bb659",
+    "proof_block_sha256": "96c545d31cb1f141802cb2069517ddd5fd9a4d0ab1fbdef7f90ccad615b2d8ba",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01141.md",
+  "proof_excerpt": "Handakte 36538 In der Sache gegen Franz Schmid wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/8/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „#Sozialpolitik statt #Bevölkerungsaustausch\" Quelle: YouTube-Kanal Franz Schmid: Short",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/36538.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #36538 | Franz Schmid",
+    "description": "Franz Schmid sagte: „#Sozialpolitik statt #Bevölkerungsaustausch\"",
+    "url": "https://afd-verbot.de/beweise/36538",
+    "og:title": "AfD-Akten: Beweis #36538 | Franz Schmid",
+    "og:description": "Franz Schmid sagte: „#Sozialpolitik statt #Bevölkerungsaustausch\""
+  },
+  "handakte_sha256": "df44c689375f3118cd406ed2fbe65e67cbf30a5884eec60a279f88aad67c5e90",
+  "profiles": [
+    {
+      "slug": "franz-schmid",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Franz Schmid",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Franz Schmid belegen.",
+        "url": "https://afd-verbot.de/personen/franz-schmid",
+        "og:title": "AfD-Verbot: Beweise gegen Franz Schmid",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Franz Schmid belegen."
+      },
+      "fields": {
+        "Name": "Franz Schmid",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3b5cd54690cfaa120ea98ac6e5d25455397cefc4a8a4d24a0a1d1b67b0fb85bb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5d510056ac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5d510056ac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "95439",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Der Verfassungsschutz will uns Deutschen den ethnisch-kulturellen Volksbegriff austreiben. Der kann mich mal!",
+    "originaltext_auszug": "Der Verfassungsschutz will uns Deutschen den ethnisch-kulturellen Volksbegriff austreiben. Der kann mich mal!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03058-5d510056ac",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03058.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5d510056ac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03058.md",
+    "handakte": "95439",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/21/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ed3ae2097d028fe60e4f0b0376f4a6d2e025f7a5af21a0f5aab0e3df52994593",
+    "proof_block_sha256": "5a2690a81ac60e53e3455a0ab1b94b106c1c45994f2f108fd6b38b7de4484830",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03058.md",
+  "proof_excerpt": "Handakte 95439 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/21/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Der Verfassungsschutz will uns Deutschen den ethnisch-kulturellen Volksbegriff austreiben. Der kann mich mal!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/95439.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #95439 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Der Verfassungsschutz will uns Deutschen den ethnisch-kulturellen Volksbegriff austreiben. Der ka...“",
+    "url": "https://afd-verbot.de/beweise/95439",
+    "og:title": "AfD-Akten: Beweis #95439 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Der Verfassungsschutz will uns Deutschen den ethnisch-kulturellen Volksbegriff austreiben. Der ka...“"
+  },
+  "handakte_sha256": "636f65c472fb02eae109e02e1b2bc6705f1c89de85b4a597011c10075e3d5404",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-88f9fcab0a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Petersen-Brendel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-88f9fcab0a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96817",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00860-88f9fcab0a",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00860.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-88f9fcab0a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00860.md",
+    "handakte": "96817",
+    "recovered_actor_label": "Jan Petersen-Brendel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "65d4b5ddd71cfa97f9fe0144f9315525275ea53adac45ea3c9c7112b9688f840",
+    "proof_block_sha256": "23a5ed987d2b61fceffa9d6e090a5b8ca77fdf929022717ded4971529bacfd23",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00860.md",
+  "proof_excerpt": "Handakte 96817 In der Sache gegen Jan Petersen-Brendel wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Wer CDU/CSU, SPD, GRÜNE, Linke und FDP wählt, öffnet den Messermördern die Grenzen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96817.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96817 | Jan Petersen-Brendel",
+    "description": "Jan Petersen-Brendel sagte: „Wer CDU/CSU, SPD, GRÜNE, Linke und FDP wählt, öffnet den Messermördern die Grenzen.“",
+    "url": "https://afd-verbot.de/beweise/96817",
+    "og:title": "AfD-Akten: Beweis #96817 | Jan Petersen-Brendel",
+    "og:description": "Jan Petersen-Brendel sagte: „Wer CDU/CSU, SPD, GRÜNE, Linke und FDP wählt, öffnet den Messermördern die Grenzen.“"
+  },
+  "handakte_sha256": "a557cabca98a12f18a2682da51bc317cbecff378f7968b4878f3c864a8739f00",
+  "profiles": [
+    {
+      "slug": "jan-petersen-brendel-2",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Petersen-Brendel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Petersen-Brendel belegen.",
+        "url": "https://afd-verbot.de/personen/jan-petersen-brendel-2",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Petersen-Brendel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Petersen-Brendel belegen."
+      },
+      "fields": {
+        "Name": "Jan Petersen-Brendel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9acd54cf9ef72dc7f2668dc5a1a8f41616b1756a267ee6055e27bdb4ced96914",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 297,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 6,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0297.txt",
+      "image_path": null,
+      "text_sha256": "f7170e7624df16521464a5e9ed395b15cfbfc1655681539921380788c7dc2347",
+      "image_sha256": "90bde3727631b431b69027f95095e9a4870bb26a4139fa4fb2e2c0884debbb88",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 84.62,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

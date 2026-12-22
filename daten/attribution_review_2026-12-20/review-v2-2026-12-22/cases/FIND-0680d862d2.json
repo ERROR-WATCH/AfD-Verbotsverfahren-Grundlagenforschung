@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-0680d862d2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Haseloff",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 530",
+    "finding_id": "FIND-0680d862d2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97436",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00499-0680d862d2",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 530",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00499.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0680d862d2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00499.md",
+    "handakte": "97436",
+    "recovered_actor_label": "Daniel Haseloff",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10/11/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5749b2b548faa5f7830311a472b0b4bcfee03ddaa1fb991a48708748d81ec90f",
+    "proof_block_sha256": "103cb8148d380f94dccc2cadd17024d6c71777d0bc48d8361a043340601084c1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00499.md",
+  "proof_excerpt": "Handakte 97436 In der Sache gegen Daniel Haseloff wird in diesem Zusammenhang der Verdacht erhoben, am/im 10/11/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir haben uns immer für #Remigration eingesetzt. Das bleibt aktueller denn je: Denn mit der realexistierenden #Massenmigration importieren wir Konflikte, die nicht die unsrigen sind.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 530",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97436.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97436 | Daniel Haseloff",
+    "description": "Daniel Haseloff sagte: „Wir haben uns immer für #Remigration eingesetzt. Das bleibt aktueller denn je: Denn mit der rea...“",
+    "url": "https://afd-verbot.de/beweise/97436",
+    "og:title": "AfD-Akten: Beweis #97436 | Daniel Haseloff",
+    "og:description": "Daniel Haseloff sagte: „Wir haben uns immer für #Remigration eingesetzt. Das bleibt aktueller denn je: Denn mit der rea...“"
+  },
+  "handakte_sha256": "a4274d54e6346acc8df4aa5550e83553e1aba73cfad0d3f99d0ef4a270a9ca63",
+  "profiles": [
+    {
+      "slug": "daniel-haseloff",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Haseloff",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Haseloff belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-haseloff",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Haseloff",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Haseloff belegen."
+      },
+      "fields": {
+        "Name": "Daniel Haseloff",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e0761240d62c250348f9493eff59ceaded73a3ece763b456ce57aea6dec6a04f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 530,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 31,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0530.txt",
+      "image_path": null,
+      "text_sha256": "61a849c47342ab6af1ae670d7c68e214a185589ec2100fa9710a41a412d05254",
+      "image_sha256": "e18dd42470abee1fee42f3b0f5ed6bb3e60aabfaf0f708fe930332a241282cbe",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 529,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 30,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0529.txt",
+      "image_path": null,
+      "text_sha256": "c540d1b4aa16e3343b977060afa9f65217ca54807062a02660135836e6abd480",
+      "image_sha256": "3503a36243fa51b6972c31c8de1dbe308504682e8d7879dc3388ef0ea417a564",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

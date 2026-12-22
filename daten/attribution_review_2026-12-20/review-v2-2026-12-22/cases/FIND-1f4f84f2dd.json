@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1f4f84f2dd",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Bernhard",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1f4f84f2dd",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93054",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Wenn es darum geht, die politisch unbequeme Opposition auf antidemokratische Weise endlich loszuwerden, sind sich Staatsfunk und alle Kartellparteien einig – wie das in sozialistischen Diktaturen eben so üblich ist.",
+    "originaltext_auszug": "Wenn es darum geht, die politisch unbequeme Opposition auf antidemokratische Weise endlich loszuwerden, sind sich Staatsfunk und alle Kartellparteien einig – wie das in sozialistischen Diktaturen eben so üblich ist.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00951-1f4f84f2dd",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00951.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1f4f84f2dd",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00951.md",
+    "handakte": "93054",
+    "recovered_actor_label": "Marc Bernhard",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/4/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b8ae6d33b3435d56ca7dc8e7d42344fff6990909d019d5b7a2e557648c201942",
+    "proof_block_sha256": "5e630c7245fe752a94fdbcc5065f1e593bdf8e0bd1c4caab56c17fa6e8de089c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00951.md",
+  "proof_excerpt": "Handakte 93054 In der Sache gegen Marc Bernhard wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/4/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Wenn es darum geht, die politisch unbequeme Opposition auf antidemokratische Weise endlich loszuwerden, sind sich Staatsfunk und alle Kartellparteien einig – wie das in sozialistischen Diktaturen eben so üblich ist.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93054.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93054 | Marc Bernhard",
+    "description": "Marc Bernhard sagte: „Wenn es darum geht, die politisch unbequeme Opposition auf antidemokratische Weise endlich loszuw...“",
+    "url": "https://afd-verbot.de/beweise/93054",
+    "og:title": "AfD-Akten: Beweis #93054 | Marc Bernhard",
+    "og:description": "Marc Bernhard sagte: „Wenn es darum geht, die politisch unbequeme Opposition auf antidemokratische Weise endlich loszuw...“"
+  },
+  "handakte_sha256": "a9c3ae6d27b8d8e342adadbd13e0aa04b1263dba0dfca481cfdfa9a6cf56e5bd",
+  "profiles": [
+    {
+      "slug": "marc-bernhard",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen.",
+        "url": "https://afd-verbot.de/personen/marc-bernhard",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen."
+      },
+      "fields": {
+        "Name": "Marc Bernhard",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5bbb35e5fe138e59faf16c9db421e38c184a33681f3312104ef9b1c8ddc3148b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

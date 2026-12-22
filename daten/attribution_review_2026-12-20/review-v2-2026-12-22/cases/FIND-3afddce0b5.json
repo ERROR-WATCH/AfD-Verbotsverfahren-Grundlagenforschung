@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-3afddce0b5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3afddce0b5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "54592",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Glorifizierung der NS-Verbrechen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00607-3afddce0b5",
+    "source_medium": "Buch: Sebastian Hennig/Björn Höcke: Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00607.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Glorifizierung der NS-Verbrechen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3afddce0b5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00607.md",
+    "handakte": "54592",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ebf711d34132dc630ff993899bc074e5bbf0001ca8c934437286a98cf99888ea",
+    "proof_block_sha256": "2b0c6c3f703336438b22c2e294d2beab0466a4e81f507d53155ae786a2482b86",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00607.md",
+  "proof_excerpt": "Handakte 54592 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Glorifizierung der NS-Verbrechen, Rechtsextremismus. Beweisstück „Ich will, dass Magdeburg und dass Deutschland nicht nur eine tausendjährige Vergangenheit haben. Ich will, dass sie noch eine tausendjährige Zukunft haben, und ich weiß, ihr wollt das auch.“ Quelle: Buch: Sebastian Hennig/Björn Höcke: Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/54592.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #54592 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Ich will, dass Magdeburg und dass Deutschland nicht nur eine tausendjährige Vergangenheit haben....“",
+    "url": "https://afd-verbot.de/beweise/54592",
+    "og:title": "AfD-Akten: Beweis #54592 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Ich will, dass Magdeburg und dass Deutschland nicht nur eine tausendjährige Vergangenheit haben....“"
+  },
+  "handakte_sha256": "2e0d6d837df7e63af1af5ae5c7aa61d06fe80136268cd55f2869a04183f08123",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Ich will, dass Magdeburg und dass Deutschland nicht nur eine tausendjährige Vergangenheit haben. Ich will, dass sie noch eine tausendjährige Zukunft haben, und ich weiß, ihr wollt das auch“. Z",
+      "context": " eine offene Übernahme von faschistischen, rassistischen, antisemitischen und geschichtsrevisionistischen Aussagen des deutschen Nationalsozialismus festgestellt. Im Juli 2018 sei sein Buch mit dem Titel „Nie zweimal in denselben Fluss“ im Manuscriptum-Verlag erschienen. Es handele sich um ein rund dreihundert-seitiges Interview. Dieses Buch bestätige insgesamt eine faschistische Agenda des Herrn Höcke. Nach seiner Auffassung sei letztlich ein neuer Führer erforderlich. Teile der Bevölkerung sollten ausgeschlossen werden, insbesondere Migranten. In rassistischer Diktion wettere er gegen den angeblich „bevorstehenden Volkstod durch den Bevölkerungsaustausch“. Gegenüber Andersdenkenden gelte: „Brandige Glieder können nicht mit Lavendelwasser kuriert werden, wusste schon Hegel“. Bezogen auf die von ihm angestrebte Umwälzung stelle er fest, dass „wir leider ein paar Volksteile verlieren werden, die zu schwach oder nicht willens sind“ mitzumachen. Er denke an einen „Aderlass“. Diejenigen Deutschen, die seinen politischen Zielen nicht zustimmten, würden aus seinem Deutschland ausgeschlossen werden. Er trete für die Reinigung Deutschlands ein. Mit starkem Besen sollten eine „feste Hand“ und ein „Zuchtmeister“ den Saustall ausmisten. Bezogen auf den Hitler-Faschismus sei diese für ihn vor allem die „katastrophale Niederlage von 1945“. Schlimm sei gewesen, dass Deutschland den Weltkrieg verloren habe. In Dresden habe er eine „erinnerungspolitische Wende um 180 Grad“ gefordert, was heiße, die Zeit des Hitler-Faschismus positiv zu betrachten, was auch insgesamt man aus seiner Rede herauslesen werde können. Dort fände sich auch eine Verherrlichung des Faschismus. Das Holocaust-Denkmal in Berlin bezeichne er als „Schandmal“. Er setze immer wieder an faschistischem Sprachduktus an: „Ich will, dass Magdeburg und dass Deutschland nicht nur eine tausendjährige Vergangenheit haben. Ich will, dass sie noch eine tausendjährige Zukunft haben, und ich weiß, ihr wollt das auch“. Zu Hitler erkläre er, dass „Hitler als absolut böse dargestellt wird“, und dass es nicht so „Schwarz und Weiß“ sei. Im Kontext vieler anderer Aussagen sei immer wieder eine Verharmlosung und Relativierung Hitlers und des Dritten Reiches erfolgt.\n\n\n603\nDiese Aussagen hat die Antragstellerin mit Zitatstellen aus dem Buch Höckes und Presseberichterstattung belegt.\n\n\n604\nDamit hat die Antragstellerin in einem für den Prüfungsumfang im Eilverfahren und angesichts der Kürze der für die Entscheidung des Gerichts verbleibenden Zeit in ausreichendem Umfang glaubhaft gemacht, dass ihr Werturteil nicht aus der Luft gegriffen ist, sondern auf einer überprüfbaren Tatsachengrundlage beruht, dass es hier um eine die Öffentlichkeit wesentlich berührende Frage hinsichtlich eines an prominenter Stelle agierenden Politikers geht und damit die Auseinandersetzung in der Sache, und nicht - auch bei polemischer und überspitzter Kritik - die Diffamierung der Person im Vordergrund steht.\n\n\n605\nVG Meiningen, Beschluss vom 26. September 2019 - 2 E 1194/19 Me -, juris Rn. 17 - 19.\n\n\n606\nAus zahlreichen Äußerungen Höckes folgen Anhaltspunkte für ein völkisch-abstammungsmäßiges Volksverständnis.\n\n\n607\nIn dem Gesprächsband „Nie zweimal in denselben Fluss“ aus dem Juni 2018 führt Höcke die USA als abschreckendes Beispiel einer misslungenen Politik an. Dort hätten sich die „Weißen“ und die „Schwarzen“ vor ihrer Amerikanisierung aus mehreren hochdifferenzierten Völkern mit eigenen Identitäten zusammengesetzt. Jetzt seien sie in einer Masse aufgegangen. Für Höcke stellt dies einen „Abstieg“ dar, der durch Bewahrung der Völker vermieden werden solle. Dies kann bei verständiger Würdigung nur so verstanden werden, dass Menschen allein bezogen auf ihre Ethnie betrachtet werden, sie also nicht die Möglichkeit ",
+      "dossier_pinpoint": "Buch: Sebastian Hennig/Björn Höcke: Nie zweimal in denselben Fluß, Lüdinghausen und Berlin 2018"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

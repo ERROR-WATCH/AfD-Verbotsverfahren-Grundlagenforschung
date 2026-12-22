@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e09e613737",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e09e613737",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "27145",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Da zeigen die Deutschen bei den Wahlen klar ihren Willen zu einer echten Migrationswende - und was macht die Regierung? Fliegt einfach noch mehr Afghanen nach Deutschland, deren Identität und damit auch ✈️ Schutzstatus zweifelhaft ist! Wir brauchen Remigration!",
+    "originaltext_auszug": "Da zeigen die Deutschen bei den Wahlen klar ihren Willen zu einer echten Migrationswende - und was macht die Regierung? Fliegt einfach noch mehr Afghanen nach Deutschland, deren Identität und damit auch ✈️ Schutzstatus zweifelhaft ist! Wir brauchen Remigration!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00315-e09e613737",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00315.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e09e613737",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00315.md",
+    "handakte": "27145",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/3/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f0a4517e022fc221b522169f9f7451b2509b7744dbf8dc21c6e93e8b8d609ccf",
+    "proof_block_sha256": "ed99db6915494ad35326d7e3544726b85c440cf7c2dbe42f62af6fe5953d5abd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00315.md",
+  "proof_excerpt": "Handakte 27145 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/3/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Da zeigen die Deutschen bei den Wahlen klar ihren Willen zu einer echten Migrationswende - und was macht die Regierung? Fliegt einfach noch mehr Afghanen nach Deutschland, deren Identität und damit auch ✈️ Schutzstatus zweifelhaft ist! Wir brauchen Remigration!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/27145.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #27145 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „Da zeigen die Deutschen bei den Wahlen klar ihren Willen zu einer echten Migrationswende - und wa...“",
+    "url": "https://afd-verbot.de/beweise/27145",
+    "og:title": "AfD-Akten: Beweis #27145 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „Da zeigen die Deutschen bei den Wahlen klar ihren Willen zu einer echten Migrationswende - und wa...“"
+  },
+  "handakte_sha256": "cdd56f2849b755d29affee34d3859f19fedc9975edf291ecd5679e38e86407f8",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c617e87beb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gerhard Vierfuß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c617e87beb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73230",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00119-c617e87beb",
+    "source_medium": "X/Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00119.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c617e87beb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00119.md",
+    "handakte": "73230",
+    "recovered_actor_label": "Gerhard Vierfuß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.05.0202",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "43c91f9bad153ede8f1cb86adec4844c728841dcae26a72d3e5e1bd8503f4bac",
+    "proof_block_sha256": "23daef53508798171deda84400d25fd5506dd31b8c2af55604f8edbd64f26687",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00119.md",
+  "proof_excerpt": "Handakte 73230 In der Sache gegen Gerhard Vierfuß wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.05.0202 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Alles Wesentliche, das zu diesem Tag zu sagen ist. #8Mai #TagderKatastrophe #TagderTrauer.“ Quelle: X/Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73230.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73230 | Gerhard Vierfuß",
+    "description": "Gerhard Vierfuß sagte: „Alles Wesentliche, das zu diesem Tag zu sagen ist. #8Mai #TagderKatastrophe #TagderTrauer.“",
+    "url": "https://afd-verbot.de/beweise/73230",
+    "og:title": "AfD-Akten: Beweis #73230 | Gerhard Vierfuß",
+    "og:description": "Gerhard Vierfuß sagte: „Alles Wesentliche, das zu diesem Tag zu sagen ist. #8Mai #TagderKatastrophe #TagderTrauer.“"
+  },
+  "handakte_sha256": "a0fae29d3a60177f482846b59f12ac10444a783995ea15beb82dcee81b0c834a",
+  "profiles": [
+    {
+      "slug": "gerhard-vierfuss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gerhard Vierfuß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Vierfuß belegen.",
+        "url": "https://afd-verbot.de/personen/gerhard-vierfuss",
+        "og:title": "AfD-Verbot: Beweise gegen Gerhard Vierfuß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerhard Vierfuß belegen."
+      },
+      "fields": {
+        "Name": "Gerhard Vierfuß",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0229864bd3169e4a0e78568de53cc36f769e258375fb5372cf43ae183a316779",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

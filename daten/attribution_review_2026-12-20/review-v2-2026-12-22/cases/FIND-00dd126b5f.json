@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-00dd126b5f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-00dd126b5f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "84996",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00151-00dd126b5f",
+    "source_medium": "ardmediathek.de, Interview: Was für ein Deutschland wollen Sie, Frau Weidel?",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00151.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00dd126b5f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00151.md",
+    "handakte": "84996",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f9eadaef2ff3a9c2d38595a90e6174b8c6d86e50bcab700738ca24b3b053feb5",
+    "proof_block_sha256": "96bfc907ba3c3dc459e042660e28dd043f7bc9bea78dd54df5d1c129b33e3c57",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00151.md",
+  "proof_excerpt": "Handakte 84996 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 2/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verachtung von Andersdenkenden. Beweisstück „Schuldkult ist Schuldkult. Nein, ja, natürlich nicht. Aber es ist ja auch völlig egal. Also mittlerweile ist ja auch sämtliche Sachen, die man nicht mehr sagen darf. Man darf Schwachkopf nicht mehr sagen zu einem totalen unfähigen Energie- und Wirtschaftsminister. “ Quelle: ardmediathek.de, Interview: Was für ein Deutschland wollen Sie, Frau Weidel?",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/84996.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #84996 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Schuldkult ist Schuldkult. Nein, ja, natürlich nicht. Aber es ist ja auch völlig egal. Also mit...“",
+    "url": "https://afd-verbot.de/beweise/84996",
+    "og:title": "AfD-Akten: Beweis #84996 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Schuldkult ist Schuldkult. Nein, ja, natürlich nicht. Aber es ist ja auch völlig egal. Also mit...“"
+  },
+  "handakte_sha256": "ca886a26df7afcdf62856f204ce896afd02259704ae35c9a009ce9c2e14bd5b4",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

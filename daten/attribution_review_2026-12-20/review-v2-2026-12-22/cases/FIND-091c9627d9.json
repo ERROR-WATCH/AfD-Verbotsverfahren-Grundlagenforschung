@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-091c9627d9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 43",
+    "finding_id": "FIND-091c9627d9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44238",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Sexismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02325-091c9627d9",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 43",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02325.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02325.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Sexismus",
+      "local_proof_sha256": "29f84291832fd9166bef6a270b6703222629b43e2e1700c57e9d26dbe2a786c5",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=358",
+      "catalog_page": 358,
+      "catalog_row_sha256": "528c4fcd42d08d0b7b634339d5861f68565d6411568707ed884443b364d074c3",
+      "catalog_quote_sha256": "29f84291832fd9166bef6a270b6703222629b43e2e1700c57e9d26dbe2a786c5",
+      "proof_url": "https://afd-verbot.de/beweise/44238",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-091c9627d9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02325.md",
+    "handakte": "44238",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c44db8ad79e292a50441a3e465da04ef7777e93b1733a2074155ca1ca3276532",
+    "proof_block_sha256": "39e69c64c9f8ff6ca806391c0ba8118643286139801d89e468c1eec4d4e7fb7a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02325.md",
+  "proof_excerpt": "Handakte 44238 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Sexismus. Beweisstück „Wir brauchen starke, sich ihrer Geschlechtlichkeit bewußte Frauen. Das wendet sich sowohl gegen die ganzen gräßlichen, zumeist hässlichen und gewollt androgynen linken Feministinnen wie auch gegen jene misogynen Gesellen, die es aus Ressentiments und unerfüllter Sexualität nicht vermögen, den Wert selbstbewusster, starker und sexuell unabhängiger Frauen zu erkennen und zu genießen.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 43",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44238.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44238 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Wir brauchen starke, sich ihrer Geschlechtlichkeit bewußte Frauen. Das wendet sich sowohl gegen ...“",
+    "url": "https://afd-verbot.de/beweise/44238",
+    "og:title": "AfD-Akten: Beweis #44238 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Wir brauchen starke, sich ihrer Geschlechtlichkeit bewußte Frauen. Das wendet sich sowohl gegen ...“"
+  },
+  "handakte_sha256": "75f23a408c904696f674a54deaba1e7f46b6ea755a52b5eaa46828f44244d7f2",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

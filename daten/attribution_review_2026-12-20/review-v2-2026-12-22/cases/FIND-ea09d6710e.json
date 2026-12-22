@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ea09d6710e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Maier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ea09d6710e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "51582",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01884-ea09d6710e",
+    "source_medium": "Rede im Landtag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01884.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ea09d6710e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01884.md",
+    "handakte": "51582",
+    "recovered_actor_label": "Christoph Maier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.12.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd83dba1b8c48f91d10381dc1a1384ce745e09e81bac6804788f84db9b96f573",
+    "proof_block_sha256": "db215d849456e8b064d8dbffc42ca3f12f26b0e8a08ed9b919b914bbb4a6f3b3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01884.md",
+  "proof_excerpt": "Handakte 51582 In der Sache gegen Christoph Maier wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.12.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Ein Volk soll einfach ausgetauscht werden, ein deutsches Volk, das über Jahrhunderte gewachsen ist, dessen Gebräuche, Kultur und Zusammenleben sich über Jahrhunderte entwickelt haben, soll im Handstreich durch millionenfache Zuwanderung von Arabern und Afrikanern aus fremden Kulturkreisen einfach überformt werden, und das, meine sehr geehrten Damen und Herren, ohne die Mitbestimmung des Volkes. Das ist ein Putsch gegen das eigene Volk, den Sie damals vollzogen haben. Es ist höchste Zeit, daraus die entscheidenden Konsequenzen zu ziehen.“ Quelle: Rede im Landtag Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/51582.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #51582 | Christoph Maier",
+    "description": "Christoph Maier sagte: „Ein Volk soll einfach ausgetauscht werden, ein deutsches Volk, das über Jahrhunderte gewachsen i...“",
+    "url": "https://afd-verbot.de/beweise/51582",
+    "og:title": "AfD-Akten: Beweis #51582 | Christoph Maier",
+    "og:description": "Christoph Maier sagte: „Ein Volk soll einfach ausgetauscht werden, ein deutsches Volk, das über Jahrhunderte gewachsen i...“"
+  },
+  "handakte_sha256": "d480f3986e1f48e35a5f23c7039e4a3a79d87631316a5f02e5e505bd3bd58176",
+  "profiles": [
+    {
+      "slug": "christoph-maier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Maier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Maier belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-maier",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Maier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Maier belegen."
+      },
+      "fields": {
+        "Name": "Christoph Maier",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2ce5985604cc6cf1942879c15ef13c4acf80e4350a8c1879f5f83dace8bdf2bc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

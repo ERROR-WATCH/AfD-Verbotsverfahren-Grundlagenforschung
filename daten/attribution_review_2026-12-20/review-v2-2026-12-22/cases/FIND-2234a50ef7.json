@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-2234a50ef7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Albrecht Glaser",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2234a50ef7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28968",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03306-2234a50ef7",
+    "source_medium": "Rede auf Parteitag, Videomitschnitt auf Youtube vom 02.12.2017, Kanal: Für Gerechtigkeit",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03306.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2234a50ef7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03306.md",
+    "handakte": "28968",
+    "recovered_actor_label": "Albrecht Glaser",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22./23.04.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9151ac976630d64d41ef30d63654c077c35f4fa9605c593030db0c149af1cef0",
+    "proof_block_sha256": "03d02a1b6447ea416978d4467b0eea9d4588e548af4c8320e114cd8e8b34ef7d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03306.md",
+  "proof_excerpt": "Handakte 28968 In der Sache gegen Albrecht Glaser wird in diesem Zusammenhang der Verdacht erhoben, am/im 22./23.04.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Liebe Freunde, die Aufgabe der AfD ist es, diese Kulturnation zu retten. Deutschland steht auf der roten Liste der vom Aussterben bedrohten Arten und der Islam, liebe Freunde, ist Teil des Problems und nicht Teil der Lösung.“ Quelle: Rede auf Parteitag, Videomitschnitt auf Youtube vom 02.12.2017, Kanal: Für Gerechtigkeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28968.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28968 | Albrecht Glaser",
+    "description": "Albrecht Glaser sagte: „Liebe Freunde, die Aufgabe der AfD ist es, diese Kulturnation zu retten. Deutschland steht auf de...“",
+    "url": "https://afd-verbot.de/beweise/28968",
+    "og:title": "AfD-Akten: Beweis #28968 | Albrecht Glaser",
+    "og:description": "Albrecht Glaser sagte: „Liebe Freunde, die Aufgabe der AfD ist es, diese Kulturnation zu retten. Deutschland steht auf de...“"
+  },
+  "handakte_sha256": "c3c2611315cc89a0c7d6890abcfc8dbc4fc59ae5d56af7fcf7a32d03a735a777",
+  "profiles": [
+    {
+      "slug": "albrecht-glaser",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Albrecht Glaser",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Albrecht Glaser belegen.",
+        "url": "https://afd-verbot.de/personen/albrecht-glaser",
+        "og:title": "AfD-Verbot: Beweise gegen Albrecht Glaser",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Albrecht Glaser belegen."
+      },
+      "fields": {
+        "Name": "Albrecht Glaser",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "804826b43f141ec6e80ed5828c74b0925019c843b36acbf64b80969703628a2f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

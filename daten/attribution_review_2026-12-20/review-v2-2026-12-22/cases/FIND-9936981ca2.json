@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9936981ca2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Wolfgang von Eyb",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 620",
+    "finding_id": "FIND-9936981ca2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67165",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verachtung von Andersdenkenden, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00030-9936981ca2",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 620",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00030.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verachtung von Andersdenkenden, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9936981ca2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00030.md",
+    "handakte": "67165",
+    "recovered_actor_label": "Wolfgang von Eyb",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "4/7/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e8d18bb7bb663d8c5b4b0aea31193404919d082968e26eb46a9d3dac0c6e7064",
+    "proof_block_sha256": "40cf8065938755e2f32a94032d9b671e54ffe9e9fa64151d1f611ef332a28043",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00030.md",
+  "proof_excerpt": "Handakte 67165 In der Sache gegen Wolfgang von Eyb wird in diesem Zusammenhang der Verdacht erhoben, am/im 4/7/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verachtung von Andersdenkenden, Verharmlosung des Holocaust. Beweisstück „Wir müssen dran bleiben, damit sich die Befürworter der 'Impfung' nicht neu gruppieren. Gewonnen ist die Sache erst, wenn der Nürnberger Prozess eröffnet wird.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 620",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67165.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67165 | Wolfgang von Eyb",
+    "description": "Wolfgang von Eyb sagte: „Wir müssen dran bleiben, damit sich die Befürworter der 'Impfung' nicht neu gruppieren. Gewonne...“",
+    "url": "https://afd-verbot.de/beweise/67165",
+    "og:title": "AfD-Akten: Beweis #67165 | Wolfgang von Eyb",
+    "og:description": "Wolfgang von Eyb sagte: „Wir müssen dran bleiben, damit sich die Befürworter der 'Impfung' nicht neu gruppieren. Gewonne...“"
+  },
+  "handakte_sha256": "1eb12f5aec85375f5e7c8b6523d4ae75a7c1a005abec426edd055fc304522cba",
+  "profiles": [
+    {
+      "slug": "wolfgang-von-eyb",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Wolfgang von Eyb",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wolfgang von Eyb belegen.",
+        "url": "https://afd-verbot.de/personen/wolfgang-von-eyb",
+        "og:title": "AfD-Verbot: Beweise gegen Wolfgang von Eyb",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Wolfgang von Eyb belegen."
+      },
+      "fields": {
+        "Name": "Wolfgang von Eyb",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "cfda3e0ced8d76ffffe6928360b2a0f6d202137ec8f80c296e7e6ff13102b0c6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 620,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 21,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0620.txt",
+      "image_path": null,
+      "text_sha256": "3fc43924a33771ac40ef58a455fbec395d8524d8b27b0e19c1a4212492827842",
+      "image_sha256": "20721ca57d86d295e6d6fbc8dff0d288241da50f2452318d88216d0f99132362",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

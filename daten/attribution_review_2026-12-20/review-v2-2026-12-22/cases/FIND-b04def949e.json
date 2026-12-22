@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-b04def949e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Bessin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b04def949e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "80695",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02777-b04def949e",
+    "source_medium": "Bl. 528 GA 13 L 105/21, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02777.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02777.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "8a11054658fcb71d4ef97572d576811859185ab4a4f0deca0f0443d0521fd228",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=433",
+      "catalog_page": 433,
+      "catalog_row_sha256": "e4ec86a6510eec832a319ff98fb838cb78db78d5b414f4dc1056e46cf4c15fd5",
+      "catalog_quote_sha256": "8a11054658fcb71d4ef97572d576811859185ab4a4f0deca0f0443d0521fd228",
+      "proof_url": "https://afd-verbot.de/beweise/80695",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b04def949e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02777.md",
+    "handakte": "80695",
+    "recovered_actor_label": "Birgit Bessin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "5225462d90862e604b334968c804fe7afbee4d0998c0c3c91fb3e45558459527",
+    "proof_block_sha256": "432229681a27c304db0eecc13e645e3625d1df288e0cd010d4bb6712feea08f5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02777.md",
+  "proof_excerpt": "Handakte 80695 In der Sache gegen Birgit Bessin wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in Brandenburg. [...] Er ist weiterhin Mitglied der Landtagsfraktion und wir arbeiten auch weiterhin zusammen.“ Quelle: Bl. 528 GA 13 L 105/21, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/80695.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #80695 | Birgit Bessin",
+    "description": "Birgit Bessin sagte: „Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in...“",
+    "url": "https://afd-verbot.de/beweise/80695",
+    "og:title": "AfD-Akten: Beweis #80695 | Birgit Bessin",
+    "og:description": "Birgit Bessin sagte: „Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in...“"
+  },
+  "handakte_sha256": "713cd19ddae9be47930bfb090d7d868d3d09d75d84926ef9b41a7a8822209eea",
+  "profiles": [
+    {
+      "slug": "birgit-bessin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-bessin",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen."
+      },
+      "fields": {
+        "Name": "Birgit Bessin",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8627d9fd082bbd2db2bb4f6f1a7b1a502b3bb28bef01999daa7b12070467de66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in Brandenburg. [...] Er ist weiterhin Mitglied der Landtagsfraktion und wir arbeiten auch weiterhin zusammen.“ (B",
+      "context": "uch zeigt sich ein nennenswertes Gewicht des Flügels am knappen Abstimmungsergebnis: Bei einer Enthaltung stimmten lediglich sieben Bundesvorstandsmitglieder für den Antrag, fünf Bundesvorstandsmitglieder stimmten dagegen,\n\n\n827\nvgl. auch VG Berlin, Beschluss vom 28. Mai 2020 - VG 1 L 97.20 -, BeckRS Rn. 52.\n\n\n828\nDer Co-Bundessprecher Chrupalla sagte im Nachgang der Abstimmung, dass die großen Verdienste von Kalbitz bei der Entscheidung hätten berücksichtigt werden müssen (Gutachten III, S. 920).\n\n\n829\nAuch die heutige Co-Vorsitzende der Bundestagsfraktion, Alice Weidel, stimmte gegen den Annullierungsbeschluss und bezweifelte gegenüber der ARD, dass dieser einer juristischen Überprüfung standhalten werde (Gutachten III, S. 113).\n\n\n830\nDas Bundesvorstandsmitglied Brandner kritisierte den Ausschluss ebenfalls (Gutachten III, S. 114).\n\n\n831\nAuch auf weiteren Parteiebenen zeigte sich eine Solidarität mit Andreas Kalbitz. Neben einer Solidarisierung des Flügels kam dies insbesondere durch den brandenburgischen Landesverband zum Ausdruck. Kalbitz wurde öffentlich Solidarität bekundet (Bl. 300 ff. GA 13 L 105/21). Er ist seit der Annullierung seiner Mitgliedschaft nunmehr weiterhin (parteiloses) Mitglied der Landtagsfraktion Brandenburg der Klägerin. Die Landtagsfraktion hat ihre Geschäftsordnung eigens für Andreas Kalbitz entsprechend angepasst (Bl. 299, 587 GA 13 L 105/21). Kalbitz tritt auch weiterhin auf Veranstaltungen des brandenburgischen Landesverbandes der Klägerin auf (Bl. 478 f., 590 GA 13 L 105/21) und wurde von der Landtagsfraktion für einen Sitz in der Parlamentarischen Kontrollkommission aufgestellt (Bl. 579 ff. GA 13 L 105/21). Die stellvertretende Landesvorsitzende aus Brandenburg erklärte, dass der Landesverband auch inhaltlich hinter Kalbitz steht:\n\n\n832\n„Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in Brandenburg. [...] Er ist weiterhin Mitglied der Landtagsfraktion und wir arbeiten auch weiterhin zusammen.“ (Bl. 528 GA 13 L 105/21)\n\n\n833\nEs hat demnach nicht nur keine Distanzierung von Andreas Kalbitz stattgefunden. Die Annullierung seiner Mitgliedschaft wurde vom Flügel und dem brandenburgischen Landesverband der Klägerin schlicht missachtet und ihm vielmehr Solidarität ausgesprochen.\n\n\n834\nEs existieren überdies Äußerungen, in denen Gauland die Integration des Flügels befürwortet und Höcke als „Mitte der Partei“ bezeichnet:\n\n\n835\n„Er steht mitten in der Partei, das habe ich gesagt. [...] Und wenn jemand als Spitzenkandidat in Thüringen knapp 25 % der Wähler hinter sich vereinigt, dann ist er bestimmt keine Randfigur.“ (Gutachten II, S. 30 Fn. 61)\n\n\n836\n„Also Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“ (Gutachten II, S. 30 Fn. 62)\n\n\n837\nDer damalige Landesvorsitzende der AfD Nordrhein-Westfalens, Rüdiger Lucassen, bestritt in einem Interview am 27. November 2019, dass es sich beim Flügel um eine extremistische Bestrebung handele und stelle klar, dass dessen Inhalte durch die Programmatik der Klägerin abgedeckt seien (Gutachten III, S. 922).\n\n\n838\nDer Leiter der Arbeitsgruppe Verfassungsschutz sagte am 16. Juni 2020, dass der Flügel als Strömung ein wesentlicher Bestandteil der Partei sei (Gutachten III, S. 922). Vergleichbare Aussagen - der Flügel gehöre zur Klägerin - gab es von dem Bundesvorstandsmitglied Protschka, dem außenpolitischen Sprecher der Bundestagsfraktion Hampel, dem baden-württembergischen Landesvorsitzenden Jongen und der Co-Vorsitzenden der Bundestagsfaktion Weidel (Gutachten III, S. 106 ff.).\n\n\n839\n(Hochrangige) Funktionäre der Klägerin waren auch Teilnehmer an den Flügel-Treffen und hielten zum Teil Reden auf den Kyffhäuser-Treffen, so etwa Gauland und Meuthen (Gutachten I, S. 417 ff.).\n\n\n840\nZudem - und auch das ",
+      "dossier_pinpoint": "Bl. 528 GA 13 L 105/21, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

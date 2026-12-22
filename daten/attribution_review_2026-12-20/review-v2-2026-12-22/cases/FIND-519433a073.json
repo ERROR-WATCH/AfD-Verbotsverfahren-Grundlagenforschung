@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-519433a073",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Helferich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-519433a073",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31986",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Schlimme Entwicklung im patriotischen Lager: #RevolteRheinland wird auf UVL gesetzt und zwei nette #Homos kriegen Druck bei der @AlternativeNRW,weil sie Jesiden abschieben wollen.",
+    "originaltext_auszug": "Schlimme Entwicklung im patriotischen Lager: #RevolteRheinland wird auf UVL gesetzt und zwei nette #Homos kriegen Druck bei der @AlternativeNRW,weil sie Jesiden abschieben wollen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Homophobie, Transphobie.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00270-519433a073",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00270.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Homophobie, Transphobie.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-519433a073",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00270.md",
+    "handakte": "31986",
+    "recovered_actor_label": "Matthias Helferich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/19/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3dbdbb58e47d05e72398684bea10f8bc0c2d8fd4ea825821557eb7aabb569a1f",
+    "proof_block_sha256": "14aac41075fa016e187cd5e5c2ae6361795bf8d88263149450fb6aeaca0a99ed",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00270.md",
+  "proof_excerpt": "Handakte 31986 In der Sache gegen Matthias Helferich wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/19/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Homophobie, Transphobie. Beweisstück „Schlimme Entwicklung im patriotischen Lager: #RevolteRheinland wird auf UVL gesetzt und zwei nette #Homos kriegen Druck bei der @AlternativeNRW,weil sie Jesiden abschieben wollen.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31986.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31986 | Matthias Helferich",
+    "description": "Matthias Helferich sagte: „Schlimme Entwicklung im patriotischen Lager: #RevolteRheinland wird auf UVL gesetzt und zwei nett...“",
+    "url": "https://afd-verbot.de/beweise/31986",
+    "og:title": "AfD-Akten: Beweis #31986 | Matthias Helferich",
+    "og:description": "Matthias Helferich sagte: „Schlimme Entwicklung im patriotischen Lager: #RevolteRheinland wird auf UVL gesetzt und zwei nett...“"
+  },
+  "handakte_sha256": "660a991562f8c4df16f36c7160e37be0737f9de16ea2e34e9a213b5fa160af05",
+  "profiles": [
+    {
+      "slug": "matthias-helferich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-helferich",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Helferich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Helferich belegen."
+      },
+      "fields": {
+        "Name": "Matthias Helferich",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ca9476d49a8127c15bf53eae85ca671ae207b24ef74269120e6481092418a2dc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

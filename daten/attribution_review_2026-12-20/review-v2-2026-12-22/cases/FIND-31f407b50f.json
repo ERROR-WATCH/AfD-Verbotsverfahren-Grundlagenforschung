@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-31f407b50f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Bleck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 77",
+    "finding_id": "FIND-31f407b50f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72437",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02423-31f407b50f",
+    "source_medium": "OVG NRW, Urteil vom 13.05.2024, S. 77",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02423.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02423.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "44a58dc3ecebfee7328d775d16d1361e30e4a9f9dc29e1af9f3dd116eac64f6d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=368",
+      "catalog_page": 368,
+      "catalog_row_sha256": "608bf07bdc6933c282e6106ba4673c52752ca45ca0faf477554f6724f837ee5d",
+      "catalog_quote_sha256": "44a58dc3ecebfee7328d775d16d1361e30e4a9f9dc29e1af9f3dd116eac64f6d",
+      "proof_url": "https://afd-verbot.de/beweise/72437",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-31f407b50f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02423.md",
+    "handakte": "72437",
+    "recovered_actor_label": "Andreas Bleck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2fe31dbdd11125f83e25cc97e6c9b23b5d5340e2d41041ffe12514be986f4353",
+    "proof_block_sha256": "84144e2f136e3e3c6e2eaf1c71c0022924437c117d7b68029806cce63de1a9f4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02423.md",
+  "proof_excerpt": "Handakte 72437 In der Sache gegen Andreas Bleck wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „[Mit] dem vermehrten Zuzug von Muslimen nach Deutschland wird unser einst so sicheres und friedliches Land von einer neuen Dimension von Verbrechen heimgesucht.“ Quelle: OVG NRW, Urteil vom 13.05.2024, S. 77",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72437.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72437 | Andreas Bleck",
+    "description": "Andreas Bleck sagte: „[Mit] dem vermehrten Zuzug von Muslimen nach Deutschland wird\nunser einst so sicheres und friedli...“",
+    "url": "https://afd-verbot.de/beweise/72437",
+    "og:title": "AfD-Akten: Beweis #72437 | Andreas Bleck",
+    "og:description": "Andreas Bleck sagte: „[Mit] dem vermehrten Zuzug von Muslimen nach Deutschland wird\nunser einst so sicheres und friedli...“"
+  },
+  "handakte_sha256": "511af6c1030232fdea49ec24437b268ceb210c79f9754f9ddba65555cd9412a3",
+  "profiles": [
+    {
+      "slug": "andreas-bleck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-bleck",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Bleck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Bleck belegen."
+      },
+      "fields": {
+        "Name": "Andreas Bleck",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d6c8e4c7fed7a44f19c74c4db65aec32a4e06174316b5359f9d1198743d4631b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-5f6559859f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5f6559859f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "72373",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00615-5f6559859f",
+    "source_medium": "Verfahren 13 K 207/20, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00615.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5f6559859f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00615.md",
+    "handakte": "72373",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.01.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6a335695c9defb877df75a0a95db13045fc5eb293025143700de465130018b97",
+    "proof_block_sha256": "4b8ec621e023e3b055ccc57d4b0a7fd7e056ed7cd5d38ed75ee2123e1fe6854b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00615.md",
+  "proof_excerpt": "Handakte 72373 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.01.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Pauschale Agitation gegen Muslime. Beweisstück „Kein Asyl für Muslime in Deutschland!“ Quelle: Verfahren 13 K 207/20, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/72373.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #72373 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Kein Asyl für Muslime in Deutschland!“",
+    "url": "https://afd-verbot.de/beweise/72373",
+    "og:title": "AfD-Akten: Beweis #72373 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Kein Asyl für Muslime in Deutschland!“"
+  },
+  "handakte_sha256": "165f0d8371ac5a035869e989ca761b5c7eca9cbe008f87fb80d9db8b2da6d9bc",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 446,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 55,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0446.txt",
+      "image_path": null,
+      "text_sha256": "90404455b883fe0df4a1356c22229a05896c1c96c060fe0a50354f01410cdbb1",
+      "image_sha256": "24699de738583f7b77da1afc42edb11bf8b17123f95871a3b92efcc47ced1ee2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 80.65,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Kein Asyl für Muslime in Deutschland!“ (B",
+      "context": "ntenmesser bereits am Hals hat. Jeder Polizist setzt Tag und Nacht seine Gesundheit und sein Leben aufs Spiel, um uns, die Bürger zu schützen. Ich möchte in diesem Land keinen einzigen verletzten oder gar toten Polizisten mehr beklagen müssen, nur weil sie gegen ein institutionelles Gutmenschentum angehalten werden, auf Deeskalation statt auf Gegenwehr zu setzen.“ (Belegsammlung II Bl. 4993, 4994, 18. Februar 2019)\n\n\n697\nAuch erweckt er mit seiner Äußerung den Eindruck, als gingen Angriffe auf Polizisten allein von Migranten aus. Jedenfalls sieht er allein bei Angriffen von Migranten den Bedarf, eine härtere Gangart einzuschlagen.\n\n\n698\nWeiß forderte in seiner Rede am 1. Mai 2019 die Errichtung eines Bollwerks gegen die „Messerinvasion aus Afrika und im [wohl dem] Nahen Osten“ (Belegsammlung II Bl. 2300, 2304). Auch damit werden Migranten aus diesen Gebieten pauschal als kriminell - und dazu als Invasoren - verunglimpft.\n\n\n699\nDer Flügel verbindet seine ausländerfeindliche Agitation mit der Forderung nach Abschiebungen und „Remigration“. Höcke bekundete in seiner Rede auf dem Kyffhäusertreffen 2018:\n\n\n700\n„Langfristig, liebe Freunde, stehen die Auflösung der Parallelgesellschaften sowie die Re-Migrationsprogramme, die natürlich De-Islamisierungsprogramme inkludieren, auf der Tagesordnung.“ (Belegsammlung I Bl. 4470, 4479)\n\n\n701\nAuch Kalbitz forderte auf dem Kyffhäusertreffen 2018 „Re-Migration jetzt!“ (Gutachten I, S. 330).\n\n\n702\nIm Rahmen der ausländerfeindlichen Agitation stechen ferner muslimfeindliche Äußerungen hervor, in denen die grundsätzliche Ablehnung des Islam kundgetan und nicht zwischen Islam und Islamismus differenziert wird.\n\n\n703\nDer Flügel teilte am 10. Januar 2018 aus seiner Facebook-Seite eine zuvor von Höcke veröffentlichte Grafik mit der Forderung „Kein Asyl für Muslime in Deutschland!“ (BA 1, B41 in dem Verfahren 13 K 207/20).\n\n\n704\nDer Flügel beabsichtigt folglich, die Zuerkennung eines Asylstatus von der Religionszugehörigkeit abhängig zu machen. Damit wird der Wesenskern des Asylrechts, politisch - auch aufgrund ihrer Religion - Verfolgten Zuflucht zu gewähren, konterkariert. Auch folgt daraus eine Diskriminierung der Asylsuchenden muslimischen Glaubens. Dies verstößt erkennbar gegen Art. 4 Abs. 1 GG und das Diskriminierungsverbot als Ausprägung des Menschenwürdegrundsatzes des Art. 1 Abs. 1 GG.\n\n\n705\nDie Rechtfertigung der Klägerin, das Grundrecht auf Asyl sei nicht von der Ewigkeitsgarantie des Art. 79 Abs. 3 GG erfasst und könne daher auch vollständig aufgehoben werden, ändert vorliegend nichts an der Beurteilung der konkreten Ausgestaltung. Die Ausgestaltung dergestalt, dass das Asylrecht und damit der Schutz vor politischer Verfolgung allein aufgrund der Glaubenszugehörigkeit des Verfolgten ausgeschlossen sein soll, verstößt gegen Art. 1 Abs. 1 (und Art. 3 Abs. 3 Satz 1 und Art. 4 Abs. 1) GG.\n\n\n706\nNach dem Verständnis von Höcke hat der Islam seinen Raum und Platz ausschließlich außerhalb Europas. Er bezeichnet den Islam als „Besatzungsmacht“ und nicht mit Demokratie, Rechtsstaat und Volkssouveränität für vereinbar:\n\n\n707\n„Der Islam hat einen Raum und hat einen Platz auf dieser Welt und ich und wir wollen dem Islam diesen Platz und diesen Raum und diesen Ort und diese Heimat nicht streitig machen. Aber wir verwehren dem Islam als Okkupationsmacht, als Besatzungsmacht den Zutritt nach Europa und nach Deutschland.“ Belegsammlung I Bl. 1563, 1572, 14. Mai 2018)\n\n\n708\n„Ich bin in religiösen Dingen tatsächlich tolerant. Ich sage aber, der Islam, der ist mit unseren Wertvorstellungen, mit unserer Art. zu leben, tatsächlich unvereinbar. Der Islam, er h",
+      "dossier_pinpoint": "Verfahren 13 K 207/20, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9445e23891",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9445e23891",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34582",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02303-9445e23891",
+    "source_medium": "Belegsammlung 2 Bl. 2300, 2304, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02303.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9445e23891",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02303.md",
+    "handakte": "34582",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "006715d82a372936d568ad674dbcc359ff493ffabc42e4c2c842faa30cb1bf90",
+    "proof_block_sha256": "556d8d14f059e07d41dc8f15439fa1ce8b3ab1893b7a7e73f785c7051253b5bf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02303.md",
+  "proof_excerpt": "Handakte 34582 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Messerinvasion aus Afrika und [dem] Nahen Osten.“ Quelle: Belegsammlung 2 Bl. 2300, 2304, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34582.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34582 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „Messerinvasion aus Afrika und [dem] Nahen Osten.“",
+    "url": "https://afd-verbot.de/beweise/34582",
+    "og:title": "AfD-Akten: Beweis #34582 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „Messerinvasion aus Afrika und [dem] Nahen Osten.“"
+  },
+  "handakte_sha256": "1af60fae3584b726acccd1b09bbb3b31bad45e32d8d16fc71434adcdb16dec97",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

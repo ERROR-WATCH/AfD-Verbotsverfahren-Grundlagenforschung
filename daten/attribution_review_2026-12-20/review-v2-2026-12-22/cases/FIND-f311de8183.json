@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f311de8183",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f311de8183",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16044",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit, Bedrohung der Zivilgesellschaft.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02869-f311de8183",
+    "source_medium": "ZDF-Sommerinterview, Videomitschnitt: ZDF",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02869.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit, Bedrohung der Zivilgesellschaft.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f311de8183",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02869.md",
+    "handakte": "16044",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.09.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3d677267ffbc37b6a114db78adc6fa97618f9d147b733e5b9007ab249b713c27",
+    "proof_block_sha256": "734f6b112dbfbb101efba60ced5356a95fdb87228e5bf13fba53e5649a398726",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02869.md",
+  "proof_excerpt": "Handakte 16044 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.09.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit, Bedrohung der Zivilgesellschaft. Beweisstück „[Ich kann Ihnen definitiv sagen, wir werden es nicht nochmal machen. Da kommen wir jetzt auch in einen sensiblen Bereich der Pressefreiheit rein, in dem Moment, wo ich die Fragen so häufig stellen soll, bis Sie mit den Antworten zufrieden sind.] [...] Aber direkt wieder diese alte Schose, ich kann´s auch nicht mehr hören. Leute, ich kann´s nicht mehr hören. [...] Das war nicht fair. [...] [Jetzt können wir ja entscheiden, ob wir dieses Interview jetzt beenden oder ob wir es weiter an der Stelle führen.] Passen Sie auf! Wir beenden das Interview, nus dann ist klar: Wir wissen nicht was kommt. Dann ist klar, dass es mit mir kein Interview mehr für Sie geben wird. [Ist das eine Drohung?] Nein, das ist nur eine Aussage, weil ich auch nur ein Mensch bin. Ich bin auch nur ein Mensch, verstehen Sie? [Und was könnte kommen, wenn Sie sagen, 'wir wissen nicht was kommt'?] Vielleicht werde ich ja auch mal eine interessante politische Person in diesem Land, könnte doch sein.“ Quelle: ZDF-Sommerinterview, Videomitschnitt: ZDF",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16044.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16044 | Björn Höcke",
+    "description": "Björn Höcke sagte: „[Ich kann Ihnen definitiv sagen, wir werden es nicht nochmal machen. Da kommen wir jetzt auch in ...“",
+    "url": "https://afd-verbot.de/beweise/16044",
+    "og:title": "AfD-Akten: Beweis #16044 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „[Ich kann Ihnen definitiv sagen, wir werden es nicht nochmal machen. Da kommen wir jetzt auch in ...“"
+  },
+  "handakte_sha256": "9f6ddff126a30a602e262f6492140415bab677f7153576825b6122f18b08fe4c",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c13e6d9850",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c13e6d9850",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94561",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00196-c13e6d9850",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00196.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c13e6d9850",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00196.md",
+    "handakte": "94561",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.07.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3d7f844a742a46f97a4960a15af528806e0aafeeafcec6dec3a3478811233a84",
+    "proof_block_sha256": "1ecf4c6854b8a93bffe2315e9d3dc38f67ceb529b871bb21c2b4a67d73ad1b75",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00196.md",
+  "proof_excerpt": "Handakte 94561 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.07.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Es ist die nackte Angst, dass sich evtl. eines Tages Bundeswehr, KSK, Polizei oder andere bewaffnete Institutionen auf die Seite des Volkes und gegen die Regierung stellen könnten. So wie es damals in der DDR war. Alle Diktatoren des letzten Jahrhunderts sind so verfahren, wenn auch viel drastischer. Es wird ihnen nichts nutzen. Aus meiner Rede zum 17.Juni 2020: 'Wenn die Zeit reif ist und ein Gedanke sich formt, dann springt er über und ergreift die Massen. So war es schon immer in der Geschichte der Menschheit… Der Aufstand gegen diese kommunistische Diktatur hatte gezeigt, dass der Freiheitswille eines Volkes stärker ist als alle Repressalien einer tyrannischen Regierung.…'“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94561.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94561 | Christina Baum",
+    "description": "Christina Baum sagte: „Es ist die nackte Angst, dass sich evtl. eines Tages Bundeswehr, KSK, Polizei oder andere bewaffn...“",
+    "url": "https://afd-verbot.de/beweise/94561",
+    "og:title": "AfD-Akten: Beweis #94561 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Es ist die nackte Angst, dass sich evtl. eines Tages Bundeswehr, KSK, Polizei oder andere bewaffn...“"
+  },
+  "handakte_sha256": "11cb0ee0e6f3e7f1ffa436de78a62c67c75cc78d8e54ade20bfc2c20966f9c35",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

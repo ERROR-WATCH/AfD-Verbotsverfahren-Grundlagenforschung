@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-4d5443939e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Harald Weyel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 613",
+    "finding_id": "FIND-4d5443939e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53820",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00024-4d5443939e",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 613",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00024.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4d5443939e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00024.md",
+    "handakte": "53820",
+    "recovered_actor_label": "Harald Weyel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12/6/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "300b3df45b7f4aab47b1d825cd8299f3c2c89dd9d5033c21e98c94144c09fdf9",
+    "proof_block_sha256": "948ada16ec1714d4d12f7a5bc26b55e7a6e16312d54d948f83270d94acb7aca3",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00024.md",
+  "proof_excerpt": "Handakte 53820 In der Sache gegen Harald Weyel wird in diesem Zusammenhang der Verdacht erhoben, am/im 12/6/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Verharmlosung des Holocaust. Beweisstück „Ich sag doch: Das 'Reich der Ill. Impfung' ist schon so gut wie da!“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 613",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53820.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53820 | Harald Weyel",
+    "description": "Harald Weyel sagte: „Ich sag doch: Das 'Reich der Ill. Impfung' ist schon so gut wie da!“",
+    "url": "https://afd-verbot.de/beweise/53820",
+    "og:title": "AfD-Akten: Beweis #53820 | Harald Weyel",
+    "og:description": "Harald Weyel sagte: „Ich sag doch: Das 'Reich der Ill. Impfung' ist schon so gut wie da!“"
+  },
+  "handakte_sha256": "aab90843acf7d61fcacc25d7866b674023000df4eabf9be597c22fe9d9e6ec16",
+  "profiles": [
+    {
+      "slug": "harald-weyel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen.",
+        "url": "https://afd-verbot.de/personen/harald-weyel",
+        "og:title": "AfD-Verbot: Beweise gegen Harald Weyel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Harald Weyel belegen."
+      },
+      "fields": {
+        "Name": "Harald Weyel",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "02c2c362c2a6df38868ade994da1732cd8768286dad64e76e4700323e0575dab",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 613,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 14,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0613.txt",
+      "image_path": null,
+      "text_sha256": "ccc995f9ae5a1050148e3d83e67e13c50c6c7a24bb4676fd447f391207e481e5",
+      "image_sha256": "a221e62adcb54a24326332ae6fca3f255ec6041c58fb896551c14b05ef80a870",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

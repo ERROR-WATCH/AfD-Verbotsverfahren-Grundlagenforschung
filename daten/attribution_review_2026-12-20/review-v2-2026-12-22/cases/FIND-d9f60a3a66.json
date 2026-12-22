@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d9f60a3a66",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d9f60a3a66",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18300",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Ja, ihr kennt immer die schnaufende Göring-Eckardt im Nacken mit der Stoppuhr. Irgendeiner sagt mir mal, ich weiß gar nicht, ob man das hier wiederholen darf. Manche nennen sie Frau Reichsmarschall-Eckardt. Mache ich mir nicht zu eigen, Gott will, ich habe es nur gehört. Aber ihre Attitüde, ihr Gehabe ist tatsächlich manchmal so, wie man sich das vorstellt in den Geschichtsbüchern.",
+    "originaltext_auszug": "Ja, ihr kennt immer die schnaufende Göring-Eckardt im Nacken mit der Stoppuhr. Irgendeiner sagt mir mal, ich weiß gar nicht, ob man das hier wiederholen darf. Manche nennen sie Frau Reichsmarschall-Eckardt. Mache ich mir nicht zu eigen, Gott will, ich habe es nur gehört. Aber ihre Attitüde, ihr Gehabe ist tatsächlich manchmal so, wie man sich das vorstellt in den Geschichtsbüchern.",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00328-d9f60a3a66",
+    "source_medium": "YouTube-Kanal: Weichreite TV",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00328.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d9f60a3a66",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00328.md",
+    "handakte": "18300",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/18/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d01d28f24a933905d32d1a3adb05c72e613aa25ad48d1cfbfaca2a0a3bf0ccf5",
+    "proof_block_sha256": "c39f649ca7ae5dabee44fd2676b5360b7a38b4b98b97324d6f26af6535b94c0c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00328.md",
+  "proof_excerpt": "Handakte 18300 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/18/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust. Beweisstück „Ja, ihr kennt immer die schnaufende Göring-Eckardt im Nacken mit der Stoppuhr. Irgendeiner sagt mir mal, ich weiß gar nicht, ob man das hier wiederholen darf. Manche nennen sie Frau Reichsmarschall-Eckardt. Mache ich mir nicht zu eigen, Gott will, ich habe es nur gehört. Aber ihre Attitüde, ihr Gehabe ist tatsächlich manchmal so, wie man sich das vorstellt in den Geschichtsbüchern.\" Quelle: YouTube-Kanal: Weichreite TV",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18300.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18300 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „Ja, ihr kennt immer die schnaufende Göring-Eckardt im Nacken mit der Stoppuhr. Irgendeiner sagt ...“",
+    "url": "https://afd-verbot.de/beweise/18300",
+    "og:title": "AfD-Akten: Beweis #18300 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „Ja, ihr kennt immer die schnaufende Göring-Eckardt im Nacken mit der Stoppuhr. Irgendeiner sagt ...“"
+  },
+  "handakte_sha256": "2c7a07104b72e552eef303a78e42dadafbf910a396429be0f1e7eeac194e7f6b",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

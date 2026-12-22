@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1b8b486e62",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Katrin Ebner-Steiner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1b8b486e62",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65259",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02049-1b8b486e62",
+    "source_medium": "Youtube, Kanal: Rederei FM",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02049.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1b8b486e62",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02049.md",
+    "handakte": "65259",
+    "recovered_actor_label": "Katrin Ebner-Steiner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.04.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "736505703b461e320d2881969ba6c90c97e1e0178832115d09b34a69d2aed763",
+    "proof_block_sha256": "38ed1457f75b0167523af8279abb292cf7de70adada706c75dfbac43fe2e48fe",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02049.md",
+  "proof_excerpt": "Handakte 65259 In der Sache gegen Katrin Ebner-Steiner wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.04.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Unser schönes Bayernland, das Tag für Tag mehr sein Gesicht verliert und in eine multi-ethnische Besiedlungszone umgewandelt werden soll.“ Quelle: Youtube, Kanal: Rederei FM",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65259.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65259 | Katrin Ebner-Steiner ",
+    "description": "Katrin Ebner-Steiner  sagte: „Unser schönes Bayernland, das Tag für Tag mehr sein Gesicht verliert und in eine multi-ethnisch...“",
+    "url": "https://afd-verbot.de/beweise/65259",
+    "og:title": "AfD-Akten: Beweis #65259 | Katrin Ebner-Steiner ",
+    "og:description": "Katrin Ebner-Steiner  sagte: „Unser schönes Bayernland, das Tag für Tag mehr sein Gesicht verliert und in eine multi-ethnisch...“"
+  },
+  "handakte_sha256": "589edf07f7ba517eacd40a1d42175d39146a7b74dc76075308d867c0faccccb0",
+  "profiles": [
+    {
+      "slug": "katrin-ebner-steiner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Katrin Ebner-Steiner ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Katrin Ebner-Steiner  belegen.",
+        "url": "https://afd-verbot.de/personen/katrin-ebner-steiner",
+        "og:title": "AfD-Verbot: Beweise gegen Katrin Ebner-Steiner ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Katrin Ebner-Steiner  belegen."
+      },
+      "fields": {
+        "Name": "Katrin Ebner-Steiner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "354731179f1c020123b6cc459688a312012a7f0793e39af2ddb2c613e50bdb91",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

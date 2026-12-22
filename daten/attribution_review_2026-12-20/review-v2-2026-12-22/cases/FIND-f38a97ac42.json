@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f38a97ac42",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Räpple",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f38a97ac42",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31046",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00080-f38a97ac42",
+    "source_medium": "Rede auf Demonstration, Artikel in: WELT Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00080.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f38a97ac42",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00080.md",
+    "handakte": "31046",
+    "recovered_actor_label": "Stefan Räpple",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.09.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "84cdc6c7ebd7cb45c9cc2392fdbb37deba8e7ebe9d300653d260377cd42975ab",
+    "proof_block_sha256": "36399d4a781b6e4038c7600dcab60554cd288762f132d75eaba11df5d398b2bd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00080.md",
+  "proof_excerpt": "Handakte 31046 In der Sache gegen Stefan Räpple wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.09.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung. Beweisstück „Wir müssen uns gewaltsam Zutritt zum Kanzleramt verschaffen, wir müssen die Regierungsstuben räumen.“ Quelle: Rede auf Demonstration, Artikel in: WELT Online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31046.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31046 | Stefan Räpple",
+    "description": "Stefan Räpple sagte: „Wir müssen uns gewaltsam Zutritt zum Kanzleramt verschaffen, wir müssen die Regierungsstuben r�...“",
+    "url": "https://afd-verbot.de/beweise/31046",
+    "og:title": "AfD-Akten: Beweis #31046 | Stefan Räpple",
+    "og:description": "Stefan Räpple sagte: „Wir müssen uns gewaltsam Zutritt zum Kanzleramt verschaffen, wir müssen die Regierungsstuben r�...“"
+  },
+  "handakte_sha256": "0ad22763d460499c701877df137c617aa789187f5274bc4b1f8decef854c001f",
+  "profiles": [
+    {
+      "slug": "stefan-raepple",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-raepple",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen."
+      },
+      "fields": {
+        "Name": "Stefan Räpple",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5acece636440f9087487f7ca0f46d55f1506d0a7ca8e35f7ac904ed038c378c9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

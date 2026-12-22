@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-91bff60478",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-91bff60478",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "54371",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Glorifizierung der NS-Verbrechen und Bekenntnis zum Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00630-91bff60478",
+    "source_medium": "Artikel unter Pseudonym Landolf Ladig, Website: Zentrum für Politische Schönheit",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00630.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00630.md",
+      "local_preamble_categories": "Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus",
+      "local_proof_sha256": "b68ce05c42a7a4fe08dda36e7ac97409f791bf2a07bbc60c82d7627d7f9c025d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=60",
+      "catalog_page": 60,
+      "catalog_row_sha256": "c5be9a0438b0faab097f4597e81d3d502a0fa8a905656519bc9977c9b1a46774",
+      "catalog_quote_sha256": "b68ce05c42a7a4fe08dda36e7ac97409f791bf2a07bbc60c82d7627d7f9c025d",
+      "proof_url": "https://afd-verbot.de/beweise/54371",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-91bff60478",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00630.md",
+    "handakte": "54371",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "0d434923c0746ee9691237e1662375e49c1a59b92d21441fc478fa4453ee319b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00630.md",
+  "proof_excerpt": "Handakte 54371 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „[...] eben nicht die Aggressivität der Deutschen ursächlich für zwei Weltkriege war, sondern letztlich ihr Fleiß, ihre Formliebe und ihr Ideenreichtum. Das europäische Kraftzentrum entwickelte sich so prächtig, dass die etablierten Machtzentren sich gezwungen sahen, zwei ökonomische Präventivkriege gegen das Deutsche Reich zu führen. Quelle: Artikel unter Pseudonym Landolf Ladig, Website: Zentrum für Politische Schönheit Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/54371.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #54371 | Björn Höcke",
+    "description": "Björn Höcke sagte: „[...] eben nicht die Aggressivität der Deutschen ursächlich für zwei Weltkriege war, sondern l...“",
+    "url": "https://afd-verbot.de/beweise/54371",
+    "og:title": "AfD-Akten: Beweis #54371 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „[...] eben nicht die Aggressivität der Deutschen ursächlich für zwei Weltkriege war, sondern l...“"
+  },
+  "handakte_sha256": "693749bea39e1726fabcfceb7ca6a52eb2034b0871fcf22a3f53377d1b12b4e9",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

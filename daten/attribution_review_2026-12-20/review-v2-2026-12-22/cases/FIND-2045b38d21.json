@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-2045b38d21",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roland Ulbrich",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2045b38d21",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14654",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02233-2045b38d21",
+    "source_medium": "Belegsammlung 2 Bl. 4993 f., Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02233.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2045b38d21",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02233.md",
+    "handakte": "14654",
+    "recovered_actor_label": "Roland Ulbrich",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.02.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1851ec220b259d42b53e6c750af4218cea992239720a6d4fa273e80c4995861e",
+    "proof_block_sha256": "a400c2fcb9b6fe86791e5e2d0ace46e29ec2b5611e397e8895f8a8d385b1ef32",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02233.md",
+  "proof_excerpt": "Handakte 14654 In der Sache gegen Roland Ulbrich wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.02.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenmesser bereits am Hals hat. Jeder Polizist setzt Tag und Nacht seine Gesundheit und sein Leben aufs Spiel, um uns, die Bürger zu schützen. Ich möchte in diesem Land keinen einzigen verletzten oder gar toten Polizisten mehr beklagen müssen, nur weil sie gegen ein institutionelles Gutmenschentum angehalten werden, auf Deeskalation statt auf Gegenwehr zu setzen.“ Quelle: Belegsammlung 2 Bl. 4993 f., Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14654.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14654 | Roland Ulbrich",
+    "description": "Roland Ulbrich sagte: „Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenme...“",
+    "url": "https://afd-verbot.de/beweise/14654",
+    "og:title": "AfD-Akten: Beweis #14654 | Roland Ulbrich",
+    "og:description": "Roland Ulbrich sagte: „Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenme...“"
+  },
+  "handakte_sha256": "446d0e1df67b42419dc50b259036fefbd0ee1a5410ef5a6d71de824840963826",
+  "profiles": [
+    {
+      "slug": "roland-ulbrich",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roland Ulbrich",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Ulbrich belegen.",
+        "url": "https://afd-verbot.de/personen/roland-ulbrich",
+        "og:title": "AfD-Verbot: Beweise gegen Roland Ulbrich",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roland Ulbrich belegen."
+      },
+      "fields": {
+        "Name": "Roland Ulbrich",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0b741a958be0d3489a73e07966a5c915e82bc09e5ef1c8c6be97661e8487703b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenmesser bereits am Hals hat. Jeder Polizist setzt Tag und Nacht seine Gesundheit und sein Leben aufs Spiel, um uns, die Bürger zu schützen. Ich möchte in diesem Land keinen einzigen verletzten oder gar toten Polizisten mehr beklagen müssen, nur weil sie gegen ein institutionelles Gutmenschentum angehalten werden, auf Deeskalation statt auf Gegenwehr zu setzen.“ (B",
+      "context": "4925 f., 28. Januar 2018)\n\n\n690\nFlüchtlinge werden zudem als „Invasoren“ bezeichnet. So sprach Kalbitz auf dem Kyffhäusertreffen 2018:\n\n\n691\n„Jetzt Schluss mit dieser ganzen Masseneinwanderung, kulturfremde Masseninvasion! [...] Wir wollen die gar nicht integrieren, wir wollen die remi-grieren. Masseneinwanderung ist Messereinwanderung“ (Belegsammlung I Bl. 4536, 4539, 23. Juni 2018 sowie Videos Gutachten I DVD 006 Video 809c Zeit 00.11.23 ff.)\n\n\n692\nKalbitz verunglimpfte Migranten im Rahmen einer Wahlkampfrede am 30. August 2019:\n\n\n693\n„Die BKA-Statistik, die Statistik des Bundeskriminalamtes, hat uns ganz klar gezeigt wie sich diese „Einzelfälle“ summieren. Wie bei Sexual- und Gewaltstraftaten der Anteil von kriminellen Handlungen von sogenannten „Flüchtlingen“ gegen Deutsche um 20 % gestiegen ist. Nach diesem Bericht des Bundeskriminalamtes wurden 230 Deutsche von sogenannten „Flüchtlingen“ getötet. Und jeder Einzelne davon ist Merkels Toter. [...] Und wir werden es nicht hinnehmen, dass Teile der Flüchtlinge - nicht alle - aber dass Teile junger muslimischer Männer unsere jungen Frauen und Mädchen für billig verfügbare Schlampen halten, unsere jungen Männer für Aggressionsmülleimer und die Sozialhilfe, die sie bekommen, als Starthilfe für ihre Gangsterkarrieren.“ (Belegsammlung II Bl. 2574, 2578)\n\n\n694\nZwar macht Kalbitz dort die Einschränkung, dass er nicht alle Flüchtlinge meint. Er spricht aber nur von „sogenannten Flüchtlingen“ und stellt damit in Frage, dass es sich überhaupt um Flüchtlinge handelt. Auch wird suggeriert, dass ein wesentlicher Teil männlicher Flüchtlinge Sexual- und Gewaltstraftaten begeht.\n\n\n695\nUlbrich stellt mit der Wortschöpfung „Migrantenmesser“ einen pauschalisierenden Zusammenhang zwischen Migranten und gewalttätige Angriffen her:\n\n\n696\n„Es kann nicht angehen, dass ein Beamter erst dann zur Waffe greifen darf, wenn er das Migrantenmesser bereits am Hals hat. Jeder Polizist setzt Tag und Nacht seine Gesundheit und sein Leben aufs Spiel, um uns, die Bürger zu schützen. Ich möchte in diesem Land keinen einzigen verletzten oder gar toten Polizisten mehr beklagen müssen, nur weil sie gegen ein institutionelles Gutmenschentum angehalten werden, auf Deeskalation statt auf Gegenwehr zu setzen.“ (Belegsammlung II Bl. 4993, 4994, 18. Februar 2019)\n\n\n697\nAuch erweckt er mit seiner Äußerung den Eindruck, als gingen Angriffe auf Polizisten allein von Migranten aus. Jedenfalls sieht er allein bei Angriffen von Migranten den Bedarf, eine härtere Gangart einzuschlagen.\n\n\n698\nWeiß forderte in seiner Rede am 1. Mai 2019 die Errichtung eines Bollwerks gegen die „Messerinvasion aus Afrika und im [wohl dem] Nahen Osten“ (Belegsammlung II Bl. 2300, 2304). Auch damit werden Migranten aus diesen Gebieten pauschal als kriminell - und dazu als Invasoren - verunglimpft.\n\n\n699\nDer Flügel verbindet seine ausländerfeindliche Agitation mit der Forderung nach Abschiebungen und „Remigration“. Höcke bekundete in seiner Rede auf dem Kyffhäusertreffen 2018:\n\n\n700\n„Langfristig, liebe Freunde, stehen die Auflösung der Parallelgesellschaften sowie die Re-Migrationsprogramme, die natürlich De-Islamisierungsprogramme inkludieren, auf der Tagesordnung.“ (Belegsammlung I Bl. 4470, 4479)\n\n\n701\nAuch Kalbitz forderte auf dem Kyffhäusertreffen 2018 „Re-Migration jetzt!“ (Gutachten I, S. 330).\n\n\n702\nIm Rahmen der ausländerfeindlichen Agitation stechen ferner muslimfeindliche Äußerungen hervor, in denen die grundsätzliche Ablehnung des Islam kundgetan und nicht zwischen Islam und Islamismus differenziert wird.\n\n\n703\nDer Flügel teilte am 10. Januar 2018 aus seiner Facebook-Seite eine zuvor von Höcke veröffentlichte Grafik mit der Forderung „Kein Asyl für Muslime in Deutschland!“ (BA 1, B41 in dem Verfahren 13 K 207/20).\n\n\n704\nDer Flügel beabsichtigt folglich, die Zuerkennung eines Asylstatus von der Religionszugehörigkeit abhängig zu machen. Damit wird der Wesenskern des Asylrechts, politisch - auch aufgrund ihrer Religion - Verfolgten Zuflucht zu gewähren, konterkariert. Auch folgt daraus eine Diskrimi",
+      "dossier_pinpoint": "Belegsammlung 2 Bl. 4993 f., Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

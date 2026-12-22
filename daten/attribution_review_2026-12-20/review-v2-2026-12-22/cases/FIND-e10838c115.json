@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-e10838c115",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Frohnmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e10838c115",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "66110",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02109-e10838c115",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02109.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e10838c115",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02109.md",
+    "handakte": "66110",
+    "recovered_actor_label": "Markus Frohnmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.08.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c96c976959c6dd3b5f05dc6832d884cd8fae6a7161bc9e1e4b7eb825992f3106",
+    "proof_block_sha256": "651d0e3f60ce94d0969585c01221aef44e95fc3f5e77ac8c9f2f873552ba9304",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02109.md",
+  "proof_excerpt": "Handakte 66110 In der Sache gegen Markus Frohnmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.08.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Unsere Generation wird am meisten darunter leiden, dass Merkel dieses Land gerade mit dem Lumpenproletariat Afrikas und des Orients überschwemmt. Deshalb wird auch die Frage der Rückführung dieser Menschen eine existentielle für unsere Heimat werden.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/66110.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #66110 | Markus Frohnmaier",
+    "description": "Markus Frohnmaier sagte: „Unsere Generation wird am meisten darunter leiden, dass Merkel dieses Land gerade mit dem Lumpenp...“",
+    "url": "https://afd-verbot.de/beweise/66110",
+    "og:title": "AfD-Akten: Beweis #66110 | Markus Frohnmaier",
+    "og:description": "Markus Frohnmaier sagte: „Unsere Generation wird am meisten darunter leiden, dass Merkel dieses Land gerade mit dem Lumpenp...“"
+  },
+  "handakte_sha256": "b31060482ff5bc2c8a14447936aaa40461651fa0a8e3a787e545e4c218494b9d",
+  "profiles": [
+    {
+      "slug": "markus-frohnmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen.",
+        "url": "https://afd-verbot.de/personen/markus-frohnmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen."
+      },
+      "fields": {
+        "Name": "Markus Frohnmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf606e35ff25cd63a41f7755500817bccb1e869ee9d2fcc88a2ea9ed04ff180a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Unsere Generation wird am meisten darunter leiden, dass Merkel dieses Land gerade mit dem Lumpenproletariat Afrikas und des Orients überschwemmt. Deshalb wird auch die Frage der Rückführung dieser Menschen eine existentielle für unsere Heimat werden“. (G",
+      "context": "tzustellen, die im Ergebnis Ausdruck eine Missachtung der Art. 1 Abs. 1 und Art. 3 Abs. 3 Satz 1 GG darstellt.\n\n\n391\nDies gilt insbesondere für solche Äußerungen über Asylbewerber und Migranten, die vielfach durch pauschale Verdächtigungen und Herabwürdigungen geprägt sind. Werden Einwanderer beziehungsweise Menschen fremder ethnischer Zugehörigkeit pauschal als minderwertig, als Schmarotzer oder als kriminell bezeichnet oder in anderer Weise verächtlich gemacht, so liegt darin eine Missachtung ihrer Menschenwürde,\n\n\n392\nvgl. BVerfG, Urteil vom 17. Januar 2017 - 2 BvB 1/13 -, BVerfGE 144, 20 Rn. 707 ff.\n\n\n393\nDie vom Bundesamt vorgelegten Belege enthalten Bekundungen, die im Hinblick auf die im Grundgesetz konkretisierten Menschenrechte, insbesondere die Menschenwürde und das Diskriminierungsverbot, den Verdacht einer verfassungswidrigen Bestrebung begründen.\n\n\n394\nEs finden sich Zitate der JA, in denen Flüchtlinge als „Invasoren“, „Angreifer“ oder „Besatzer“ bezeichnet werden:\n\n\n395\n„Die Invasion geht munter weiter!“ (Landesverband Sachsen-Anhalt, Gutachten I, S. 270, Belegsammlung I, Bl. 3955)\n\n\n396\n„Früher hat man Männer, die ins Land kommen um zu morden, Angreifer oder Besatzer genannt. Heute sind sie ‚Flüchtlinge‘ und man glaubt ihnen alle Angaben.“ (Bundesverband, Gutachten I, S. 272 f., Belegsammlung I, Bl. 3971)\n\n\n397\nFlüchtlinge werden als „unzivilisierte, triebmotivierte Invasoren“ bezeichnet (Freiburg/Breisgau-Hochschwarzwald, Gutachten I, S. 270, Belegsammlung Bl. 3954).\n\n\n398\nDarüber hinaus lassen sich zahlreiche weitere Verunglimpfungen von Flüchtlingen feststellen. Exemplarisch:\n\n\n399\nAm 11. August 2016 veröffentlichte der damalige Bundesvorsitzende der JA Frohnmaier ein Interview, das er dem Magazin „Blaue Narzisse“ gegeben hatte. Dort äußert er:\n\n\n400\n„Unsere Generation wird am meisten darunter leiden, dass Merkel dieses Land gerade mit dem Lumpenproletariat Afrikas und des Orients überschwemmt. Deshalb wird auch die Frage der Rückführung dieser Menschen eine existentielle für unsere Heimat werden“. (Gutachten I, S. 271, Belegsammlung I Bl. 3956)\n\n\n401\nDer Berliner Verband der JA kommentierte am 5. Mai 2019 ein Video mit dem Titel „Lehrer nach Spuck-Attacke gefeuert“ mit den Worten:\n\n\n402\n„Dieses Video müsst ihr sehen! So sieht Multi-Kulti aus: respektlos, primitiv, tyrannisch. Wehrt euch gegen diese Entwicklung: AfD!“ (Bl. 14 BA 1 des Verfahrens 13 K 208/20)\n\n\n403\nDie JA verbindet ihre ausländerfeindliche Agitation mit der Forderung nach Abschiebungen und „Remigration“. In einem Facebook-Eintrag vom 8. November 2017 forderte die JA, die gesetzlichen Voraussetzungen für „Massenabschiebungen“ zu schaffen. Es müssten dringend „alle Mittel zur Remigration ergriffen“ werden (Gutachten I, S. 268, Belegsammlung I Bl. 4244).\n\n\n404\nDie Forderung nach „Massenabschiebung“ in Verbindung mit der Forderung zur Ergreifung „aller Mittel zur Remigration“ deutet auf ein mit dem Rechtsstaat in Konflikt stehendes, da nicht den Einzelfall berücksichtigendes Vorgehen hin. Dies deckt sich auch mit der Forderung der JA, das Asylrecht in ein „rein mildtätiges Gnadenrecht“ umzuwandeln, das „vor keinem Gericht eingeklagt werden kann“. Folge soll sein, „dass wir uns in Zukunft aussuchen dürfen, wen wir als Flüchtling aufnehmen und in welchem zahlenmäßigen Umfang das geschehen soll - und auch, dass wir den Aufenthalt in Deutschland jederzeit wieder beenden können“,\n\n\n405\nJA, Deutschlandplan, a.a.O., Seite 31.\n\n\n406\nIn einem weiteren Facebook-Eintrag vom 8. Dezember 2017 forderte die JA „Remigration statt Integration“ (Gutachten I, S. 310, Belegsammlung I Bl. 4245).\n\n\n407\nDer Landesverband Hessen der JA verwendet ebenfalls die Forderung nach „Remigration“ (Gutachten I, S. 310, Belegsammlung I Bl. 4252; Bl. 247 f. GA des Verfahrens 13 K 208/20).\n\n\n408\nIn ihrem Deutschlandplan fordert die JA pausc",
+      "dossier_pinpoint": "Facebook"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

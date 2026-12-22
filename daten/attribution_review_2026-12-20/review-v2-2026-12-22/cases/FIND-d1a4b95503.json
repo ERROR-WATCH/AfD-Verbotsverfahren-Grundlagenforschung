@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-d1a4b95503",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Protschka",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 527",
+    "finding_id": "FIND-d1a4b95503",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67867",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00390-d1a4b95503",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 527",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00390.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d1a4b95503",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00390.md",
+    "handakte": "67867",
+    "recovered_actor_label": "Stephan Protschka",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/13/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e35cc75b6606e0aa33114d0e9f693a9cf5dc1831bf082b14b159aa3d91651179",
+    "proof_block_sha256": "d50ac574d4912968f5089aee66194dc2ec0e1fd89f4bd4c163212f43e5cd872d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00390.md",
+  "proof_excerpt": "Handakte 67867 In der Sache gegen Stephan Protschka wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/13/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Ich bin Jetzt ein Mensch zweiter Klasse, ich bin #Ungeimpft. Muss ich jetzt irgendeine Armbinde tragen ?“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 527",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67867.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67867 | Stephan Protschka",
+    "description": "Stephan Protschka sagte: „Ich bin Jetzt ein Mensch zweiter Klasse, ich bin #Ungeimpft. Muss ich jetzt irgendeine Armbinde t...“",
+    "url": "https://afd-verbot.de/beweise/67867",
+    "og:title": "AfD-Akten: Beweis #67867 | Stephan Protschka",
+    "og:description": "Stephan Protschka sagte: „Ich bin Jetzt ein Mensch zweiter Klasse, ich bin #Ungeimpft. Muss ich jetzt irgendeine Armbinde t...“"
+  },
+  "handakte_sha256": "61555921af326278eb1c9fd256573758ae5c5e4e65ecfc55a782027544d699bd",
+  "profiles": [
+    {
+      "slug": "stephan-protschka",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-protschka",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Protschka",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Protschka belegen."
+      },
+      "fields": {
+        "Name": "Stephan Protschka",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "19bafa8cc805a60d70235a0dd87171d3f7c5149fe19993ed328b728a14c9ffa9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 527,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 28,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0527.txt",
+      "image_path": null,
+      "text_sha256": "1486df89a321a043132dc897154ceea9f7ed5fb295688b2b493cf507f55dcfe8",
+      "image_sha256": "654758c26cb39485be64a1706f8068dd295da14e0fa1125617ff35635a87e76d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 526,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 27,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0526.txt",
+      "image_path": null,
+      "text_sha256": "52b989dd1cbed9c6973203a1e91653944171c80b0ad16ca8ad1796368d52f81a",
+      "image_sha256": "a3ebac0658c14121677da5e7d706ae11dd07fb34ddd05762dae948b5219ef81d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

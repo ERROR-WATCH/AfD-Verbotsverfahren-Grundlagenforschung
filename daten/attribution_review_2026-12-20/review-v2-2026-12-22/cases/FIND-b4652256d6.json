@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-b4652256d6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b4652256d6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60747",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01254-b4652256d6",
+    "source_medium": "WELTplus, Artikel: Für eine Mäßigung gibt es überhaupt keine Veranlassung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01254.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b4652256d6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01254.md",
+    "handakte": "60747",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/26/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a0df4978f8c7d3d60b0bc9101867945e897714f8be3086ff8a4dec2701e65a42",
+    "proof_block_sha256": "b88d5d7d1cefb5841b270eaafffa243b553d45700206af09849b318205574896",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01254.md",
+  "proof_excerpt": "Handakte 60747 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/26/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wenn es etwas zu kritisieren gibt, dann machen wir das intern. Außerdem hat sich Höcke auch geändert. Das sehr provokante Element hat sich bei ihm abgeschwächt. Er macht einen hervorragenden Job in Thüringen. Die Strafprozesse finde ich lächerlich und fragwürdig.“ Quelle: WELTplus, Artikel: Für eine Mäßigung gibt es überhaupt keine Veranlassung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60747.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60747 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Wenn es etwas zu kritisieren gibt, dann machen wir das intern. Außerdem hat sich Höcke auch ge�...“",
+    "url": "https://afd-verbot.de/beweise/60747",
+    "og:title": "AfD-Akten: Beweis #60747 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Wenn es etwas zu kritisieren gibt, dann machen wir das intern. Außerdem hat sich Höcke auch ge�...“"
+  },
+  "handakte_sha256": "d81a67f0d683f352f957a72e20ca2b3a3458851981e7f7eca34d3d363c35b2b0",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 694,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 95,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0694.txt",
+      "image_path": null,
+      "text_sha256": "5d7c799671ee174ca928f9c55d2b4fd8ac86bc8279a14a00b407e704a843526d",
+      "image_sha256": "9ef2eef1745390894890adf456d80af14b46c556e37b443111c7cd66a058147e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 90.83,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 693,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 94,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0693.txt",
+      "image_path": null,
+      "text_sha256": "0d9749e71d5e15b0ecd60456154ac7c46131a934de27ef51e2ec8393850a4cea",
+      "image_sha256": "e385846aa9df940f057d055c5ad5ddd0ccc970acb04a4afe13e62fd5a046911b",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

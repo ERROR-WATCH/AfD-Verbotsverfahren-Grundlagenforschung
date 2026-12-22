@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c5203db474",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ronald Gläser",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c5203db474",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "92183",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00118-c5203db474",
+    "source_medium": "Artikel auf Website: Ronald Gläser",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00118.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c5203db474",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00118.md",
+    "handakte": "92183",
+    "recovered_actor_label": "Ronald Gläser",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "28.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3ee81c63764426c0486030dd08e40a44471c5eec162e090e98ba9dd8072bdf73",
+    "proof_block_sha256": "24e1a1372448fdf9fce8c04686502978ec0d753d1a3ab9ef68b72925c6e60713",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00118.md",
+  "proof_excerpt": "Handakte 92183 In der Sache gegen Ronald Gläser wird in diesem Zusammenhang der Verdacht erhoben, am/im 28.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Später sprachen wir über die Wahlchancen der AfD, und ich dämpfte seine Erwartungen. Ich versuchte ihm zu erklären, was die Faschismuskeule ist und wie sie von den Konsensparteien gegen unliebsame Konkurrenten wie die Alternative eingesetzt wird. Da konterte er sofort: ‘Aber Hitler war doch ein Linker‘. In der Tat, leider begreifen das nur die wenigsten bei uns.“ Quelle: Artikel auf Website: Ronald Gläser",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/92183.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #92183 | Ronald Gläser",
+    "description": "Ronald Gläser sagte: „Später sprachen wir über die Wahlchancen der AfD, und ich dämpfte seine Erwartungen. Ich versu...“",
+    "url": "https://afd-verbot.de/beweise/92183",
+    "og:title": "AfD-Akten: Beweis #92183 | Ronald Gläser",
+    "og:description": "Ronald Gläser sagte: „Später sprachen wir über die Wahlchancen der AfD, und ich dämpfte seine Erwartungen. Ich versu...“"
+  },
+  "handakte_sha256": "d2544f5c9f7603196ee9dd8861bb02f7aadf9fc945ac6ecc09d92d42bf466980",
+  "profiles": [
+    {
+      "slug": "ronald-glaeser",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ronald Gläser",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ronald Gläser belegen.",
+        "url": "https://afd-verbot.de/personen/ronald-glaeser",
+        "og:title": "AfD-Verbot: Beweise gegen Ronald Gläser",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ronald Gläser belegen."
+      },
+      "fields": {
+        "Name": "Ronald Gläser",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "60231606154bade619b145ee4137ce668e1c7707d1eeacf99ab48f8678120445",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

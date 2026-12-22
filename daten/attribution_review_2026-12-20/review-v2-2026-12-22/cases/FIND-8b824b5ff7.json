@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8b824b5ff7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christian Wirth",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8b824b5ff7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "53971",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02881-8b824b5ff7",
+    "source_medium": "Artikel in: Tagesschau",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02881.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02881.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "0caf0e22d4a23bf8d4201fd22c522f23f816a30a05aeb520dde301292aa4fd01",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=443",
+      "catalog_page": 443,
+      "catalog_row_sha256": "c6078c1ad1370d4391735aacaa134e6b498156662c5633372720f52345086ac7",
+      "catalog_quote_sha256": "0caf0e22d4a23bf8d4201fd22c522f23f816a30a05aeb520dde301292aa4fd01",
+      "proof_url": "https://afd-verbot.de/beweise/53971",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8b824b5ff7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02881.md",
+    "handakte": "53971",
+    "recovered_actor_label": "Christian Wirth",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "65a2f1212901e193f990913b4570549e1a343e2c6354d13557dedea0c563bc7a",
+    "proof_block_sha256": "529d58adc0d5993facc57071f08646575d7b116ce229d06d925cbb64b037dcc6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02881.md",
+  "proof_excerpt": "Handakte 53971 In der Sache gegen Christian Wirth wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Durch die Satzung der Normannia und den burschenschaftlichen Dreiklang 'Ehre, Freiheit, Vaterland' ist ohnehin jeder Normanne an den sinngemäßen Inhalt dieser Leitlinien gebunden. Dafür bedarf es keiner weiteren Erklärung. Anders gesagt: Als Mitglied einer Organisation, welche sich für einen freiheitlich, demokratischen Rechtsstaat, bereits lange bevor dieser in der Bundesrepublik Deutschland verwirklicht war, eingesetzt hat, brauche ich mich nicht zu diesen Grundsätzen mit einer Unterschrift bekennen.“ Quelle: Artikel in: Tagesschau Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/53971.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #53971 | Christian Wirth",
+    "description": "Christian Wirth sagte: „Durch die Satzung der Normannia und den burschenschaftlichen Dreiklang 'Ehre, Freiheit, Vaterland...“",
+    "url": "https://afd-verbot.de/beweise/53971",
+    "og:title": "AfD-Akten: Beweis #53971 | Christian Wirth",
+    "og:description": "Christian Wirth sagte: „Durch die Satzung der Normannia und den burschenschaftlichen Dreiklang 'Ehre, Freiheit, Vaterland...“"
+  },
+  "handakte_sha256": "db8d3cf88a724987a3c303efb9235db77b939daa301a84218e24c386ade295d1",
+  "profiles": [
+    {
+      "slug": "christian-wirth",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christian Wirth",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Wirth belegen.",
+        "url": "https://afd-verbot.de/personen/christian-wirth",
+        "og:title": "AfD-Verbot: Beweise gegen Christian Wirth",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Wirth belegen."
+      },
+      "fields": {
+        "Name": "Christian Wirth",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Saarland)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "66033e8b94b0e8be87263246cc134a977e71b59e980c45baa30b7acad147ac06",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

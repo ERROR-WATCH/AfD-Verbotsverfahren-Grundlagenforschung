@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0577031543",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Joa",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0577031543",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "99351",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01888-0577031543",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01888.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0577031543",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01888.md",
+    "handakte": "99351",
+    "recovered_actor_label": "Matthias Joa",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "75dd6a96c61da6b9a3a7244c84e248e04ea9a5c379c58685482cbf92db9d338a",
+    "proof_block_sha256": null,
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01888.md",
+  "proof_excerpt": "Handakte 99351 In der Sache gegen Matthias Joa wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Deutschland kann etwas ‘bunt‘ sein – mit qualifizierten Asiaten, fleissigen Polen, Italienern, US-Amerikanern. Aber nicht mit kulturell nicht reinpassenden Gruppen, die sich durch Integrationsverweigerung auszeichnen – wir brauchen da die besten Köpfe, keine mehrheitlich illegalen Sozialstaatplünderer mit völlig anderen Vorstellungen von Staat und Kultur. Deutschland ist kein ‘mentales‘ Einwanderungsland, die Leute werden hier praktisch vergewaltigt mit unpassender Migration. Jedenfalls: Ein solch kulturell zersplittertes und islamischeres Deustchland wird keinen Zusammenhalt, keine Kultur, keine gemeinsame Werte mehr haben. Eine Gruppe wird die Andere misstrauisch beäugen, und irgendwann um die Macht im Staat kämpfen – siehe Yugoslawien etc. – Vielvölkerstaaten gehen nur, wenns kulturell passt. Der politische Islam kennt keine Toleranz, und den Restdeutschen werden wir hier ab 2040, 2050 die Hölle auf Erden bereiten. Wollen wir dies wirklich?“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/99351.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #99351 | Matthias Joa",
+    "description": "Matthias Joa sagte: „Deutschland kann etwas ‘bunt‘ sein – mit qualifizierten Asiaten, fleissigen Polen, Italiene...“",
+    "url": "https://afd-verbot.de/beweise/99351",
+    "og:title": "AfD-Akten: Beweis #99351 | Matthias Joa",
+    "og:description": "Matthias Joa sagte: „Deutschland kann etwas ‘bunt‘ sein – mit qualifizierten Asiaten, fleissigen Polen, Italiene...“"
+  },
+  "handakte_sha256": "3cc008b4011d74206b1be67a8f567f6f5ead3a98fdb0f401089a93bc3604f5b2",
+  "profiles": [
+    {
+      "slug": "matthias-joa",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Joa",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Joa belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-joa",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Joa",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Joa belegen."
+      },
+      "fields": {
+        "Name": "Matthias Joa",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8f07858cdee5afad072c243a1eddca33e3dc8deff64b4eb5786348393c4e0d09",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-f71cd4a0de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 179",
+    "finding_id": "FIND-f71cd4a0de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82184",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00988-f71cd4a0de",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 179",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00988.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f71cd4a0de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00988.md",
+    "handakte": "82184",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.12.2021",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c45f138cb056b4a09bc844739fe350ba793129b315c9ad2a3c6f56145764c626",
+    "proof_block_sha256": "c5498955a0b5a44e1396f136ac55cb21b36af9839040f7a46183da899747286f",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00988.md",
+  "proof_excerpt": "Handakte 82184 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.12.2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Neben den vaterlandslosen Sozen, die durch unsere reichlich ausgestatteten Sozialkassen all-überall 'Weltenbummler' - vornehmlich nicht-christlichen Glaubens - anlocken, um dadurch die autochtonen Eingeborenen kurz- bis mittelfristig zu ersetzen und um sich dadurch für spätere Zeiten ein genehmes Wählerkollektiv zu sichern.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 179",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82184.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82184 | Martin Renner",
+    "description": "Martin Renner sagte: „Neben den vaterlandslosen Sozen, die durch unsere reichlich ausgestatteten Sozialkassen all-über...“",
+    "url": "https://afd-verbot.de/beweise/82184",
+    "og:title": "AfD-Akten: Beweis #82184 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Neben den vaterlandslosen Sozen, die durch unsere reichlich ausgestatteten Sozialkassen all-über...“"
+  },
+  "handakte_sha256": "2f97bdeb8e9b0d112752ad4d6703a77f16f1e60bfbec07f50d28131c06fa50f4",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 179,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 88,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0179.txt",
+      "image_path": null,
+      "text_sha256": "b0aa9e7042f665bf8098be56c08341fa217236a5cf08a746e2d85f765bb4ab32",
+      "image_sha256": "8485d013d06e7070aa74b9610d7550347bfac315702f29b0a2f944a3d92e272c",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

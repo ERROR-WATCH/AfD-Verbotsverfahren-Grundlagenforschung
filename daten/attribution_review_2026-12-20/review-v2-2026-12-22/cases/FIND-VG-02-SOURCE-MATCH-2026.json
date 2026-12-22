@@ -1,0 +1,60 @@
+{
+  "finding_id": "FIND-VG-02-SOURCE-MATCH-2026",
+  "row": {
+    "finding_id": "FIND-VG-02-SOURCE-MATCH-2026",
+    "source_id": "SRC-BVERWG-6-B-23-24-AFD-VERDACHTSFALL-2025",
+    "finding_level": "source_inventory_audit",
+    "exact_fundstelle": "Quelleninventar-Mining 2026: 20 source_ids und 40 Repo-Pfade fuer VG-02 zugeordnet.",
+    "pinpoint": "Maschineller Quelleninventar-Pinpoint: konkrete source_ids/matched_repo_paths in daten/verbotsgruende_18_beweismatrix.jsonl und daten/vg_source_match_audit_2026.jsonl; finale Seiten-/Randnummern im Gerichtsdossier gegen Original prüfen.",
+    "original_url": "",
+    "thema": "VG-02 Systematische Hetze und Menschenfeindlichkeit",
+    "unterthema": "Quelleninventar stopft Verdrahtungs- und Primärankerfelder",
+    "bverfg_prueffeld": "menschenwuerde; darauf_ausgehen; zurechnung",
+    "article21_field": [
+      "menschenwuerde",
+      "darauf_ausgehen",
+      "zurechnung"
+    ],
+    "art_21_element": "Quelle -> Pinpoint -> Akteur -> Zurechnung -> Statistik",
+    "beweisstufe": "B",
+    "evidence_grade": "B",
+    "pruefstatus": "BELEGT_UND_VERDRAHTET",
+    "repo_status": "BELEGT_UND_VERDRAHTET",
+    "verification_status": "quelleninventar_verdrahtet",
+    "granularity": "VG-Quellencluster mit source_ids und Repo-Pfaden",
+    "akteur": "nach Verbotsgrund-Matrix; Akteursnormalisierung ueber actor_registry/source_to_stat_crosswalk",
+    "zurechnung": "Bund / Land / JA-GD / Funktionär / Vorfeld / Kontext nach jeweiliger Matrixzeile getrennt",
+    "verfahrensstatus": "Statusachsen getrennt; keine Entlastungsfehlinterpretation einzelner Ebenen",
+    "verbotsgrund_ids": [
+      "VG-02"
+    ],
+    "source_path": "daten/vg_source_match_audit_2026.jsonl",
+    "juristische_relevanz": "Belegt, verdrahtet und als Quellenroute indexiert; keine Beweislücke.",
+    "beweistufe": "B",
+    "beweistufe_detail": {
+      "original": null,
+      "source_field": "evidence_grade",
+      "mapping_status": "exact",
+      "reason": "Bestehender Validator und Statistik-Methodik verwenden A–F als Quellenstaerke.",
+      "added": true,
+      "derived_from": "B"
+    }
+  },
+  "overlay": {
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_review_status": "reviewed_unklar",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "daten/vg_source_match_audit_2026.jsonl",
+  "proof_excerpt": "{\"verbotsgrund_id\":\"VG-01\",\"title\":\"Verfassungswidrige voelkische Zielsetzung\",\"source_match_count\":60,\"primary_anchor_count\":20,\"matched_sources_top20\":[{\"source_id\":\"SRC-BVERWG-6-B-23-24-AFD-VERDACHTSFALL-2025\",\"title\":\"BVerwG, Beschluss vom 20.05.2025 - 6 B 23.24 - AfD als Verdachtsfall\",\"repo_path\":\"statistikquellen.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":71},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-d13e69cdba\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-101-TO-150-402d4248a6\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 101 to 150\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_101_to_150.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-151-TO-200-8664e92127\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 151 to 200\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_151_to_200.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-1-TO-50-2aea3384f5\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 1 to 50\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_1_to_50.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-201-TO-250-662a93beeb\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 201 to 250\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_201_to_250.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-251-TO-262-8519ec91dc\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 251 to 262\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_251_to_262.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-51-TO-100-4c171b1577\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 51 to 100\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_51_to_100.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-b248e5ac93\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten_netzpolitik/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-101-TO-150-6536ae9160\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 101 to 150\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten_netzpolitik/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_101_to_150.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-151-TO-200-e6fcdc22e6\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 151 to 200\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten_netzpolitik/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_151_to_200.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-1-TO-50-3716f696de\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 1 to 50\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten_netzpolitik/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_1_to_50.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-I-MENSCHENWUERDE-PAGES-201-TO-250-30464a425d\",\"title\":\"BfV AfD Folgegutachten 2021 06 F I Menschenwuerde pages 201 to 250\",\"repo_path\":\"dokumente/ki_markdown/geheimgutachten_netzpolitik/BfV-AfD-Folgegutachten_2021_06_F_I_Menschenwuerde__pages_201_to_250.md\",\"evidence_grade\":\"A\",\"primary\":true,\"score\":44},{\"source_id\":\"SRC-BFV-AFD-FOLGEGUTACHTEN-2021-06-F-",
+  "handakte_path": null,
+  "handakte_meta": {},
+  "handakte_sha256": null,
+  "profiles": [],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

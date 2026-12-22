@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-70d4f8ff3f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-70d4f8ff3f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63912",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Verharmlosung des Holocaust",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00726-70d4f8ff3f",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00726.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00726.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust",
+      "local_proof_sha256": "e3a995ecb111bd50b36a8b2952fd0ab950ec34c5bb426af4f4c4e070a14c75e1",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=69",
+      "catalog_page": 69,
+      "catalog_row_sha256": "53cd9be13f6bf1a40aab3e8ce4f3fbc89a50e426905c212df35017fc7e4c65a4",
+      "catalog_quote_sha256": "e3a995ecb111bd50b36a8b2952fd0ab950ec34c5bb426af4f4c4e070a14c75e1",
+      "proof_url": "https://afd-verbot.de/beweise/63912",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-70d4f8ff3f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00726.md",
+    "handakte": "63912",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "60930cfb8438dc4e547845a53225ee4b7b12ad5a3e8b74cb39d03523d0eac4d8",
+    "proof_block_sha256": "d31ab043e8267b8781d02ff58f6846484ccc595f00079c0738dd7212955a81c9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00726.md",
+  "proof_excerpt": "Handakte 63912 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Verharmlosung des Holocaust. Beweisstück „Im Frühjahr hat man eine Notlage ausgerufen, mit der man über Verordnungen alle Grundrechte außer Kraft setzen kann. Nach Aussage von Herrn Drosten gibt es aktuell Überlegungen, diese Notlage auf ewig zu verlängern. Spätestens wenn das geschieht, gibt es keinerlei Unterschied mehr zwischen einer epidemischen Notlage nationaler Tragweite und Hitlers Ermächtigungsgesetz von 1933.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63912.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63912 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Im Frühjahr hat man eine Notlage ausgerufen, mit der man über Verordnungen alle Grundrechte au�...“",
+    "url": "https://afd-verbot.de/beweise/63912",
+    "og:title": "AfD-Akten: Beweis #63912 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Im Frühjahr hat man eine Notlage ausgerufen, mit der man über Verordnungen alle Grundrechte au�...“"
+  },
+  "handakte_sha256": "d8eb194bfe2b94704215f175703b01fa091b27bf518e8a0f091ea6423df47b7e",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

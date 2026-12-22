@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-463e4e06f5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 166",
+    "finding_id": "FIND-463e4e06f5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81038",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03574-463e4e06f5",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 166",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03574.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-463e4e06f5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03574.md",
+    "handakte": "81038",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.03.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "25392df42cd4f8b6d686d44e2de398fb7fef6a1ab512930d10b7707bc752c541",
+    "proof_block_sha256": "c463eb2955c87dc923ac7fdc3393ec820fe45aad8eada9db1658042c62b064fd",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03574.md",
+  "proof_excerpt": "Handakte 81038 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.03.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Auch hierzulande leben Hunderttausende Migranten, die nicht zu unserer Kultur passen und den Sozialstaat massiv belasten. Die deutsche Identität ist durch die Masseneinwanderung massiv bedroht.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 166",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81038.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81038 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Auch hierzulande leben Hunderttausende Migranten, die nicht zu unserer Kultur passen und den Sozi...“",
+    "url": "https://afd-verbot.de/beweise/81038",
+    "og:title": "AfD-Akten: Beweis #81038 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Auch hierzulande leben Hunderttausende Migranten, die nicht zu unserer Kultur passen und den Sozi...“"
+  },
+  "handakte_sha256": "f60bd9c00509cfbbae779cf00ec6c99a84502e7eb220fa5a62722a155ff8b939",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 166,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 75,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0166.txt",
+      "image_path": null,
+      "text_sha256": "214fdb245fe7fe215372a4e8c7ba07ee9795701e6d9b054924313036c51f3cc1",
+      "image_sha256": "227924422ec561dabbfb50bafe2cb78d3842eb1f3ac7cfe20dd9cc7519951d5f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 165,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 74,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0165.txt",
+      "image_path": null,
+      "text_sha256": "9c9320761593a4fc0c1743b23da2bf909e133dbb57368053811bfceb344b3562",
+      "image_sha256": "f1a10a3bd49d2144710552f6d552a896475a5aa2109dc36817f8c97afe2cd919",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

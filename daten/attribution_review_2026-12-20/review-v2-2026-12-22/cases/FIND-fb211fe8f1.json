@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-fb211fe8f1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-fb211fe8f1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62275",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03412-fb211fe8f1",
+    "source_medium": "Website: in-gl",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03412.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03412.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "1ade12d33690c95e925fd2924b6a6475fccfc518aa74b8334a3855d88ede45c4",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=542",
+      "catalog_page": 542,
+      "catalog_row_sha256": "1bc4948001927e7855a973b4bb36e1984af6c9ecf311bfc5a9e18c32332b3648",
+      "catalog_quote_sha256": "1ade12d33690c95e925fd2924b6a6475fccfc518aa74b8334a3855d88ede45c4",
+      "proof_url": "https://afd-verbot.de/beweise/62275",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-fb211fe8f1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03412.md",
+    "handakte": "62275",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "b117018d3234d8a8ed59515c5ad4874926e3efacac642a8fcd14267b37b4336d",
+    "proof_block_sha256": "feac046ca6c61381c8278ea918bfdb73d3fd01c6482bb794db80d0b795cd7254",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03412.md",
+  "proof_excerpt": "Handakte 62275 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Was haben wir mit diesen Menschen gemeinsam, außer meinen deutschen Pass.“ Quelle: Website: in-gl Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62275.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62275 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Was haben wir mit diesen Menschen gemeinsam, außer meinen deutschen Pass.“",
+    "url": "https://afd-verbot.de/beweise/62275",
+    "og:title": "AfD-Akten: Beweis #62275 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Was haben wir mit diesen Menschen gemeinsam, außer meinen deutschen Pass.“"
+  },
+  "handakte_sha256": "0ef96d620d49acfcd353763ff7596904d78ebdd7aeb4201ba9fbfd9f814f4e57",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

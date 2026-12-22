@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-78aff9abca",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Holger Arppe",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-78aff9abca",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35789",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Da muss man einfach ausrasten und erstmal das ganze rotgrüne Geschmeiß aufs Schafott schicken. Und dann das Fallbeil hoch und runter, dass die Schwarte kracht!",
+    "originaltext_auszug": "Da muss man einfach ausrasten und erstmal das ganze rotgrüne Geschmeiß aufs Schafott schicken. Und dann das Fallbeil hoch und runter, dass die Schwarte kracht!",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00688-78aff9abca",
+    "source_medium": "Artikel in: taz",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00688.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-78aff9abca",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00688.md",
+    "handakte": "35789",
+    "recovered_actor_label": "Holger Arppe",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.08.2015",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "cbc4e1d1a814403372f970ce9ef4589153e04feb60079862aa6db2a47053e1ac",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00688.md",
+  "proof_excerpt": "Handakte 35789 In der Sache gegen Holger Arppe wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.08.2015 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Verstoß gegen Grund- und Menschenrechte, Verachtung von Andersdenkenden, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück „Da muss man einfach ausrasten und erstmal das ganze rotgrüne Geschmeiß aufs Schafott schicken. Und dann das Fallbeil hoch und runter, dass die Schwarte kracht!” Quelle: Artikel in: taz Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35789.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35789 | Holger Arppe",
+    "description": "Holger Arppe sagte: „Da muss man einfach ausrasten und erstmal das ganze rotgrüne Geschmeiß aufs Schafott schicken. ...“",
+    "url": "https://afd-verbot.de/beweise/35789",
+    "og:title": "AfD-Akten: Beweis #35789 | Holger Arppe",
+    "og:description": "Holger Arppe sagte: „Da muss man einfach ausrasten und erstmal das ganze rotgrüne Geschmeiß aufs Schafott schicken. ...“"
+  },
+  "handakte_sha256": "e4ff1a6ea2cfd6226fc99c50406672f95fc1db385fc1d09c6839d782cb0770e5",
+  "profiles": [
+    {
+      "slug": "holger-arppe",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Holger Arppe",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Holger Arppe belegen.",
+        "url": "https://afd-verbot.de/personen/holger-arppe",
+        "og:title": "AfD-Verbot: Beweise gegen Holger Arppe",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Holger Arppe belegen."
+      },
+      "fields": {
+        "Name": "Holger Arppe",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Mecklenburg-Vorpommern)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7a3b6516ead64c1b89aee0806a9aacbe976f22b0620135ac49ca51c27f4bafc2",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

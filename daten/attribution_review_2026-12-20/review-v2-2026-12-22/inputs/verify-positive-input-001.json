@@ -1,0 +1,692 @@
+[
+  {
+    "finding_id": "FIND-046eb74963",
+    "candidate": {
+      "finding_id": "FIND-046eb74963",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-046eb74963.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0560.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0560.jpg"
+      ],
+      "evidence_quote": "Dennis Hohloch (MdL BB) aeusserte auf dem Landesparteitag der AfD Brandenburg am 6. April 2024:",
+      "missing_elements": [],
+      "rationale": "S. 560 (OCR + hash-verifiziertes Bild): Einleitungssatz nennt Akteur, Rolle (MdL BB) und AfD-Veranstaltungskontext (Landesparteitag der AfD Brandenburg) mit Datum 6. April 2024; Zitat zugeordnet, FN 1543 bestaetigt \"Rede auf dem Parteitag der AfD Brandenburg am 06.04.2024\". Alle fuenf Elemente auf derselben Seite belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt. Im OCR verstuemmeltes Fliesstextdatum am Bild und in FN 1543 verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dennis Hohloch",
+        "role_at_event": "MdL BB; Rede auf dem Landesparteitag der AfD Brandenburg",
+        "action": "Rede/Aeusserung auf dem Landesparteitag der AfD Brandenburg, Zitat zugeordnet (FN 1543)",
+        "event_date": "2024-04-06",
+        "pinpoint": "Druckseite 560, PDF-S. 61 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-003472a1a1",
+    "candidate": {
+      "finding_id": "FIND-003472a1a1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-003472a1a1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0615.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0615.jpg"
+      ],
+      "evidence_quote": "Sven Tritschler, stellvertretender Vorsitzender der AfD-Fraktion im Landtag Nordrhein-Westfalen und stellvertretender Landessprecher des AfD-Landesverbands Nordrhein-Westfalen, verbreitete am 13. November 2021 auf seiner Facebook-Seite eine Fotomontage",
+      "missing_elements": [],
+      "rationale": "S. 615 (OCR + hash-verifiziertes Bild): Einleitung nennt Akteur mit expliziten AfD-Rollen (AfD-Fraktion Landtag NRW, AfD-Landesverband NRW) und Datum 13. November 2021; Zitat zugeordnet, FN 1696 bestaetigt 13.11.2021. Alle fuenf Elemente auf derselben Seite. Das abweichende Dossier-Rohdatum 11/12/21 ist als unverifiziert gekennzeichnet und wird durch die Evidenz normalisiert.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt. OCR-Name verstuemmelt (\"hler,\"), am Bild verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Sven Tritschler",
+        "role_at_event": "stellvertretender Vorsitzender der AfD-Fraktion im Landtag Nordrhein-Westfalen; stellvertretender Landessprecher des AfD-Landesverbands Nordrhein-Westfalen",
+        "action": "Facebook-Fotomontage mit Kommentar, Zitat zugeordnet (FN 1696)",
+        "event_date": "2021-11-13",
+        "pinpoint": "Druckseite 615, PDF-S. 16 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4d5443939e",
+    "candidate": {
+      "finding_id": "FIND-4d5443939e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4d5443939e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0613.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0613.jpg"
+      ],
+      "evidence_quote": "Der damalige nordrhein-westfaelische AfD-Bundestagsabgeordnete Harald Weyel, von 2022 bis 2024 stellvertretender Bundesschatzmeister der AfD, setzte in zwei Tweets vom 6. Dezember 2021 die COVID-19-Massnahmen mit der Politik im Nationalsozialismus gleich:",
+      "missing_elements": [],
+      "rationale": "S. 613 (OCR + hash-verifiziertes Bild): Weyel mit expliziter AfD-Rolle (\"damaliger ... AfD-Bundestagsabgeordneter\"), zwei Tweets vom 6. Dezember 2021; der Befund betrifft den zweiten Tweet (\"Ich sag doch: Das 'Reich der III. Impfung' ...\"), FN 1686: \"Weyel, Harald: Tweet vom 06.12.2021\". Alle fuenf Elemente auf derselben Seite belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Harald Weyel",
+        "role_at_event": "damaliger nordrhein-westfaelischer AfD-Bundestagsabgeordneter",
+        "action": "zweiter Tweet, Zitat zugeordnet (FN 1686)",
+        "event_date": "2021-12-06",
+        "pinpoint": "Druckseite 613, PDF-S. 14 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-32b1d058c8",
+    "candidate": {
+      "finding_id": "FIND-32b1d058c8",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-32b1d058c8.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0613.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0613.jpg"
+      ],
+      "evidence_quote": "Der damalige nordrhein-westfaelische AfD-Bundestagsabgeordnete Harald Weyel, von 2022 bis 2024 stellvertretender Bundesschatzmeister der AfD, setzte in zwei Tweets vom 6. Dezember 2021 die COVID-19-Massnahmen mit der Politik im Nationalsozialismus gleich:",
+      "missing_elements": [],
+      "rationale": "S. 613 (OCR + hash-verifiziertes Bild): Weyel mit expliziter AfD-Rolle, zwei Tweets vom 6. Dezember 2021; der Befund betrifft den ersten Tweet (\"Die 30er Jahre des 20. Jh. ...\"), FN 1685: \"Weyel, Harald: Tweet vom 06.12.2021\". Alle fuenf Elemente auf derselben Seite belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Harald Weyel",
+        "role_at_event": "damaliger nordrhein-westfaelischer AfD-Bundestagsabgeordneter",
+        "action": "erster Tweet, Zitat zugeordnet (FN 1685)",
+        "event_date": "2021-12-06",
+        "pinpoint": "Druckseite 613, PDF-S. 14 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9936981ca2",
+    "candidate": {
+      "finding_id": "FIND-9936981ca2",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9936981ca2.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0620.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0620.jpg"
+      ],
+      "evidence_quote": "Auch Wolfgang von Eyb, AfD-Stadtrat in Wuerzburg (BY), sprach sich in einer Telegramgruppe im Zusammenhang mit der Debatte um die Einfuehrung einer Impfpflicht fuer eine Eroeffnung des \"Nuernberger Prozess[es] 2.0\" aus:",
+      "missing_elements": [],
+      "rationale": "S. 620: Der OCR-Textlayer der Seite ist spaltenverstuemmelt (Zitatmatch daher fehlgeschlagen); das hash-verifizierte Seitenbild ist voll lesbar und belegt Akteur mit expliziter AfD-Rolle (\"AfD-Stadtrat in Wuerzburg (BY)\"), Handlung und Zitat; Datum 07.04.2022 aus FN 1715 (\"Screenshot Tweet vom 07.04.2022\") auf derselben Seite. Alle fuenf Elemente belegt.",
+      "review_method": "Falldatei cases3 gelesen; OCR-Textlayer der Seite verstuemmelt, daher Verifikation am hash-verifizierten Seitenbild (SHA-256 abgeglichen); Positiv-Gate am Bild geprueft, keine Werte geraten.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Wolfgang von Eyb",
+        "role_at_event": "AfD-Stadtrat in Wuerzburg (BY)",
+        "action": "Aeusserung in einer Telegramgruppe, Zitat zugeordnet (FN 1715)",
+        "event_date": "2022-04-07 (FN 1715)",
+        "pinpoint": "Druckseite 620, PDF-S. 21 (Geheimgutachten_Teil B_pages_101_to_200.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e8b2cd51a7",
+    "candidate": {
+      "finding_id": "FIND-e8b2cd51a7",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e8b2cd51a7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0496.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0496.jpg"
+      ],
+      "evidence_quote": "Der damalige AfD-Bundestagsabgeordnete Anton Friesen (TH) agitierte in Tweets vom Juni 2021 gegen George Soros und stellte diesen als \"Globalisten\" dar. So schrieb Friesen am 7. Juni 2021:",
+      "missing_elements": [],
+      "rationale": "S. 496 (OCR + hash-verifiziertes Bild): Einleitung nennt Akteur mit expliziter AfD-Rolle (\"damaliger AfD-Bundestagsabgeordneter (TH)\") und Datum 7. Juni 2021; Soros-Zitat zugeordnet, FN 1398 bestaetigt \"Friesen, Anton: Tweet vom 07.06.2021\". Alle fuenf Elemente auf derselben Seite belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Anton Friesen",
+        "role_at_event": "damaliger AfD-Bundestagsabgeordneter (TH)",
+        "action": "Tweet, Zitat zugeordnet (FN 1398)",
+        "event_date": "2021-06-07",
+        "pinpoint": "Druckseite 496, PDF-S. 5 (Geheimgutachten_Teil A_pages_501_to_508.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-31b192f67a",
+    "candidate": {
+      "finding_id": "FIND-31b192f67a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-31b192f67a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0496.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0496.jpg"
+      ],
+      "evidence_quote": "Am 10. Juni 2021 schrieb er zudem: \"#Bundesregierung soll die nationalen Interessen Deutschlands vertreten, anstatt #Globalisten wie #Soros mit deutschem Steuergeld zu foerdern!\"",
+      "missing_elements": [],
+      "rationale": "S. 496 (OCR + hash-verifiziertes Bild): \"Am 10. Juni 2021 schrieb er zudem\" bezieht sich auf Anton Friesen aus dem Einleitungssatz derselben Seite (\"Der damalige AfD-Bundestagsabgeordnete Anton Friesen (TH)\"); Zitat zugeordnet, FN 1399: \"Friesen, Anton: Tweet vom 10.06.2021\". Alle fuenf Elemente auf derselben Seite belegt.",
+      "review_method": "Falldatei cases3 gelesen; primary_evidence (BfV-OCR-Text + Seitenbild, SHA-256 gegen Falldatei abgeglichen) auf Positiv-Gate geprueft (Akteur, AfD-Rolle zum Ereigniszeitpunkt, Handlung/Zitat, Datum, Pinpoint im selben eigenen Evidenzkontext); Kettenelemente am Seitenbild verifiziert, keine OCR-Luecken ergaenzt. OCR-Datum verstuemmelt (\"12021\"), am Bild verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Anton Friesen",
+        "role_at_event": "damaliger AfD-Bundestagsabgeordneter (TH)",
+        "action": "zweiter Tweet, Zitat zugeordnet (FN 1399)",
+        "event_date": "2021-06-10",
+        "pinpoint": "Druckseite 496, PDF-S. 5 (Geheimgutachten_Teil A_pages_501_to_508.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-132c712700",
+    "candidate": {
+      "finding_id": "FIND-132c712700",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-132c712700.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0290.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0290.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0291.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0291.jpg"
+      ],
+      "evidence_quote": "Der baden-württembergische Co-Landessprecher Emil Sänze (MdL BW) schrieb am 19. September 2024 auf Facebook:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence (BfV-Gutachten, footer_verified, Bild voll lesbar): S. 290 'Der baden-württembergische Co-Landessprecher Emil Sänze (MdL BW) schrieb am 19. September 2024 auf Facebook', Zitat 'Der Deutsche wird aus dem öffentlichen Raum gestochen!', Fn. 874 (S. 291): 'Sänze, Emil: Facebook-Eintrag vom 19.09.2024, abgerufen am 03.04.2025'. Alle fünf Elemente im selben eigenen Evidenzkontext, Dossier-Datum deckungsgleich. Direkt über AfD-Funktion (Co-Landessprecher BW, MdL BW).",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence-OCR-Texte per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert; Seitenbilder page-0290.jpg/page-0291.jpg bildlich gelesen (OCR-Text links abgeschnitten, Bild voll lesbar), Fußzeile Fn. 874 gegengeprueft; 5-Elemente-Positiv-Gate und Codebook angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Emil Sänze",
+        "role_at_event": "AfD-Co-Landessprecher Baden-Württemberg, MdL BW (Gutachten S. 290)",
+        "action": "Facebook-Eintrag mit Zitat 'Der Deutsche wird aus dem öffentlichen Raum gestochen!' u. a. (Fn. 874)",
+        "event_date": "19.09.2024",
+        "pinpoint": "BfV-Gutachten Drucksache S. 290 f. (Fn. 874 auf S. 291); Geheimgutachten_Teil A_pages_201_to_300.pdf, PDF-S. 99-100",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-002.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e2afb88952",
+    "candidate": {
+      "finding_id": "FIND-e2afb88952",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e2afb88952.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "In der ursprünglichen Fassung des Beitrages verwendete Weber die nationalsozialistische Arier-Definition und die Kampfparole der NPD „Deutschland den Deutschen“:\n\n\n590\n„Wir ‚Biodeutsche‘ mit zwei deutschen Eltern und vie",
+      "missing_elements": [],
+      "rationale": "Amtlicher VG-Koeln-Volltext 13 K 326/21 enthaelt im selben Kontext (Rn. 587-591) die volle Kette: benannter Akteur Prof. Dr. Ralph Weber, Rolle als fuehrender Repräsentant des Flügels in Mecklenburg-Vorpommern (Flügel = Teilorganisation der AfD, Rn. 928), Handlung (Facebook-Beitrag in urspruenglicher Fassung) mit Zitatzuordnung, Datum 24.04.2017 und Pinpoint Gutachten I, S. 137. Dossier deckungsgleich.",
+      "review_method": "Fallakte gelesen; primary_evidence official_vg_koeln_full_text (VG Koeln 13 K 326/21, NRW-Justiz-Volltext mit HTML-/Text-Hashes). Gelieferter context (Rn. 587-591) gegen /tmp/afd-review/vg-koeln-13-K-326-21.txt verifiziert: alle fuenf Kettenelemente stehen im selben Evidenzkontext; Dossier-Datum 24.04.2017 und Pinpoint Gutachten I, S. 137 deckungsgleich, kein Widerspruch.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Prof. Dr. Ralph Weber",
+        "role_at_event": "fuehrender Repräsentant des Flügels in Mecklenburg-Vorpommern (Flügel: Teilorganisation der AfD)",
+        "action": "Facebook-Beitrag in urspruenglicher Fassung mit NS-Arier-Definition und NPD-Kampfparole \"Deutschland den Deutschen\"",
+        "event_date": "2017-04-24",
+        "pinpoint": "VG Koeln 13 K 326/21, Urt. v. 08.03.2022, Rn. 589 f. (Gutachten I, S. 137, 24. April 2017)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-003.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-cbb0fc2182",
+    "candidate": {
+      "finding_id": "FIND-cbb0fc2182",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cbb0fc2182.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0682.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0682.jpg"
+      ],
+      "evidence_quote": "Am 10. und 11. September 2024 führte Fabian Küble (zum damaligen Zeitpunkt Beisitzer im JA-Bundesvorstand, stellvertretender Vorsitzender der JA Sachsen und Listenkandidat zur sächsischen Landtagswahl) auf X unter seinem Pseudonym Fabian Keubel eine Diskussion",
+      "missing_elements": [],
+      "rationale": "BfV-Gutachten April 2025, Druckseite 682 (PDF-S. 83, Fußzeile verifiziert) belegt im selben Kontext: Akteur Fabian Küble (Pseudonym Fabian Keubel), Rolle zum Ereigniszeitpunkt (Beisitzer im JA-Bundesvorstand, stellv. Vorsitzender der JA Sachsen), Handlung (X-Diskussion) mit Zitatzuordnung \"Schuldkult-Boomer\" (Fn. 1869 f.: Tweet vom 10.09.2024), Datum 10./11.09.2024 und Pinpoint S. 682. Dossier (9/10/24, S. 682) deckungsgleich.",
+      "review_method": "Fallakte gelesen; primary_evidence bfv_original_pdf_direct_ocr (Druckseite plus PDF-Seite, Mapping-Regel, Text-/Bild-Hashes, footer_verified=true). OCR-Text und fusszeilenverifiziertes Seitenbild aus /tmp/afd-review/cited-ocr-v2/ gelesen und gegengeprueft; alle fuenf Kettenelemente im selben Evidenzkontext voll lesbar, Dossier-Angaben (Datum, Seite, Zitat) deckungsgleich.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Fabian Küble (Pseudonym: Fabian Keubel)",
+        "role_at_event": "Beisitzer im JA-Bundesvorstand, stellvertretender Vorsitzender der JA Sachsen (zum Ereigniszeitpunkt)",
+        "action": "X-Diskussion über den Nationalsozialismus; Zitat \"Das mag vielleicht für Schuldkult-Boomer gelten …\"",
+        "event_date": "2024-09-10",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 682, PDF-Seite 83 (Geheimgutachten Teil B), Fußzeile verifiziert, Fn. 1869 f.",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-003.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-de8fed1f09",
+    "candidate": {
+      "finding_id": "FIND-de8fed1f09",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-de8fed1f09.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0682.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0682.jpg"
+      ],
+      "evidence_quote": "In einem weiteren Beitrag schrieb Küble: „Die deutsche Geschichte der ersten Hälfte des 20. Jahrhunderts mag ja ganz interessant sein, aber ich hab nichts davon erlebt, nichts davon tangiert mich.",
+      "missing_elements": [],
+      "rationale": "BfV-Gutachten April 2025, Druckseite 682 (PDF-S. 83, Fußzeile verifiziert) belegt im selben Kontext: Akteur Fabian Küble, JA-Rollen zum Ereigniszeitpunkt, Handlung (\"In einem weiteren Beitrag schrieb Küble\") mit Zitatzuordnung; Fn. 1871 datiert den Tweet auf den 11.09.2024. Seitenbild voll lesbar (OCR clippt am linken Rand einzelne Anfangsbuchstaben); Dossier (9/11/24, S. 682) deckungsgleich.",
+      "review_method": "Fallakte gelesen; primary_evidence bfv_original_pdf_direct_ocr (Druckseite plus PDF-Seite, Mapping-Regel, Text-/Bild-Hashes, footer_verified=true). OCR-Text und fusszeilenverifiziertes Seitenbild aus /tmp/afd-review/cited-ocr-v2/ gelesen und gegengeprueft; alle fuenf Kettenelemente im selben Evidenzkontext voll lesbar, Dossier-Angaben (Datum, Seite, Zitat) deckungsgleich.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Fabian Küble (Pseudonym: Fabian Keubel)",
+        "role_at_event": "Beisitzer im JA-Bundesvorstand, stellvertretender Vorsitzender der JA Sachsen (zum Ereigniszeitpunkt)",
+        "action": "Weiterer X-Beitrag; Zitat \"Die deutsche Geschichte der ersten Hälfte des 20. Jahrhunderts … nichts davon tangiert mich.\"",
+        "event_date": "2024-09-11",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseite 682, PDF-Seite 83 (Geheimgutachten Teil B), Fußzeile verifiziert, Fn. 1871",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-003.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-379db0c54b",
+    "candidate": {
+      "finding_id": "FIND-379db0c54b",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-379db0c54b.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0135.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0135.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0136.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0136.jpg"
+      ],
+      "evidence_quote": "Erhard Brucker (zum damaligen Zeitpunkt Beisitzer im bayerischen AfD-Landesvorstand und seit 2025 MdB, BY) äußerte sich am 30. Juli 2022 auf Facebook wie folgt:",
+      "missing_elements": [],
+      "rationale": "BfV-Gutachten April 2025, Druckseiten 135 f. (PDF-S. 44 f., Fußzeilen verifiziert) belegen im selben Kontext: Akteur Erhard Brucker, Rolle zum Ereigniszeitpunkt (Beisitzer im bayerischen AfD-Landesvorstand), Handlung (Facebook-Eintrag) mit Zitatzuordnung über den Seitenumbruch 135/136, Datum 30.07.2022 (Text und Fn. 450) und Pinpoint S. 135 f. Seitenbilder voll lesbar (OCR clippt links); Dossier (30.07.2022, S. 135 f.) deckungsgleich.",
+      "review_method": "Fallakte gelesen; primary_evidence bfv_original_pdf_direct_ocr (Druckseite plus PDF-Seite, Mapping-Regel, Text-/Bild-Hashes, footer_verified=true). OCR-Text und fusszeilenverifiziertes Seitenbild aus /tmp/afd-review/cited-ocr-v2/ gelesen und gegengeprueft; alle fuenf Kettenelemente im selben Evidenzkontext voll lesbar, Dossier-Angaben (Datum, Seite, Zitat) deckungsgleich.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Erhard Brucker",
+        "role_at_event": "Beisitzer im bayerischen AfD-Landesvorstand (zum Ereigniszeitpunkt; seit 2025 MdB)",
+        "action": "Facebook-Eintrag; Zitat \"Es ist die vollkommen irre Vaterlandsverfassung der … Sozialisten …\" (Fortsetzung S. 136: \"Flutung Europas mit Musels …\")",
+        "event_date": "2022-07-30",
+        "pinpoint": "BfV-Gutachten April 2025, Druckseiten 135 f., PDF-Seiten 44 f. (Geheimgutachten Teil A), Fußzeilen verifiziert, Fn. 450",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-003.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3f32a632d1",
+    "candidate": {
+      "finding_id": "FIND-3f32a632d1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3f32a632d1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0069.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0069.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/geheimgutachten/Geheimgutachten_Teil A_pages_1_to_100.pdf",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-00108.md"
+      ],
+      "evidence_quote": "Dieser hatte sich am 18. Mai 2024 in einem Interview mit der italienischen Zeitung La Repubblica relativierend zur Bewertung von „SS-Leuten“ („Ich werde nie sagen, dass jeder, der eine SS-Uniform trug, automatisch ein Verbrecher war.“) geäußert.",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence (Drucks. 69 = PDF-S. 78, footer-verifiziert) enthält die volle Kette im selben Kontext: Maximilian Krah, damals AfD-Spitzenkandidat zur EP-Wahl 2024 und MdEP (SN); Zitat im La-Repubblica-Interview vom 18.05.2024 wörtlich identisch mit dem Finding-Zitat. Pinpoint per Footer „69“ und SHA256-Abgleich mit PDF-S. 78 des Quell-PDFs verifiziert. Dossier-Datum 22.05.2024 = fußnotiertes Wortlaut-Transkript (Junge Freiheit) im selben Kontext. Direkt über belegte AfD-Funktion.",
+      "review_method": "Case-Datei feldweise gelesen; primary_evidence (1 Eintrag, bfv_original_pdf_direct_ocr) geprüft: text_sha256/image_sha256 identisch mit cited-ocr-v2/page-0069.txt/.jpg; OCR-Text linksseitig abgeschnitten, Wortlaut am hash-verifizierten Seitenbild abgelesen (Footer „69“ + VS-Vermerk sichtgeprüft); pdftoppm-Render von PDF-S. 78 des Quell-PDFs liefert identischen SHA256 (Pinpoint ende-zu-ende bestätigt); Zitatabgleich mit proof_excerpt deckungsgleich; alle 5 Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": "AfD-Spitzenkandidat für die EP-Wahl 2024; zum damaligen Zeitpunkt MdEP (SN)",
+        "action": "Relativierende Äußerung zur Bewertung von „SS-Leuten“ im La-Repubblica-Interview: „Ich werde nie sagen, dass jeder, der eine SS-Uniform trug, automatisch ein Verbrecher war.“",
+        "event_date": "18.05.2024",
+        "pinpoint": "BfV-Geheimgutachten Teil A, Druckseite 69 = PDF-Seite 78 (footer-verifiziert, Hash-Abgleich mit Quell-PDF bestanden)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-004.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ce4e60746f",
+    "candidate": {
+      "finding_id": "FIND-ce4e60746f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ce4e60746f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0427.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0427.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0428.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0428.jpg"
+      ],
+      "evidence_quote": "Darin schrieben Hans-Christoph Berndt (Fraktionsvorsitzender BB), Björn Höcke (Fraktionsvorsitzender TH), Oliver Kirchner (Fraktionsvorsitzender ST), Nikolaus Kramer (Fraktionsvorsitzender MV) und Jörg Urban (Fraktionsvorsitzender SN):",
+      "missing_elements": [],
+      "rationale": "Volle Kette in eigener Evidenz (S. 427-428/PDF 36-37): Höcke namentlich als Mitverfasser der „Stellungnahme der Fraktionsvorsitzenden Ost“ mit Rolle „Fraktionsvorsitzender TH“; Zitat wortgleich; Datum 15.01.2024 über Fn 1246 (Tweet); Pinpoint fußzeilenverifiziert.",
+      "review_method": "OCR-Texte und Seitenbilder S. 427-428 (Hashes verifiziert) gelesen; Zitatabgleich mit proof_excerpt; Fn 1246 („Höcke, Björn: Tweet vom 15.01.2024“) datiert die Stellungnahme; Footer 427/428 geprueft; alle fuenf Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Björn Höcke",
+        "role_at_event": "Fraktionsvorsitzender TH",
+        "action": "Mitverfasser der ‚Stellungnahme der Fraktionsvorsitzenden Ost zur #REMIGRATION‘, veroeffentlicht via eigenem Tweet",
+        "event_date": "15.01.2024",
+        "pinpoint": "Druckseiten 427-428, PDF-S. 36-37 (Fn 1246)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b3dac5ea73",
+    "candidate": {
+      "finding_id": "FIND-b3dac5ea73",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b3dac5ea73.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0266.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0266.jpg"
+      ],
+      "evidence_quote": "thematisierte auch Birgit Bessin (zum damaligen Zeitpunkt MdL, seit 2025 MdB, BB) in einem Facebook-Beitrag:",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 266/PDF 75: Bessin namentlich mit Rolle zum Ereigniszeitpunkt („zum damaligen Zeitpunkt MdL, seit 2025 MdB, BB“); Facebook-Beitrag mit wortgleichem Zitat; Datum 15.12.2023 über Fn 814; Pinpoint fußzeilenverifiziert.",
+      "review_method": "OCR-Text und Seitenbild S. 266 (Hashes verifiziert) gelesen; Zitatabgleich mit proof_excerpt; Fn 814 („Bessin, Birgit: Facebook-Eintrag vom 15.12.2023“) geprueft; Footer 266 geprueft; alle fuenf Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Birgit Bessin",
+        "role_at_event": "MdL (BB) zum damaligen Zeitpunkt",
+        "action": "Facebook-Beitrag mit Zitat ‚Nein zu #Kinderehen, (Gruppen)#Vergewaltigungen …‘",
+        "event_date": "15.12.2023",
+        "pinpoint": "Druckseite 266, PDF-S. 75 (Fn 814)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2357d4eb8f",
+    "candidate": {
+      "finding_id": "FIND-2357d4eb8f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2357d4eb8f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0411.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0411.jpg"
+      ],
+      "evidence_quote": "Am 9. April 2024 veröffentlichte Bernhard Zimniok (zum damaligen Zeitpunkt MdEP, BY) auf X (ehemals Twitter) einen Beitrag",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 411/PDF 20: Zimniok namentlich mit Rolle zum Ereigniszeitpunkt („zum damaligen Zeitpunkt MdEP, BY“); X-Beitrag mit wortgleichem Zitat (endet „#AfD wählen – oder untergehen“); Datum 09.04.2024 über Fn 1192; Pinpoint fußzeilenverifiziert.",
+      "review_method": "OCR-Text und Seitenbild S. 411 (Hashes verifiziert) gelesen; Zitatabgleich mit proof_excerpt; Fn 1192 („Zimniok, Bernhard: Tweet vom 09.04.2024“) geprueft; Footer 411 geprueft; alle fuenf Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Bernhard Zimniok",
+        "role_at_event": "MdEP (BY) zum damaligen Zeitpunkt",
+        "action": "X-Beitrag (Tweet) mit Forderung ‚millionenfach abschieben‘",
+        "event_date": "09.04.2024",
+        "pinpoint": "Druckseite 411, PDF-S. 20 (Fn 1192)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-aceab1ccf6",
+    "candidate": {
+      "finding_id": "FIND-aceab1ccf6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-aceab1ccf6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0454.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0454.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0455.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0455.jpg"
+      ],
+      "evidence_quote": "In einem Interview mit AUF1 vom 27. Juni 2024 kommentierte Weidel des Weiteren mit folgendem Wortlaut das neue Staatsbürgerschaftsrecht:",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 454-455/PDF 63-64: Weidel namentlich, AUF1-Interview vom 27.06.2024 mit wortgleichem Zitat (Fn 1294); die Rolle „Co-Bundessprecherin der AfD“ steht in derselben Evidenzpassage (S. 455); Pinpoint fußzeilenverifiziert.",
+      "review_method": "OCR-Texte und Seitenbilder S. 454-455 (Hashes verifiziert) gelesen; Zitatabgleich mit proof_excerpt; Fn 1294 („Weidel, Alice: AUF1-Interview vom 27.06.2024“) und Rollennennung auf S. 455 geprueft; Footer 454/455 geprueft; alle fuenf Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Alice Weidel",
+        "role_at_event": "Co-Bundessprecherin der AfD",
+        "action": "AUF1-Interview mit Zitat zum neuen Staatsbürgerschaftsrecht",
+        "event_date": "27.06.2024",
+        "pinpoint": "Druckseiten 454-455, PDF-S. 63-64 (Fn 1294)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-876ce9d11c",
+    "candidate": {
+      "finding_id": "FIND-876ce9d11c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-876ce9d11c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0412.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0412.jpg"
+      ],
+      "evidence_quote": "In einem Facebook-Beitrag vom 24. Oktober 2023 forderte Alice Weidel (Co-Bundesvorsitzende und MdB, BW) die Remigration:",
+      "missing_elements": [],
+      "rationale": "Volle Kette auf S. 412/PDF 21: Weidel im Ereignissatz mit Rolle („Co-Bundesvorsitzende und MdB, BW“); Facebook-Beitrag mit wortgleichem Zitat; Datum 24.10.2023 über Fn 1194; Pinpoint fußzeilenverifiziert.",
+      "review_method": "OCR-Text und Seitenbild S. 412 (Hashes verifiziert) gelesen; Zitatabgleich mit proof_excerpt; Fn 1194 („Weidel, Alice: Facebook-Eintrag vom 24.10.2023“) geprueft; Footer 412 geprueft; alle fuenf Gate-Elemente im selben Evidenzkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Alice Weidel",
+        "role_at_event": "Co-Bundesvorsitzende und MdB (BW)",
+        "action": "Facebook-Beitrag mit Remigrations-Forderung",
+        "event_date": "24.10.2023",
+        "pinpoint": "Druckseite 412, PDF-S. 21 (Fn 1194)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-005.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-5ce3435623",
+    "candidate": {
+      "finding_id": "FIND-5ce3435623",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-5ce3435623.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0267.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0267.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0268.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0268.jpg"
+      ],
+      "evidence_quote": "Der Bundesschatzmeister Carsten Hütter (MdL SN) mahnte im Oktober 2022 auf Facebook, der „Traum von den goldenen Fachkräften“ habe sich „längst aufgelöst in einer Spur aus Blut und Tränen“.",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 267 f. (Hashes geprueft, Bilder voll lesbar): Akteur Hütter, Rolle Bundesschatzmeister/MdL SN (S. 268: „Hütter und die AfD Passau“), Handlung Facebook-Eintrag mit wortgleichem Zitat über den Seitenumbruch 267/268, Datum 19.10.2022 (Fn 820) = Dossier-Datum, Pinpoint belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext; Dossier-Akteur deckungsgleich.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Carsten Hütter",
+        "role_at_event": "Bundesschatzmeister und MdL (SN); S. 268: „Hütter und die AfD Passau“ (AfD-Kontext des Gutachtens)",
+        "action": "Facebook-Eintrag mit dem Zitat „Lieber täglich 500 Abschiebungen als täglich 50 Messerattacken! …“ (Fn 820)",
+        "event_date": "19.10.2022 (Fn 820; Text „im Oktober 2022“)",
+        "pinpoint": "Drucks. 267 f., PDF-S. 76 f. (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b588502fce",
+    "candidate": {
+      "finding_id": "FIND-b588502fce",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b588502fce.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0912.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0912.jpg"
+      ],
+      "evidence_quote": "Der nordrhein-westfälische Landtagsabgeordnete Christian Blex agitierte in seiner Rede auf einer Wahlkampfveranstaltung in Lippstadt (NW) am 15. Februar 2025 beispielsweise gegen „Messerzuwanderung“",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 912 (Hashes geprueft, Bild voll lesbar): Akteur Blex, Rolle Landtagsabgeordneter (NW) im AfD-Kontext des Gutachtens, Handlung Wahlkampfrede Lippstadt mit wortgleichem Zitat, Datum 15.02.2025 (Text + Fn 2914) = Dossier-Datum 2/15/25, Pinpoint gegen Original-PDF gerendert verifiziert (Fußzeile 912 an PDF-S. 13). Alle fuenf Elemente im selben Kontext; Dossier-Akteur deckungsgleich.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christian Blex",
+        "role_at_event": "nordrhein-westfälischer Landtagsabgeordneter (AfD-Kontext des BfV-Gutachtens)",
+        "action": "Rede auf Wahlkampfveranstaltung in Lippstadt (NW) mit dem Zitat „Sie haben afrikanische, arabische Armutszuwanderung, komplett kulturfremd — Messerzuwanderung — in unser Land gelassen.“ (Fn 2914)",
+        "event_date": "15.02.2025 (Text + Fn 2914; Dossier 2/15/25)",
+        "pinpoint": "Drucks. 912, PDF-S. 13 (Geheimgutachten_Teil B_pages_401_to_500.pdf; Fußzeile 912 an PDF-S. 13 verifiziert)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-6bb4a1d35f",
+    "candidate": {
+      "finding_id": "FIND-6bb4a1d35f",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-6bb4a1d35f.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0199.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0199.jpg"
+      ],
+      "evidence_quote": "Die kurze Zeit später in den AfD-Bundesvorstand gewählte Bundestagsabgeordnete Christina Baum (BW/ST) beschrieb in einem Facebook-Beitrag vom 20. Mai 2022 den „Bevölkerungsaustausch“ als wahrgewordene Verschwörungstheorie",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 199 (Hashes geprueft, Bild voll lesbar): Akteurin Baum, Rolle Bundestagsabgeordnete (BW/ST) mit explizitem AfD-Bezug („in den AfD-Bundesvorstand gewählt“), Handlung Facebook-Beitrag mit wortgleichem Zitat (inkl. „400.000“), Datum 20.05.2022 (Text + Fn 624) = Dossier-Datum, Pinpoint belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext; Dossier-Akteur deckungsgleich.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Bundestagsabgeordnete (BW/ST); „kurze Zeit später in den AfD-Bundesvorstand gewählt“",
+        "action": "Facebook-Beitrag mit dem Zitat zum „Bevölkerungsaustausch“ als wahrgewordener Verschwörungstheorie (Fn 624)",
+        "event_date": "20.05.2022 (Text + Fn 624)",
+        "pinpoint": "Drucks. 199, PDF-S. 8 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ded341cd91",
+    "candidate": {
+      "finding_id": "FIND-ded341cd91",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ded341cd91.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0239.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0239.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0240.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0240.jpg"
+      ],
+      "evidence_quote": "In besonders deutlicher Weise äußerte Christina Baum sich auch, als sie in einem Beitrag vom Juli 2022 die von ihr in der Vergangenheit bereits mehrfach ausgegebene Warnung vor einem „schleichenden Genozid am deutschen Volk durch die Einwanderungspolitik der Grünen“ erneut bekräftigte",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 239 f. (Hashes geprueft, Bilder voll lesbar): Akteurin Baum, Rolle „Beisitzerin im AfD-Bundesvorstand und Bundestagsabgeordnete“ (S. 239) bzw. „das damalige Bundesvorstandsmitglied Baum“ (S. 240), Handlung Beitrag Juli 2022 mit wortgleichem Zitat über den Seitenumbruch, Datum 18.07.2022 (Fn 751, S. 240) = Dossier-Datum, Pinpoint belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Beisitzerin im AfD-Bundesvorstand und Bundestagsabgeordnete (S. 239); „das damalige Bundesvorstandsmitglied Baum“ (S. 240)",
+        "action": "Facebook-Beitrag Juli 2022 mit der Warnung vor einem „schleichenden Genozid am deutschen Volk“ (Zitat über Seitenumbruch 239/240, Fn 751)",
+        "event_date": "18.07.2022 (Fn 751, S. 240; Text „Beitrag vom Juli 2022“)",
+        "pinpoint": "Drucks. 239 f., PDF-S. 48 f. (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-d43883590d",
+    "candidate": {
+      "finding_id": "FIND-d43883590d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-d43883590d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0251.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0251.jpg"
+      ],
+      "evidence_quote": "Der AfD-Kreisverband Esslingen (BW) teilte im Juli 2023 einen Facebook-Beitrag von Christina Baum, Bundestagsabgeordnete und zum damaligen Zeitpunkt Mitglied des Bundesvorstands",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 251 (Hashes geprueft, Bild voll lesbar): Zitat wortgleich, Akteurin Baum mit Rolle (Bundestagsabgeordnete, damals Mitglied des Bundesvorstands; Beitrag vom AfD-Kreisverband Esslingen (BW) geteilt), Pinpoint S. 251/PDF-S. 60 belegt. Datum als eindeutiger Zeitraum „Juli 2023“ belegt (Gate-Element 4 ueber Zeitraum erfuellt). Hinweis: Dossier-Datum 11.07.2023 entspricht dem Abrufdatum laut Fn 791, nicht dem Ereignistag; exakter Tag des Baum-Originalposts nicht belegt.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Bundestagsabgeordnete und zum damaligen Zeitpunkt Mitglied des Bundesvorstands (AfD-Kontext; Beitrag vom AfD-Kreisverband Esslingen (BW) geteilt)",
+        "action": "Facebook-Beitrag mit dem zitierten Bürgerkriegs-Szenario; geteilt vom AfD-Kreisverband Esslingen (BW) (Fn 791)",
+        "event_date": "Juli 2023 (Text; Fn 791: Teilung 04.07.2023, Abruf 11.07.2023 = Dossier-Datum)",
+        "pinpoint": "Drucks. 251, PDF-S. 60 (Geheimgutachten_Teil A_pages_201_to_300.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3f23872459",
+    "candidate": {
+      "finding_id": "FIND-3f23872459",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3f23872459.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0455.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0455.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0456.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0456.jpg"
+      ],
+      "evidence_quote": "Christina Baum (MdB, BW/ST und damalige Beisitzerin im AfD-Bundesvorstand) sprach in einem Telegram-Beitrag vom 22. April 2024 den meisten Muslimen pauschal ab, sich in einer „christlichen Gesellschaft“ integrieren zu können oder wollen",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 455 f. (Hashes geprueft, Bilder voll lesbar): Akteurin Baum, Rolle „MdB, BW/ST und damalige Beisitzerin im AfD-Bundesvorstand“ (S. 455), Handlung Telegram-Beitrag mit wortgleichem Zitat (Seitenumbruch 455/456), Datum 22.04.2024 (Text S. 455 + Fn 1295 S. 456) = Dossier-Datum, Pinpoint belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext; Dossier-Akteur deckungsgleich.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "MdB (BW/ST) und damalige Beisitzerin im AfD-Bundesvorstand (S. 455)",
+        "action": "Telegram-Beitrag mit dem Zitat „Alles Lüge!! Es gibt sie nicht und wird sie nie geben – eine echte Integration von Muslimen in christliche Gesellschaften …“ (Fn 1295)",
+        "event_date": "22.04.2024 (Text S. 455 + Fn 1295, S. 456)",
+        "pinpoint": "Drucks. 455 f., PDF-S. 64 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-0e3b2774fb",
+    "candidate": {
+      "finding_id": "FIND-0e3b2774fb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-0e3b2774fb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0459.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0459.jpg"
+      ],
+      "evidence_quote": "Am 26. September 2022 nahm Christina Baum, Bundestagsabgeordnete (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied, den Tod der Iranerin Mahsa Amini zum Anlass für folgenden Facebook-Eintrag",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 459 (Hashes geprueft, Bild voll lesbar): Akteurin Baum, Rolle „Bundestagsabgeordnete (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied“ (AfD-Kontext des Gutachtens), Handlung Facebook-Eintrag mit wortgleichem Zitat, Datum 26.09.2022 (Text + Fn 1301) = Dossier-Datum, Pinpoint belegt. Alle fuenf Elemente im selben eigenen Evidenzkontext; Dossier-Akteur deckungsgleich.",
+      "review_method": "Fallakte cases3 gelesen; primary_evidence (bfv_original_pdf_direct_ocr) per SHA-256 gegen /tmp/afd-review/cited-ocr-v2 verifiziert (Text- und Bild-Hashes OK); OCR-Texte gelesen, bei links abgeschnittener OCR zusaetzlich die footer-verifizierten Seitenbilder bildlich gelesen; Pinpoints (Druckseite/PDF-Seite) gegen die Original-PDFs im Repo gerendert gegengeprueft. 5-Elemente-Positiv-Gate und Codebook_ZURECHNUNG.md angewendet. Read-only, keine Repo-Aenderungen.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Christina Baum",
+        "role_at_event": "Bundestagsabgeordnete (BW/ST) und zum damaligen Zeitpunkt Bundesvorstandsmitglied (AfD-Kontext des Gutachtens)",
+        "action": "Facebook-Eintrag zum Tod von Mahsa Amini mit dem zitierten Text (Fn 1301)",
+        "event_date": "26.09.2022 (Text „Am 26. September 2022“ + Fn 1301)",
+        "pinpoint": "Drucks. 459, PDF-S. 68 (Geheimgutachten_Teil A_pages_401_to_500.pdf)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-006.jsonl"
+    }
+  }
+]

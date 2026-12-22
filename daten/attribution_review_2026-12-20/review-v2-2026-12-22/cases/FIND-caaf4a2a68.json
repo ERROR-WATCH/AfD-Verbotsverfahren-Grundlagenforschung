@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-caaf4a2a68",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Bernhard",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-caaf4a2a68",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31416",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen und Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02069-caaf4a2a68",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02069.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02069.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen",
+      "local_proof_sha256": "2b813588eeb8f4e7d1043201fc4153fda18ac60eaff416d6a1eb5d9691dc89c1",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=289",
+      "catalog_page": 289,
+      "catalog_row_sha256": "50d642a16a0304a3f29bc4051d75d3b879a03e9ed1efc67d1fa4bf621d7cb764",
+      "catalog_quote_sha256": "2b813588eeb8f4e7d1043201fc4153fda18ac60eaff416d6a1eb5d9691dc89c1",
+      "proof_url": "https://afd-verbot.de/beweise/31416",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-caaf4a2a68",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02069.md",
+    "handakte": "31416",
+    "recovered_actor_label": "Marc Bernhard",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ff2ad522f327b4aa398530200dc7799d4d24efceddaf89d79ffe065650c36f72",
+    "proof_block_sha256": "bb21a0eb79c29aa1ce1318576a3a005431cb70211a4b9f61aea51dc6f4abf4d7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02069.md",
+  "proof_excerpt": "Handakte 31416 In der Sache gegen Marc Bernhard wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Selbst Herr Seehofer sagt: Wir werden ein zweites 2015 erleben. - Laut türkischer Regierung haben sich bereits mehr als 80.000 Migranten auf den Weg gemacht, die griechische Grenzen zu stürmen, weitere dreieinhalb Millionen sitzen auf gepackten Koffern, und Experten rechnen damit, dass durch die aktuelle Lage diese Zahl auf bis zu 6 Millionen ansteigt. Das sind weitere 6 Millionen Menschen auf der Suche nach Wohnungen, Schulen und Kitaplätzen. Sie zündeln hier als am sozialen Frieden in unserem Land.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31416.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31416 | Marc Bernhard",
+    "description": "Marc Bernhard sagte: „Selbst Herr Seehofer sagt: Wir werden ein zweites 2015 erleben. - Laut türkischer Regierung habe...“",
+    "url": "https://afd-verbot.de/beweise/31416",
+    "og:title": "AfD-Akten: Beweis #31416 | Marc Bernhard",
+    "og:description": "Marc Bernhard sagte: „Selbst Herr Seehofer sagt: Wir werden ein zweites 2015 erleben. - Laut türkischer Regierung habe...“"
+  },
+  "handakte_sha256": "d35f1d2524fa3a3efd85d94bc6b83349aa4fd723ac9837796e9b1f26adafb564",
+  "profiles": [
+    {
+      "slug": "marc-bernhard",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen.",
+        "url": "https://afd-verbot.de/personen/marc-bernhard",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen."
+      },
+      "fields": {
+        "Name": "Marc Bernhard",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5bbb35e5fe138e59faf16c9db421e38c184a33681f3312104ef9b1c8ddc3148b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

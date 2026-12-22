@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-bbe42f79ac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bbe42f79ac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56635",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Verfassung, Angriff auf den Staat und Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02394-bbe42f79ac",
+    "source_medium": "Artikel auf Nordkurier.de vom 06.04.2024",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02394.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02394.md",
+      "local_preamble_categories": "Angriff auf die Verfassung, Angriff auf den Staat, Demokratiefeindlichkeit",
+      "local_proof_sha256": "c5d5830dda294313afbf89433cb6276d3eba8fb24b053e5ae74ae7222791ee0b",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=365",
+      "catalog_page": 365,
+      "catalog_row_sha256": "78e2cf8dfd7f07d115001aee0c5eeec7c2accf129908cf739674a7c7cd937470",
+      "catalog_quote_sha256": "c5d5830dda294313afbf89433cb6276d3eba8fb24b053e5ae74ae7222791ee0b",
+      "proof_url": "https://afd-verbot.de/beweise/56635",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bbe42f79ac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02394.md",
+    "handakte": "56635",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "f775cc2903d2d718451e6b8cce39be3918d5ae93024625bcd2c778a109f7666c",
+    "proof_block_sha256": "0006e23c46879c401c8436b041f29c9fb024b98546e71436d953aacd1da0578f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02394.md",
+  "proof_excerpt": "Handakte 56635 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Verfassung, Angriff auf den Staat, Demokratiefeindlichkeit. Beweisstück „Wir unterwerfen uns keinem Verdammungsdiktat verfassungsfeindlicher Verfassungsschützer, wir distanzieren uns nicht, wir halten zusammen.“ Quelle: Artikel auf Nordkurier.de vom 06.04.2024 Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56635.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56635 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Wir unterwerfen uns keinem Verdammungsdiktat verfassungsfeindlicher Verfassungsschützer, wir dis...“",
+    "url": "https://afd-verbot.de/beweise/56635",
+    "og:title": "AfD-Akten: Beweis #56635 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Wir unterwerfen uns keinem Verdammungsdiktat verfassungsfeindlicher Verfassungsschützer, wir dis...“"
+  },
+  "handakte_sha256": "fc6a3c14b892b25b2d7bde4ffc926d04079a1d8287238195438d0e7cdf660966",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

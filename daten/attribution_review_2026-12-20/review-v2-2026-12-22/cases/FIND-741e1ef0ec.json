@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-741e1ef0ec",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Kestner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-741e1ef0ec",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44790",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01996-741e1ef0ec",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01996.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01996.md",
+      "local_preamble_categories": "Rechtsextremismus",
+      "local_proof_sha256": "e2599f01ea69f31618d2157872a0f5d71649eb7b8af4fc97191ac8ad917d50e3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=281",
+      "catalog_page": 281,
+      "catalog_row_sha256": "f659c4f20b164d9c319c197674728799446d5e47b4ba732d26e524449de1435f",
+      "catalog_quote_sha256": "e2599f01ea69f31618d2157872a0f5d71649eb7b8af4fc97191ac8ad917d50e3",
+      "proof_url": "https://afd-verbot.de/beweise/44790",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-741e1ef0ec",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01996.md",
+    "handakte": "44790",
+    "recovered_actor_label": "Jens Kestner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "ef9a9a279bf9ac2991a159d6a97bed97c4c98b9bea7c1427f04f892ff91ff183",
+    "proof_block_sha256": "4234202230e4a67d69ed847f51129d0ef0dcca0421feb0c5486ba7f8bab28ec5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01996.md",
+  "proof_excerpt": "Handakte 44790 In der Sache gegen Jens Kestner wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Die Armee ist die vornehmste Instanz aller Institutionen in jedem Lande; denn sie allein ermöglicht das Bestehen aller übrigen Einrichtungen. Alle politische und bürgerliche Freiheit, alle Schöpfungen der Kultur, der Finanzen stehen und fallen mit dem Heere. Das sagte zu seiner Zeit Otto Fürst von Bismarck. Ersetzen Sie in der heutigen Zeit die Begrifflichkeit Heer mit der Bundeswehr!“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44790.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44790 | Jens Kestner",
+    "description": "Jens Kestner sagte: „Die Armee ist die vornehmste Instanz aller Institutionen in jedem Lande; denn sie allein ermögli...“",
+    "url": "https://afd-verbot.de/beweise/44790",
+    "og:title": "AfD-Akten: Beweis #44790 | Jens Kestner",
+    "og:description": "Jens Kestner sagte: „Die Armee ist die vornehmste Instanz aller Institutionen in jedem Lande; denn sie allein ermögli...“"
+  },
+  "handakte_sha256": "b3aae0b379454eeee3db1f2f7c142d04c9b0e4ff61861b6c63fd6f747fed1046",
+  "profiles": [
+    {
+      "slug": "jens-kestner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Kestner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Kestner belegen.",
+        "url": "https://afd-verbot.de/personen/jens-kestner",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Kestner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Kestner belegen."
+      },
+      "fields": {
+        "Name": "Jens Kestner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "8b2ec25808124075eed0b17320aa22a955048449c8bbe3adcc20eb078333b998",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

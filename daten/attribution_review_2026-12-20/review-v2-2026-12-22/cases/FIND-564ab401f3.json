@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-564ab401f3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-564ab401f3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39815",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems und Diffamierung des Parlaments",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00710-564ab401f3",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00710.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00710.md",
+      "local_preamble_categories": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Diffamierung des Parlaments",
+      "local_proof_sha256": "c07feda2333cd93729a3afa2a0d6f7b92db7faf77ea9d0e7efa6535efea46c16",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=68",
+      "catalog_page": 68,
+      "catalog_row_sha256": "e076c5a2a17af36b3147d77f5516cab16bf7b1258f3232116c0918e91905fd92",
+      "catalog_quote_sha256": "c07feda2333cd93729a3afa2a0d6f7b92db7faf77ea9d0e7efa6535efea46c16",
+      "proof_url": "https://afd-verbot.de/beweise/39815",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-564ab401f3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00710.md",
+    "handakte": "39815",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9d1cea9e29de82697525d23381cc2771e0f80ff8dc4e71ddfc0aacf315a5bf0c",
+    "proof_block_sha256": "f0a8498199a56a5508e2390a8f344dfe18f400599ca6fa95574c0a61c684e370",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00710.md",
+  "proof_excerpt": "Handakte 39815 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Diffamierung des Parlaments. Beweisstück „ [...] 'ohne die Exzesse der stalinistischen Diktatur wird überhaupt nicht verständlich, worauf der Nationalsozialismus auch eine Antwort war.'“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39815.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39815 | Marc Jongen",
+    "description": "Marc Jongen sagte: „ [...] 'ohne die Exzesse der stalinistischen Diktatur wird überhaupt nicht verständlich, worauf...“",
+    "url": "https://afd-verbot.de/beweise/39815",
+    "og:title": "AfD-Akten: Beweis #39815 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „ [...] 'ohne die Exzesse der stalinistischen Diktatur wird überhaupt nicht verständlich, worauf...“"
+  },
+  "handakte_sha256": "622f6a5e2b21e606881a37500eb4e88e8d94057982edbd681785532475b80513",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

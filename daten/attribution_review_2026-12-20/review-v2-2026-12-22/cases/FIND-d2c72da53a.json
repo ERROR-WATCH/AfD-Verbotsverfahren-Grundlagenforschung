@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-d2c72da53a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Willi Wagner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d2c72da53a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68893",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01914-d2c72da53a",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01914.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d2c72da53a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01914.md",
+    "handakte": "68893",
+    "recovered_actor_label": "Willi Wagner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.01.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "01faab43bbcb5b2635af2a20f04908be65b6985067dc8c2595b303200833eb75",
+    "proof_block_sha256": "a061043014c46d552abc827cb9374a6891057d946c6bf7db9e1e01446c368f14",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01914.md",
+  "proof_excerpt": "Handakte 68893 In der Sache gegen Willi Wagner wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.01.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Mohammad hat wieder zugeschlagen! Der 23-jährige afghanische Asylbewerber Mohammad, der seit 2011 in Deutschland lebt und häufiger kriminell aufgefallen ist, hat nun eine 87 Jahre alte Frau (!) in Jena erstochen. Die in ihrer Umgebung beliebte Ursel P. wurde von ihrem muslimischen Nachbarn umgebracht und im Keller tot liegengelassen. Mehr erfahren wir nicht. Unsere Medien und Politiker erzählen uns lieber ihre Lügengeschichten über den Brexit und die Auswirkungen für GB. So kann man auch von den wichtigeren Problemen ablenken. Mohammad hat jedenfalls im Namen seines gleichnamigen Propheten gehandelt und im Sinne des Korans. Die 87-jährige war wohl eine unwürdige Andersgläubige, die ausgelöscht werden musste. Ich komme mit diesem Denken nicht klar. Warum dulden wir diese Leute in unserem Land? Es gibt doch genügend muslimisch regierte Staaten auf dieser Erde! Mohammad muss doch nicht in einem christlichen Land einen Asylantrag stellen. Aber vermutlich gibt es keinen friedlichen muslimischen Staat auf diesem Planeten. Und nun sorgen Mohammad und seine Freunde in christlichen Ländern für Unfrieden. Wir brauchen eine andere Regierung und andere Politiker!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68893.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68893 | Willi Wagner",
+    "description": "Willi Wagner sagte: „Mohammad hat wieder zugeschlagen! Der 23-jährige afghanische Asylbewerber Mohammad, der seit 201...“",
+    "url": "https://afd-verbot.de/beweise/68893",
+    "og:title": "AfD-Akten: Beweis #68893 | Willi Wagner",
+    "og:description": "Willi Wagner sagte: „Mohammad hat wieder zugeschlagen! Der 23-jährige afghanische Asylbewerber Mohammad, der seit 201...“"
+  },
+  "handakte_sha256": "bad3fa887947023410c63c1b974baf750740cf0c73eb9a8121b271a9f8cf3b78",
+  "profiles": [
+    {
+      "slug": "willi-wagner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen.",
+        "url": "https://afd-verbot.de/personen/willi-wagner",
+        "og:title": "AfD-Verbot: Beweise gegen Willi Wagner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Willi Wagner belegen."
+      },
+      "fields": {
+        "Name": "Willi Wagner",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "b4ec8468a0286a80970c52533e40e28040e512977304f86ea73f638dcc6054d5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

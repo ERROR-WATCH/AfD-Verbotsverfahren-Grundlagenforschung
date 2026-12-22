@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f229cdb0c6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f229cdb0c6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75477",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03586-f229cdb0c6",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03586.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f229cdb0c6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03586.md",
+    "handakte": "75477",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8548c241f463979bbca201219edbaf8c56db8e172194579f9251f1afab570bbf",
+    "proof_block_sha256": "aac41d56bfe6305550ff046b1f8a872d605ef03e498bd8e907dfc8542ba5ed65",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03586.md",
+  "proof_excerpt": "Handakte 75477 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im 16.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Ich werde in Zukunft allen, die dem Ausschluss von Andreas Kalbitz zugestimmt haben, weder meine Stimme geben, noch sie unterstützen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75477.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75477 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Ich werde in Zukunft allen, die dem Ausschluss von Andreas Kalbitz zugestimmt haben, weder meine ...“",
+    "url": "https://afd-verbot.de/beweise/75477",
+    "og:title": "AfD-Akten: Beweis #75477 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Ich werde in Zukunft allen, die dem Ausschluss von Andreas Kalbitz zugestimmt haben, weder meine ...“"
+  },
+  "handakte_sha256": "1b30b974ad0b2b1dec1929f1a526cf5a58bd7a89b5e67026746e20f3d5e60eca",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

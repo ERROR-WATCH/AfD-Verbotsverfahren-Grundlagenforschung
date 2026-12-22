@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ff112b03b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ff112b03b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "78531",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03467-ff112b03b8",
+    "source_medium": "Videomitschnitt auf Youtube, Kanal: Gottfried Curio",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03467.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ff112b03b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03467.md",
+    "handakte": "78531",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.07.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8c7a882cffd4c987cb2ed7fafc09c119fa798302bcdf67d083463f1e6e1448fc",
+    "proof_block_sha256": "82e6189ae4500b17e621e6ffd7514e32f21ddbb86955b921c5c70e22e8703c3a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03467.md",
+  "proof_excerpt": "Handakte 78531 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.07.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Es ist nicht länger hinnehmbar, dss einfach überall Leute mit Mordlust herumlaufen. [...] Der öffentliche Raum wird zum Angstraum, eine Grundunsicherheit macht sich breit. Bahnhofsbesuch ist also künftig nur noch möglich mit dem Blick nach hinten über die Schulter.“ Quelle: Videomitschnitt auf Youtube, Kanal: Gottfried Curio",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/78531.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #78531 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Es ist nicht länger hinnehmbar, dss einfach überall Leute mit Mordlust herumlaufen. [...] Der �...“",
+    "url": "https://afd-verbot.de/beweise/78531",
+    "og:title": "AfD-Akten: Beweis #78531 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Es ist nicht länger hinnehmbar, dss einfach überall Leute mit Mordlust herumlaufen. [...] Der �...“"
+  },
+  "handakte_sha256": "e43df65d2279e6261d3a58d80b4ad3d587538f1dbb97e10fc8c9fb307b4bcfc3",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

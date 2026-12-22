@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5b7fe76748",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Kestner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5b7fe76748",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59280",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01765-5b7fe76748",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01765.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5b7fe76748",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01765.md",
+    "handakte": "59280",
+    "recovered_actor_label": "Jens Kestner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "bf45478f8b49e107ef2f5c4ce999e9e621174e5808686936287c90dd1c4254a8",
+    "proof_block_sha256": "816e76f49a3fde9296613b226915d50b65d3535695feb7a5ae0bee622620066d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01765.md",
+  "proof_excerpt": "Handakte 59280 In der Sache gegen Jens Kestner wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Die aktuelle Lage an der türkisch-griechischen Grenze zwingt zu klaren Worten. Wenn man hier illegale Einwanderung ‘Flüchtlinge‘ nennt, so ist das für mich, als wenn man Einbrecher als Besuch bezeichnet. Es ist unabdingbar, unsere Grenzen zu schützen, wir brauchen nun den Mut zur Festung Europa.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59280.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59280 | Jens Kestner",
+    "description": "Jens Kestner sagte: „Die aktuelle Lage an der türkisch-griechischen Grenze zwingt zu klaren Worten. Wenn man hier ill...“",
+    "url": "https://afd-verbot.de/beweise/59280",
+    "og:title": "AfD-Akten: Beweis #59280 | Jens Kestner",
+    "og:description": "Jens Kestner sagte: „Die aktuelle Lage an der türkisch-griechischen Grenze zwingt zu klaren Worten. Wenn man hier ill...“"
+  },
+  "handakte_sha256": "b3f0006a47371cbb80712b8483707169f565531d06b0b05b1d2bf0d3e5d87c85",
+  "profiles": [
+    {
+      "slug": "jens-kestner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Kestner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Kestner belegen.",
+        "url": "https://afd-verbot.de/personen/jens-kestner",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Kestner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Kestner belegen."
+      },
+      "fields": {
+        "Name": "Jens Kestner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "8b2ec25808124075eed0b17320aa22a955048449c8bbe3adcc20eb078333b998",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

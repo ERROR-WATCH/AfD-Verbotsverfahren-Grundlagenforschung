@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7209db55b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mary-Khan Hohloch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7209db55b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41775",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Kids feiern die AfD hart ab. Hab gefragt wieso. 'Ich bin einer von 5 Deutschen in der Klasse. Rest Araber und Türken.' Denen braucht man den ethnischen Volksbegriff nicht erklären. Sie erleben ihn jeden Tag.",
+    "originaltext_auszug": "Die Kids feiern die AfD hart ab. Hab gefragt wieso. 'Ich bin einer von 5 Deutschen in der Klasse. Rest Araber und Türken.' Denen braucht man den ethnischen Volksbegriff nicht erklären. Sie erleben ihn jeden Tag.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01143-7209db55b8",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01143.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7209db55b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01143.md",
+    "handakte": "41775",
+    "recovered_actor_label": "Mary-Khan Hohloch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/10/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "86944c43d359cf228ab3f070e5fbe267e979da893d71d025d88a1e2a8714eef8",
+    "proof_block_sha256": "a60657c8f190f88ac88f394443706dc1fe6191459e9feae21a465787225f1a88",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01143.md",
+  "proof_excerpt": "Handakte 41775 In der Sache gegen Mary-Khan Hohloch wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/10/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Kids feiern die AfD hart ab. Hab gefragt wieso. 'Ich bin einer von 5 Deutschen in der Klasse. Rest Araber und Türken.' Denen braucht man den ethnischen Volksbegriff nicht erklären. Sie erleben ihn jeden Tag.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41775.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41775 | Mary-Khan Hohloch",
+    "description": "Mary-Khan Hohloch sagte: „Die Kids feiern die AfD hart ab. Hab gefragt wieso. 'Ich bin einer von 5 Deutschen in der Klasse....“",
+    "url": "https://afd-verbot.de/beweise/41775",
+    "og:title": "AfD-Akten: Beweis #41775 | Mary-Khan Hohloch",
+    "og:description": "Mary-Khan Hohloch sagte: „Die Kids feiern die AfD hart ab. Hab gefragt wieso. 'Ich bin einer von 5 Deutschen in der Klasse....“"
+  },
+  "handakte_sha256": "1feccf019a8b469a9c3a3df994c4dcc2fd4a8ccb325f2377d8a762e30bce543b",
+  "profiles": [
+    {
+      "slug": "mary-khan-hohloch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mary-Khan Hohloch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mary-Khan Hohloch belegen.",
+        "url": "https://afd-verbot.de/personen/mary-khan-hohloch",
+        "og:title": "AfD-Verbot: Beweise gegen Mary-Khan Hohloch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mary-Khan Hohloch belegen."
+      },
+      "fields": {
+        "Name": "Mary-Khan Hohloch",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2102b130bdb653c19ba5e9a5ff635ac53e2b5571a49f9570174f5f69db270493",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

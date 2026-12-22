@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-f397a062d9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f397a062d9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63079",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Judikative, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Antisemitismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02786-f397a062d9",
+    "source_medium": "Belegsammlung 2 Bl. 1606, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02786.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Judikative, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Antisemitismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f397a062d9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02786.md",
+    "handakte": "63079",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2019",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e079821a01b6510089d445ad2cf7e45d4540ee9c8eeb83fdfa29d5dbdf58a285",
+    "proof_block_sha256": "b47a7d51454a2e69fb025339b5b452cc8b3d794320ef9d63873332bd4c7822a7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02786.md",
+  "proof_excerpt": "Handakte 63079 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Judikative, Rechtsextremismus, Versuch der Ausbürgerung von Menschen, Antisemitismus. Beweisstück „Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch kein treffenderer Begriff (Umvolkung) ein. [...] Spätestens mit dem Rauswurf von Hans-Georg Maaßen ist auch diese Institution zum reinen Exekutivorgan für den völkerauflösenden und als pervers zu bezeichnenden Geist eines George Soros geworden.“ Quelle: Belegsammlung 2 Bl. 1606, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63079.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63079 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch ...“",
+    "url": "https://afd-verbot.de/beweise/63079",
+    "og:title": "AfD-Akten: Beweis #63079 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch ...“"
+  },
+  "handakte_sha256": "54ab6d2dfbe9200d77a2c989cc487df12189167229a0fe24f441911131219986",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 96.82,
+      "matched_text": "7\nHöcke: Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch kein treffenderer Begriff ein. [...] Spätestens mit dem Rauswurf von Hans-Georg Maaßen ist auch diese Institution zum reinen Exekutivorgan für den völkerauflösenden und als pervers zu bezeichnenden Geist eines George Soros geworden.“ (Bele",
+      "context": " Regime mutiert! [...] Diese alten Kräfte, die ich gerade genannt habe, sie lösen unser liebes deutsches Vaterland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl. Aber wir, liebe Freunde, wir Patrioten werden diesen Wasserstrahl jetzt zu drehen, wir werden uns unser Deutschland Stück für Stück zurückholen!“ (Gutachten I, S. 368 f.), 17. Januar 2017.\n\n\n562\n„Diese auf Verantwortungsethik beruhende Einsicht existiert leider bei den Altparteienvertretern im Altparteienkartell nicht, dort will man, dass die Deutschen verschwinden, sie und ihre Kultur, denn das kann nicht anders erkannt werden.“ (Gutachten I, S. 77, 9. September 2017)\n\n\n563\n„Wir stehen vor einem Kultur- und Zivilisationsbruch historischen Ausmaßes, liebe Freunde, und es ist ein Faktum und es ist ein trauriger Befund. Deutschland, liebe Freunde, unser Deutschland, das wir lieben und das wir verteidigen wollen und das wir unseren Kindern als Erben hinterlassen wollen, dieses Deutschland verflüchtigt sich jeden Tag ein wenig mehr.“ (Gutachten I, S. 355, 13. Mai 2016)\n\n\n564\n„[...] die jubeln regelrecht über unseren bevorstehenden Volkstod durch den Bevölkerungsaustausch. Die Flüchtlinge sind ihnen nur Mittel zum Zweck, damit das verhasste eigene Volk endlich von der Weltbühne verschwindet.“ (Belegsammlung I Bl. 2154)\n\n\n565\nIn Bezug auf den Begriff der „Umvolkung“ sagte er in einem Interview mit Jürgen Elsässer im Compact-Magazin im Juni 2019:\n\n\n566\n„Elsässer: Die Nichtwähler sind angefressen von Floskeln des etablierten Politikbetriebs und schätzen klare Kante. Sie würden sich freuen, wenn Björn Höcke von ‚Umvolkung‘ spricht. Immerhin hat sogar Maximilian Krah, Platz 3 auf der EU-Liste der AfD und kein Anhänger des Flügels, im COMPACT-Interview gesagt, dass er zu diesem provokanten Begriff steht.\n\n\n567\nHöcke: Mir fällt für die offenkundig systematisch betriebene Zerstörung der gewachsenen Völker auch kein treffenderer Begriff ein. [...] Spätestens mit dem Rauswurf von Hans-Georg Maaßen ist auch diese Institution zum reinen Exekutivorgan für den völkerauflösenden und als pervers zu bezeichnenden Geist eines George Soros geworden.“ (Belegsammlung II Bl. 1606)\n\n\n568\nIn seiner Rede am 1. Mai 2019 in Erfurt und am 9. August 2019 in Grimma verwendete er die Begriffe der gesteuerten „Auflösung“ und „Abwicklung“ Deutschlands (Belegsammlung II Bl. 3569; 1814, 1823).\n\n\n569\nIn einer Wahlkampfrede am 3. Oktober 2019 in Mödlareuth sagte er:\n\n\n570\n„Und wir sehen uns zusätzlich, liebe Freunde, mit einer politischen Elite konfrontiert, die das Volk trotz aller Sonntagsreden als Störfaktor betrachtet. Einer politischen Elite, die es zudem nicht gut mit Deutschland und dem deutschen Volk meint. [...] Sie gefährden unsere in Jahrhunderten gewachsene Vertrauensgemeinschaft, die die Grundlage einer funktionierenden Demokratie ist. Ja, sie gefährden abschließend auch unsere Identität. [...] Die Kartellparteien, das medial-politische Establishment dieses Landes, sie lösen unser Deutschland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl.“ (Belegsammlung II Bl. 1857, 1860 f.)\n\n\n571\nIn diesen Worten kommt klar zum Ausdruck, dass Höcke mit dem deutschen Volk nicht auch Zuwanderer meinen kann. Die Zuwanderung bedeutet nach seinem Verständnis vielmehr eine Gefahr und die „Auflösung“ des deutschen Volkes.\n\n\n572\nBjörn Höcke warf in einer Rede am 4. Mai 2019 der EU vor, Europa von den „einheimischen Völkern“ zu „räumen“:\n\n\n573\n„... weil diese EU-Apparatschiks und ihre willigen Vollstrecker in den deutschen Altparteien Europa nur noch als ein wirtschaftstechnokratisches Siedlungs- und Ausbeutungsgebiet für alle Menschen dieser Welt träumen. Geräumt von den lästigen Autochthonen, also einheimischen Völkern und ihren nationalen Kulturen, also von uns, den schon länger hier lebenden, liebe Freunde [...]“ (Belegsammlung II Bl. 1947, 1957)\n\n\n574\nMigranten gehören nach diesem Verständnis offenbar nicht zu dieser „gewachsenen V",
+      "dossier_pinpoint": "Belegsammlung 2 Bl. 1606, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

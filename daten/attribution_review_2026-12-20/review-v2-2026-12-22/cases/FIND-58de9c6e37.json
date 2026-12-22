@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-58de9c6e37",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Ahrends",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-58de9c6e37",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28409",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01666-58de9c6e37",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01666.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-58de9c6e37",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01666.md",
+    "handakte": "28409",
+    "recovered_actor_label": "Jens Ahrends",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4a189f376f900fb5afb46cac93bf12da8164ac526bdb7644c100ec7695146f44",
+    "proof_block_sha256": "a6bbef9bf0ec121b3b6f8cfb12fe59161ee4aa59624ce42a494ec6ae22a10cef",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01666.md",
+  "proof_excerpt": "Handakte 28409 In der Sache gegen Jens Ahrends wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Europa ist die Heimat der Europäer! Nicht der Afrikaner, nicht der Araber oder sonstiger Kulturen. [...] Geeint in dem Streben nach Frieden und Freiheit! Ein christlich jüdisches Europa, dass sich gegen den Islam behaupten muss oder unter der Scharia untergeht.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28409.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28409 | Jens Ahrends",
+    "description": "Jens Ahrends sagte: „Europa ist die Heimat der Europäer! Nicht der Afrikaner, nicht der Araber oder sonstiger Kulture...“",
+    "url": "https://afd-verbot.de/beweise/28409",
+    "og:title": "AfD-Akten: Beweis #28409 | Jens Ahrends",
+    "og:description": "Jens Ahrends sagte: „Europa ist die Heimat der Europäer! Nicht der Afrikaner, nicht der Araber oder sonstiger Kulture...“"
+  },
+  "handakte_sha256": "8bb78ce332619ba6100014bb91afe385176c87e466f8b38786ca342ae01aafff",
+  "profiles": [
+    {
+      "slug": "jens-ahrends",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Ahrends",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Ahrends belegen.",
+        "url": "https://afd-verbot.de/personen/jens-ahrends",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Ahrends",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Ahrends belegen."
+      },
+      "fields": {
+        "Name": "Jens Ahrends",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals imLandtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "6eaa194ab20362b6b58448e66c9ada9f7796504f21299ab6cf4e77828053d6dd",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

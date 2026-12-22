@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c40a611264",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c40a611264",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32974",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00571-c40a611264",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00571.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c40a611264",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00571.md",
+    "handakte": "32974",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "99620e06aecc6940b54819847a84718315ea986906bfb3ef171d091907373b05",
+    "proof_block_sha256": "cb317baf65b1a155700aac526e652d3a791ae8f269ecc3a06aacf4d33dc3ed4c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00571.md",
+  "proof_excerpt": "Handakte 32974 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Es wird immer deutlicher, dass die Verfestigung der supranationalen EU-Strukturen und die Förderung der Migration nach Europa zusammengehören. Es ist die Zange, in welche die Nationen und Nationalstaaten so lange genommen werden sollen, bis von den europäischen Demokratien nur noch Potemkinsche Dörfer übrig sind. Deswegen wird jeder Migrationskritiker verteufelt, deswegen werden Schlepperhelfer zu Helden stilisiert, und deswegen wird der Öffentlichkeit suggeriert, man könnte die Migrationsrouten nicht schließen. Über die Verteilung der Migranten innerhalb der EU sollte sich nach dem Willen der Bundeskanzlerin jedes europäische Land der Massenzuwanderung öffnen. Ist erstmal die relative Homogenität der europäischen Völker aufgelöst, löst sich allmählich auch der nationale Zusammenhalt auf und der Nationalstaat kann durch eine neue internationale, übernationale Struktur ersetzt werden. Das wird ohne eine Umerziehung der nach wie vor in ihren nationalen Klausuren lebenden, denkenden und fühlenden Völker nicht funktionieren. Diese Umerziehung erleben wir täglich. Sie beginnt in den Schulen, sie ergießt sich über die Werbung und endet abends in den Tagesthemen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32974.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32974 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Es wird immer deutlicher, dass die Verfestigung der supranationalen EU-Strukturen und die Förder...“",
+    "url": "https://afd-verbot.de/beweise/32974",
+    "og:title": "AfD-Akten: Beweis #32974 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Es wird immer deutlicher, dass die Verfestigung der supranationalen EU-Strukturen und die Förder...“"
+  },
+  "handakte_sha256": "f87c90f833fe066f8462b3c7639b1dec585d9d7413403b4e1d065c4d2bdcca38",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

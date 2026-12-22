@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8952a4cbc6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8952a4cbc6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "47666",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Nur ganz bestimmte Kinder, ganz bestimmter Gruppenzugehörigkeit. Kleiner Tipp: Remigration würde das effektiv verhindern.",
+    "originaltext_auszug": "Nur ganz bestimmte Kinder, ganz bestimmter Gruppenzugehörigkeit. Kleiner Tipp: Remigration würde das effektiv verhindern.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00471-8952a4cbc6",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00471.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8952a4cbc6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00471.md",
+    "handakte": "47666",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/24/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f4d50994acccccbe5a491cbab76957a35e228e8a61075d7692a78a28d274f400",
+    "proof_block_sha256": "5530a153c4e12f63481984f3ebcfbabfb853977391c1347bda054dceea000b57",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00471.md",
+  "proof_excerpt": "Handakte 47666 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/24/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Nur ganz bestimmte Kinder, ganz bestimmter Gruppenzugehörigkeit. Kleiner Tipp: Remigration würde das effektiv verhindern.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/47666.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #47666 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Nur ganz bestimmte Kinder, ganz bestimmter Gruppenzugehörigkeit. Kleiner Tipp: Remigration würd...“",
+    "url": "https://afd-verbot.de/beweise/47666",
+    "og:title": "AfD-Akten: Beweis #47666 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Nur ganz bestimmte Kinder, ganz bestimmter Gruppenzugehörigkeit. Kleiner Tipp: Remigration würd...“"
+  },
+  "handakte_sha256": "75c91c1cd3c9e5ee9a52b20afc7bd47d1acb017cd45bb5f14f227c14754a6557",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

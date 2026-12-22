@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3e4d9bbada",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Malsack-Winkemann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3e4d9bbada",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39862",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Totalitäre Tendenzen oder Autoritarismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00604-3e4d9bbada",
+    "source_medium": "Website: beck-aktuell",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00604.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Totalitäre Tendenzen oder Autoritarismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3e4d9bbada",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00604.md",
+    "handakte": "39862",
+    "recovered_actor_label": "Birgit Malsack-Winkemann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "cb8c1d925edbedc5e6326fd5b0a400afac444c996e323e820a955252ebb51922",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00604.md",
+  "proof_excerpt": "Handakte 39862 In der Sache gegen Birgit Malsack-Winkemann wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Totalitäre Tendenzen oder Autoritarismus. Beweisstück Als Reichsbürgerin verurteilt, inhaftiert und aus dem Dienst der Richterin suspendiert. Quelle: Website: beck-aktuell Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39862.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39862 | Birgit Malsack-Winkemann",
+    "description": "Birgit Malsack-Winkemann sagte: Als Reichsbürgerin verurteilt, inhaftiert und aus dem Dienst der Richterin suspendiert.",
+    "url": "https://afd-verbot.de/beweise/39862",
+    "og:title": "AfD-Akten: Beweis #39862 | Birgit Malsack-Winkemann",
+    "og:description": "Birgit Malsack-Winkemann sagte: Als Reichsbürgerin verurteilt, inhaftiert und aus dem Dienst der Richterin suspendiert."
+  },
+  "handakte_sha256": "98e5501b22dd1c6c3f71eff4c9a47efb2b9727eca219e87944644c28efce3730",
+  "profiles": [
+    {
+      "slug": "birgit-malsack-winkemann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Malsack-Winkemann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Malsack-Winkemann belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-malsack-winkemann",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Malsack-Winkemann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Malsack-Winkemann belegen."
+      },
+      "fields": {
+        "Name": "Birgit Malsack-Winkemann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "602f6fe73544cc174641e28324cbd9968475e4bfd6c18a6bd68779aead8ad3da",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

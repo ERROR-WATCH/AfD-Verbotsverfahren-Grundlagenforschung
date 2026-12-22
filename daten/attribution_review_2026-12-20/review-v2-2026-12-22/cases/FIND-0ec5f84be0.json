@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-0ec5f84be0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0ec5f84be0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "91956",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00852-0ec5f84be0",
+    "source_medium": "ARD, Videomitschnitt",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00852.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00852.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "486f6ee82c9b39b9af3ccc086581129af62ce88faf55760ea43ccd979e1a71ca",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=181",
+      "catalog_page": 181,
+      "catalog_row_sha256": "43bda47941485200cf5a87f8d4b1c46e7ad39b277e4f6a706b4a6bd6e64f6c1a",
+      "catalog_quote_sha256": "486f6ee82c9b39b9af3ccc086581129af62ce88faf55760ea43ccd979e1a71ca",
+      "proof_url": "https://afd-verbot.de/beweise/91956",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0ec5f84be0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00852.md",
+    "handakte": "91956",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "1235c00e350436abf81fab1e583e5c3645d55821412213c4f491ed10803fc5c5",
+    "proof_block_sha256": "d68bd7b049ba18b18f99c1064968d3899cbee1157d2a5027404559d03bca416a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00852.md",
+  "proof_excerpt": "Handakte 91956 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Jeder ist da am besten, wo er hingehört. Einwanderung funktioniert nicht. Niemand ersetzt fehlende Kinder eines Volkes. Diese Volk stirbt aus. Wir wollen nicht aussterben, also brauchen wir keine Einwanderung, sondern Kinder, denn Einwanderung ist multikulti. Und multikulturell ist multikriminell.“ Quelle: ARD, Videomitschnitt",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/91956.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #91956 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Jeder ist da am besten, wo er hingehört. Einwanderung funktioniert nicht. Niemand ersetzt fehlen...“",
+    "url": "https://afd-verbot.de/beweise/91956",
+    "og:title": "AfD-Akten: Beweis #91956 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Jeder ist da am besten, wo er hingehört. Einwanderung funktioniert nicht. Niemand ersetzt fehlen...“"
+  },
+  "handakte_sha256": "f60136c5315331e98f0288ffde75c6deb41888c244ad8df89ba2078c5ab4021a",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 351,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 60,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0351.txt",
+      "image_path": null,
+      "text_sha256": "8f6a4ca6732ea077ec330cea5935cb4ec458e0ebd8f29c83ff65cf9d1527a825",
+      "image_sha256": "1c6cddb59a165fb86e37ad531083ad500d5918b815121015a67816ae06afc59a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 89.16,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

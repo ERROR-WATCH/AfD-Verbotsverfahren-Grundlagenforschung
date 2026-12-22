@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-163d7988b0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-163d7988b0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23823",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01593-163d7988b0",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01593.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-163d7988b0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01593.md",
+    "handakte": "23823",
+    "recovered_actor_label": "Schleswig-Holstein Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2022",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3d581f749bcd3dca5bc96f82581ea71d883c33b7dc2119cfc163a03eef4d73bf",
+    "proof_block_sha256": "040c0207e87b5678c04f172c249cf5a6d14d263ed469857fada75bb6ee47e772",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01593.md",
+  "proof_excerpt": "Handakte 23823 In der Sache gegen Schleswig-Holstein Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verachtung von Andersdenkenden. Beweisstück „'Politische Korrektheit' ist schon längst zur Politischen Kontrolle geworden, die der freien Meinungsäußerung entgegensteht und die es deshalb zu bekämpfen gilt. Wir lehnen das Konzept einer multikulturellen Gesellschaft sowie der Parallelgesellschaften ab. Die AfD bekennt sich zu drei Säulen, auf denen unsere heutige Kultur fußt und die unsere kulturelle Identität bilden: die griechisch-römische Klassik, den christlichen Wertekanon, die Aufklärung.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23823.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23823 | Schleswig-Holstein Landesvorstand",
+    "description": "Schleswig-Holstein Landesvorstand sagte: „'Politische Korrektheit' ist schon längst zur Politischen Kontrolle geworden, die der freien Mei...“",
+    "url": "https://afd-verbot.de/beweise/23823",
+    "og:title": "AfD-Akten: Beweis #23823 | Schleswig-Holstein Landesvorstand",
+    "og:description": "Schleswig-Holstein Landesvorstand sagte: „'Politische Korrektheit' ist schon längst zur Politischen Kontrolle geworden, die der freien Mei...“"
+  },
+  "handakte_sha256": "f598debcf99da15fb2ccb076fd5c9cc213dcd3055990d35f1db57f4ad138a673",
+  "profiles": [
+    {
+      "slug": "schleswig-holstein-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/schleswig-holstein-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Schleswig-Holstein Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Schleswig-Holstein Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Schleswig-Holstein Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "157a328e26c2ea69d5b8ae9f1497618236700e06b7b3d8a35fab1458ffb9a718",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

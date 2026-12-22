@@ -1,0 +1,101 @@
+{
+  "finding_id": "FIND-2a884c6040",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Keith",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-2a884c6040",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "37506",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01920-2a884c6040",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01920.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2a884c6040",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01920.md",
+    "handakte": "37506",
+    "recovered_actor_label": "Andreas Keith",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "06.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "16784cdf9ece757635ee41114afd895ad463ef18b934876e50a46eb341fcaa5b",
+    "proof_block_sha256": "c7a9a44f68c4c365206d722d42497b93d86cf990122d899526af9093db76f7a4",
+    "attribution_review_status": "reviewed_unklar",
+    "conflict": "Lokaler Proof nennt Andreas Keith; aktuelle Handakte und Portalprofil nennen Andreas Keith-Volkmer. Keine Quelle für Namensäquivalenz geprüft.",
+    "portal_profile": "https://afd-verbot.de/personen/andreas-keith",
+    "portal_role": "Im Landtag (Portalangabe, nicht unabhängig verifiziert)",
+    "handakte_titles": [
+      "AfD-Akten: Beweis #37506 | Andreas Keith-Volkmer",
+      "AfD-Akten: Beweis #61743 | Andreas Keith-Volkmer"
+    ],
+    "prior_attribution_review_status": "unresolved_identity_conflict",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01920.md",
+  "proof_excerpt": "Handakte 37506 In der Sache gegen Andreas Keith wird in diesem Zusammenhang der Verdacht erhoben, am/im 06.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte. Beweisstück „Dass eine relevante Gruppe der hier lebenden Menschen, insbesondere muslimischen Glaubens, nicht mehr (oder noch nie) mit unseren Werten d’accord geht und unsere westliche Lebensweise ablehnt bis zur Verachtung. Dass Hass wieder en vogue ist und sogar davon geträumt wird, ein ganzes Land, ein ganzes Volk auszulöschen, nämlich das Volk von Israel. Es ist auch kaum vorstellbar, dass diese Problematik durch Festnahmen, Ordnungsgelder oder Verurteilungen geregelt werden können. Zu tief sitzt demokratiefeindliches und extrem-islamistisches Gedankengut in den Köpfen der aktuell hier an Ausschreitungen Beteiligten. Hinzu kommt die schweigende Mehrheit an Muslimen, die im Stillen mit den Geschehnissen in Israel sympathisierte. In Schweden wird bereits darüber diskutiert, ob dem entsprechenden Klientel nicht sogar die Staatsbürgerschaft wieder aberkannt werden sollte. Ein Vorschlag den man gerne in Deutschland aufgreifen könnte.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/37506.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #37506 | Andreas Keith-Volkmer",
+    "description": "Andreas Keith-Volkmer sagte: „Dass eine relevante Gruppe der hier lebenden Menschen, insbesondere muslimischen Glaubens, nicht ...“",
+    "url": "https://afd-verbot.de/beweise/37506",
+    "og:title": "AfD-Akten: Beweis #37506 | Andreas Keith-Volkmer",
+    "og:description": "Andreas Keith-Volkmer sagte: „Dass eine relevante Gruppe der hier lebenden Menschen, insbesondere muslimischen Glaubens, nicht ...“"
+  },
+  "handakte_sha256": "f54390b7b446e5732aea51754f6812f4bab445686f2ec298b1196619dce85353",
+  "profiles": [
+    {
+      "slug": "andreas-keith",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Keith-Volkmer",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Keith-Volkmer belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-keith",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Keith-Volkmer",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Keith-Volkmer belegen."
+      },
+      "fields": {
+        "Name": "Andreas Keith-Volkmer",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e8d39633171f5ccbeef192eb67a27064d3b396053bc42ea32c020529e1403135",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

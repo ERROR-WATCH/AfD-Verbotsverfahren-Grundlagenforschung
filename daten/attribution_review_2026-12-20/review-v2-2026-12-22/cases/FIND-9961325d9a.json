@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9961325d9a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9961325d9a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56748",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02284-9961325d9a",
+    "source_medium": "Landtagsrede, Mitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02284.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9961325d9a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02284.md",
+    "handakte": "56748",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3bbcbf2d95a133d8f3d687dbfb1588cc8686641e2c49720c4ac53e72b81ac45c",
+    "proof_block_sha256": "14d173b511bea8c040c8fd11033d55fcd47a3c4f191e676b53b521002c6c15dd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02284.md",
+  "proof_excerpt": "Handakte 56748 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „In einer Zeit, in der ein Kippa-tragender Jugendlicher in Köln auf offener Straße niedergeschlagen wird, auch ein wichtiges Thema. Übrigens von Jugendlichen mit den klangvollen Namen Serap, Can, Kadir und Tolga.“ Quelle: Landtagsrede, Mitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56748.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56748 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „In einer Zeit, in der ein Kippa-tragender Jugendlicher in Köln auf offener Straße niedergeschla...“",
+    "url": "https://afd-verbot.de/beweise/56748",
+    "og:title": "AfD-Akten: Beweis #56748 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „In einer Zeit, in der ein Kippa-tragender Jugendlicher in Köln auf offener Straße niedergeschla...“"
+  },
+  "handakte_sha256": "c89b29a92c823277ac4fa4f837d1e82003ba7f0b05f54bdef84b0b23a955d06f",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

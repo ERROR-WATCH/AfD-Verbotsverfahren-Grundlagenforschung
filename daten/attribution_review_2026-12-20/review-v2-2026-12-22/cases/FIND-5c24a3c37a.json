@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5c24a3c37a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5c24a3c37a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "45632",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01635-5c24a3c37a",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01635.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5c24a3c37a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01635.md",
+    "handakte": "45632",
+    "recovered_actor_label": "Baden-Württemberg Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2021",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "5ed51d892706ffdf979b76877398efaad4e03c1874da7005c1944c57addf1c16",
+    "proof_block_sha256": "f5250a6e64147f71844369c9e3e4031c19f0dd98b0602041c40a09c56d0d9b23",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01635.md",
+  "proof_excerpt": "Handakte 45632 In der Sache gegen Baden-Württemberg Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2021 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Der grün-roten Multi-Kulti-Ideologie, die schon jetzt grandios gescheitert ist, setzt die AfD ein Bekenntnis zu Baden-Württemberg als Heimat – für Einheimische und gut integrierte Eingewanderte – mit deutscher Leitkultur entgegen. Die aktuelle Massenzuwanderung – von Grün-Rot ideologisch vorbereitet, von der Merkel-CDU gefördert und 'verwaltet' – betrachtet die AfD als Katastrophe für Deutschland und als schwere Belastung für die künftigen Generationen.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/45632.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #45632 | Baden-Württemberg Landesvorstand",
+    "description": "Baden-Württemberg Landesvorstand sagte: „Der grün-roten Multi-Kulti-Ideologie, die schon jetzt grandios gescheitert ist, setzt die AfD ei...“",
+    "url": "https://afd-verbot.de/beweise/45632",
+    "og:title": "AfD-Akten: Beweis #45632 | Baden-Württemberg Landesvorstand",
+    "og:description": "Baden-Württemberg Landesvorstand sagte: „Der grün-roten Multi-Kulti-Ideologie, die schon jetzt grandios gescheitert ist, setzt die AfD ei...“"
+  },
+  "handakte_sha256": "1d7beefa88ce4f61b6ee34c1584bbf44b8803ff3f9215229a01d04a8c77ac482",
+  "profiles": [
+    {
+      "slug": "baden-wuerttemberg-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/baden-wuerttemberg-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Baden-Württemberg Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1764794a4f167d99680ea27c565a9eb6c4cb63f013fdddcdea458759726f23f3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

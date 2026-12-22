@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-7f323530f9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 582",
+    "finding_id": "FIND-7f323530f9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42899",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00236-7f323530f9",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 582",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00236.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7f323530f9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00236.md",
+    "handakte": "42899",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "6/19/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c8dd3bf8a02e8f2cb2458c4b2758b012464f2f0007c239db43b2a31f12a98b07",
+    "proof_block_sha256": "f2053b07487e483ac1c1c3c1d40e7db4cd25683cf569f552d5cfb6eae3de4fb4",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00236.md",
+  "proof_excerpt": "Handakte 42899 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im 6/19/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Verharmlosung des Holocaust. Beweisstück „Zwei sozialistische Diktaturen auf deutschem Boden sind genug. [...] Und natürlich trägt [...] diese ganze Misere, die wir heute sehen, diese andauernde Freiheitsberaubung, die Einschränkung der Meinungsfreiheit, die Ausgrenzung Andersdenkender - wir werden ja ausgegrenzt - mit teilweise linksfaschistischen Methoden eindeutig Züge eines totalitäres Regime - ein totalitäres Regime kommt oft, nicht immer, aber oft, zustande, wenn menschenfeindliche Ideologie auf den Gleichmut eines großen Teils der Bevölkerung trifft.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 582",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42899.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42899 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Zwei sozialistische Diktaturen auf deutschem Boden sind genug. [...] Und natürlich trägt [...] ...“",
+    "url": "https://afd-verbot.de/beweise/42899",
+    "og:title": "AfD-Akten: Beweis #42899 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Zwei sozialistische Diktaturen auf deutschem Boden sind genug. [...] Und natürlich trägt [...] ...“"
+  },
+  "handakte_sha256": "3026459591563763e7de56756182544a91be94ab0319518efcc64d92653723ec",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 582,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 83,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0582.txt",
+      "image_path": null,
+      "text_sha256": "24d644cbb971963c38b9017f5e9662aa8322c1ff054f61f6ca4ae402d77c5c06",
+      "image_sha256": "2cc6995eec2c6ddb3c69bc6f113c208a39fde620d797cebdde3cc61fac0a2ec0",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 581,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 82,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0581.txt",
+      "image_path": null,
+      "text_sha256": "c242dab98baf837a29ba6cce766c9e8ddffad44553b3163c3e50df5d5ea1eddf",
+      "image_sha256": "fc796359b43234bb2f29c932544bd64c2f651e4082d1fe9daffa15c6b5bd8c18",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

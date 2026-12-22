@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-58d024c829",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mirko Welsch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-58d024c829",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81223",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Billigen der NS-Verbrechen, Glorifizierung der NS- Verbrechen, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00093-58d024c829",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00093.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Billigen der NS-Verbrechen, Glorifizierung der NS- Verbrechen, Rechtsextremismus, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-58d024c829",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00093.md",
+    "handakte": "81223",
+    "recovered_actor_label": "Mirko Welsch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ee87a87b8dedc2901a6db339c5757f79a4eaa9dd36e1e461641e3920b5709d4b",
+    "proof_block_sha256": "3b5359af491ead68376c8b316133f71872c4d0e1db28a33fd82d9da482b8d3e1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00093.md",
+  "proof_excerpt": "Handakte 81223 In der Sache gegen Mirko Welsch wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Billigen der NS-Verbrechen, Glorifizierung der NS- Verbrechen, Rechtsextremismus, Verachtung von Andersdenkenden. Beweisstück „Abschiebung der Antifa nach Buchenwald. Arbeit statt Linksterror.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81223.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81223 | Mirko Welsch",
+    "description": "Mirko Welsch sagte: „Abschiebung der Antifa nach Buchenwald. Arbeit statt Linksterror.“",
+    "url": "https://afd-verbot.de/beweise/81223",
+    "og:title": "AfD-Akten: Beweis #81223 | Mirko Welsch",
+    "og:description": "Mirko Welsch sagte: „Abschiebung der Antifa nach Buchenwald. Arbeit statt Linksterror.“"
+  },
+  "handakte_sha256": "b09774d3ee653dcb55df48e32e553b1afdde2b7137ee406a91dbd5ee62fe070d",
+  "profiles": [
+    {
+      "slug": "mirko-welsch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mirko Welsch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mirko Welsch belegen.",
+        "url": "https://afd-verbot.de/personen/mirko-welsch",
+        "og:title": "AfD-Verbot: Beweise gegen Mirko Welsch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mirko Welsch belegen."
+      },
+      "fields": {
+        "Name": "Mirko Welsch",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "23118fb7f052d74ebd844f993a36a737a0295a3b4186c4b804fba0ef6f540d4a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

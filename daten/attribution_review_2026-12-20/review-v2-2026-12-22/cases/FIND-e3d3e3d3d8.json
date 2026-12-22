@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-e3d3e3d3d8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Mary-Khan Hohloch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-e3d3e3d3d8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76557",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01146-e3d3e3d3d8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01146.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-e3d3e3d3d8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01146.md",
+    "handakte": "76557",
+    "recovered_actor_label": "Mary-Khan Hohloch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/2/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "812a78e88b2cd284437faffb27a9b23ff7238db91b3e025e015a978c95821d30",
+    "proof_block_sha256": "0ecbe16db295e03b8daffacadef313305251192361d3c762b111a3171fbd61d7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01146.md",
+  "proof_excerpt": "Handakte 76557 In der Sache gegen Mary-Khan Hohloch wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/2/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf Transparenz und Rechenschaftspflicht der Regierung, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Der #Verfassungsschutz ist als politisches Instrument abzuschaffen, und dem Willen der Bürger stattzugeben! Die Kriminalisierung der #AfD ist ein eindeutiges Zeichen für die Zerstörung der Demokratie in Deutschland.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76557.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76557 | Mary-Khan Hohloch",
+    "description": "Mary-Khan Hohloch sagte: „Der #Verfassungsschutz ist als politisches Instrument abzuschaffen, und dem Willen der Bürger st...“",
+    "url": "https://afd-verbot.de/beweise/76557",
+    "og:title": "AfD-Akten: Beweis #76557 | Mary-Khan Hohloch",
+    "og:description": "Mary-Khan Hohloch sagte: „Der #Verfassungsschutz ist als politisches Instrument abzuschaffen, und dem Willen der Bürger st...“"
+  },
+  "handakte_sha256": "cbca07393ccd1502b0c4726d287d994ae6777a48450636813e2ae7747dcc1145",
+  "profiles": [
+    {
+      "slug": "mary-khan-hohloch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Mary-Khan Hohloch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mary-Khan Hohloch belegen.",
+        "url": "https://afd-verbot.de/personen/mary-khan-hohloch",
+        "og:title": "AfD-Verbot: Beweise gegen Mary-Khan Hohloch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Mary-Khan Hohloch belegen."
+      },
+      "fields": {
+        "Name": "Mary-Khan Hohloch",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "2102b130bdb653c19ba5e9a5ff635ac53e2b5571a49f9570174f5f69db270493",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

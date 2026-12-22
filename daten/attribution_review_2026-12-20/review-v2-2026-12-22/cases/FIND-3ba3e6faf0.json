@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3ba3e6faf0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 212",
+    "finding_id": "FIND-3ba3e6faf0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69045",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03120-3ba3e6faf0",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 212",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03120.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3ba3e6faf0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03120.md",
+    "handakte": "69045",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.12.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "cd9690bc1cb678f45e306e3b55481499f9b20dbfde553c6254a37683a1785b72",
+    "proof_block_sha256": "2f677265edd9515e358f183e1823e96a98e8915b6f28354b3c7dfc16e084d835",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03120.md",
+  "proof_excerpt": "Handakte 69045 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.12.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Masse der Deutschen wird diese fatalen Zustände der Ersetzungsmigration und der Kultur- und Staatszeersetzung durch die illegale Migration der Dritten Welt mitten in der eigenen Heimat nicht mehr hinnehmen! [...] Der selbst verursachte Fachkräftemangel in Deutschland wird durch die illegale Massenmigration nicht behoben. [...] Wenn die Deutschen diese Erkenntnis nicht haben werden und demnächst nicht millionenfach umdenken, dann war es das mit Deutschland! Dann haben wir die Fremdherrschaft in den Städten und können und assimilieren als Einheimische.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 212",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69045.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69045 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Die Masse der Deutschen wird diese fatalen Zustände der Ersetzungsmigration und der Kultur- und ...“",
+    "url": "https://afd-verbot.de/beweise/69045",
+    "og:title": "AfD-Akten: Beweis #69045 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Die Masse der Deutschen wird diese fatalen Zustände der Ersetzungsmigration und der Kultur- und ...“"
+  },
+  "handakte_sha256": "24e39444634d3b2551081a3e40b9630bcc2e005b85f89a8ed85e911312834ac4",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 212,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 21,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0212.txt",
+      "image_path": null,
+      "text_sha256": "9a6e3ff56acffc2dfb3ce803cec333da60b2900a8adc8b7da841376a9ddc2695",
+      "image_sha256": "08a8a58384f27bbebd39ae2daed22e355dccedcb3fff98d6100ee628d15b1b50",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b805ef17ab",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Bessin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b805ef17ab",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "25409",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02778-b805ef17ab",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02778.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b805ef17ab",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02778.md",
+    "handakte": "25409",
+    "recovered_actor_label": "Birgit Bessin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "62b6dde9032e97e6d5bbf3ca3773ee2021864cb7d24215c4d99aa29ab1a8d0d0",
+    "proof_block_sha256": "4eb7ab160ca8fc215f9c418a99b8fdc62112fe4e0ed4e58c63f888480b2ecf6a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02778.md",
+  "proof_excerpt": "Handakte 25409 In der Sache gegen Birgit Bessin wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Man kann es nicht oft genug sagen und klarstellen: Deutschland ist ein historisch christlich geprägtes Land - der Islam dagegen hat ein Werte- und Rechtssystem, das mit unserem nicht vereinbar ist. Unsere Werte, Kultur und Traditionen müssen wir erhalten und dürfen nicht nachgeben. Die bereits viel zu vielen No-Go-Areas in Deutschland, in denen Scharia- Richter Streitigkeiten 'regeln' weil unsere Polizei dort nicht 'geduldet' wird und sich dort nicht mehr durchsetzen kann, müssen zurückgedrängt werden. Nein zu rechtsfreien Räumen! Wir dürfen nicht weichen. HOLEN WIR UNS MIT EINER STARKEN AfD UNSER LAND ZURÜCK!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/25409.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #25409 | Birgit Bessin",
+    "description": "Birgit Bessin sagte: „Man kann es nicht oft genug sagen und klarstellen: Deutschland ist ein historisch christlich gepr...“",
+    "url": "https://afd-verbot.de/beweise/25409",
+    "og:title": "AfD-Akten: Beweis #25409 | Birgit Bessin",
+    "og:description": "Birgit Bessin sagte: „Man kann es nicht oft genug sagen und klarstellen: Deutschland ist ein historisch christlich gepr...“"
+  },
+  "handakte_sha256": "48b920c4f222db3022f982b43da8ebfbd7e8421c1852a74409b0f8ae6d4f291e",
+  "profiles": [
+    {
+      "slug": "birgit-bessin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-bessin",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen."
+      },
+      "fields": {
+        "Name": "Birgit Bessin",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8627d9fd082bbd2db2bb4f6f1a7b1a502b3bb28bef01999daa7b12070467de66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

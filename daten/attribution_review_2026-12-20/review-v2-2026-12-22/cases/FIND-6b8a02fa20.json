@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-6b8a02fa20",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Emil Sänze",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 77",
+    "finding_id": "FIND-6b8a02fa20",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67960",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02426-6b8a02fa20",
+    "source_medium": "OVG NRW, Urteil vom 13.05.2024, S. 77",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02426.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02426.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "962bc32b77c3b25770d697189b7d326b4f3875c1561f541860edaa6ab0128f2f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=368",
+      "catalog_page": 368,
+      "catalog_row_sha256": "50807d29fa29671983e4fb67200abcba1e6305ba51161566b081e23752cc8ff4",
+      "catalog_quote_sha256": "962bc32b77c3b25770d697189b7d326b4f3875c1561f541860edaa6ab0128f2f",
+      "proof_url": "https://afd-verbot.de/beweise/67960",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6b8a02fa20",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02426.md",
+    "handakte": "67960",
+    "recovered_actor_label": "Emil Sänze",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "af440d48dafcb04704dfe2561740aebc806498f0d6ffe2e6c4c9068100f8b398",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02426.md",
+  "proof_excerpt": "Handakte 67960 In der Sache gegen Emil Sänze wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück Der Muezzinruf sei ein „Brauch, der einen harten kulturellen Vorherrschaftsanspruch einer totalitären Ideologie darstellt.“ Quelle: OVG NRW, Urteil vom 13.05.2024, S. 77",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67960.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67960 | Emil Sänze",
+    "description": "Emil Sänze sagte: Der Muezzinruf sei ein „Brauch, der einen harten kulturellen Vorherrschaftsanspruch einer totalit�...“",
+    "url": "https://afd-verbot.de/beweise/67960",
+    "og:title": "AfD-Akten: Beweis #67960 | Emil Sänze",
+    "og:description": "Emil Sänze sagte: Der Muezzinruf sei ein „Brauch, der einen harten kulturellen Vorherrschaftsanspruch einer totalit�...“"
+  },
+  "handakte_sha256": "a6bc1df988462ba753ed652c3d92089b420a962725538e0afc1156a3425d4ff4",
+  "profiles": [
+    {
+      "slug": "emil-saenze",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen.",
+        "url": "https://afd-verbot.de/personen/emil-saenze",
+        "og:title": "AfD-Verbot: Beweise gegen Emil Sänze",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Emil Sänze belegen."
+      },
+      "fields": {
+        "Name": "Emil Sänze",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "efe8d624ed715194c15fc3adeaadf129d3525b99f91f8409b878896df2408eaf",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

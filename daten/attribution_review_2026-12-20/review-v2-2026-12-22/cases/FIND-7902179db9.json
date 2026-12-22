@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-7902179db9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Erika Steinbach",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "aktiv-kaempferisches Vorgehen",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "aktiv-kaempferisches Vorgehen",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7902179db9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "41654",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte und Schwerer Verstoß gegen das Recht auf Leben",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00059-7902179db9",
+    "source_medium": "Jetzt als Wahlkampf-",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00059.md",
+    "thema": "aktiv-kaempferisches Vorgehen",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00059.md",
+      "local_preamble_categories": "Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben",
+      "local_proof_sha256": "29a0c0af29cb9e17ed5f35ec581945ad8ce9b3496c990e81ad0f5658ea1e8ce3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=5",
+      "catalog_page": 5,
+      "catalog_row_sha256": "3f0942bdfd38a58bbeaef95278b490d29773c9af9bef53c45e84923bee72797d",
+      "catalog_quote_sha256": "29a0c0af29cb9e17ed5f35ec581945ad8ce9b3496c990e81ad0f5658ea1e8ce3",
+      "proof_url": "https://afd-verbot.de/beweise/41654",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7902179db9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00059.md",
+    "handakte": "41654",
+    "recovered_actor_label": "Erika Steinbach",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "ec529279aca019b4cef1750bc7a1190efaa5298f02800911de967883123af2c7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00059.md",
+  "proof_excerpt": "Handakte 41654 In der Sache gegen Erika Steinbach wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Schwerer Verstoß gegen das Recht auf Leben. Beweisstück Trug zur Verbreitung der Hetzkampagne gegen Walter Lübcke bei, indem sie gegen Lübcke gerichtete Kommentare und Morddrohungen auf ihrer Facebook-Seite beließ. Quelle:",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/41654.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #41654 | Erika Steinbach",
+    "description": "Erika Steinbach sagte: Trug zur Verbreitung der Hetzkampagne gegen Walter Lübcke bei, indem sie gegen Lübcke gerichtete K...“",
+    "url": "https://afd-verbot.de/beweise/41654",
+    "og:title": "AfD-Akten: Beweis #41654 | Erika Steinbach",
+    "og:description": "Erika Steinbach sagte: Trug zur Verbreitung der Hetzkampagne gegen Walter Lübcke bei, indem sie gegen Lübcke gerichtete K...“"
+  },
+  "handakte_sha256": "caecf767ef361cf82b2b688eff5daf7982cf0ce71917441d20960bc5882db0bd",
+  "profiles": [
+    {
+      "slug": "erika-steinbach",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen.",
+        "url": "https://afd-verbot.de/personen/erika-steinbach",
+        "og:title": "AfD-Verbot: Beweise gegen Erika Steinbach",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Erika Steinbach belegen."
+      },
+      "fields": {
+        "Name": "Erika Steinbach",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1b9ed9ae8396c74fd1aa15bfcd69248115d6d45975b25f052083067356e134e7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

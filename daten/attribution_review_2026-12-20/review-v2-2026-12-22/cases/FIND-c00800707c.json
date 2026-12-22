@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c00800707c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Nicolaus Fest",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c00800707c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "18574",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00117-c00800707c",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00117.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c00800707c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00117.md",
+    "handakte": "18574",
+    "recovered_actor_label": "Nicolaus Fest",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "284ee4f740ab5e41cc0c436213706994a17b37ff027e8ad2f72fb0a88848efeb",
+    "proof_block_sha256": "fee52abe78b74190789e8d7706be4e291b0d66b34467691f4fb769617fab44ff",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00117.md",
+  "proof_excerpt": "Handakte 18574 In der Sache gegen Nicolaus Fest wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Die EU MUSS WEG.. genau wie die BRD Betreibergesellschaft.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/18574.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #18574 | Nicolaus Fest",
+    "description": "Nicolaus Fest sagte: „Die EU MUSS WEG.. genau wie die BRD Betreibergesellschaft.“",
+    "url": "https://afd-verbot.de/beweise/18574",
+    "og:title": "AfD-Akten: Beweis #18574 | Nicolaus Fest",
+    "og:description": "Nicolaus Fest sagte: „Die EU MUSS WEG.. genau wie die BRD Betreibergesellschaft.“"
+  },
+  "handakte_sha256": "e0ba446b303341c060726d8e95f72d893b14c8eef2d0a046f8a24873faa44913",
+  "profiles": [
+    {
+      "slug": "nicolaus-fest",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Nicolaus Fest",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolaus Fest belegen.",
+        "url": "https://afd-verbot.de/personen/nicolaus-fest",
+        "og:title": "AfD-Verbot: Beweise gegen Nicolaus Fest",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Nicolaus Fest belegen."
+      },
+      "fields": {
+        "Name": "Nicolaus Fest",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "e7238edf37b3b0fa22a2d4aaf0c60543f8ae7906814928785e63cbb5fbdc352c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

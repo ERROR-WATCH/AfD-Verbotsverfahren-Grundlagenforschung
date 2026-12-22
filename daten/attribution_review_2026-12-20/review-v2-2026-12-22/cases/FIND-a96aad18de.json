@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a96aad18de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petr Bystron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a96aad18de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93756",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03201-a96aad18de",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03201.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Homophobie, Transphobie, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a96aad18de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03201.md",
+    "handakte": "93756",
+    "recovered_actor_label": "Petr Bystron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.02.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "08831272bfb5dff2e535aca6bd8032a34babd666d7db643696823d6b228a2ab2",
+    "proof_block_sha256": "22c2c634ab63f6463bd3748c6f79ee0a7a07669955943be8af8d7bbfb95f01d2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03201.md",
+  "proof_excerpt": "Handakte 93756 In der Sache gegen Petr Bystron wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.02.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie, Verachtung von Andersdenkenden. Beweisstück „[Die Regierung] beschneidet den Religionsunterricht, sie wirft seine Schriften aus dem Lehrplan zugunsten von links-woker LGBTQ- Propaganda.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93756.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93756 | Petr Bystron",
+    "description": "Petr Bystron sagte: „[Die Regierung] beschneidet den Religionsunterricht, sie wirft seine Schriften aus dem Lehrplan z...“",
+    "url": "https://afd-verbot.de/beweise/93756",
+    "og:title": "AfD-Akten: Beweis #93756 | Petr Bystron",
+    "og:description": "Petr Bystron sagte: „[Die Regierung] beschneidet den Religionsunterricht, sie wirft seine Schriften aus dem Lehrplan z...“"
+  },
+  "handakte_sha256": "5d98a4d1e69c47cbfac378c570e2b9e201b73520f56ad6b2c85e53bdd6c165b7",
+  "profiles": [
+    {
+      "slug": "petr-bystron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen.",
+        "url": "https://afd-verbot.de/personen/petr-bystron",
+        "og:title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen."
+      },
+      "fields": {
+        "Name": "Petr Bystron",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bc692807997c5a5baf0181e13078269a36bbe68d4356d3af88406b0543bff13d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

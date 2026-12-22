@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-eee89d9db9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan-Ulrich Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-eee89d9db9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31094",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03442-eee89d9db9",
+    "source_medium": "Artikel in: SPIEGEL Online",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03442.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03442.md",
+      "local_preamble_categories": "Demokratiefeindlichkeit",
+      "local_proof_sha256": "94a088f965d14eebb48226d2ef7601a84b994bb077dfa91a314972cdbb6f3818",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=545",
+      "catalog_page": 545,
+      "catalog_row_sha256": "f061c41371df7579862e23039f1a7d7294c6830ffe51ca6c191dc6dba186ae1b",
+      "catalog_quote_sha256": "94a088f965d14eebb48226d2ef7601a84b994bb077dfa91a314972cdbb6f3818",
+      "proof_url": "https://afd-verbot.de/beweise/31094",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-eee89d9db9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03442.md",
+    "handakte": "31094",
+    "recovered_actor_label": "Jan-Ulrich Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "e2f0245eae8a010511e868adbdd9534c1374bdade7304d36a0557a3b568a2624",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03442.md",
+  "proof_excerpt": "Handakte 31094 In der Sache gegen Jan-Ulrich Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück Wurde Wegen Zigarettenschmuggels und Steuerhinterziehung in einem besonders schweren Fall zu einer Freiheitsstrafe von 22 Monaten verurteilt. Quelle: Artikel in: SPIEGEL Online Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31094.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31094 | Jan-Ulrich Weiß",
+    "description": "Jan-Ulrich Weiß sagte: Wurde Wegen Zigarettenschmuggels und Steuerhinterziehung in einem besonders schweren Fall zu einer F...“",
+    "url": "https://afd-verbot.de/beweise/31094",
+    "og:title": "AfD-Akten: Beweis #31094 | Jan-Ulrich Weiß",
+    "og:description": "Jan-Ulrich Weiß sagte: Wurde Wegen Zigarettenschmuggels und Steuerhinterziehung in einem besonders schweren Fall zu einer F...“"
+  },
+  "handakte_sha256": "f2c51d75878eae03b220713e87871a159f2635af47d6288541aff26fce9a2f3e",
+  "profiles": [
+    {
+      "slug": "jan-ulrich-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan-Ulrich Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan-Ulrich Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/jan-ulrich-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Jan-Ulrich Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan-Ulrich Weiß belegen."
+      },
+      "fields": {
+        "Name": "Jan-Ulrich Weiß",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "93a37e31b56ab67f336de3a37f409d721c042f0e56e8b732b9c9c429093f4aca",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

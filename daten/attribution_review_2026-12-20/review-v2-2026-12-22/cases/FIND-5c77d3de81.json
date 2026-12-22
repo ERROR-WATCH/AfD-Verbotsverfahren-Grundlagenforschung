@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5c77d3de81",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Maier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5c77d3de81",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "89176",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03468-5c77d3de81",
+    "source_medium": "Rede bei PEGIDA-Kundgebung, Videomitschnitt auf Youtube, Kanal: LUTZiges Lutz Bachmann",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03468.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5c77d3de81",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03468.md",
+    "handakte": "89176",
+    "recovered_actor_label": "Jens Maier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "171f0646b3d0314bdfcc21ed0147a4b23ce17a1cd81524c2f7d8ec6aa0da9690",
+    "proof_block_sha256": "80c31b7c6a56910d3fdededf2afb569a52a3febc5c540b88950c143fceb6972b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03468.md",
+  "proof_excerpt": "Handakte 89176 In der Sache gegen Jens Maier wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Und PEGIDA, vor allen Dingen, nicht aufgeben. Macht weiter! Ihr seid unsere Stütze. Ihr seid unser Rückgrat. Ohne euch sind wir gar nichts. Vielen Dank.“ Quelle: Rede bei PEGIDA-Kundgebung, Videomitschnitt auf Youtube, Kanal: LUTZiges Lutz Bachmann",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/89176.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #89176 | Jens Maier",
+    "description": "Jens Maier sagte: „Und PEGIDA, vor allen Dingen, nicht aufgeben. Macht weiter! Ihr seid unsere Stütze. Ihr seid uns...“",
+    "url": "https://afd-verbot.de/beweise/89176",
+    "og:title": "AfD-Akten: Beweis #89176 | Jens Maier",
+    "og:description": "Jens Maier sagte: „Und PEGIDA, vor allen Dingen, nicht aufgeben. Macht weiter! Ihr seid unsere Stütze. Ihr seid uns...“"
+  },
+  "handakte_sha256": "b92d43cc2adb6607321f4d0b5da2ff25e6e62626b65fb8e563b9ee84acf33ab7",
+  "profiles": [
+    {
+      "slug": "jens-maier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen.",
+        "url": "https://afd-verbot.de/personen/jens-maier",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen."
+      },
+      "fields": {
+        "Name": "Jens Maier",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9da09497fc8860d33c3167a48b16a85a820c5d0f337280e306c70210e0cef6b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

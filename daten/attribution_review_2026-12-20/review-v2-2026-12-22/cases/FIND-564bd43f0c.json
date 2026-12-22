@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-564bd43f0c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Sichert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-564bd43f0c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61081",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien und Verharmlosung des Holocaust",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02136-564bd43f0c",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02136.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02136.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Verharmlosung des Holocaust",
+      "local_proof_sha256": "e481fa7de595093e4fe826cfae35bb8f84b156ed3aac619e6c71b022aa06bbf3",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=295",
+      "catalog_page": 295,
+      "catalog_row_sha256": "4a4329c7fc09db82107935ab3636da5471954425707d862c8021e371014b51c8",
+      "catalog_quote_sha256": "e481fa7de595093e4fe826cfae35bb8f84b156ed3aac619e6c71b022aa06bbf3",
+      "proof_url": "https://afd-verbot.de/beweise/61081",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-564bd43f0c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02136.md",
+    "handakte": "61081",
+    "recovered_actor_label": "Martin Sichert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0ca2d173fbe76004c54304f0f3b332835f6f09ce6d1f67c2984e662ea7545a46",
+    "proof_block_sha256": "25a1920fec3f324b0c2a5203ebe74ebecf31d1dfd70dfa3d94da98d5ccd9cb96",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02136.md",
+  "proof_excerpt": "Handakte 61081 In der Sache gegen Martin Sichert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verharmlosung des Holocaust. Beweisstück „Und die Unverfrorenheit, mit der Sie hier gemeinsam Freiheit und Wohlstand vernichten, um dem Traum des absoluten Sozialismus näherzukommen, ist tatsächlich unfassbar. Nicht nur ich, sondern auch viele Mitbürger fühlen sich inzwischen an 1933 erinnert.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61081.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61081 | Martin Sichert",
+    "description": "Martin Sichert sagte: „Und die Unverfrorenheit, mit der Sie hier gemeinsam Freiheit und Wohlstand vernichten, um dem Tra...“",
+    "url": "https://afd-verbot.de/beweise/61081",
+    "og:title": "AfD-Akten: Beweis #61081 | Martin Sichert",
+    "og:description": "Martin Sichert sagte: „Und die Unverfrorenheit, mit der Sie hier gemeinsam Freiheit und Wohlstand vernichten, um dem Tra...“"
+  },
+  "handakte_sha256": "f9154a4a31878771bbcb2aba1c09b2d84be65ec8cc8fa0bafac43e63477b196c",
+  "profiles": [
+    {
+      "slug": "martin-sichert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen.",
+        "url": "https://afd-verbot.de/personen/martin-sichert",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Sichert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Sichert belegen."
+      },
+      "fields": {
+        "Name": "Martin Sichert",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Voristzender eines Landesverbands (Bayern)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e094748165cd657e50158b0d8f3529f97ff61a9b1f27432857ee39c41d71554f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

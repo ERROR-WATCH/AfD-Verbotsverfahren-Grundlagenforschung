@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-18b3d6b10e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-18b3d6b10e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "76964",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01646-18b3d6b10e",
+    "source_medium": "Redebeitrag auf dem Kyffhäusertreffen, Videomitschnitt auf Youtube vom 07.06.2016, Kanal: Der Flügel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01646.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-18b3d6b10e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01646.md",
+    "handakte": "76964",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c64a512c1a96f4a0247bc79d6b4d0844390b92522ae206e1f44eef4baeb7d399",
+    "proof_block_sha256": "095030bc953714d17e2a12b31a5d3a1acb97bc1ce2e476e464b188e7c9482033",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01646.md",
+  "proof_excerpt": "Handakte 76964 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Mit der Erinnerung an diesen großen Kaiser wenden wir uns nicht von der Welt ab, nein, wir wenden uns der Welt zu. Verbinden wir die Übernationalität im Sinne des alten Reiches mit nationaler Identität, wie sie unser Volk braucht, um zu überleben. Liebe Freunde, ich habe schon davon gesprochen, dass die Menschen angesichts der vielen Krisen, die uns bedrängen, und die Flüchtlingskrise ist schließlich nur eines davon, dass sie Halt suchen. Halt in der Geschichte, Halt in den Traditionen, Halt in der Heimat. Die nationalstaatliche Souveränität und die nationale Identität, für die dieses Denkmal steht, kann man nicht abtun als Rechtspopulismus. Nein, es ist der Ausdruck eines Heimatgefühls, das den Menschen Sicherheit gibt. Durch die Vorstellung, liebe Freunde, der nationalen Gemeinschaft sind die Angehörigen der Nationen in einem existentiellen Sinne miteinander verbunden. Die Folge ist, was die Soziologen eine hohe Bindungskraft nennen. Man kann – und viele von uns werden das tun – dafür den Begriff 'Heimat' verwenden. Es ist der Mensch in der Sicherheit und Verlässlichkeit seines Daseins, eingebettet in das große Volksganze.“ Quelle: Redebeitrag auf dem Kyffhäusertreffen, Videomitschnitt auf Youtube vom 07.06.2016, Kanal: Der Flügel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/76964.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #76964 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Mit der Erinnerung an diesen großen Kaiser wenden wir uns nicht von der Welt ab, nein, wir wende...“",
+    "url": "https://afd-verbot.de/beweise/76964",
+    "og:title": "AfD-Akten: Beweis #76964 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Mit der Erinnerung an diesen großen Kaiser wenden wir uns nicht von der Welt ab, nein, wir wende...“"
+  },
+  "handakte_sha256": "b39b1f74860651c76603c13d7682c79563ab2a62ed43a7cf629fc18ccfa8f7e5",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

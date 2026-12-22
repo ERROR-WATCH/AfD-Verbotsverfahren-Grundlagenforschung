@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-6915d756b6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jan Nolte",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-6915d756b6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "24505",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Ein Geheimdienst, der Regierungskritiker in den Allzweckphänomenbereich 'Verfassungsschutzrelevante Delegitimierung des Staates' einordnen und beobachten kann und der die Befugnis hat, Arbeitgeber, Hausbanken und Nachbarn 'vor ihnen zu warnen', ist extremistisch.",
+    "originaltext_auszug": "Ein Geheimdienst, der Regierungskritiker in den Allzweckphänomenbereich 'Verfassungsschutzrelevante Delegitimierung des Staates' einordnen und beobachten kann und der die Befugnis hat, Arbeitgeber, Hausbanken und Nachbarn 'vor ihnen zu warnen', ist extremistisch.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00917-6915d756b6",
+    "source_medium": "TikTok-Kanal: jan_nolte_bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00917.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-6915d756b6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00917.md",
+    "handakte": "24505",
+    "recovered_actor_label": "Jan Nolte",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/16/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b5f0b972cc25e228c63b049dcbbdb25092341a19585f975cfcaef914ed1ab428",
+    "proof_block_sha256": "497f8a3126c014628db608b5e038ea179a3c3b6071cef493f66b3160c8cc73b8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00917.md",
+  "proof_excerpt": "Handakte 24505 In der Sache gegen Jan Nolte wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/16/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Ein Geheimdienst, der Regierungskritiker in den Allzweckphänomenbereich 'Verfassungsschutzrelevante Delegitimierung des Staates' einordnen und beobachten kann und der die Befugnis hat, Arbeitgeber, Hausbanken und Nachbarn 'vor ihnen zu warnen', ist extremistisch.\" Quelle: TikTok-Kanal: jan_nolte_bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/24505.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #24505 | Jan Nolte",
+    "description": "Jan Nolte sagte: „Ein Geheimdienst, der Regierungskritiker in den Allzweckphänomenbereich 'Verfassungsschutzreleva...“",
+    "url": "https://afd-verbot.de/beweise/24505",
+    "og:title": "AfD-Akten: Beweis #24505 | Jan Nolte",
+    "og:description": "Jan Nolte sagte: „Ein Geheimdienst, der Regierungskritiker in den Allzweckphänomenbereich 'Verfassungsschutzreleva...“"
+  },
+  "handakte_sha256": "49a65fe8d9011010b13557557b0923cd390ca5b44090fcc9909ea41d97ca1476",
+  "profiles": [
+    {
+      "slug": "jan-nolte",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen.",
+        "url": "https://afd-verbot.de/personen/jan-nolte",
+        "og:title": "AfD-Verbot: Beweise gegen Jan Nolte",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jan Nolte belegen."
+      },
+      "fields": {
+        "Name": "Jan Nolte",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf2fe52577e54696c92f2b237caf2a515c4df22dc50c8c69bcc02def1af0182e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

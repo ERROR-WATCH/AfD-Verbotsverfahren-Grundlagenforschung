@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-93de82e82d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hebner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-93de82e82d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70406",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Verfassung, Demokratiefeindlichkeit und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02121-93de82e82d",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02121.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02121.md",
+      "local_preamble_categories": "Angriff auf die Verfassung, Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "22ac111d5153bcd4f24822ef1379cb3c12402c9366232de7cf73b99dcae3a55f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=294",
+      "catalog_page": 294,
+      "catalog_row_sha256": "1949daf1d3cb359e269e947ad5c5034234ad08e4a6d1b8c354873a17d4012db8",
+      "catalog_quote_sha256": "22ac111d5153bcd4f24822ef1379cb3c12402c9366232de7cf73b99dcae3a55f",
+      "proof_url": "https://afd-verbot.de/beweise/70406",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-93de82e82d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02121.md",
+    "handakte": "70406",
+    "recovered_actor_label": "Martin Hebner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "7899da38597b8f61c38f6006e923f88ca18b814728c1cb4d6228d0ecd36e5e12",
+    "proof_block_sha256": "438c97487d883b5cafae91da68ff28e6981f3d137e8ceb80f0b5ec932be73b5d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02121.md",
+  "proof_excerpt": "Handakte 70406 In der Sache gegen Martin Hebner wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Verfassung, Demokratiefeindlichkeit, Versuch der Ausbürgerung von Menschen. Beweisstück „Was aber will ein Staat ohne Grenzen, ohne Budgethoheit, ohne Definition der eigenen Identität? Kein Grundgesetz kann die kulturelle Wertebeliebigkeit noch sinnstiftend regeln, die ein solches Siedlungsgebiet für jedermann darstellen würde. Das ist der bekannte One-World-Unsinn, der Armut sozialisiert, statt Leistung zu fördern, und der nicht erkannt, dass Toleranz ohne die Akzeptanz von Grundregeln zur Blaupause für Anarchie mutiert.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70406.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70406 | Martin Hebner",
+    "description": "Martin Hebner sagte: „Was aber will ein Staat ohne Grenzen, ohne Budgethoheit, ohne Definition der eigenen Identität? ...“",
+    "url": "https://afd-verbot.de/beweise/70406",
+    "og:title": "AfD-Akten: Beweis #70406 | Martin Hebner",
+    "og:description": "Martin Hebner sagte: „Was aber will ein Staat ohne Grenzen, ohne Budgethoheit, ohne Definition der eigenen Identität? ...“"
+  },
+  "handakte_sha256": "0b12aee2408d5d26021749e165f7c288b6b4094b46e1e2d6325f3033fee94318",
+  "profiles": [
+    {
+      "slug": "martin-hebner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hebner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen."
+      },
+      "fields": {
+        "Name": "Martin Hebner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd894e9934f7f39344d47780991bc00dea212737fdc072975f1fb23933478e19",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

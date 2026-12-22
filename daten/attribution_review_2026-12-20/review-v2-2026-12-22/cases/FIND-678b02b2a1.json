@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-678b02b2a1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tosca Kniese",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-678b02b2a1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29280",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf die Kunstfreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03452-678b02b2a1",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03452.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf die Kunstfreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-678b02b2a1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03452.md",
+    "handakte": "29280",
+    "recovered_actor_label": "Tosca Kniese",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "April 2020",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fcdcc1dfd05c6230500bdebf199a66939e5cebf700754e76fabbe649f46f54b9",
+    "proof_block_sha256": "92ae20ef5e862b7a6c2a26a4f74378dc62fa4eaf402c3a490c0708181b576af9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03452.md",
+  "proof_excerpt": "Handakte 29280 In der Sache gegen Tosca Kniese wird in diesem Zusammenhang der Verdacht erhoben, am/im April 2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf die Kunstfreiheit. Beweisstück „Gerade in Zeiten der Krise wird deutlich, wie überflüssig linksideologische Kunstprojekte sind. Gerade im Kulturbereich geht es darum, jenen Teil zu erhalten, der tatsächlich einen sinnvollen Beitrag für unser Land leistet. Linke 'Kulturprojekte' gehören sicher nicht dazu.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29280.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29280 | Tosca Kniese",
+    "description": "Tosca Kniese sagte: „Gerade in Zeiten der Krise wird deutlich, wie überflüssig linksideologische Kunstprojekte sind....“",
+    "url": "https://afd-verbot.de/beweise/29280",
+    "og:title": "AfD-Akten: Beweis #29280 | Tosca Kniese",
+    "og:description": "Tosca Kniese sagte: „Gerade in Zeiten der Krise wird deutlich, wie überflüssig linksideologische Kunstprojekte sind....“"
+  },
+  "handakte_sha256": "b5f0d35c448f8e7624088ad240ab1cc49b091e94dc92a8dce3f4f29730d1bcc2",
+  "profiles": [
+    {
+      "slug": "tosca-kniese",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tosca Kniese",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tosca Kniese belegen.",
+        "url": "https://afd-verbot.de/personen/tosca-kniese",
+        "og:title": "AfD-Verbot: Beweise gegen Tosca Kniese",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tosca Kniese belegen."
+      },
+      "fields": {
+        "Name": "Tosca Kniese",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "08fe905e608ca44345a5e6358fbd389c45fa13d04c9f5990d6551aae250c322f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

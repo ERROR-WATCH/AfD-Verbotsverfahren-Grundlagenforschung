@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-bd804c62e7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Enrico Komning",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bd804c62e7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94720",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03345-bd804c62e7",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03345.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03345.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit",
+      "local_proof_sha256": "acee1a16422ad7827d97fa4da0665769bb954241f51b5d9b7ff7b0d55df0b2de",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=536",
+      "catalog_page": 536,
+      "catalog_row_sha256": "c0831975a752a825190cb8d2021de1e5bc3fd3ebc60cf75d5b8e17640ecda980",
+      "catalog_quote_sha256": "acee1a16422ad7827d97fa4da0665769bb954241f51b5d9b7ff7b0d55df0b2de",
+      "proof_url": "https://afd-verbot.de/beweise/94720",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bd804c62e7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03345.md",
+    "handakte": "94720",
+    "recovered_actor_label": "Enrico Komning",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "afc005a9c27e0238ff6f20f3e2ecdeb1a22351dd48ff42f3821a3b340535c095",
+    "proof_block_sha256": "0c93b0eff5403270aee4ee92036821a698df7cd6aa5789d5dbce229ea9955736",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03345.md",
+  "proof_excerpt": "Handakte 94720 In der Sache gegen Enrico Komning wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit. Beweisstück „Bespitzelung der Bürger, Schmähung, Diskreditierung und Ächtung Andersdenkender, Geringfügigmachung der staatlichen Medien: Das alles war Realität in der DDR, und das ist es heute wieder. Helmut Kohl, Konrad Adenauer und, ich vermute, sogar Herbert Wehner, würden sich im Grabe umdrehen, während Ulbricht, Mielke und Honecker sich im Jenseits die Hände reiben.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94720.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94720 | Enrico Komning",
+    "description": "Enrico Komning sagte: „Bespitzelung der Bürger, Schmähung, Diskreditierung und Ächtung Andersdenkender, Geringfügigm...“",
+    "url": "https://afd-verbot.de/beweise/94720",
+    "og:title": "AfD-Akten: Beweis #94720 | Enrico Komning",
+    "og:description": "Enrico Komning sagte: „Bespitzelung der Bürger, Schmähung, Diskreditierung und Ächtung Andersdenkender, Geringfügigm...“"
+  },
+  "handakte_sha256": "0ef4c30e038d29f4586e37e6c15e174f50d60fc40e326f39beeb650cb4497b0a",
+  "profiles": [
+    {
+      "slug": "enrico-komning",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen.",
+        "url": "https://afd-verbot.de/personen/enrico-komning",
+        "og:title": "AfD-Verbot: Beweise gegen Enrico Komning",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Enrico Komning belegen."
+      },
+      "fields": {
+        "Name": "Enrico Komning",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "a754b935bc66e74d514aa680950891dd09416571d30af848cb91986afd28d9e5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

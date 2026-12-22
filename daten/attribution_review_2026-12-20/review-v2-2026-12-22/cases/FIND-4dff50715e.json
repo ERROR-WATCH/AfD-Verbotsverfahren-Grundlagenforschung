@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4dff50715e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Frank Pasemann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4dff50715e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56608",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03535-4dff50715e",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03535.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4dff50715e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03535.md",
+    "handakte": "56608",
+    "recovered_actor_label": "Frank Pasemann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.06.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9562cf778c8607cd4a7cb8632935d3f35ee27ebb9267d68dc2221fcb735cc241",
+    "proof_block_sha256": "b7e0d043a36640498c38805d7deca27a4528ebeb84236d149d27fea0ca419928",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03535.md",
+  "proof_excerpt": "Handakte 56608 In der Sache gegen Frank Pasemann wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.06.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Was der Osten braucht, ist nicht mehr kulturell inkompatible Zuwanderung aus aller Herren Ländern.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56608.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56608 | Frank Pasemann",
+    "description": "Frank Pasemann sagte: „Was der Osten braucht, ist nicht mehr kulturell inkompatible Zuwanderung aus aller Herren Länder...“",
+    "url": "https://afd-verbot.de/beweise/56608",
+    "og:title": "AfD-Akten: Beweis #56608 | Frank Pasemann",
+    "og:description": "Frank Pasemann sagte: „Was der Osten braucht, ist nicht mehr kulturell inkompatible Zuwanderung aus aller Herren Länder...“"
+  },
+  "handakte_sha256": "7661a5ad922e60a5bf13cacdb14723e39b1d10d49b808d5a8476c8eae1022b68",
+  "profiles": [
+    {
+      "slug": "frank-pasemann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Frank Pasemann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Pasemann belegen.",
+        "url": "https://afd-verbot.de/personen/frank-pasemann",
+        "og:title": "AfD-Verbot: Beweise gegen Frank Pasemann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Frank Pasemann belegen."
+      },
+      "fields": {
+        "Name": "Frank Pasemann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7616e8c1500c018919439ba392cf313d92c62ab42c874b97531ec0b81044714f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

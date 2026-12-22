@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9f555d8fba",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9f555d8fba",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "55092",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02813-9f555d8fba",
+    "source_medium": "Website: Volksverpetzer",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02813.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02813.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "12708f0b730c9854215f3f0fd87ca627f0cbf573d51e17eb6ea7b4a9f4ace677",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=437",
+      "catalog_page": 437,
+      "catalog_row_sha256": "8a494abfa92571c034d0020273498683fad1d4597a47a5ec9ba422d70b127f98",
+      "catalog_quote_sha256": "12708f0b730c9854215f3f0fd87ca627f0cbf573d51e17eb6ea7b4a9f4ace677",
+      "proof_url": "https://afd-verbot.de/beweise/55092",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9f555d8fba",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02813.md",
+    "handakte": "55092",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "d10d85c51c61c9d2d06377eb87ea5e168a63a1925641a3ebe5d3a843cc9bcaf7",
+    "proof_block_sha256": "d495087a054925adcf7775e8a2970657d8161bc406e8331899cf1ccaf17cbcde",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02813.md",
+  "proof_excerpt": "Handakte 55092 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die sogenannte Einwanderungspolitik, die nichts anderes ist als eine von oben verordnete multikulturelle Revolution, die nichts anderes ist als die Abschaffung des deutschen Volkes.“ Quelle: Website: Volksverpetzer Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/55092.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #55092 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die sogenannte Einwanderungspolitik, die nichts anderes ist als eine von oben verordnete multikul...“",
+    "url": "https://afd-verbot.de/beweise/55092",
+    "og:title": "AfD-Akten: Beweis #55092 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die sogenannte Einwanderungspolitik, die nichts anderes ist als eine von oben verordnete multikul...“"
+  },
+  "handakte_sha256": "989686aacce22118b545d4b3c4d54027e874d4d1e1403e09abf3962229b35d0b",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

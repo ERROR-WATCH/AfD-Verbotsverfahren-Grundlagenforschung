@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d2cc9458ac",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jens Maier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d2cc9458ac",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35077",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03371-d2cc9458ac",
+    "source_medium": "Bundesgerichtshof Pressemitteilung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03371.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03371.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen",
+      "local_proof_sha256": "cf872555926b149a829547ca08a68d0bfaf9b38d953384dda7a9c6d84bd742d8",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=538",
+      "catalog_page": 538,
+      "catalog_row_sha256": "287ba866a91c7ee6466c1c4ed27337e0854fe231d5834fcf4e850a1d8274fc7b",
+      "catalog_quote_sha256": "cf872555926b149a829547ca08a68d0bfaf9b38d953384dda7a9c6d84bd742d8",
+      "proof_url": "https://afd-verbot.de/beweise/35077",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d2cc9458ac",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03371.md",
+    "handakte": "35077",
+    "recovered_actor_label": "Jens Maier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "f45a50e55032b63a82a7b20423017229b752631cc2933827d001cb98ffb4ab27",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03371.md",
+  "proof_excerpt": "Handakte 35077 In der Sache gegen Jens Maier wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück Wurde vom BGH wegen rechtsextremen Äußerungen in den Ruhestand (Richter) versetzt. Quelle: Bundesgerichtshof Pressemitteilung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35077.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35077 | Jens Maier",
+    "description": "Jens Maier sagte: Wurde vom BGH wegen rechtsextremen Äußerungen in den Ruhestand (Richter) versetzt.",
+    "url": "https://afd-verbot.de/beweise/35077",
+    "og:title": "AfD-Akten: Beweis #35077 | Jens Maier",
+    "og:description": "Jens Maier sagte: Wurde vom BGH wegen rechtsextremen Äußerungen in den Ruhestand (Richter) versetzt."
+  },
+  "handakte_sha256": "fba88ac70b6dda87d8ed7744f6405a0d57c6686f43013f92dd8eab967068108c",
+  "profiles": [
+    {
+      "slug": "jens-maier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen.",
+        "url": "https://afd-verbot.de/personen/jens-maier",
+        "og:title": "AfD-Verbot: Beweise gegen Jens Maier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jens Maier belegen."
+      },
+      "fields": {
+        "Name": "Jens Maier",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9da09497fc8860d33c3167a48b16a85a820c5d0f337280e306c70210e0cef6b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

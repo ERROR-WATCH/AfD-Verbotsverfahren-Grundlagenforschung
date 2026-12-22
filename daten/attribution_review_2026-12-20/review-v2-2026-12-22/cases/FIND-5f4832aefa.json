@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-5f4832aefa",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Härtel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 133",
+    "finding_id": "FIND-5f4832aefa",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61771",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02577-5f4832aefa",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 133",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02577.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5f4832aefa",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02577.md",
+    "handakte": "61771",
+    "recovered_actor_label": "Andreas Härtel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.08.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9fd36f098a2703f78fba824c8610a0a9b81a5cde0034c56ec806d1a8b6c4c951",
+    "proof_block_sha256": "43806a36e2c78bc7416c00a031c9c0c5ece3557e9655bc382bf2837ebceef397",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02577.md",
+  "proof_excerpt": "Handakte 61771 In der Sache gegen Andreas Härtel wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.08.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Die Frage der Zugehörigkeit zum Deutschen Volk sollte künftig nicht nur eine formaljuristische Dimension haben, sondern in erster Linie eine ethnisch-kulturelle. Auch da bin ich ganz #AfD.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 133",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61771.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61771 | Andreas Härtel",
+    "description": "Andreas Härtel sagte: „Die Frage der Zugehörigkeit zum Deutschen Volk sollte künftig nicht nur eine formaljuristische ...“",
+    "url": "https://afd-verbot.de/beweise/61771",
+    "og:title": "AfD-Akten: Beweis #61771 | Andreas Härtel",
+    "og:description": "Andreas Härtel sagte: „Die Frage der Zugehörigkeit zum Deutschen Volk sollte künftig nicht nur eine formaljuristische ...“"
+  },
+  "handakte_sha256": "a9b6f05998e1a8553f484d967a2a2e4150689cfb04c897f02bc9745b77919ce1",
+  "profiles": [
+    {
+      "slug": "andreas-haertel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Härtel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Härtel belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-haertel",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Härtel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Härtel belegen."
+      },
+      "fields": {
+        "Name": "Andreas Härtel",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "46a26232270d6845774ba97e57a52526da95ab2b4bf4ee4aabfc95482adcde83",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 133,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 42,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0133.txt",
+      "image_path": null,
+      "text_sha256": "9bb18884cd896d3986170189b1e6f755effffef680648d5f1e8b703a0cd11579",
+      "image_sha256": "1e87927f0ef083f051b64f83b72029bf8f954303f2e708136be7cecbf9a344e7",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

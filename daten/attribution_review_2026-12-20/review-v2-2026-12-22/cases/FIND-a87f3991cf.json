@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a87f3991cf",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Reimond Hoffmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a87f3991cf",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "88933",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03408-a87f3991cf",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03408.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a87f3991cf",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03408.md",
+    "handakte": "88933",
+    "recovered_actor_label": "Reimond Hoffmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ce67ce335363bcee28513b63ecdf9f6601b6f485652eaf4d657befc33221a58b",
+    "proof_block_sha256": "b6f358c93155454c593be50257fbd152cc449b5f47655c1c45efe771d33c5dd2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03408.md",
+  "proof_excerpt": "Handakte 88933 In der Sache gegen Reimond Hoffmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Die ganzen Maßnahmen der Bundesregierung um die illegale Massenmigration zu senken sind lange nicht ausreichend. Die Grenzen müssen dicht sein. Die Abschiebeflieger müssen fliegen mit Hunderttausenden Passagieren. Das kann nur eine AfD-Regierung.“ Quelle: Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/88933.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #88933 | Reimond Hoffmann",
+    "description": "Reimond Hoffmann sagte: „Die ganzen Maßnahmen der Bundesregierung um die illegale Massenmigration zu senken sind lange ni...“",
+    "url": "https://afd-verbot.de/beweise/88933",
+    "og:title": "AfD-Akten: Beweis #88933 | Reimond Hoffmann",
+    "og:description": "Reimond Hoffmann sagte: „Die ganzen Maßnahmen der Bundesregierung um die illegale Massenmigration zu senken sind lange ni...“"
+  },
+  "handakte_sha256": "d04b2528c33347a45621b491586f15781296a30cf0fa80be03d16b7c180c6116",
+  "profiles": [
+    {
+      "slug": "reimond-hoffmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen.",
+        "url": "https://afd-verbot.de/personen/reimond-hoffmann",
+        "og:title": "AfD-Verbot: Beweise gegen Reimond Hoffmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Reimond Hoffmann belegen."
+      },
+      "fields": {
+        "Name": "Reimond Hoffmann",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "470d0d67547243724aef8ea082ff3814559aa1e311646d8dd903dfc60b346304",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

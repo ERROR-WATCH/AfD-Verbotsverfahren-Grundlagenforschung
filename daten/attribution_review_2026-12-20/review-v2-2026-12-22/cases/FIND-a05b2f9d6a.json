@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a05b2f9d6a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gottfried Curio",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a05b2f9d6a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97135",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02950-a05b2f9d6a",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02950.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02950.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "fdbeced35521c4e3349df2736a10e5bcd0305b79b45f7596ab9127143362b930",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=450",
+      "catalog_page": 450,
+      "catalog_row_sha256": "eb7c1f9238a3b304486fcf331132dc092718f4394207b01f3eb6b3d8c9bd6445",
+      "catalog_quote_sha256": "fdbeced35521c4e3349df2736a10e5bcd0305b79b45f7596ab9127143362b930",
+      "proof_url": "https://afd-verbot.de/beweise/97135",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a05b2f9d6a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02950.md",
+    "handakte": "97135",
+    "recovered_actor_label": "Gottfried Curio",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "179ad5f08ca91ba1540db5ba889b2f73133d82932db70037b927e9ac0472f95e",
+    "proof_block_sha256": "0312e5c0adc593ad6f4ecc5e5795bc8fc2942c893c6d1ff1afe8cf69f8acfe30",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02950.md",
+  "proof_excerpt": "Handakte 97135 In der Sache gegen Gottfried Curio wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wenn jetzt wegen verfehlter Zuwanderungspolitik unsere Frauen bald einer Mehrheit von jungen Männern aus archaischen, frauenfeindlichen Gesellschaften gegenüberstehen: Sollen Frauen dann erst auf kurze Röcke verzichten, dann besser ihre Haare mit einem Kopftuch verhüllen, um am Ende in einer Burka eingesperrt herumlaufen zu müssen? Sollen angstfreie Räume Mangelware werden und abendliches Joggen eine Mutprobe. Dahin darf es nicht kommen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97135.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97135 | Gottfried Curio",
+    "description": "Gottfried Curio sagte: „Wenn jetzt wegen verfehlter Zuwanderungspolitik unsere Frauen bald einer Mehrheit von jungen Män...“",
+    "url": "https://afd-verbot.de/beweise/97135",
+    "og:title": "AfD-Akten: Beweis #97135 | Gottfried Curio",
+    "og:description": "Gottfried Curio sagte: „Wenn jetzt wegen verfehlter Zuwanderungspolitik unsere Frauen bald einer Mehrheit von jungen Män...“"
+  },
+  "handakte_sha256": "50a849c4df045887daf6f192208867aa4e98409624a962b1cdd1f095c6c52fea",
+  "profiles": [
+    {
+      "slug": "gottfried-curio",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen.",
+        "url": "https://afd-verbot.de/personen/gottfried-curio",
+        "og:title": "AfD-Verbot: Beweise gegen Gottfried Curio",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gottfried Curio belegen."
+      },
+      "fields": {
+        "Name": "Gottfried Curio",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "68232026c33afca4e54cca0a45f7f31c76bc0db6530ae9a0fdc0e894521c822e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

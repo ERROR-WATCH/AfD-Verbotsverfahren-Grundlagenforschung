@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-c0a4a2bb54",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jürgen Braun",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-c0a4a2bb54",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79011",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02035-c0a4a2bb54",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02035.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c0a4a2bb54",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02035.md",
+    "handakte": "79011",
+    "recovered_actor_label": "Jürgen Braun",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.09.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4244f85f69027c9fa543ee8933c943556ca5d45075c56024a1b24399fc97b31a",
+    "proof_block_sha256": "c5cb22b16acb7b55e8cae17f357d9f3025f440f82c56c4e7df8f82137c0d716d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02035.md",
+  "proof_excerpt": "Handakte 79011 In der Sache gegen Jürgen Braun wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.09.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Sie waren ja sehr erfolgreich in der Verhinderung des Islamismus und Terrorismus, Frau Kaddor mit Ihren IS-Sympathisanten, die bei Ihnen gelernt haben. Ja super, ja Frau Kaddor, Sie gerade sollten mal lieber schweigen zu dem Thema.“ Quelle: Bundestagsrede",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79011.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79011 | Jürgen Braun",
+    "description": "Jürgen Braun sagte: „Sie waren ja sehr erfolgreich in der Verhinderung des Islamismus und Terrorismus, Frau Kaddor mit...“",
+    "url": "https://afd-verbot.de/beweise/79011",
+    "og:title": "AfD-Akten: Beweis #79011 | Jürgen Braun",
+    "og:description": "Jürgen Braun sagte: „Sie waren ja sehr erfolgreich in der Verhinderung des Islamismus und Terrorismus, Frau Kaddor mit...“"
+  },
+  "handakte_sha256": "efdb1cedb8d2016cf9b66286028a21e992e6ea53a9b8724534c3372c539940aa",
+  "profiles": [
+    {
+      "slug": "juergen-braun",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen.",
+        "url": "https://afd-verbot.de/personen/juergen-braun",
+        "og:title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen."
+      },
+      "fields": {
+        "Name": "Jürgen Braun",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9a54b066aab3196a1332d0081fec5daca0251d3829ff7f9dc2e9efec47026d0e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

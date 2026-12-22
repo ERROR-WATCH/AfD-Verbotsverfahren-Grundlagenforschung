@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-921297b105",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 934",
+    "finding_id": "FIND-921297b105",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67749",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02644-921297b105",
+    "source_medium": "Gutachten 3, S. 934, Urteil Verwaltungsgericht Köln (8.3.2022)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02644.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-921297b105",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02644.md",
+    "handakte": "67749",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0525a744cfa2b68c9d125299387767d8c590cb24b16cd0767249e43a64e1328d",
+    "proof_block_sha256": "00d7a6a295713618f9fa69523c93e0d038d432ba8c17a741c98ae5d9f0168c4c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02644.md",
+  "proof_excerpt": "Handakte 67749 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas, was wir alle zum Leben brauchen.“ Quelle: Gutachten 3, S. 934, Urteil Verwaltungsgericht Köln (8.3.2022)",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67749.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67749 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas...“",
+    "url": "https://afd-verbot.de/beweise/67749",
+    "og:title": "AfD-Akten: Beweis #67749 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas...“"
+  },
+  "handakte_sha256": "ad88e559bb497206dd38d3b56fe30cee6956a74cdbf105c1cb336a079f72f531",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas, was wir alle zum Leben brauchen“ (G",
+      "context": " Zusammenhang mit Berichten über eine Gruppenvergewaltigung:\n\n\n857\n„Bei den mutmaßlichen Tätern soll es sich um vier Männer aus Hessen handeln die in den Medien als ,Deutsche' kolportiert werden. Richtigerweise handelt es sich bei den Vergewaltigern jedoch um Passdeutsche bzw. Deutsch-Türken“. (Gutachten III, S. 323)\n\n\n858\nAuch Gauland brachte mehrfach sein ethnisches Volksverständnis zum Ausdruck:\n\n\n859\n„Der Profifußball folgt eben anderen Regeln, und eine deutsche oder eine englische Nationalmannschaft sind eben schon lange nicht mehr deutsch oder englisch im klassischen Sinne“. (Gutachten III, S. 207)\n\n\n860\n„Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es für richtig, wenn mein Freund Björn Höcke sagt: Indem ich die deutsche Grenze überschreite und einen deutschen Pass habe, bin ich noch kein Deutscher“. (Gutachten III, S. 934)\n\n\n861\nEr differenziert also ebenfalls zwischen „richtigen“ Deutschen und „Passdeutschen“ und sieht letzter demnach als nicht ebenbürtig an.\n\n\n862\n„Ludwig der 14., der Sonnenkönig, hätte sich nicht getraut, was sie sich traut, dass sie ein Volk völlig umkrempelt und viele fremde Menschen uns aufpfropft und uns zwingt, die als eigenes anzuerkennen. Das geht nicht und das geht auch nicht ohne Bundestag und ohne dass Sie gefragt werden, und keiner von uns ist gefragt worden. [...] Das ist leider auch die Politik vieler gesellschaftlicher Kräfte und der Kirchen und es ist ihre Aufgabe, in den Kirchen dagegen zu wirken, dass dieses Land von der Erde verschwindet und sozusagen nur noch irgendeine uns fremde Bevölkerung hier lebt. Wir sind die Deutschen und wir wollen das bleiben“. (Gutachten III, S. 934)\n\n\n863\nVöllig offensichtlich wird seine Haltung in einer Äußerung in seiner Kyffhäuserrede 2016:\n\n\n864\n„Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas, was wir alle zum Leben brauchen“ (Gutachten III, S. 933)\n\n\n865\nDa Kultur laut Gauland angeboren ist, wird deutlich, dass auch das kulturelle Element des Volksverständnisses letztlich abstammungsmäßig begründet wird.\n\n\n866\nGauland bediente sich auch der Formel des „Austauschs“ und des „Umvolkungs“-Vorwurfs (Gutachten III, S. 933 f.).\n\n\n867\nDer Bundestagsabgeordnete Hessenkemper verwendete ebenfalls den „Umvolkungs“-Vorwurf (Gutachten III, S. 712 f.). Der Europaabgeordnete Krah sprach sich für eine möglichst ethnische Homogenität des Volkes aus (Gutachten III, S. 199).\n\n\n868\nEs finden sich auch Tiermetaphern, die zum Ausdruck bringen sollen, dass Migranten mit der Einbürgerung gleichwohl keine Deutschen werden:\n\n\n869\n„Wie wird eine Taube zum Pferd? Ach ja stimmt, durch einen gesunden Tieraustausch“. (Gutachten III, S. 223 f.)\n\n\n870\n„Deutscher köpft Ehefrau? Wenn ein Hamster im Goldfischglas geboren wurde, ist er immer noch kein Goldfisch“. (Gutachten III, S. 244)\n\n\n871\n„Was wollen die Mainstreammedien den Bürgern hier verkaufen? Warum werden nicht Ross und Reiter genannt? Apropos; Kater die in einem Pferdestall zur Welt kommen, sind Kater und keine Pferde“. (Gutachten III Bl, 246)\n\n\n872\n„Gleiches Spiel mit der Angabe der Täter als Deutsch-Iraner, Deutsch-Kenianer oder gar Deutsch-Kameruner bei anderen Verbrechen wie der Ermordung eines jungen Mädchens in einer Obdachlosenunterkunft in Wiesbaden. [...] Bei solchen Bezeichnungen mit ,Deutsch' und Bindestrichanhang möchte man nur noch scherzhaft ausrufen: Genau mein Humor, das muss ich gleich meiner Hund-Katze erzählen! Natürlich sind derlei Neubezeichnungen der Täter nicht nur eine Erfindung der Presse. Die Politiker der Etablierten haben dieses Paradoxon ganz wissentlich und voll beabsichtigt mit der Einführung eins sognannten ‚modernen Staatsbürgerschaftsr",
+      "dossier_pinpoint": "Gutachten 3, S. 934, Urteil Verwaltungsgericht Köln (8.3.2022)"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

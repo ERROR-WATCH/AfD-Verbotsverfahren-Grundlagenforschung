@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ced17b172a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Kalbitz",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ced17b172a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73750",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00457-ced17b172a",
+    "source_medium": "Rede bei einer Demonstration des Vereins Zukunft Heimat",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00457.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ced17b172a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00457.md",
+    "handakte": "73750",
+    "recovered_actor_label": "Andreas Kalbitz",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.05.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8e9664af7acaf04cb818923ab3fa73bb1d729bd4c20dcb586032a28ecb8cc3d3",
+    "proof_block_sha256": "d8d828df85f79a5c2ad05aaff8ec0ea1f5e002cd7e0b38c55c8b1ddde5117b36",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00457.md",
+  "proof_excerpt": "Handakte 73750 In der Sache gegen Andreas Kalbitz wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.05.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Angriff auf den Staat, Angriff auf Transparenz und Rechenschaftspflicht der Regierung. Beweisstück „Jede Revolution […] beginnt mit einer Versammlung. Dafür sind wir hier. Wir holen uns unser Land zurück.“ Quelle: Rede bei einer Demonstration des Vereins Zukunft Heimat Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73750.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73750 | Andreas Kalbitz",
+    "description": "Andreas Kalbitz sagte: „Jede Revolution […] beginnt mit einer Versammlung. Dafür sind wir hier. Wir holen uns unser La...“",
+    "url": "https://afd-verbot.de/beweise/73750",
+    "og:title": "AfD-Akten: Beweis #73750 | Andreas Kalbitz",
+    "og:description": "Andreas Kalbitz sagte: „Jede Revolution […] beginnt mit einer Versammlung. Dafür sind wir hier. Wir holen uns unser La...“"
+  },
+  "handakte_sha256": "8065bccc4181f916d8b8e30189acaaeaa2c19595a42e838fe501ac219e2e2b03",
+  "profiles": [
+    {
+      "slug": "andreas-kalbitz",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-kalbitz",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Kalbitz",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Kalbitz belegen."
+      },
+      "fields": {
+        "Name": "Andreas Kalbitz",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5c0de99fcc94d1e71e9447eb00e79673c228161107a333aaed714429f7e4e551",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

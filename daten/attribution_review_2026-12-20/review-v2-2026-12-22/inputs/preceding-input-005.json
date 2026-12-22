@@ -1,0 +1,422 @@
+[
+  {
+    "finding_id": "FIND-2db7d9ee82",
+    "prior_result": {
+      "finding_id": "FIND-2db7d9ee82",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2db7d9ee82.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.jpg"
+      ],
+      "evidence_quote": "ten Teil des Gastbeitrags schrieb Bachmann:\n\nDeutschen werden von den Zuwanderern aus ihren Städten regelrecht her-",
+      "missing_elements": [
+        "actor (Akteurswiderspruch: Finding nennt \"Hanno Bachmann\", Evidenz schreibt dem Zitat Carolin Bachmann zu)",
+        "role_at_event (AfD-Rollen-Token im OCR links abgeschnitten)"
+      ],
+      "rationale": "Akteurswiderspruch wie im Parallelfall auf S. 178: Finding nennt \"Hanno Bachmann\", das OCR schreibt den zweiten Gastbeitrags-Teil (\"...regelrecht herausgedrueckt\") dagegen \"Bachmann\" = Carolin Bachmann zu; das AfD-Rollen-Token ist im OCR abgeschnitten. Ohne lesbare Kette fuer den Finding-Akteur kein positiver Code.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Wie FIND-42349231bc: nicht linksbeschnittene OCR der Druckseite 178 (Teil A 101-200, PDF-S. 87) sowie Klaerung, ob der Finding-Akteur \"Hanno Bachmann\" falsch uebernommen wurde (Evidenz: Carolin Bachmann, Gastbeitrag Teil 2 vom 08.10.2022).",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": "08.10.2022",
+        "pinpoint": "Druckseite 178, PDF-S. 87 (Geheimgutachten Teil A 101-200)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9b734e6062",
+    "prior_result": {
+      "finding_id": "FIND-9b734e6062",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9b734e6062.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0580.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0580.jpg"
+      ],
+      "evidence_quote": "acebook-Eintrag vom 23.05.2024, abgerufen am 27.05.2024.",
+      "missing_elements": [
+        "actor (Name im OCR nicht lesbar; Fussnote links abgeschnitten)",
+        "role_at_event (keine lesbare Rollenangabe fuer den Zitatgeber)"
+      ],
+      "rationale": "Im OCR der Druckseite 580 ist der Akteur nicht lesbar: Die Fussnote zum Facebook-Eintrag vom 23.05.2024 ist links abgeschnitten (\"...acebook-Eintrag vom 23.05.2024\"), im Fliesstext ist nur Stephan Protschka (anderer Telegram-Beitrag) namentlich lesbar. Die Zitatfragmente passen zum Beweisstueck, aber Aktenname und AfD-Rolle sind nicht lesbar; das Dossier-Label \"Harald Weyel\" fuellt die Luecke nicht.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Nicht linksbeschnittene OCR der Druckseite 580 (Teil B 1-100, PDF-S. 81) beschaffen, um Fussnoten-Autor zum Facebook-Eintrag vom 23.05.2024 und die AfD-Rollenangabe lesbar zu machen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": "23.05.2024",
+        "pinpoint": "Druckseite 580, PDF-S. 81 (Teil B 1-100)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-87eb15f815",
+    "prior_result": {
+      "finding_id": "FIND-87eb15f815",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-87eb15f815.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0227.txt"
+      ],
+      "evidence_quote": "ktober 2022 warnte Helferich auf Facebook zudem vor der Transformation\n\ntschlands zum „Siedlungsgebiet\":\n\n‚Die ‚Große Transformation‘ Deutschlands zum Siedlungsgebiet schreitet un-\n\naufhaltsam voran, wenn wir keinen demokratischen Widerstand leisten.",
+      "missing_elements": [
+        "role_at_event (AfD-Bezug erst \"seit 2025\" lesbar; zum 18.10.2022 nur \"fraktionsloser MdB\" ohne Partei)"
+      ],
+      "rationale": "AfD-Rolle zum Ereigniszeitpunkt nicht lesbar: Die Evidenz (S. 227) nennt Helferich \"zum damaligen Zeitpunkt fraktionsloser MdB, seit 2025 Mitglied der AfD-Bundestagsfraktion\" - eine AfD-Zugehoerigkeit zum 18.10.2022 ist damit nicht belegt; der Oktober-Facebook-Eintrag selbst traegt keine Rollenangabe. Akteur, Zitat, Datum (18.10.2022) und Pinpoint sind lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Primaerquelle beschaffen, die Matthias Helferichs AfD-Mitgliedschaft/Rolle zum 18.10.2022 belegt (z. B. weitere Gutachten-Druckseite mit ausdruecklicher Rollenangabe zum Oktober 2022).",
+      "chain": {
+        "actor": "Matthias Helferich",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag mit Zitat (\"Grosse Transformation\")",
+        "event_date": "18.10.2022",
+        "pinpoint": "Druckseite 227, PDF-S. 36 (Teil A 201-300)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-978d633806",
+    "prior_result": {
+      "finding_id": "FIND-978d633806",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-978d633806.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0178.jpg"
+      ],
+      "evidence_quote": "st 2023 rekurrierte Maximilian Krah abermals auf das Narrativ des Großen\n\nhs, als er in einem Tweet schrieb:\n\nGroße Austausch ist für jedermann sichtbar, tagtäglich. Die Realität zur\n\n‚hwörungstheorie zu erklären ist totalitär.",
+      "missing_elements": [
+        "role_at_event (Rollenangaben datieren auf Mai 2022 und November 2023, nicht auf den 23.08.2023)"
+      ],
+      "rationale": "Rolle zum Ereigniszeitpunkt nicht belegt: Das OCR (S. 178) datiert Rollenangaben auf Mai 2022 (\"spaetere Beisitzer im AfD-Bundesvorstand\") und November 2023 (\"zum damaligen Zeitpunkt Beisitzer im AfD-Bundesvorstand und MdEP\"); fuer den Tweet vom 23.08.2023 selbst steht keine Rollenangabe. Akteur, Zitat, Datum und Pinpoint sind lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 179 (Teil A 101-200, PDF-S. 88) bzw. Kapitelkontext beschaffen, der Maximilian Krahs AfD-Rolle (Beisitzer im AfD-Bundesvorstand/MdEP) zum 23.08.2023 datiert belegt.",
+      "chain": {
+        "actor": "Maximilian Krah",
+        "role_at_event": null,
+        "action": "Tweet mit Zitat",
+        "event_date": "23.08.2023",
+        "pinpoint": "Druckseite 178, PDF-S. 87 (Teil A 101-200)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-1759636fa6",
+    "prior_result": {
+      "finding_id": "FIND-1759636fa6",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-1759636fa6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0539.txt"
+      ],
+      "evidence_quote": "In einem weiteren Facebook-Beitrag vom 6. Dezember 2023 schrieb Höchst:",
+      "missing_elements": [
+        "role_at_event (keine Rollenangabe auf der gelieferten Druckseite 539)"
+      ],
+      "rationale": "Rollenangabe fehlt auf der gelieferten Seite: Das OCR (S. 539) berichtet nur \"In einem weiteren Facebook-Beitrag vom 6. Dezember 2023 schrieb Höchst: [Zitat]\"; eine AfD-Rolle der Nicole Höchst steht nicht auf S. 539 (Fussnote nennt nur \"Höchst, Nicole\"). Akteur, Handlung, Zitat, Datum (06.12.2023) und Pinpoint sind lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 538 (Teil B 1-100, PDF-S. 39) beschaffen - dort steht vermutlich die Rollenangabe zu Nicole Höchst bei der Einleitung ihres Facebook-Beitrags vom 06.12.2023.",
+      "chain": {
+        "actor": "Nicole Höchst",
+        "role_at_event": null,
+        "action": "Facebook-Beitrag vom 06.12.2023 mit Zitat",
+        "event_date": "06.12.2023",
+        "pinpoint": "Druckseite 539, PDF-S. 40 (Teil B 1-100)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-715431c8d4",
+    "prior_result": {
+      "finding_id": "FIND-715431c8d4",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-715431c8d4.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0396.txt"
+      ],
+      "evidence_quote": "d Hoffmann, Landesvorstandsmitglied der AfD Baden-Württernberg,\nden Slogan im August 2022 auf Facebook:\n\nen Platz‘ schreien sie. ‚Wohnraum ist zu teuer‘ schreien sie auch. Wir\n\nje Lösung: Abschieben schafft Wohnraum!",
+      "missing_elements": [
+        "actor (Vorname im OCR links abgeschnitten: \"...d Hoffmann\", Fussnote \"...imond:\")"
+      ],
+      "rationale": "Akteursname unvollstaendig lesbar: Im OCR heisst es nur \"...d Hoffmann\" bzw. Fussnote \"...imond:\" - der Vorname \"Reimond\" ist links abgeschnitten und darf nicht aus dem Dossier-Label ergaenzt werden. Rolle (\"Landesvorstandsmitglied der AfD Baden-Wuertttemberg\"), Handlung, Zitat, Datum (02.08.2022) und Pinpoint (S. 396) sind dagegen vollstaendig lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Nicht linksbeschnittene OCR der Druckseite 396 (Teil A 401-500, PDF-S. 5) beschaffen, um den Vornamen (\"Reimond\") in Fliesstext und Fussnote lesbar zu machen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": "Landesvorstandsmitglied der AfD Baden-Württemberg",
+        "action": "Facebook-Eintrag mit Slogan/Zitat",
+        "event_date": "02.08.2022",
+        "pinpoint": "Druckseite 396, PDF-S. 5 (Teil A 401-500)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-79d158a7dc",
+    "prior_result": {
+      "finding_id": "FIND-79d158a7dc",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-79d158a7dc.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0206.txt"
+      ],
+      "evidence_quote": "hsische Landtagsabgeordnete Sebastian Wippel schrieb im Juni 2023 auf\n\nk mit Bezug auf eine Äußerung der Bundesinnenministerin Faeser:",
+      "missing_elements": [
+        "role_at_event (\"...hsische Landtagsabgeordnete\" ohne lesbares AfD-Token; Fussnote ohne Partei)"
+      ],
+      "rationale": "AfD-Rollen-Token nicht lesbar: Das OCR (S. 206) nennt \"...hsische Landtagsabgeordnete Sebastian Wippel\" ohne lesbaren AfD-Zusatz; auch die Fussnote (\"...el, Sebastian: Facebook-Eintrag vom 08.06.2023\") nennt keine Partei. Akteur, Handlung, Zitat, Datum und Pinpoint sind lesbar, die AfD-Rolle zum 08.06.2023 nicht.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Nicht beschnittene OCR der Druckseite 206 (Teil A 201-300, PDF-S. 15) beschaffen, um die Rollenangabe zu Sebastian Wippel (z. B. \"AfD-Landtagsabgeordneter\") lesbar zu machen.",
+      "chain": {
+        "actor": "Sebastian Wippel",
+        "role_at_event": null,
+        "action": "Facebook-Eintrag Juni 2023 mit Zitat",
+        "event_date": "08.06.2023",
+        "pinpoint": "Druckseite 206, PDF-S. 15 (Teil A 201-300)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ddbfd308d9",
+    "prior_result": {
+      "finding_id": "FIND-ddbfd308d9",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ddbfd308d9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0549.txt"
+      ],
+      "evidence_quote": "Kotre, Steffen: Videobeitrag; veröffentlicht in: Facebook-Eintrag vom 13.09.2022, Kanal: „AfD-Lan-\ndesgruppe Brandenburg im Bundestag“, abgerufen am 16.09.2022.",
+      "missing_elements": [
+        "role_at_event (keine Rollenangabe auf S. 549; nur Kanal \"AfD-Landesgruppe Brandenburg im Bundestag\" in Fussnote 1511)"
+      ],
+      "rationale": "Rollenangabe fehlt auf der gelieferten Seite: Fussnote 1511 (S. 549) ist voll lesbar (\"Kotre, Steffen: Videobeitrag ... Facebook-Eintrag vom 13.09.2022, Kanal: \"AfD-Landesgruppe Brandenburg im Bundestag\"\"), enthaelt aber keine Rollenangabe; der Zitatbeginn steht auf der nicht gelieferten S. 548. Akteur, Handlung, Datum und Pinpoint sind lesbar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 548 (Teil B 1-100, PDF-S. 49) beschaffen - Zitatbeginn und Rollenangabe zu Steffen Kotrés Videobeitrag vom 13.09.2022 stehen auf der nicht gelieferten Vorseite.",
+      "chain": {
+        "actor": "Steffen Kotré",
+        "role_at_event": null,
+        "action": "Videobeitrag/Facebook-Eintrag vom 13.09.2022 mit Zitat (Kanal: AfD-Landesgruppe Brandenburg im Bundestag)",
+        "event_date": "13.09.2022",
+        "pinpoint": "Druckseite 549, PDF-S. 50 (Teil B 1-100)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-605e0a0f51",
+    "prior_result": {
+      "finding_id": "FIND-605e0a0f51",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-605e0a0f51.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0625.txt"
+      ],
+      "evidence_quote": "k-Eintrag vom 30.11.2021, abgerufen am 20.08.2024.",
+      "missing_elements": [
+        "actor (Name nicht im OCR der S. 625 enthalten)",
+        "role_at_event (keine Rollenangabe)",
+        "action (Beweisstueck nicht im OCR der S. 625 auffindbar)",
+        "event_date (Fussnote \"...k-Eintrag vom 30.11.2021\" ohne lesbaren Autor)",
+        "pinpoint (Zitat auf der zitierten Seite nicht auffindbar)"
+      ],
+      "rationale": "Zitat und Akteur nicht in der Evidenz: Im OCR der Druckseite 625 ist weder das Beweisstueck (\"...#Buettel der Regierenden...\") noch der Name Brandner enthalten; die einzige passende Fussnote (\"...k-Eintrag vom 30.11.2021\") ist ohne lesbaren Autor. Damit fehlen Akteur, Rolle, Handlung und Datum; der Fall bleibt unklar.",
+      "review_method": "OCR-Text der cases3-Falldatei als Arbeitsgrundlage; Textdateien unter /tmp/afd-review/cited-ocr-v2 per sha256 gegen die Angaben in der Falldatei verifiziert. Positiv-Gate elementweise geprueft (benannter Akteur, AfD-/JA-/Gliederungs-Rolle zum Ereigniszeitpunkt, konkrete Handlung mit Zitatzuordnung, Datum, Pinpoint). Dossier-Metadaten (proof_excerpt, Handakte, Profil) und Kreuzfall-Evidenz nicht als Beweis verwendet; OCR-Luecken nicht ergaenzt, keine Werte geraten.",
+      "needs_procurement": true,
+      "procurement_target": "Vollstaendige OCR der Druckseite 625 (Teil B 101-200, PDF-S. 26) sowie der Nachbarseiten beschaffen; Beweisstueck (\"#Buettel der Regierenden\") und Akteur Brandner fehlen im gelieferten OCR, Fussnote \"...k-Eintrag vom 30.11.2021\" ohne Autor.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": null,
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-098.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-592b005ce9",
+    "prior_result": {
+      "finding_id": "FIND-592b005ce9",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-592b005ce9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0570.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0570.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/geheimgutachten/Geheimgutachten_Teil B_pages_501_to_600_repaired_pages_71_to_80.txt"
+      ],
+      "evidence_quote": "Rene Dierkes (MdL BY) schrieb am 24. September 2024 in einer „Wahlnachlese Brandenburg“: „Altparteienkartell entlarvt sich als Einheitspartei“",
+      "missing_elements": [
+        "rolle_zum_ereigniszeitpunkt_fehlt",
+        "handlungsquellenangabe_uneinheitlich"
+      ],
+      "rationale": "S. 570 (OCR+Bild, Hashes gegen Fallakte verifiziert): Akteur, Zitat, Datum 24.09.2024 (Fn 1570) und Pinpoint belegt. Rolle nur 'MdL BY' ohne Parteiangabe; AfD-Nennungen auf der Seite betreffen andere Akteure (Roos, Scholz, KV Hassberge). Zudem Quellenform uneinheitlich (Fliesstext 'Wahlnachlese Brandenburg', Fn 'Tweet', Dossier 'Facebook'). Gate-Element 2 nicht belegt.",
+      "review_method": "Fallakte cases3/FIND-592b005ce9.json gelesen; primary_evidence (bfv_original_pdf_direct_ocr) geprueft: OCR-Text und hash-verifiziertes Seitenbild (SHA-256 gegen Fallakte abgeglichen, Footer/Seitennummer kontrolliert) vollstaendig gelesen; Kettenelemente am Bild verifiziert, keine OCR-Luecken ergaenzt (OCR-Text links abgeschnitten, Bild voll lesbar; printbedingte Zeilentrennung im Zitat zusammengefuehrt und hier vermerkt). Positiv-Gate fallbezogen angewendet. Read-only.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachten-Stelle mit expliziter AfD-Rollennennung fuer Rene Dierkes zum 24.09.2024 (z. B. Kapitel-Einleitung oder Personenregister des Anhangs) oder amtliche Mandatsquelle mit Fraktionsangabe; auf S. 570 nur 'MdL BY' ohne Parteiangabe belegt. Zusaetzlich Original-Quelle des Beitrags klaeren (Tweet vs. 'Wahlnachlese Brandenburg' vs. Facebook).",
+      "chain": {
+        "actor": "Rene Dierkes",
+        "role_at_event": "MdL BY (ohne Parteiangabe)",
+        "action": "Beitrag mit Zitat 'Altparteienkartell entlarvt sich als Einheitspartei' (Fn 1570: Tweet vom 24.09.2024)",
+        "event_date": "2024-09-24",
+        "pinpoint": "Druckseite 570, PDF-S. 71 (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1570",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-106.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-2b4c67a491",
+    "prior_result": {
+      "finding_id": "FIND-2b4c67a491",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-2b4c67a491.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0513.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0513.jpg",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.txt"
+      ],
+      "evidence_quote": "Die Vorstellung einer global agierenden „Finanzindustrie“ verbreitete auch Beatrix von Storch (MdB, BR und stellvertretende Fraktionsvorsitzende) in einem Tweet vom 12. Januar 2024:",
+      "missing_elements": [
+        "rolle_zum_ereigniszeitpunkt_fehlt"
+      ],
+      "rationale": "S. 513 (OCR+Bild, Hashes verifiziert): Akteur, Tweet mit wortgleichem Zitat, Datum 12.01.2024 (Fn 1432; Dossier-Rohdatum '1/12/24' dadurch normalisiert) und Pinpoint belegt. Rolle zum Ereigniszeitpunkt nur 'MdB, BR und stellvertretende Fraktionsvorsitzende' ohne Parteiangabe; die explizite AfD-Nennung auf der Seite ('Landesparteitag der AfD Berlin') bezieht sich auf Oktober 2024, nicht auf den Tweet. Gate-Element 2 unsicher.",
+      "review_method": "Fallakte cases3/FIND-2b4c67a491.json gelesen; primary_evidence (bfv_original_pdf_direct_ocr) geprueft: OCR-Text und hash-verifiziertes Seitenbild (SHA-256 gegen Fallakte abgeglichen, Footer/Seitennummer kontrolliert) vollstaendig gelesen; Kettenelemente am Bild verifiziert, keine OCR-Luecken ergaenzt (OCR-Text links abgeschnitten, Bild voll lesbar; printbedingte Zeilentrennung im Zitat zusammengefuehrt und hier vermerkt). Positiv-Gate fallbezogen angewendet. Read-only.",
+      "needs_procurement": true,
+      "procurement_target": "Gutachten-Stelle oder amtliche Quelle (z. B. Bundestagsbiografie mit Fraktionsangabe oder Personenregister des Gutachtens), die Beatrix von Storchs AfD-Rolle explizit zum 12.01.2024 belegt; auf S. 513 ist die AfD-Nennung nur fuer Oktober 2024 (Landesparteitag AfD Berlin) dokumentiert.",
+      "chain": {
+        "actor": "Beatrix von Storch",
+        "role_at_event": "MdB, BR und stellvertretende Fraktionsvorsitzende (ohne Parteiangabe)",
+        "action": "Tweet mit Zitat '#Deportation trendet um AfD-Verbot zu begründen: #Correctiv ...' (Fn 1432)",
+        "event_date": "2024-01-12",
+        "pinpoint": "Druckseite 513, PDF-S. 14 (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1432",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-106.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-594bb10d11",
+    "prior_result": {
+      "finding_id": "FIND-594bb10d11",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-594bb10d11.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0503.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0503.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0502.txt"
+      ],
+      "evidence_quote": "„Wir sind in einer schwierigen Phase als Patrioten. Wir haben seit der Entmachtung von Donald Trump wirklich mit einem Frontalangriff des globalistischen Establishments zu tun.“",
+      "missing_elements": [
+        "actor",
+        "role_at_event",
+        "action",
+        "event_date"
+      ],
+      "rationale": "Eigene primary_evidence (BfV-Druckseite 503) enthaelt das Zitat woertlich, aber keinen Akteursnamen, keine AfD-Rolle und kein Datum; die Seite beginnt mitten im Satz. Die Zuordnung steht erst auf Druckseite 502 („am 10. Juli 2021 auf einer Wahlkampfveranstaltung in Memmingen … Höcke“), die nicht zum eigenen Evidenzkontext gehoert. Dossier-Angaben (Höcke, 7/10/21, Politwelt) sind Metadaten.",
+      "review_method": "Fallakte gelesen; primary_evidence (bfv_original_pdf_direct_ocr, Druckseite 503/PDF-S. 4) geprueft: Text-SHA256 deckungsgleich mit Fallakte, Belegbild page-0503.jpg voll lesbar gesichtet (keine Fussnote, keine Akteursnennung). Nachbarseite page-0502.txt nur zur Widerspruefungspruefung gelesen. Positiv-Gate: Akteur/Rolle/Datum fehlen im eigenen Evidenzkontext.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 502 von geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf (PDF-Seite 3) mit Zuordnungssatz („… am 10. Juli 2021 auf einer Wahlkampfveranstaltung in Memmingen …“) und Quellenfussnote zum Zitat auf S. 503 als eigene primary_evidence in den Fall aufnehmen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": "Druckseite 503 / PDF-Seite 4 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-107.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3fff442a9c",
+    "prior_result": {
+      "finding_id": "FIND-3fff442a9c",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3fff442a9c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0544.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0544.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0543.txt"
+      ],
+      "evidence_quote": "„1503 Höcke, Björn: Redebeitrag in Grimma (SN) am 21.05.2022; veröffentlicht in: www.youtube.com am 21.05.2022, Kanal: „Weichreite TV“, abgerufen am 23.05.2022.“",
+      "missing_elements": [
+        "role_at_event"
+      ],
+      "rationale": "Zitat steht woertlich auf eigener Beweisseite 544; Fn.-Marker 1503 haengt bildseitig direkt am Zitatende, Fn. 1503: „Höcke, Björn: Redebeitrag in Grimma (SN) am 21.05.2022 … Kanal: Weichreite TV“ (passt zu Dossier 5/21/22). Es fehlt die AfD-Rolle zum Ereignis auf S. 544: dort nur „Björn Höcke (MdL TH)“ im Satz zum ZUERST!-Interview (Mai 2022) ohne AfD-Bezug; die AfD-Kante („Wahlkampfkundgebung der AfD Sachsen in Grimma“) steht auf Druckseite 543, ausserhalb des eigenen Evidenzkontexts.",
+      "review_method": "Fallakte gelesen; OCR-Text (SHA256 deckungsgleich) und Belegbild page-0544.jpg gesichtet: Fn.-Marker 1503 bildseitig direkt am Zitatende („fremdbestimmt.“1503), Fn.-Text voll lesbar. Nachbarseite page-0543.txt zur Widerspruefungspruefung gelesen (AfD-Zuordnung steht dort). Positiv-Gate: Element role_at_event nicht im eigenen Evidenzkontext belegt.",
+      "needs_procurement": true,
+      "procurement_target": "Druckseite 543 von geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf (PDF-Seite 44) mit dem Einleitungssatz „Am 21. Mai 2022 sprach Höcke im Rahmen einer Wahlkampfkundgebung der AfD Sachsen in Grimma (SN)“ als eigene primary_evidence in den Fall aufnehmen.",
+      "chain": {
+        "actor": "Björn Höcke",
+        "role_at_event": null,
+        "action": "Redebeitrag in Grimma (SN); Lambrecht-Zitat woertlich auf S. 544, Fn.-Marker 1503 am Zitatende",
+        "event_date": "21.05.2022",
+        "pinpoint": "Druckseite 544 / PDF-Seite 45 (Geheimgutachten_Teil B_pages_1_to_100.pdf)",
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-107.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-NIUS-AFD-0003",
+    "prior_result": {
+      "finding_id": "FIND-NIUS-AFD-0003",
+      "code": "unklar",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-NIUS-AFD-0003.json",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/dokumente/ki_markdown/dokumente/splits/GFF_AfD-Gutachten_Teil_09_Anhang_B_Belege_Menschenwuerde.md",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/dokumente/splits/GFF_AfD-Gutachten_Teil_09_Anhang_B_Belege_Menschenwuerde.pdf",
+        "/tmp/afd-review/bfv-quote-matches-v2.json",
+        "/tmp/afd-review/vg-quote-matches.json"
+      ],
+      "evidence_quote": "Jurij Kofner kommentierte am 1. August 2024 einen X-Post von NIUS:",
+      "missing_elements": [
+        "actor",
+        "role_at_event",
+        "action",
+        "event_date",
+        "pinpoint"
+      ],
+      "rationale": "primary_evidence leer (no_quote in beiden Match-Dateien); Overlay meldet attribution unresolved, raw_event_date null. Kandidat-Kette nur im KI-Markdown-Derivat und Original-PDF lesbar (Drucks. 2574/PDF-S. 852, Fn. 6320: Kofner, stv. Vors. KV Miesbach, X-Post 01.08.2024), aber nicht footer-verifiziert mit Hashes als fall-eigene Evidence. Widerspruch: proof_excerpt zeigt S. 1723-1726 (Froelich/Zimniok), nicht die Fundstelle Z. 39992. Daher unklar.",
+      "review_method": "Fallakte cases3 vollstaendig gelesen; primary_evidence leer; no_quote-Status in bfv-quote-matches-v2.json/vg-quote-matches.json geprueft; GFF-Markdown read-only gelesen (Z. 39992, Fn. 6320 um Z. 40054, Seitenmarker 2574/2575) und Original-PDF per pdftotext gegengeprueft (Passage auf PDF-S. 852/Drucks. 2574); proof_excerpt gegen Fundstelle geprueft (Mismatch S. 1723-1726); Positiv-Gate und Codebook angewendet. Read-only.",
+      "needs_procurement": true,
+      "procurement_target": "Footer-verifizierte OCR der Druckseite 2574 (PDF-S. 852) des GFF-Gutachtens Teil 09 Anhang B im Original-PDF mit Text-/Bild-Hashes als fall-eigene primary_evidence hinterlegen; Original-X-Post twitter.com/kofner1/status/1819050308980384229 mit Abrufdatum sichern; Kofner-Rolle (stv. Vorsitzender KV Miesbach) zum 01.08.2024 am Original verifizieren; proof_excerpt an die Fundstelle Z. 39992 angleichen.",
+      "chain": {
+        "actor": null,
+        "role_at_event": null,
+        "action": null,
+        "event_date": null,
+        "pinpoint": null,
+        "all_verified": false
+      },
+      "_source_file": "results-v2-batch-110.jsonl"
+    }
+  }
+]

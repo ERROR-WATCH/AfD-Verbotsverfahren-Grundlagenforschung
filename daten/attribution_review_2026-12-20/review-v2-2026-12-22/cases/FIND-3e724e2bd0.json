@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3e724e2bd0",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stefan Räpple",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3e724e2bd0",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69760",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03473-3e724e2bd0",
+    "source_medium": "X/Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03473.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3e724e2bd0",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03473.md",
+    "handakte": "69760",
+    "recovered_actor_label": "Stefan Räpple",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.07.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1d8a892953e149c07006ccda3c492ff1d1cb4ce19ddd91b499784b48834e9093",
+    "proof_block_sha256": "b1f4673c62381ea6a88d45cac3a88676a41d67154f98cdcf614d9c8acc8ce20f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03473.md",
+  "proof_excerpt": "Handakte 69760 In der Sache gegen Stefan Räpple wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.07.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Ich habe Respekt vor den jungen, mutigen #IB-#Aktivisten, die seit jahren #diszipliniert und #gewaltfrei auftreten.“ Quelle: X/Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69760.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69760 | Stefan Räpple",
+    "description": "Stefan Räpple sagte: „Ich habe Respekt vor den jungen, mutigen #IB-#Aktivisten, die seit jahren #diszipliniert und #gew...“",
+    "url": "https://afd-verbot.de/beweise/69760",
+    "og:title": "AfD-Akten: Beweis #69760 | Stefan Räpple",
+    "og:description": "Stefan Räpple sagte: „Ich habe Respekt vor den jungen, mutigen #IB-#Aktivisten, die seit jahren #diszipliniert und #gew...“"
+  },
+  "handakte_sha256": "12dcac609aa91fdc0f1d7cf51c66a228baf8a9a0785e05f6aed723df00aa80ba",
+  "profiles": [
+    {
+      "slug": "stefan-raepple",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen.",
+        "url": "https://afd-verbot.de/personen/stefan-raepple",
+        "og:title": "AfD-Verbot: Beweise gegen Stefan Räpple",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stefan Räpple belegen."
+      },
+      "fields": {
+        "Name": "Stefan Räpple",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "5acece636440f9087487f7ca0f46d55f1506d0a7ca8e35f7ac904ed038c378c9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

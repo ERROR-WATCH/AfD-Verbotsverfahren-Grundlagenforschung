@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-20e0aaaee3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 115",
+    "finding_id": "FIND-20e0aaaee3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58911",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01363-20e0aaaee3",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 115",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01363.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-20e0aaaee3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01363.md",
+    "handakte": "58911",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "13.07.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e41528d8bc9fe085590b6c0d6fd69983d6b416e608a9eb84232968b4bd70c3f1",
+    "proof_block_sha256": "e70a9b0e68170e265c392ced9e5f715dccb7ebd23afd568bc3d816b7e05dd61a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01363.md",
+  "proof_excerpt": "Handakte 58911 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 13.07.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Versuch der Ausbürgerung von Menschen. Beweisstück „Wir dürfen nicht zulassen, dass [...] man zum 'deutschen Volk' nicht mehr durch Abstammung gehört sondern durch Übertreten der Landesgrenze und 'Demokratie' nicht mehr die Herrschaft des Volkes, sondern Übereinstimmung mit rotgrünen Ideologien ist.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 115",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58911.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58911 | Christina Baum",
+    "description": "Christina Baum sagte: „Wir dürfen nicht zulassen, dass [...] man zum 'deutschen Volk' nicht mehr durch Abstammung gehö...“",
+    "url": "https://afd-verbot.de/beweise/58911",
+    "og:title": "AfD-Akten: Beweis #58911 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Wir dürfen nicht zulassen, dass [...] man zum 'deutschen Volk' nicht mehr durch Abstammung gehö...“"
+  },
+  "handakte_sha256": "64492a8d2d9fdbcec3e193987f6d102e91dc5c47b30662e1bb4c27d4502cd175",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 115,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 24,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0115.txt",
+      "image_path": null,
+      "text_sha256": "796656109f8cd1cc4905c69e5d8c6382b933b09eeeee150468fbdbe9fa37ea44",
+      "image_sha256": "57e40d7483787b7cc1d5deee9798f0cafc7ce170907f8607e831c69dcff5935c",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 114,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 23,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0114.txt",
+      "image_path": null,
+      "text_sha256": "7f46d4c88ee2f375edde87309a3085ed656ad4c35253440271db550ad6ceb56e",
+      "image_sha256": "0d70275d46e4d0c534017f27eeae2e5d919b4ee5c520fda62acbe46896aa6e2d",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

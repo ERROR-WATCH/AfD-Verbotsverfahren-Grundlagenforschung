@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-8d32c23931",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christine Anderson",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 595",
+    "finding_id": "FIND-8d32c23931",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52839",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01391-8d32c23931",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 595",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01391.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8d32c23931",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01391.md",
+    "handakte": "52839",
+    "recovered_actor_label": "Christine Anderson",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/26/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "48e1cf82f95ce8ec636247e72123da937eefb3fdf6f6914c94b76baa6de9454f",
+    "proof_block_sha256": "f7daa73281d602d5129e655c6e2164b0c6c11cfaacc7eab8241ab94bfa1de13a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01391.md",
+  "proof_excerpt": "Handakte 52839 In der Sache gegen Christine Anderson wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/26/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Meine Kindheit und Jugendzeit in der DDR holt mich ein. Damals mussten wir dem Kommunismus und den Bonzen huldigen und zujubeln und den Klassenfeind verteufeln. [...] Ich habe ein Dejäa-vu. Die DDR 2.0 ist auferstanden.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 595",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52839.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52839 | Christine Anderson",
+    "description": "Christine Anderson sagte: „Meine Kindheit und Jugendzeit in der DDR holt mich ein. Damals mussten wir dem Kommunismus und de...“",
+    "url": "https://afd-verbot.de/beweise/52839",
+    "og:title": "AfD-Akten: Beweis #52839 | Christine Anderson",
+    "og:description": "Christine Anderson sagte: „Meine Kindheit und Jugendzeit in der DDR holt mich ein. Damals mussten wir dem Kommunismus und de...“"
+  },
+  "handakte_sha256": "a2aff230496528758fd057c3c12965d4eed38d3bd27ea0482651b2f11cc04852",
+  "profiles": [
+    {
+      "slug": "christine-anderson",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen.",
+        "url": "https://afd-verbot.de/personen/christine-anderson",
+        "og:title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen."
+      },
+      "fields": {
+        "Name": "Christine Anderson",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "28c5ac75e16a21dab13f34c3996213b18992599c54f335e968930f9f7d10907e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 595,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 96,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0595.txt",
+      "image_path": null,
+      "text_sha256": "c72062570f2b3e3ddadb3909bbdb854ffbd5205826d5b49797526db78e898ec9",
+      "image_sha256": "491d1cc1e05b47c66c6d0df79382c60acdd9938e8778b87af3cdef1c9189811e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 594,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 95,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0594.txt",
+      "image_path": null,
+      "text_sha256": "d55c969c5d95943f9576eb157bf39e002bab54854c5dffc984574b178d48acfc",
+      "image_sha256": "d04221d9a0eaeacb687d99aeb40199714aa26a4c2c5a57a8c0668e6dcd0c043a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

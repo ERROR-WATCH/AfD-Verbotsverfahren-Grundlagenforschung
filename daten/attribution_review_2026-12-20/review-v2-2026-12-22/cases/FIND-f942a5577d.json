@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-f942a5577d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christof Deutscher",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-f942a5577d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "34484",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02903-f942a5577d",
+    "source_medium": "Website: Christof Deutscher",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02903.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-f942a5577d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02903.md",
+    "handakte": "34484",
+    "recovered_actor_label": "Christof Deutscher",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "54555e50669979115159a7467c2921f4cf2a996a17a2d9fc6adda3c1a1d80d92",
+    "proof_block_sha256": "e201d49966a5c9e2412588bcb28a09897049c9b5fb496a1fe3639cda7d5fa0f4",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02903.md",
+  "proof_excerpt": "Handakte 34484 In der Sache gegen Christof Deutscher wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen. Beweisstück „Rücksichtnahme auf Eigenheiten und Rechtsnormen aus anderen Kulturkreisen lehnen wir ab.“ Quelle: Website: Christof Deutscher",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/34484.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #34484 | Christof Deutscher",
+    "description": "Christof Deutscher sagte: „Rücksichtnahme auf Eigenheiten und Rechtsnormen aus anderen Kulturkreisen lehnen wir ab.“",
+    "url": "https://afd-verbot.de/beweise/34484",
+    "og:title": "AfD-Akten: Beweis #34484 | Christof Deutscher",
+    "og:description": "Christof Deutscher sagte: „Rücksichtnahme auf Eigenheiten und Rechtsnormen aus anderen Kulturkreisen lehnen wir ab.“"
+  },
+  "handakte_sha256": "184ab53d33a8e9de18bf19ce783ca2b4b326254d0d5cd24e63629ac1f2f483b4",
+  "profiles": [
+    {
+      "slug": "christof-deutscher",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christof Deutscher",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christof Deutscher belegen.",
+        "url": "https://afd-verbot.de/personen/christof-deutscher",
+        "og:title": "AfD-Verbot: Beweise gegen Christof Deutscher",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christof Deutscher belegen."
+      },
+      "fields": {
+        "Name": "Christof Deutscher",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0ed739268b7206afe2c21fb4eb1f016d01df23451ec3a7c4182200f6faf6f95c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-bc44b94ec3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 626",
+    "finding_id": "FIND-bc44b94ec3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "86423",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Judikative.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00940-bc44b94ec3",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 626",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00940.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Judikative.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bc44b94ec3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00940.md",
+    "handakte": "86423",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/3/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "653c1ac443856d062fbf5633eaf0244180afcfb3478e29ef8cb348bed2e42635",
+    "proof_block_sha256": "cc11f97a80c5d193f9f6b66b2971ee934197ad385c2d7869711bf6ba4f5b5301",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00940.md",
+  "proof_excerpt": "Handakte 86423 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/3/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Leugnung der Legitimität der Judikative. Beweisstück „Staatsstreich! Das Bundesverfassungsgericht hat sich zum willigen Erfüllungsgehilfen einer zukünftigen Öko-Diktatur degradiert! Damit ist nach den Medien (genannt 4. Gewalt), der Exekutive und der Legislative auch die auch die Judikative (zumindest dest das oberste Gericht) offensichtlich größtenteils in der Hand derer, die Deutschland zu einem totalitären, antifreiheitlichen Staat umbauen wollen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 626",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/86423.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #86423 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Staatsstreich! Das Bundesverfassungsgericht hat sich zum willigen Erfüllungsgehilfen einer zukü...“",
+    "url": "https://afd-verbot.de/beweise/86423",
+    "og:title": "AfD-Akten: Beweis #86423 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Staatsstreich! Das Bundesverfassungsgericht hat sich zum willigen Erfüllungsgehilfen einer zukü...“"
+  },
+  "handakte_sha256": "4f644f05ab190a88f8dbe84c0b6509cd0b640cd340d40159cfe1f27670deb685",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 626,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 27,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0626.txt",
+      "image_path": null,
+      "text_sha256": "1f1ccbea5267e9bb03a98849a7e7bbaf35d760897cd487d87ccc3cffd88b29b8",
+      "image_sha256": "4078ecf53ab214495d884ccfadfab923a7b0c479793dcb5bea95a4921809184e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

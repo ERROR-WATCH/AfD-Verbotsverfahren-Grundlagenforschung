@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-66376d4e95",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-66376d4e95",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44922",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime und Verharmlosung des Holocaust",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02934-66376d4e95",
+    "source_medium": "Website: in-gl",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02934.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02934.md",
+      "local_preamble_categories": "Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verharmlosung des Holocaust",
+      "local_proof_sha256": "bc007c802bc211c4bdb744743d65abdc2200779155507195aad5c0e6c8e91c70",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=449",
+      "catalog_page": 449,
+      "catalog_row_sha256": "9712a75ad2b05c8988c88abbdecb02471ae8fac8353fa7a5cbdf13426789cf00",
+      "catalog_quote_sha256": "bc007c802bc211c4bdb744743d65abdc2200779155507195aad5c0e6c8e91c70",
+      "proof_url": "https://afd-verbot.de/beweise/44922",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-66376d4e95",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02934.md",
+    "handakte": "44922",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0ffc831b9ffa30e89fa0fc0e19e730dba75b342781a03e97ef7c5185a1d68069",
+    "proof_block_sha256": "d9a489d2dbbe044ef53901e7550da4f7641d56a0158ccb0fffc7b80db0abdc30",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02934.md",
+  "proof_excerpt": "Handakte 44922 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Verharmlosung des Holocaust. Beweisstück „Heute werden deutsche Kinder von den muslimischen Mitschülern regelrecht gemobbt, weil sie Deutsche sind. Und das in unserem eigenen Land. Durch den Schuldkult und die Jahrzehnte linksgrüner Indoktrination.“ Quelle: Website: in-gl Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44922.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44922 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Heute werden deutsche Kinder von den muslimischen Mitschülern regelrecht gemobbt, weil sie Deuts...“",
+    "url": "https://afd-verbot.de/beweise/44922",
+    "og:title": "AfD-Akten: Beweis #44922 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Heute werden deutsche Kinder von den muslimischen Mitschülern regelrecht gemobbt, weil sie Deuts...“"
+  },
+  "handakte_sha256": "e39df460ac4ff11b9dad22bc28b3fa212e0deff2c04fbd99750ff6f7e46870f9",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ae4ee9f7e5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Hebner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ae4ee9f7e5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98253",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01766-ae4ee9f7e5",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01766.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ae4ee9f7e5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01766.md",
+    "handakte": "98253",
+    "recovered_actor_label": "Martin Hebner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.08.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "8d4c264a04f64f1b6c912cd0ab8dcbf563f644d963bcaed4f230dd287fd0bc2b",
+    "proof_block_sha256": "708516b5cc4f7a2f65d1726f5d399a99313db1bab7e595c152059da4ff2357cb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01766.md",
+  "proof_excerpt": "Handakte 98253 In der Sache gegen Martin Hebner wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.08.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Wenn dann Integration aus den dafür vorgesehenen Einrichtungen hinein in Wohnviertel verlagert wird, kommen die Probleme gleich mit: Gewaltbereitschaft, völlig anderen Werte und archaische Arten der Konfliklösungen, verheerend ungeeignet für unsere vergleichsweise friedliche Gesellschaft. Und so kommen immer mehr Deutsche von fremder Hand ums Leben. Abgeschlachtet auf offener Straße, zerstückelt in einen Koffer gelegt oder vor den Zug geworfen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98253.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98253 | Martin Hebner",
+    "description": "Martin Hebner sagte: „Wenn dann Integration aus den dafür vorgesehenen Einrichtungen hinein in Wohnviertel verlagert w...“",
+    "url": "https://afd-verbot.de/beweise/98253",
+    "og:title": "AfD-Akten: Beweis #98253 | Martin Hebner",
+    "og:description": "Martin Hebner sagte: „Wenn dann Integration aus den dafür vorgesehenen Einrichtungen hinein in Wohnviertel verlagert w...“"
+  },
+  "handakte_sha256": "369c1b71624495ebff953fb7de370d0faefbc47e8762410e6e2d57cd4652bc59",
+  "profiles": [
+    {
+      "slug": "martin-hebner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-hebner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Hebner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Hebner belegen."
+      },
+      "fields": {
+        "Name": "Martin Hebner",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd894e9934f7f39344d47780991bc00dea212737fdc072975f1fb23933478e19",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

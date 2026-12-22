@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a2b9daf5c5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a2b9daf5c5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61423",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Antisemitismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01782-a2b9daf5c5",
+    "source_medium": "Rede in Greding, Videomitschnitt auf Youtube, Kanal: Für Gerechtigkeit",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01782.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Antisemitismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a2b9daf5c5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01782.md",
+    "handakte": "61423",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.05.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "46529848408a336ee0037ca9b7ba643e986da0398f48a3a741868f04797523d7",
+    "proof_block_sha256": "9ee4a3798bb7e334e543019f217a524f2059f5b37473578f07caf92b392c6cc3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01782.md",
+  "proof_excerpt": "Handakte 61423 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.05.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Antisemitismus. Beweisstück „Die EU ist in ihrer heutigen Form nichts anderes als eine neoliberalistische Globalisierungsagentur, die den volkszerstörenden und als pervers zu bezeichnenden Ungeist eines George Soros exekutiert.“ Quelle: Rede in Greding, Videomitschnitt auf Youtube, Kanal: Für Gerechtigkeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61423.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61423 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Die EU ist in ihrer heutigen Form nichts anderes als eine neoliberalistische Globalisierungsagent...“",
+    "url": "https://afd-verbot.de/beweise/61423",
+    "og:title": "AfD-Akten: Beweis #61423 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Die EU ist in ihrer heutigen Form nichts anderes als eine neoliberalistische Globalisierungsagent...“"
+  },
+  "handakte_sha256": "9cbad7aee7575d90eaeec428547e7c0f983354da12b0bc430d040e37e72872c9",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

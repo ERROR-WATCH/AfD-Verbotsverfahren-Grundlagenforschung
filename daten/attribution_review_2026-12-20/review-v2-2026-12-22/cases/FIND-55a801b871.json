@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-55a801b871",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marcus Spiegelberg",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-55a801b871",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "62774",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02088-55a801b871",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02088.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-55a801b871",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02088.md",
+    "handakte": "62774",
+    "recovered_actor_label": "Marcus Spiegelberg",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.09.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2a0f441793e0e192a405218c6f73c623c8f8319d36fac89b7db01f9d97a87850",
+    "proof_block_sha256": "ad77c44dab58cee2f6b32af6a55add9beaaed7dd8bb71eaf33bd416ecb84e937",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02088.md",
+  "proof_excerpt": "Handakte 62774 In der Sache gegen Marcus Spiegelberg wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.09.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtsextremismus. Beweisstück „Erschreckende Zahlen: Die Umvolkung Deutschlands schreitet immer weiter voran. Einige westdeutsche Städte sind uns schon jetzt an fremde Völker verloren gegangen – viele weitere werden wohl mit dem künftigen Generationenwechsel folgen. [...] Deutschland retten, bevor es zu spät ist!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/62774.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #62774 | Marcus Spiegelberg",
+    "description": "Marcus Spiegelberg sagte: „Erschreckende Zahlen: Die Umvolkung Deutschlands schreitet immer weiter voran. Einige westdeutsch...“",
+    "url": "https://afd-verbot.de/beweise/62774",
+    "og:title": "AfD-Akten: Beweis #62774 | Marcus Spiegelberg",
+    "og:description": "Marcus Spiegelberg sagte: „Erschreckende Zahlen: Die Umvolkung Deutschlands schreitet immer weiter voran. Einige westdeutsch...“"
+  },
+  "handakte_sha256": "fe57942f8fc4258954eec96cfcec8c01f8cfafae57027c623aec6ccf1af1bdb4",
+  "profiles": [
+    {
+      "slug": "marcus-spiegelberg",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marcus Spiegelberg",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcus Spiegelberg belegen.",
+        "url": "https://afd-verbot.de/personen/marcus-spiegelberg",
+        "og:title": "AfD-Verbot: Beweise gegen Marcus Spiegelberg",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marcus Spiegelberg belegen."
+      },
+      "fields": {
+        "Name": "Marcus Spiegelberg",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1f4242f8d973741b88531f540193d71498810243f3ceabab075d9e3dff9a0858",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

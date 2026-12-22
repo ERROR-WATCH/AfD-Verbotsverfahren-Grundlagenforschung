@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-cf04a3b343",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Galau",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 619",
+    "finding_id": "FIND-cf04a3b343",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "11329",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00379-cf04a3b343",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 619",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00379.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-cf04a3b343",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00379.md",
+    "handakte": "11329",
+    "recovered_actor_label": "Andreas Galau",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "9/7/21",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "91177c80e2d2c72823bd6fa498afefc2513096eb917a4d1bf5548a8cb9e4bd34",
+    "proof_block_sha256": "26076bc0f3463e09651be78213a43e043c9c73dbb66305c1fd8bb86c3058accc",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00379.md",
+  "proof_excerpt": "Handakte 11329 In der Sache gegen Andreas Galau wird in diesem Zusammenhang der Verdacht erhoben, am/im 9/7/21 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Trotz aller Diktatur-Erfahrungen im vergangenen Jahrhundert ignoriert man die damaligen verbrecherischen medizinischen Experimente an Menschen und spuckt auf den daraus entstandenen, Nürnberger Kodex‘.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 619",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/11329.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #11329 | Andreas Galau",
+    "description": "Andreas Galau sagte: „Trotz aller Diktatur-Erfahrungen im vergangenen Jahrhundert ignoriert man die damaligen verbreche...“",
+    "url": "https://afd-verbot.de/beweise/11329",
+    "og:title": "AfD-Akten: Beweis #11329 | Andreas Galau",
+    "og:description": "Andreas Galau sagte: „Trotz aller Diktatur-Erfahrungen im vergangenen Jahrhundert ignoriert man die damaligen verbreche...“"
+  },
+  "handakte_sha256": "26d69dd299194518da314e562017157786e057c32b57a2ef9bf3d7674fc49d07",
+  "profiles": [
+    {
+      "slug": "andreas-galau",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Galau",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Galau belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-galau",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Galau",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Galau belegen."
+      },
+      "fields": {
+        "Name": "Andreas Galau",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ccfd081b0d95ac4a805f675ea90850bbaa84be5e0b0a80d7ad3e31f3b9164d07",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 619,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 20,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0619.txt",
+      "image_path": null,
+      "text_sha256": "ea956c00040134c42cfe3ba9616c121fac483cb6e3fbf8bf50f2c7fe1f3f06ae",
+      "image_sha256": "fe274abbf67c066f76ef10cf0aea24a53465b1c94b4fe23aee596291d2ffe326",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

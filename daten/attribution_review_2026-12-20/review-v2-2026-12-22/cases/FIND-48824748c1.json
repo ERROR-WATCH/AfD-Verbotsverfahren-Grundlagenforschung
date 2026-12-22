@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-48824748c1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-48824748c1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "17013",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01678-48824748c1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01678.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-48824748c1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01678.md",
+    "handakte": "17013",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.07.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a5ab71716cbe7a8f85d08e89160dafa2f0fa9f416a42b57e0e3d8f21fd3fdd92",
+    "proof_block_sha256": "bfcd98f570cbcfaf8ed0fab9450c02940ac05459ba6216e68d7f9b299e4877dc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01678.md",
+  "proof_excerpt": "Handakte 17013 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.07.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „So beginnt es: In der Schule werden unsere Kinder immer häufiger misshandelt, verprügelt und erniedrigt – wie in dieser beispielhaften Szene aus Dänemark, wo ein Junge gezwungen wird die Füße eines Einwanderers zu küssen. Wie es weitergeht haben wir in Stuttgart gesehen, wo hunderte Migranten sich Straßenschlachten mit der Polizei lieferten. Am Ende steht die Islamisierung Europas und die Verdrängung der europäischen Völker.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/17013.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #17013 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „So beginnt es: In der Schule werden unsere Kinder immer häufiger misshandelt, verprügelt und er...“",
+    "url": "https://afd-verbot.de/beweise/17013",
+    "og:title": "AfD-Akten: Beweis #17013 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „So beginnt es: In der Schule werden unsere Kinder immer häufiger misshandelt, verprügelt und er...“"
+  },
+  "handakte_sha256": "97f2e0f0069fe50849622a324f50acf6bfb5a21144e7c0e35421e4915a8dbbca",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

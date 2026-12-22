@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d1ce5f0832",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 95",
+    "finding_id": "FIND-d1ce5f0832",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "15627",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Bedrohung der Zivilgesellschaft",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02335-d1ce5f0832",
+    "source_medium": "Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 95",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02335.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02335.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Bedrohung der Zivilgesellschaft",
+      "local_proof_sha256": "8972251e7a99ddc18f21a4f4f10b65ff253538f117b41f4dfa41ba306eedb4ac",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=359",
+      "catalog_page": 359,
+      "catalog_row_sha256": "801214b69fc71c204aa069dbe0f253d1f4cb2c1c2619eeefc471632b4ecc5ca6",
+      "catalog_quote_sha256": "8972251e7a99ddc18f21a4f4f10b65ff253538f117b41f4dfa41ba306eedb4ac",
+      "proof_url": "https://afd-verbot.de/beweise/15627",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d1ce5f0832",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02335.md",
+    "handakte": "15627",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2f798973e8b54ac946c7b228cdb7fafca1192d30c786c644db729f0c7afdbdf1",
+    "proof_block_sha256": "af1bd8ae4b1d310409d77aa568f410bf28293f497f8c12bf3720f1f62b0ba32d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02335.md",
+  "proof_excerpt": "Handakte 15627 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Bedrohung der Zivilgesellschaft. Beweisstück „Will man die Ordnung im großen erhalten, muß man die Ratten bekämpfen, die Ordnung im kleinen durchsetzen. […] Die Realität der multikulturellen Bevölkerung in den Ballungsräumen erfordert daher eine repressive Staatsgewalt, soll die Ordnung aufrechterhalten werden.“ Quelle: Buch: Maximilian Krah, Politik von rechts, ein Manifest, Antaios Verlag, 2023, S. 95",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/15627.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #15627 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Will man die Ordnung im großen erhalten, muß man die Ratten bekämpfen, die Ordnung im kleinen ...“",
+    "url": "https://afd-verbot.de/beweise/15627",
+    "og:title": "AfD-Akten: Beweis #15627 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Will man die Ordnung im großen erhalten, muß man die Ratten bekämpfen, die Ordnung im kleinen ...“"
+  },
+  "handakte_sha256": "18221c342edb95da11751ce256a2411f41e85fe360ee5a4196c22cbd7485d8e0",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

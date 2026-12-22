@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-00f7b3ba2f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-00f7b3ba2f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "69205",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03584-00f7b3ba2f",
+    "source_medium": "Artikel in: Die Zeit",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03584.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00f7b3ba2f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03584.md",
+    "handakte": "69205",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.12.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "01237544e3f989b147337998cc891ad63a0e6b28415fe3fbe4d33e142bb29480",
+    "proof_block_sha256": "55985e84088d1714a94be3f40b96db18cf8469a3eed02e6a50749c052cb547d8",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03584.md",
+  "proof_excerpt": "Handakte 69205 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.12.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wir sind eine Bewegungspartei, die auch Kontakt zu bestimmten Protestgruppen pflegen sollte. Das gilt für Querdenken, aber auch für Pegida in Dresden oder für den Verein Zukunft Heimat aus Cottbus.“ Quelle: Artikel in: Die Zeit",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/69205.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #69205 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Wir sind eine Bewegungspartei, die auch Kontakt zu bestimmten Protestgruppen pflegen sollte. Das ...“",
+    "url": "https://afd-verbot.de/beweise/69205",
+    "og:title": "AfD-Akten: Beweis #69205 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Wir sind eine Bewegungspartei, die auch Kontakt zu bestimmten Protestgruppen pflegen sollte. Das ...“"
+  },
+  "handakte_sha256": "04aaf32a825dd4426c17889e6d2a37a4cac50047787cf25880cad60579a6bd27",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

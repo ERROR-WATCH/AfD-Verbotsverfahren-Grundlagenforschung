@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-421da45e18",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Freiherr von Lützow",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-421da45e18",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "46219",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03504-421da45e18",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03504.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-421da45e18",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03504.md",
+    "handakte": "46219",
+    "recovered_actor_label": "Daniel Freiherr von Lützow",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.03.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "129ff03c8152870d0ef1a3049f0afb58d01c4bc41f1014fbeb9828b9cfcd0d93",
+    "proof_block_sha256": "d80e53039ecbeeb3590c173b146874370cc49f72eff7b3c04ca33ac9a6480976",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03504.md",
+  "proof_excerpt": "Handakte 46219 In der Sache gegen Daniel Freiherr von Lützow wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.03.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Aus aktuellem Anlass möchte ich nur kundtun, dass ich #nicht aus der #AfD #austreten werde und genauso wie die meisten sogenannten ‘Flügler‘, weiterhin den Kampf um unsere #Heimat führen werde.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/46219.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #46219 | Daniel Freiherr von Lützow",
+    "description": "Daniel Freiherr von Lützow sagte: „Aus aktuellem Anlass möchte ich nur kundtun, dass ich #nicht aus der #AfD #austreten werde und g...“",
+    "url": "https://afd-verbot.de/beweise/46219",
+    "og:title": "AfD-Akten: Beweis #46219 | Daniel Freiherr von Lützow",
+    "og:description": "Daniel Freiherr von Lützow sagte: „Aus aktuellem Anlass möchte ich nur kundtun, dass ich #nicht aus der #AfD #austreten werde und g...“"
+  },
+  "handakte_sha256": "77646309c9db5724322b6372da589348306f37c21f4d6c7e6fbb204c2464c86d",
+  "profiles": [
+    {
+      "slug": "daniel-freiherr-von-luetzow",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Freiherr von Lützow",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Freiherr von Lützow belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-freiherr-von-luetzow",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Freiherr von Lützow",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Freiherr von Lützow belegen."
+      },
+      "fields": {
+        "Name": "Daniel Freiherr von Lützow",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "37e95da3722f0235d9224225dad675c9f0eb9fd8de582834bda0a815bf0f441d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

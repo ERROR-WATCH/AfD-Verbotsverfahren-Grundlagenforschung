@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-42f0aab55a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christoph Berndt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-42f0aab55a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "31788",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Was uns als AfD vom Verfassungsschutz unterscheidet: Unser Volksbegriff und unsere Forderung nach Remigration sind nicht von Selbsthass getragen, sondern gelebte Achtung des Eigenen.",
+    "originaltext_auszug": "Was uns als AfD vom Verfassungsschutz unterscheidet: Unser Volksbegriff und unsere Forderung nach Remigration sind nicht von Selbsthass getragen, sondern gelebte Achtung des Eigenen.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00368-42f0aab55a",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00368.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-42f0aab55a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00368.md",
+    "handakte": "31788",
+    "recovered_actor_label": "Christoph Berndt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/5/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2b06412db115ffa863736781475a3f831401eac279eea9e3a496178b1b60a579",
+    "proof_block_sha256": "2cec9215aec0150b68f6c65b4f2d01bbb4fd8fb2480445c07c08e1083eb73591",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00368.md",
+  "proof_excerpt": "Handakte 31788 In der Sache gegen Christoph Berndt wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/5/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Was uns als AfD vom Verfassungsschutz unterscheidet: Unser Volksbegriff und unsere Forderung nach Remigration sind nicht von Selbsthass getragen, sondern gelebte Achtung des Eigenen.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/31788.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #31788 | Christoph Berndt",
+    "description": "Christoph Berndt sagte: „Was uns als AfD vom Verfassungsschutz unterscheidet: Unser Volksbegriff und unsere Forderung nach...“",
+    "url": "https://afd-verbot.de/beweise/31788",
+    "og:title": "AfD-Akten: Beweis #31788 | Christoph Berndt",
+    "og:description": "Christoph Berndt sagte: „Was uns als AfD vom Verfassungsschutz unterscheidet: Unser Volksbegriff und unsere Forderung nach...“"
+  },
+  "handakte_sha256": "fd9071c6896a5767ffd545192d2ec4bf92febb8701343731d97f75fa28740ba1",
+  "profiles": [
+    {
+      "slug": "christoph-berndt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen.",
+        "url": "https://afd-verbot.de/personen/christoph-berndt",
+        "og:title": "AfD-Verbot: Beweise gegen Christoph Berndt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christoph Berndt belegen."
+      },
+      "fields": {
+        "Name": "Christoph Berndt",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "b3d4a8f054dd14664ae8be7b84d84588f4737edcf390c501638558fa3f593618",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

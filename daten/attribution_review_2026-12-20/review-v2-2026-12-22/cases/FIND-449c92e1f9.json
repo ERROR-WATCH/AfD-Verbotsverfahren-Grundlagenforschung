@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-449c92e1f9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Guido Reil",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-449c92e1f9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14986",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02976-449c92e1f9",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02976.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-449c92e1f9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02976.md",
+    "handakte": "14986",
+    "recovered_actor_label": "Guido Reil",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ec84fdde5c9c06d7bef60bd5835b91d8b7a404bccfbaa2fe010ecee09aa02c52",
+    "proof_block_sha256": "1ccd77b5f397600c96735bb82c12ac9cc34d7a8d8572fb066ff417654a333969",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02976.md",
+  "proof_excerpt": "Handakte 14986 In der Sache gegen Guido Reil wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Es ist an der Zeit, Maßnahmen zu ergreifen! Deutschland muss im großen Stil abschieben (zur Not in die Staatenlosigkeit) und sich für einen europäischen Grenzschutz starkmachen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14986.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14986 | Guido Reil ",
+    "description": "Guido Reil  sagte: „Es ist an der Zeit, Maßnahmen zu ergreifen! Deutschland muss im großen Stil abschieben (zur Not...“",
+    "url": "https://afd-verbot.de/beweise/14986",
+    "og:title": "AfD-Akten: Beweis #14986 | Guido Reil ",
+    "og:description": "Guido Reil  sagte: „Es ist an der Zeit, Maßnahmen zu ergreifen! Deutschland muss im großen Stil abschieben (zur Not...“"
+  },
+  "handakte_sha256": "1738fb1968a9451b1f6377df2278f614a0133f0b893458870865dedc27721898",
+  "profiles": [
+    {
+      "slug": "guido-reil",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen.",
+        "url": "https://afd-verbot.de/personen/guido-reil",
+        "og:title": "AfD-Verbot: Beweise gegen Guido Reil ",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Guido Reil  belegen."
+      },
+      "fields": {
+        "Name": "Guido Reil",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "4a520c62685070cba0b61c9e1b28b33ce1f5ba4840803eb7a4524e6582a630ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

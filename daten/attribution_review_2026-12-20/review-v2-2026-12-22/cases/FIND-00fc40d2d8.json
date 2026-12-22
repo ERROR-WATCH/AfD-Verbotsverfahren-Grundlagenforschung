@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-00fc40d2d8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Joachim Berg",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-00fc40d2d8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "40960",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03448-00fc40d2d8",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03448.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Schwerwiegender Angriff auf die Pressefreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00fc40d2d8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03448.md",
+    "handakte": "40960",
+    "recovered_actor_label": "Hans-Joachim Berg",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Mai 2018",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d7d097ea88146babcf4bf35754f9fefee3f329481149fa8bd449d5dbaabf040e",
+    "proof_block_sha256": "a729e740227ee668a32a66552b9021d962f5de36d5ce9b3cdd2ea316a0326b06",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03448.md",
+  "proof_excerpt": "Handakte 40960 In der Sache gegen Hans-Joachim Berg wird in diesem Zusammenhang der Verdacht erhoben, am/im Mai 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Mit seinem infamen Aufruf spannt sich das Gorki Theater erneut vor den gesinnungspolitischen Propaganda-Karren der vereinigten Linken in Berlin, anstatt seinem freiheitlich-pluralistischen Kulturauftrag gerecht zu werden! Auch wenn den Berlinern einschlägig bekannt ist, dass das Maxim Gorki Theater (und andere Bühnen der Stadt wie das Deutsche Theater) seine 'Kunstfreiheit' zum Gesinnungskampf gegen die Freiheit Andersdenkender missbraucht, werden wir immer wieder auf die ideologischen Liebesdienste der Berliner Gesinnungstheater hinweisen.“ Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/40960.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #40960 | Hans-Joachim Berg",
+    "description": "Hans-Joachim Berg sagte: „Mit seinem infamen Aufruf spannt sich das Gorki Theater erneut vor den gesinnungspolitischen Prop...“",
+    "url": "https://afd-verbot.de/beweise/40960",
+    "og:title": "AfD-Akten: Beweis #40960 | Hans-Joachim Berg",
+    "og:description": "Hans-Joachim Berg sagte: „Mit seinem infamen Aufruf spannt sich das Gorki Theater erneut vor den gesinnungspolitischen Prop...“"
+  },
+  "handakte_sha256": "2e9123a37e783164bcdf1905b21c81f21db536f3bca7222c98b653ca1a865fcf",
+  "profiles": [
+    {
+      "slug": "hans-joachim-berg",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Joachim Berg",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Joachim Berg belegen.",
+        "url": "https://afd-verbot.de/personen/hans-joachim-berg",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Joachim Berg",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Joachim Berg belegen."
+      },
+      "fields": {
+        "Name": "Hans-Joachim Berg",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "72b78d0b18e482775744bede07a812f5cbc44ee95777a8a3d94a2840d7dd9013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

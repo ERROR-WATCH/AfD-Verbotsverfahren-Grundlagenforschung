@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-3ba94b4f8d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Johannes Huber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3ba94b4f8d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63063",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01764-3ba94b4f8d",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01764.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3ba94b4f8d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01764.md",
+    "handakte": "63063",
+    "recovered_actor_label": "Johannes Huber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4dee7e50acf0c96a943b7d5391bd695fcf00ef45c85e84e1fe4b2667e5fb6fc9",
+    "proof_block_sha256": "248bfaa4e53416b0a0717cd48c7e0ef63aee9da5e1292256f1a47d0168c9f493",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01764.md",
+  "proof_excerpt": "Handakte 63063 In der Sache gegen Johannes Huber wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Der CSU-Bundesinnenminister möchte Malta und Italien erneut ‘aus Seenot gerettete‘ Migranten abnehmen. Am Malta waren am Wochenende mehr als 400 ‘Flüchtlinge‘ an Land gelassen worden, auf der italienischen Mittelmeerinsel Lampedusa treffen die Landungsboote der Invasoren quasi im Stundentakt ein.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63063.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63063 | Johannes Huber",
+    "description": "Johannes Huber sagte: „Der CSU-Bundesinnenminister möchte Malta und Italien erneut ‘aus Seenot gerettete‘ Migranten...“",
+    "url": "https://afd-verbot.de/beweise/63063",
+    "og:title": "AfD-Akten: Beweis #63063 | Johannes Huber",
+    "og:description": "Johannes Huber sagte: „Der CSU-Bundesinnenminister möchte Malta und Italien erneut ‘aus Seenot gerettete‘ Migranten...“"
+  },
+  "handakte_sha256": "7aa534dafa0d4e26beb793ab1bae8b5bd2e37c81e1d782b6b6b6f9a92aaebe58",
+  "profiles": [
+    {
+      "slug": "johannes-huber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Johannes Huber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Huber belegen.",
+        "url": "https://afd-verbot.de/personen/johannes-huber",
+        "og:title": "AfD-Verbot: Beweise gegen Johannes Huber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Johannes Huber belegen."
+      },
+      "fields": {
+        "Name": "Johannes Huber",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "889e9dd2f1adc38c6456c9e32ef073cce5440f3f358a19e49572fb1f33b62a9e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

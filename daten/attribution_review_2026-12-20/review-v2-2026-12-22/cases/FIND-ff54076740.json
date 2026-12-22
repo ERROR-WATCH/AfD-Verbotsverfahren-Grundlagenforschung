@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ff54076740",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ff54076740",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "14381",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03198-ff54076740",
+    "source_medium": "Rede auf Parteitag, Videomitschnitt auf YouTube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03198.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ff54076740",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03198.md",
+    "handakte": "14381",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "399a7b7b4c59e214a00362c17bb30348e35a46c98693665e48d893ee0e280de5",
+    "proof_block_sha256": "cd97b03799d248e6f1a047422a809d33b9b2d44123fc9cb4c533b627515a06be",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03198.md",
+  "proof_excerpt": "Handakte 14381 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität der Verfassung oder des politischen Systems, Leugnung der Legitimität der Judikative, Demokratiefeindlichkeit. Beweisstück „Aber mittlerweile gleicht das Grundgesetz immer mehr einem Märchenbuch. […] All die Rechte, die Grundrechte, die wir als Bürger haben und die wir als Oppositionspolitiker haben, werden ausgehöhlt. […] Bei der Meinungsfreiheit ist es so, dass über einschlägige Strafgesetze die auch unbestimmt sind, was es in einem Rechtsstaat nicht geben dürfte, die Meinungsfreiheit willkürlich eingeschränkt wird.“ Quelle: Rede auf Parteitag, Videomitschnitt auf YouTube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/14381.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #14381 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Aber mittlerweile gleicht das Grundgesetz immer mehr einem Märchenbuch. […] All die Rechte, di...“",
+    "url": "https://afd-verbot.de/beweise/14381",
+    "og:title": "AfD-Akten: Beweis #14381 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Aber mittlerweile gleicht das Grundgesetz immer mehr einem Märchenbuch. […] All die Rechte, di...“"
+  },
+  "handakte_sha256": "95d1561ae28164bd2f9d47771b79bb0fd3673b781a38c6579c107eba6c4695be",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-9a6f9eb03a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9a6f9eb03a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35013",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen Grund- und Menschenrechte, Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02266-9a6f9eb03a",
+    "source_medium": "Website: Der Rechte Rand",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02266.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen Grund- und Menschenrechte, Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9a6f9eb03a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02266.md",
+    "handakte": "35013",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "09.12.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ed5c84216ed1b943689e6c69e28032319e60f3f6fb88b27b7ef13994744712b1",
+    "proof_block_sha256": "1241b666c4aeca5f9a073acea2c87742a862a3cfafeebd21534db63213cbd0e6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02266.md",
+  "proof_excerpt": "Handakte 35013 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im 09.12.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen Grund- und Menschenrechte, Angriff auf die Kunstfreiheit, Verachtung von Andersdenkenden. Beweisstück „[Ich und diese Machete ] [w]arten auf die Antifa oder [...] das 'Zentrum für politische Schönheit' (ZPS, das sind die bekloppten 'Kunst'-Bollos, die in Bornhagen rumirren). Vielleicht können die 'nen Tipp geben, wie ich das Gerät 'künstlerisch' gebrauchen kann.“ Quelle: Website: Der Rechte Rand Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35013.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35013 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „[Ich und diese Machete ] [w]arten auf die Antifa oder [...] das 'Zentrum für politische Schönhe...“",
+    "url": "https://afd-verbot.de/beweise/35013",
+    "og:title": "AfD-Akten: Beweis #35013 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „[Ich und diese Machete ] [w]arten auf die Antifa oder [...] das 'Zentrum für politische Schönhe...“"
+  },
+  "handakte_sha256": "48b0b6042cce1ad50f4496b82be872945d74e186027b2717ed63c27e1c742cc3",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

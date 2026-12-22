@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ac02cb809a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Potentialitaet",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Potentialitaet",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ac02cb809a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56192",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01492-ac02cb809a",
+    "source_medium": "Landtagswahlprogramm",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01492.md",
+    "thema": "Potentialitaet",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ac02cb809a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01492.md",
+    "handakte": "56192",
+    "recovered_actor_label": "Niedersachsen Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2019",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d12612e947949e5e32f64cdf6732aa641d0d13c64a4f4a543111396328a51f06",
+    "proof_block_sha256": "7aa0719effa3184cd35298582f97dcb4bb9153d71f0e9cc3f8b9348e0bf08198",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01492.md",
+  "proof_excerpt": "Handakte 56192 In der Sache gegen Niedersachsen Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime, Rechtsextremismus. Beweisstück „Kein Scharia-Recht auf deutschem Boden.“ Quelle: Landtagswahlprogramm Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56192.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56192 | Niedersachsen Landesvorstand",
+    "description": "Niedersachsen Landesvorstand sagte: „Kein Scharia-Recht auf deutschem Boden.“",
+    "url": "https://afd-verbot.de/beweise/56192",
+    "og:title": "AfD-Akten: Beweis #56192 | Niedersachsen Landesvorstand",
+    "og:description": "Niedersachsen Landesvorstand sagte: „Kein Scharia-Recht auf deutschem Boden.“"
+  },
+  "handakte_sha256": "334ec6388855f9360131aca8c8d36782503b61fb5dd04405b3e1bf8479d37942",
+  "profiles": [
+    {
+      "slug": "niedersachsen-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/niedersachsen-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Niedersachsen Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Niedersachsen Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Niedersachsen Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "aa31904f80ee4e8a3d67e42090c6304860ade8eb693452347153e1c6f545f262",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

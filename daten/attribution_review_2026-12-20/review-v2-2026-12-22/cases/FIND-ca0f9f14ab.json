@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ca0f9f14ab",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jochen Roos",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ca0f9f14ab",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42407",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Nach und nach wird das Problem der Messer-Migration in unser Land endlich angesprochen. Bisher war das ja verfassungsfeindlich, aber die Realität lässt sich nun mal nicht leugnen!",
+    "originaltext_auszug": "Nach und nach wird das Problem der Messer-Migration in unser Land endlich angesprochen. Bisher war das ja verfassungsfeindlich, aber die Realität lässt sich nun mal nicht leugnen!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01157-ca0f9f14ab",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01157.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ca0f9f14ab",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01157.md",
+    "handakte": "42407",
+    "recovered_actor_label": "Jochen Roos",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/20/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4e19e98dbb5726e436e49d91d70c299ea62b6115b3ac281024026f8759d7f17a",
+    "proof_block_sha256": "1f914817e7b43b774eef73754a6a1e95670177da79b95705ddfbcd05c043e041",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01157.md",
+  "proof_excerpt": "Handakte 42407 In der Sache gegen Jochen Roos wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/20/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Nach und nach wird das Problem der Messer-Migration in unser Land endlich angesprochen. Bisher war das ja verfassungsfeindlich, aber die Realität lässt sich nun mal nicht leugnen!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42407.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42407 | Jochen Roos",
+    "description": "Jochen Roos sagte: „Nach und nach wird das Problem der Messer-Migration in unser Land endlich angesprochen. Bisher wa...“",
+    "url": "https://afd-verbot.de/beweise/42407",
+    "og:title": "AfD-Akten: Beweis #42407 | Jochen Roos",
+    "og:description": "Jochen Roos sagte: „Nach und nach wird das Problem der Messer-Migration in unser Land endlich angesprochen. Bisher wa...“"
+  },
+  "handakte_sha256": "a5df6c1f02947ab62e3ff9c84993a7cd4584e1bdca13f26c57b95d61d6f035c4",
+  "profiles": [
+    {
+      "slug": "jochen-roos",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jochen Roos",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jochen Roos belegen.",
+        "url": "https://afd-verbot.de/personen/jochen-roos",
+        "og:title": "AfD-Verbot: Beweise gegen Jochen Roos",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jochen Roos belegen."
+      },
+      "fields": {
+        "Name": "Jochen Roos",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "c2aaacca74a3e4ccf5f987cc8b96955ae6578b7c6bd4163c060793ad199a6bdd",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

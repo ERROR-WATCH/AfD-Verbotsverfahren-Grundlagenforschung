@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-13b0c659b7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Frohnmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-13b0c659b7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "23960",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02107-13b0c659b7",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02107.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-13b0c659b7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02107.md",
+    "handakte": "23960",
+    "recovered_actor_label": "Markus Frohnmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "759f91f7505f42b98302040ded02486623f4564f3919ba6bf481939c2b5d28ce",
+    "proof_block_sha256": "44b23074db5573b7d6bd2cf0d8a044a864e9323b722bfbd8062f079eade9c7df",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02107.md",
+  "proof_excerpt": "Handakte 23960 In der Sache gegen Markus Frohnmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit, Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Wer Grenzen abschaffen und damit Staatsgebiet auflösen will, wer das Staatsvolk durch Umsiedlung austauscht, der attackiert beinahe alles, was einen demokratischen Staat ausmacht.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/23960.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #23960 | Markus Frohnmaier",
+    "description": "Markus Frohnmaier sagte: „Wer Grenzen abschaffen und damit Staatsgebiet auflösen will, wer das Staatsvolk durch Umsiedlung...“",
+    "url": "https://afd-verbot.de/beweise/23960",
+    "og:title": "AfD-Akten: Beweis #23960 | Markus Frohnmaier",
+    "og:description": "Markus Frohnmaier sagte: „Wer Grenzen abschaffen und damit Staatsgebiet auflösen will, wer das Staatsvolk durch Umsiedlung...“"
+  },
+  "handakte_sha256": "96ec1d36f234845df9457398e1c4cbc88480c3353d10440c27ad43cc54968d0d",
+  "profiles": [
+    {
+      "slug": "markus-frohnmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen.",
+        "url": "https://afd-verbot.de/personen/markus-frohnmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen."
+      },
+      "fields": {
+        "Name": "Markus Frohnmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf606e35ff25cd63a41f7755500817bccb1e869ee9d2fcc88a2ea9ed04ff180a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

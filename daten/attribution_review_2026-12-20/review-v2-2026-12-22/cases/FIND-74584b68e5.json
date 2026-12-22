@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-74584b68e5",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sven Tritschler",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-74584b68e5",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "19638",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Antisemitismus, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03507-74584b68e5",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03507.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Antisemitismus, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-74584b68e5",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03507.md",
+    "handakte": "19638",
+    "recovered_actor_label": "Sven Tritschler",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "02.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e865233ac9cff680a2ff5d480ab6e4a9fbac9f5304b21bff65a1e675a2b516ad",
+    "proof_block_sha256": "62c8c6f04d6f2daf6a46f2a6d0dd79d2f2a900b25da63dbf19ab58a5ceb0af60",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03507.md",
+  "proof_excerpt": "Handakte 19638 In der Sache gegen Sven Tritschler wird in diesem Zusammenhang der Verdacht erhoben, am/im 02.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Antisemitismus, Verachtung von Andersdenkenden. Beweisstück „Aus dem siebten Höllenkreis kommen jetzt auch Ratschläge. (Gesinnungswächter aufgepasst: Ich finde George Soros sch**ße, weil er George Soros ist. Und weil er George-Soros-Dinge tut. Hat mit seiner Ethnie nix zu tun. ;))“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/19638.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #19638 | Sven Tritschler",
+    "description": "Sven Tritschler sagte: „Aus dem siebten Höllenkreis kommen jetzt auch Ratschläge. (Gesinnungswächter aufgepasst: Ich f...“",
+    "url": "https://afd-verbot.de/beweise/19638",
+    "og:title": "AfD-Akten: Beweis #19638 | Sven Tritschler",
+    "og:description": "Sven Tritschler sagte: „Aus dem siebten Höllenkreis kommen jetzt auch Ratschläge. (Gesinnungswächter aufgepasst: Ich f...“"
+  },
+  "handakte_sha256": "b3be4e31c1da283f11e08cb3e25c57543228a2d614511f91b9cbf1d442dbf680",
+  "profiles": [
+    {
+      "slug": "sven-tritschler",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen.",
+        "url": "https://afd-verbot.de/personen/sven-tritschler",
+        "og:title": "AfD-Verbot: Beweise gegen Sven Tritschler",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sven Tritschler belegen."
+      },
+      "fields": {
+        "Name": "Sven Tritschler",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "d425d9c699502ff18c3839910c97e4819068cd82420017f8cc50832f6968076b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

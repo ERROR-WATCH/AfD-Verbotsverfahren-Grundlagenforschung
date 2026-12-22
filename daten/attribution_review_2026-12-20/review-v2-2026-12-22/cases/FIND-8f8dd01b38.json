@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8f8dd01b38",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8f8dd01b38",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38782",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00871-8f8dd01b38",
+    "source_medium": "Artikel in: Sezession",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00871.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8f8dd01b38",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00871.md",
+    "handakte": "38782",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "01.02.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f17da77112b5af48ce5b710fefb4bec42603803e888505848e1899753da601b7",
+    "proof_block_sha256": "519572be361d3c43bbf28f0acea67fe4b9bc4b5db29fd0f05ca37d32618ee269",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00871.md",
+  "proof_excerpt": "Handakte 38782 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 01.02.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Die Bindung dieser neuen Elite an ihr jeweiliges Heimatland indes ist schwach. In einer abgehobenen Parallelgesellschaft fühlen sich ihre Angehörigen als Weltbürger. Der Regen, der in ihren Heimatländern fällt, machr sie nicht naß. Sie träumen von der ‘one world‘ und der Weltrepublik. [...] Die Allianz aus internationalistischer Linke und internationalen Unternehmen zeigt sich vor allem in der Förderung der Migration und der Aufweichung nationaler Strukturen. Im Gegensatz zur Bankenrettung ist der Nutznießerkreis der neuen Völkerwanderung ungleich größer. [...] Da die Völker unwillig sind, den grauen Tod der Diversity zu sterben, haben die Globalisten den Migranten als neues revolutionäres Subjekt entdeckt. Die ganze Politik um den angeblich menschengemachten Klimawandel ist bloß Begleitlärm, ebenso wie die ständig frisch und eiternd gehaltene Schuld der weißen Männer im allgemeinen und der Deutschen im besonderen. [...] Das elementare Bedürfnis eines Volkes besteht darin, sich im Dasein zu erhalten. Das ist im Grunde unser Parteiprogramm in einem Satz. Es geht uns einzig um die Erhaltung unserer Art zu leben. Das zentrale politische Zukunftsthema lautet: Identiät.“ Quelle: Artikel in: Sezession",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38782.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38782 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Die Bindung dieser neuen Elite an ihr jeweiliges Heimatland indes ist schwach. In einer abgehoben...“",
+    "url": "https://afd-verbot.de/beweise/38782",
+    "og:title": "AfD-Akten: Beweis #38782 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Die Bindung dieser neuen Elite an ihr jeweiliges Heimatland indes ist schwach. In einer abgehoben...“"
+  },
+  "handakte_sha256": "40498001847558d5b582c06e8432e3a7f730514e551c55b2c1ea0efcb9b3a959",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

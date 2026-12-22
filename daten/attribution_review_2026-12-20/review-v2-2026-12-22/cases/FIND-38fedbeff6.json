@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-38fedbeff6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-38fedbeff6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "42104",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Rechtsextremismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03379-38fedbeff6",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03379.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03379.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus",
+      "local_proof_sha256": "466bb12b540faa2b60f20f62c84160fd9b2ab954b400485dce5535b049d65da1",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=539",
+      "catalog_page": 539,
+      "catalog_row_sha256": "e58693520f3d55bbcdd0b97b365a1ca99402c41c730db1822e1fbb4dabf094a0",
+      "catalog_quote_sha256": "466bb12b540faa2b60f20f62c84160fd9b2ab954b400485dce5535b049d65da1",
+      "proof_url": "https://afd-verbot.de/beweise/42104",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-38fedbeff6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03379.md",
+    "handakte": "42104",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "48522dce72c60c677413b6cf043c11d7b881de3a948c23666883feb2774575ef",
+    "proof_block_sha256": "99760db179246bbcddb6d3a36b2db3d9b61b5bad3506b5778dbda48c6582d985",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03379.md",
+  "proof_excerpt": "Handakte 42104 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus. Beweisstück „Ich hoffe, dass Sie alle, die an der Zerstörung unseres Vaterlandes und der Verelendung unseres Volkes mitwirken oder sie schweigend hinnehmen, Ihre gerechte Strafe erhalten werden.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/42104.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #42104 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Ich hoffe, dass Sie alle, die an der Zerstörung unseres Vaterlandes und der Verelendung unseres ...“",
+    "url": "https://afd-verbot.de/beweise/42104",
+    "og:title": "AfD-Akten: Beweis #42104 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Ich hoffe, dass Sie alle, die an der Zerstörung unseres Vaterlandes und der Verelendung unseres ...“"
+  },
+  "handakte_sha256": "eb259c35c0f792c5dbcde389554383c36ca7d7b5ef533e9aeebda99cc815c07a",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

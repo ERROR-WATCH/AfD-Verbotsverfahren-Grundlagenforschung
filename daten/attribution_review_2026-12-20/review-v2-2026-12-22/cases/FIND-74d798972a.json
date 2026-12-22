@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-74d798972a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Gehlmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-74d798972a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "96271",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Homophobie, Transphobie, Totalitäre Tendenzen oder Autoritarismus, Bedrohung der Zivilgesellschaft.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00578-74d798972a",
+    "source_medium": "Artikel in: Süddeutsche Zeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00578.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Homophobie, Transphobie, Totalitäre Tendenzen oder Autoritarismus, Bedrohung der Zivilgesellschaft.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-74d798972a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00578.md",
+    "handakte": "96271",
+    "recovered_actor_label": "Andreas Gehlmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6dedb047267e548a5bdb30ce164f3809ef173a50227430eca2d4757225016174",
+    "proof_block_sha256": "ee624c8ae2eedff1dba4d1ebe727592e6eb924cc214db64ae90f4a74bf43352b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00578.md",
+  "proof_excerpt": "Handakte 96271 In der Sache gegen Andreas Gehlmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Homophobie, Transphobie, Totalitäre Tendenzen oder Autoritarismus, Bedrohung der Zivilgesellschaft. Beweisstück „Das sollten wir in Deutschland auch machen!“ Quelle: Artikel in: Süddeutsche Zeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/96271.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #96271 | Andreas Gehlmann",
+    "description": "Andreas Gehlmann sagte: „Das sollten wir in Deutschland auch machen!“",
+    "url": "https://afd-verbot.de/beweise/96271",
+    "og:title": "AfD-Akten: Beweis #96271 | Andreas Gehlmann",
+    "og:description": "Andreas Gehlmann sagte: „Das sollten wir in Deutschland auch machen!“"
+  },
+  "handakte_sha256": "0d8d01a61cf9ba5fbb46e19630d6ad97fda90db6b0d62924f99771846de113d1",
+  "profiles": [
+    {
+      "slug": "andreas-gehlmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Gehlmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Gehlmann belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-gehlmann",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Gehlmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Gehlmann belegen."
+      },
+      "fields": {
+        "Name": "Andreas Gehlmann",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f22639000595fae1875b5123173025f9bec9b132dbdf61c0839ed195012494eb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

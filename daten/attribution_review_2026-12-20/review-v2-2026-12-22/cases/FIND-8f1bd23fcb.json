@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-8f1bd23fcb",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marvin Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-8f1bd23fcb",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30643",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03134-8f1bd23fcb",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03134.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8f1bd23fcb",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03134.md",
+    "handakte": "30643",
+    "recovered_actor_label": "Marvin Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/11/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0ff722aaf41dfc336b7f451d9c9623d9a84974732f196ba1ad9e0dc500c9577b",
+    "proof_block_sha256": "e6097f3f60e1488bc888183b0a70073200e923108e17716cdcc5a31752a48529",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03134.md",
+  "proof_excerpt": "Handakte 30643 In der Sache gegen Marvin Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/11/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Verachtung von Andersdenkenden. Beweisstück „Ich habe es ja gesagt, wer die Antideutschen heute noch wählt, kann seinen Haustür- und Autoschlüssel eigentlich gleich mit in die Wahlurne werfen. Nur durch Schmerz wird der Altparteienwähler mit historischer Neurose, Nationalmasochismus, Selbstnegierung und Stockholmsyndrom umdenken.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30643.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30643 | Marvin Weber",
+    "description": "Marvin Weber sagte: „Ich habe es ja gesagt, wer die Antideutschen heute noch wählt, kann seinen Haustür- und Autosch...“",
+    "url": "https://afd-verbot.de/beweise/30643",
+    "og:title": "AfD-Akten: Beweis #30643 | Marvin Weber",
+    "og:description": "Marvin Weber sagte: „Ich habe es ja gesagt, wer die Antideutschen heute noch wählt, kann seinen Haustür- und Autosch...“"
+  },
+  "handakte_sha256": "4b13512b1b6de540155626b0d9d01409fbb8db3d71971432e7b7b980a9e755cf",
+  "profiles": [
+    {
+      "slug": "marvin-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen.",
+        "url": "https://afd-verbot.de/personen/marvin-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Marvin Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marvin Weber belegen."
+      },
+      "fields": {
+        "Name": "Marvin Weber",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "490b8e8fd44766876573380329eedca24a033ffae587d908f2a8a5ee2cd0c704",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

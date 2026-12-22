@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b483a9d006",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b483a9d006",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74857",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03421-b483a9d006",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03421.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b483a9d006",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03421.md",
+    "handakte": "74857",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "383a07ded0ab589eac3ef2d4e0c4ffb0e4f34b8682db814e92bc3c265e632f11",
+    "proof_block_sha256": "12a2dd175ed0916414674df9b8c924bb855656fba7e2e43130d2ac230c613dfa",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03421.md",
+  "proof_excerpt": "Handakte 74857 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien. Beweisstück „Hoffen wir, dass wir uns in der Endphase der bunt-sozialistischen Öko- Merkelatur befinden, dass diese millionenfache Verfassungsbrecherin samt Ihrer Helfershelfer – einige sitzen hier vor mir, einige sitzen hier neben mir – ihre letzten Tage im Amt und wenn es nach mir geht, auch ihre letzten Tage in Freiheit verbringt. So wie Merkel uns einsperrt, muss auch sie eingesperrt werden.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74857.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74857 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „Hoffen wir, dass wir uns in der Endphase der bunt-sozialistischen Öko-Merkelatur befinden, dass ...“",
+    "url": "https://afd-verbot.de/beweise/74857",
+    "og:title": "AfD-Akten: Beweis #74857 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „Hoffen wir, dass wir uns in der Endphase der bunt-sozialistischen Öko-Merkelatur befinden, dass ...“"
+  },
+  "handakte_sha256": "b504f35bbc223afa21b64592144b949fc7632a57b8c8fc9dc318f316c85fb76b",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

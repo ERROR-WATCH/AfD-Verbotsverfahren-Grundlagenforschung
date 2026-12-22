@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-701c9f0eb7",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Halemba",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-701c9f0eb7",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "38743",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Darüber hinaus wurden NS-Devotionalien, antisemitische Schriften sowie ein Gästebuch beschlagnahmt, in dem sich ein Eintrag mit dem Spruch 'Sieg Heil' findet, der mit Halembas Namen signiert ist. In Halembas Zimmer fand die Polizei ferner den Ausdruck eines SS-Befehls von Heinrich Himmler vom 28. Oktober 1939.",
+    "originaltext_auszug": "Darüber hinaus wurden NS-Devotionalien, antisemitische Schriften sowie ein Gästebuch beschlagnahmt, in dem sich ein Eintrag mit dem Spruch 'Sieg Heil' findet, der mit Halembas Namen signiert ist. In Halembas Zimmer fand die Polizei ferner den Ausdruck eines SS-Befehls von Heinrich Himmler vom 28. Oktober 1939.",
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Antisemitismus, Glorifizierung der NS-Verbrechen und Bekenntnis zum Nationalsozialismus",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00002-701c9f0eb7",
+    "source_medium": "BR, Artikel: Sieg-Heil-Spruch, NS-Gegenstände, SS-Befehl - Staatsanwaltschaft gibt Ermittlungsdetails im Fall",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00002.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00002.md",
+      "local_preamble_categories": "Antisemitismus, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus",
+      "local_proof_sha256": "b1279bb7ae3fcd968f6f0c1df287dc2910b55cc301a57d37812578b11752420b",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=10",
+      "catalog_page": 10,
+      "catalog_row_sha256": "b8a0d1be08d3f236e7ae5f194bf988f43d01dd4453d74689fc2e5ac3d64fbd39",
+      "catalog_quote_sha256": "b1279bb7ae3fcd968f6f0c1df287dc2910b55cc301a57d37812578b11752420b",
+      "proof_url": "https://afd-verbot.de/beweise/38743",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-701c9f0eb7",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00002.md",
+    "handakte": "38743",
+    "recovered_actor_label": "Daniel Halemba",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "920aac7f84e2b64204c156824560efc52ac57ddffd0771fcbad67d5d53f71750",
+    "proof_block_sha256": "9d4bbd5e2ba73658b7e9e57efb7e0961dc73ff65a5dc0731b8b3600bb8ebe982",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00002.md",
+  "proof_excerpt": "Handakte 38743 In der Sache gegen Daniel Halemba wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Antisemitismus, Glorifizierung der NS-Verbrechen, Bekenntnis zum Nationalsozialismus. Beweisstück „Darüber hinaus wurden NS-Devotionalien, antisemitische Schriften sowie ein Gästebuch beschlagnahmt, in dem sich ein Eintrag mit dem Spruch 'Sieg Heil' findet, der mit Halembas Namen signiert ist. In Halembas Zimmer fand die Polizei ferner den Ausdruck eines SS-Befehls von Heinrich Himmler vom 28. Oktober 1939.\" Quelle: BR, Artikel: Sieg-Heil-Spruch, NS-Gegenstände, SS-Befehl - Staatsanwaltschaft gibt Ermittlungsdetails im Fall Halemba bekannt",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/38743.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #38743 | Daniel Halemba",
+    "description": "Daniel Halemba sagte: „Darüber hinaus wurden NS-Devotionalien, antisemitische Schriften sowie ein Gästebuch beschlagna...“",
+    "url": "https://afd-verbot.de/beweise/38743",
+    "og:title": "AfD-Akten: Beweis #38743 | Daniel Halemba",
+    "og:description": "Daniel Halemba sagte: „Darüber hinaus wurden NS-Devotionalien, antisemitische Schriften sowie ein Gästebuch beschlagna...“"
+  },
+  "handakte_sha256": "146a6ddc5cd2359734ba6373950250bf45f654a48b1b06a2f1465dbdfdd48907",
+  "profiles": [
+    {
+      "slug": "daniel-halemba",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Halemba",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Halemba belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-halemba",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Halemba",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Halemba belegen."
+      },
+      "fields": {
+        "Name": "Daniel Halemba",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "2cf20aa15ee8150396876384a792599ef76240f5924d07c14f144f950579e1f7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

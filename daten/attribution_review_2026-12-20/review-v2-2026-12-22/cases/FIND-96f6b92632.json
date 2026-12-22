@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-96f6b92632",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gunnar Lindemann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 623",
+    "finding_id": "FIND-96f6b92632",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16639",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00895-96f6b92632",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 623",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00895.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-96f6b92632",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00895.md",
+    "handakte": "16639",
+    "recovered_actor_label": "Gunnar Lindemann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "8/27/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "81653f30c299d95e3cba93f5ad684a8cf19f9c4e1041b736064c152ef7a404c9",
+    "proof_block_sha256": "de559acc7a077ada102305852bcddd3c5f6fad6fe5d188d3dbb0ea4e2e3cdaff",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00895.md",
+  "proof_excerpt": "Handakte 16639 In der Sache gegen Gunnar Lindemann wird in diesem Zusammenhang der Verdacht erhoben, am/im 8/27/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Demokratiefeindlichkeit. Beweisstück „Das hätte in den braunen und roten sozialistischen Diktaturen der Vergangenheit nicht besser gelöst werden können. Offenbar will das bunte Regime hier vorsorgen und im Fall der befürchteten Energieproteste ein Mittel zur Hand haben, den Souverän seiner Grundrechte zu berauben. Merken Sie sich diejenigen, die diese Willkürmaßnahmen im Bundestag durchwinken. Diese Leute haben sich von Demokratie und Rechtsstaatlichkeit endgültig verabschiedet.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 623",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16639.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16639 | Gunnar Lindemann",
+    "description": "Gunnar Lindemann sagte: „Das hätte in den braunen und roten sozialistischen Diktaturen der Vergangenheit nicht besser gel...“",
+    "url": "https://afd-verbot.de/beweise/16639",
+    "og:title": "AfD-Akten: Beweis #16639 | Gunnar Lindemann",
+    "og:description": "Gunnar Lindemann sagte: „Das hätte in den braunen und roten sozialistischen Diktaturen der Vergangenheit nicht besser gel...“"
+  },
+  "handakte_sha256": "63152dd508ab186b6b0052128fc8b2bbf18880f867d75ee741365301a749577f",
+  "profiles": [
+    {
+      "slug": "gunnar-lindemann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen.",
+        "url": "https://afd-verbot.de/personen/gunnar-lindemann",
+        "og:title": "AfD-Verbot: Beweise gegen Gunnar Lindemann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Lindemann belegen."
+      },
+      "fields": {
+        "Name": "Gunnar Lindemann",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5db46221b4fbf04a56470fbc49eb7f5bb83285e843b3b7397a5610d2daeae80b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 623,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 24,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0623.txt",
+      "image_path": null,
+      "text_sha256": "11f8acd1d4cce276b0a97955b9c0a07009eb812a1a35cd436391297ace476775",
+      "image_sha256": "4afb068ad590b4b92b1d4858cfdb27717084459dda34d65232d26bf98fdaca5a",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

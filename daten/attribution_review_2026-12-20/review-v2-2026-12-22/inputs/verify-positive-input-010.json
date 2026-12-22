@@ -1,0 +1,683 @@
+[
+  {
+    "finding_id": "FIND-cd0196bca7",
+    "candidate": {
+      "finding_id": "FIND-cd0196bca7",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-cd0196bca7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0550.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0550.jpg"
+      ],
+      "evidence_quote": "In dieser Logik teilte auch der sächsische Bundestagsabgeordnete René Bochmann am 1. Oktober 2023 auf Facebook ein Video mit dem Titel „best of von Lug und Betrug“",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 550 (footer_verified, Hashes geprueft, Bild voll lesbar): Rene Bochmann, saechsischer Bundestagsabgeordneter (Partei nicht explizit, AfD-Kontext des BfV-Gutachtens), teilte am 01.10.2023 ein Facebook-Video mit woertlich uebereinstimmend eingeblendetem Zitat; Fn 1514 'Bochmann, Rene: Videobeitrag; Facebook-Eintrag vom 01.10.2023' (Rohdatum '10/1/23' = 01.10.2023). Handlung = Teilen; Zitat ist Video-Einblendung, keine eigene Wortmeldung. Kette vollstaendig -> direkt.",
+      "review_method": "Fallakte cases3 gelesen; eigene primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text-/Bilddatei geprueft; OCR-Text und Seitenbild auf die fuenf Gate-Elemente inkl. Fussnoten geprueft (Seitenbild bei links verstuemmeltem OCR herangezogen); Dossier-Metadaten nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel nach REVIEW_V2_INSTRUCTIONS.md angewendet. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "René Bochmann",
+        "role_at_event": "sächsischer Bundestagsabgeordneter – Partei auf der Belegseite nicht explizit genannt, AfD-Kontext des BfV-Gutachtens",
+        "action": "Teilen eines Facebook-Videos am 01.10.2023 mit eingeblendetem Zitat (Fn 1514)",
+        "event_date": "01.10.2023",
+        "pinpoint": "Drucks. 550 = PDF-S. 51 (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1514",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-077.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4513f2c329",
+    "candidate": {
+      "finding_id": "FIND-4513f2c329",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4513f2c329.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0174.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0174.jpg"
+      ],
+      "evidence_quote": "Der AfD-Kreisverbandsvorsitzende Sebastian Koch (ST) imaginierte in einem Facebook-Beitrag vom 25. September 2024 die Existenz eines „kulturellen Erbstrang[s]“",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 174 (footer_verified, Hashes geprueft, Bild voll lesbar): Sebastian Koch, AfD-Kreisverbandsvorsitzender (ST), Facebook-Beitrag vom 25.09.2024 mit woertlich uebereinstimmendem 'Erbstrang'-Zitat, Fn 533 'Koch, Sebastian: Facebook-Eintrag vom 25.09.2024, abgerufen am 26.09.2024' (Dossier-Datum deckungsgleich; Dossier-Tippfehler 'beeschneiden'). Alle fuenf Elemente, Rolle explizit AfD -> direkt.",
+      "review_method": "Fallakte cases3 gelesen; eigene primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text-/Bilddatei geprueft; OCR-Text und Seitenbild auf die fuenf Gate-Elemente inkl. Fussnoten geprueft (Seitenbild bei links verstuemmeltem OCR herangezogen); Dossier-Metadaten nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel nach REVIEW_V2_INSTRUCTIONS.md angewendet. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Sebastian Koch",
+        "role_at_event": "AfD-Kreisverbandsvorsitzender (ST)",
+        "action": "Facebook-Beitrag vom 25.09.2024 mit Erbstrang-Zitat (Fn 533)",
+        "event_date": "25.09.2024",
+        "pinpoint": "Drucks. 174 = PDF-S. 83 (Geheimgutachten_Teil A_pages_101_to_200.pdf), Fn 533",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-077.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e8655ad6b7",
+    "candidate": {
+      "finding_id": "FIND-e8655ad6b7",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e8655ad6b7.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0187.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0187.jpg"
+      ],
+      "evidence_quote": "In vergleichbarer Weise äußerte sich auch Dominik Kaufner, Vorsitzender des AfD-Kreisverbands Havelland (BB) und mittlerweile Landtagsabgeordneter in Brandenburg, im Februar 2023 in einem Interview:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 187 (footer_verified, Hashes geprueft, Bild voll lesbar): Dominik Kaufner, Vorsitzender des AfD-Kreisverbands Havelland (BB), Interview im Februar 2023 mit woertlich uebereinstimmendem 'Putsch'-Zitat, Fn 579 'Freilich: „Dominik Kaufner (AfD): ...“, in: www.freilich-magazin.com vom 11.02.2023' (Dossier-Datum = Artikeldatum, deckungsgleich). Alle fuenf Elemente, Rolle explizit AfD -> direkt.",
+      "review_method": "Fallakte cases3 gelesen; eigene primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text-/Bilddatei geprueft; OCR-Text und Seitenbild auf die fuenf Gate-Elemente inkl. Fussnoten geprueft (Seitenbild bei links verstuemmeltem OCR herangezogen); Dossier-Metadaten nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel nach REVIEW_V2_INSTRUCTIONS.md angewendet. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dominik Kaufner",
+        "role_at_event": "Vorsitzender des AfD-Kreisverbands Havelland (BB)",
+        "action": "Interview im Februar 2023 mit Putsch-Zitat (Fn 579, Freilich-Artikel vom 11.02.2023)",
+        "event_date": "11.02.2023",
+        "pinpoint": "Drucks. 187 = PDF-S. 96 (Geheimgutachten_Teil A_pages_101_to_200.pdf), Fn 579",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-077.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7ffa2bf4f1",
+    "candidate": {
+      "finding_id": "FIND-7ffa2bf4f1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7ffa2bf4f1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0252.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0252.jpg"
+      ],
+      "evidence_quote": "Auch Dominik Kaufner, Vorsitzender des AfD-Kreisverbands Havelland (BB) und mittlerweile Landtagsabgeordneter in Brandenburg, befürwortete im Februar 2023 eine „konsequente Remigration“",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 252 (footer_verified, Hashes geprueft, Bild voll lesbar, OCR sauber): Dominik Kaufner, Vorsitzender des AfD-Kreisverbands Havelland (BB), fuerwortete im Februar 2023 'konsequente Remigration' mit woertlich uebereinstimmendem Zitat, Fn 792 'Freilich: „Dominik Kaufner (AfD): ...“, in: www.freilich-magazin.com vom 11.02.2023' (Dossier-Datum deckungsgleich; Fn vermerkt Doppelverwendung des Belegs). Alle fuenf Elemente -> direkt.",
+      "review_method": "Fallakte cases3 gelesen; eigene primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text-/Bilddatei geprueft; OCR-Text und Seitenbild auf die fuenf Gate-Elemente inkl. Fussnoten geprueft (Seitenbild bei links verstuemmeltem OCR herangezogen); Dossier-Metadaten nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel nach REVIEW_V2_INSTRUCTIONS.md angewendet. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dominik Kaufner",
+        "role_at_event": "Vorsitzender des AfD-Kreisverbands Havelland (BB)",
+        "action": "Beitrag Februar 2023 mit Remigrations-Zitat (Fn 792, Freilich-Artikel vom 11.02.2023)",
+        "event_date": "11.02.2023",
+        "pinpoint": "Drucks. 252 = PDF-S. 61 (Geheimgutachten_Teil A_pages_201_to_300.pdf), Fn 792",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-077.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-86a646cc1c",
+    "candidate": {
+      "finding_id": "FIND-86a646cc1c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-86a646cc1c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0197.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0197.jpg"
+      ],
+      "evidence_quote": "Gereon Bollmann (MdB, SH) schrieb am 25. September 2023 in einem Facebook-Beitrag:",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence S. 197 (footer_verified, Hashes geprueft, Bild voll lesbar): Gereon Bollmann (MdB, SH) – auf derselben Seite explizit als 'AfD-Bundestagsabgeordneter Gereon Bollmann' gefuehrt –, Facebook-Beitrag vom 25.09.2023 mit woertlich uebereinstimmendem 'Einwanderungs-Tsunami'-Zitat, Fn 613 'Bollmann, Gereon: Facebook-Eintrag vom 25.09.2023, abgerufen am 05.10.2023' (Dossier-Datum deckungsgleich). Alle fuenf Elemente im selben Kontext -> direkt.",
+      "review_method": "Fallakte cases3 gelesen; eigene primary_evidence (BfV-Original-PDF, Direct-OCR v2, footer_verified) mit SHA-256-Abgleich von Text-/Bilddatei geprueft; OCR-Text und Seitenbild auf die fuenf Gate-Elemente inkl. Fussnoten geprueft (Seitenbild bei links verstuemmeltem OCR herangezogen); Dossier-Metadaten nicht als Primaerquelle verwendet; Positiv-Gate und Widerspruchsklausel nach REVIEW_V2_INSTRUCTIONS.md angewendet. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "MdB (SH); auf S. 197 explizit 'AfD-Bundestagsabgeordneter Gereon Bollmann'",
+        "action": "Facebook-Beitrag vom 25.09.2023 mit Einwanderungs-Tsunami-Zitat (Fn 613)",
+        "event_date": "25.09.2023",
+        "pinpoint": "Drucks. 197 = PDF-S. 6 (Geheimgutachten_Teil A_pages_201_to_300.pdf), Fn 613",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-077.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-e659b087e6",
+    "candidate": {
+      "finding_id": "FIND-e659b087e6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-e659b087e6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0197.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0197.jpg"
+      ],
+      "evidence_quote": "Der AfD-Bundestagsabgeordnete Gereon Bollmann, Mitglied im Familienausschuss, erklärt dazu:",
+      "missing_elements": [],
+      "rationale": "Seitenbild und OCR belegen Bollmanns Facebook-Beitrag vom 01.03.2024 und die Zitatzuordnung; im selben Beitrag wird er ausdrücklich als AfD-Bundestagsabgeordneter und Familienausschussmitglied bezeichnet.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Alle fünf Kettenelemente aus der eigenen primary_evidence bewertet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "AfD-Bundestagsabgeordneter (SH), Mitglied im Familienausschuss",
+        "action": "Facebook-Beitrag mit dem Frauenhaus-Zitat",
+        "event_date": "2024-03-01",
+        "pinpoint": "Druck S. 197; PDF S. 6",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-959726e218",
+    "candidate": {
+      "finding_id": "FIND-959726e218",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-959726e218.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0283.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0283.jpg"
+      ],
+      "evidence_quote": "Gereon Bollmann (MdB, SH) forderte in einem Facebook-Beitrag vom 20. Juni 2024:",
+      "missing_elements": [],
+      "rationale": "Der eigene Primärkontext datiert den Facebook-Beitrag auf den 20.06.2024 und weist das Messer-Migration-Zitat Bollmann zu; der beigegebene Text nennt ihn ausdrücklich als AfD-Abgeordneten und Rechtsausschussmitglied.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Akteur, Rolle, Handlung, Datum und Pinpoint gemeinsam verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "AfD-Bundestagsabgeordneter (SH), Mitglied im Rechtsausschuss",
+        "action": "Facebook-Beitrag 'Stoppt die Messer-Migration!'",
+        "event_date": "2024-06-20",
+        "pinpoint": "Druck S. 283; PDF S. 92",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8a71e337a1",
+    "candidate": {
+      "finding_id": "FIND-8a71e337a1",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8a71e337a1.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0298.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0298.jpg"
+      ],
+      "evidence_quote": "Die AfD Schleswig-Holstein zitierte in einem Facebook-Eintrag am 26. Januar 2023 aus einer Äußerung des Bundestagsabgeordneten (SH) und Mitglieds des Bundesschiedsgerichts Gereon Bollmann und veröffentlichte diese auf ihrem Facebook-Kanal.",
+      "missing_elements": [],
+      "rationale": "Die AfD Schleswig-Holstein veröffentlichte am 26.01.2023 Bollmanns Erklärung auf ihrem Parteikanal; der übernommene Text bezeichnet ihn ausdrücklich als AfD-Bundestagsabgeordneter. Fußnote 696 belegt denselben Beitrag.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild einschließlich Fußnoten gelesen; Hashes geprüft. Direktkante über AfD-Gliederung und zitierten AfD-Mandatsträger verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "AfD Schleswig-Holstein (veröffentlichend); Gereon Bollmann (zitiert)",
+        "role_at_event": "AfD-Landesverband; Bollmann im übernommenen Text als AfD-Bundestagsabgeordneter bezeichnet",
+        "action": "Facebook-Eintrag der AfD Schleswig-Holstein mit Bollmanns Regionalexpress-Erklärung",
+        "event_date": "2023-01-26",
+        "pinpoint": "Druck S. 298; PDF S. 7; Fußnote 696",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-4bfae1913e",
+    "candidate": {
+      "finding_id": "FIND-4bfae1913e",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-4bfae1913e.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0298.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0298.jpg"
+      ],
+      "evidence_quote": "Bollmann veröffentlichte am 26. Januar 2023 einen weiteren Facebook-Eintrag zur Messerattacke in Brokstedt (SH).",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild ordnet den Brokstedt-Beitrag ausdrücklich Bollmann zu und datiert ihn auf den 26.01.2023; der unmittelbar vorangehende Absatz desselben Primärkontexts nennt seine AfD-Bundestagsrolle. Fußnote 697 bestätigt den Beitrag.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Zitat und Datumsfußnote dem richtigen der zwei Bollmann-Beiträge zugeordnet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "AfD-Bundestagsabgeordneter (SH)",
+        "action": "Eigener Facebook-Eintrag zur Messerattacke in Brokstedt",
+        "event_date": "2023-01-26",
+        "pinpoint": "Druck S. 298; PDF S. 7; Fußnote 697",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b366782a6d",
+    "candidate": {
+      "finding_id": "FIND-b366782a6d",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b366782a6d.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0349.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0349.jpg"
+      ],
+      "evidence_quote": "Der schleswig-holsteinische Bundestagsabgeordnete Gereon Bollmann stellte Gruppenvergewaltigungen in einem Facebook-Post vom Juni 2024 als Delikte dar,",
+      "missing_elements": [],
+      "rationale": "Der Primärkontext nennt Bollmann und seinen Facebook-Post; die Datumsfußnote präzisiert den 11.06.2024. Im selben Post spricht er mit 'Wir als AfD' ausdrücklich aus der Partei heraus, wodurch die Parteikante ereignisbezogen belegt ist.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Narrativ, Zitat und Datumsfußnote als ein Ereigniszusammenhang geprüft.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "Bundestagsabgeordneter (SH); im selben Post ausdrücklich 'Wir als AfD'",
+        "action": "Facebook-Post zu Gruppenvergewaltigungen und Tatverdächtigen",
+        "event_date": "2024-06-11",
+        "pinpoint": "Druck S. 349; PDF S. 58",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-76d6504fbb",
+    "candidate": {
+      "finding_id": "FIND-76d6504fbb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-76d6504fbb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0349.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0349.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0350.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0350.jpg"
+      ],
+      "evidence_quote": "7000 Gruppenvergewaltigungen in 10 Jahren. Zuvor unbekannte Verbrechen traurige Realität in Deutschland durch Masseneinwanderung",
+      "missing_elements": [],
+      "rationale": "Die Grafikzeile setzt sich auf S. 350 fort und gehört zum Bollmann-Post auf S. 349. Dort sind Akteur, Mandatsrolle, Handlung und der 11.06.2024 belegt; der Post enthält zudem die ausdrückliche Selbstzuordnung 'Wir als AfD'.",
+      "review_method": "Beide eigenen Primärseiten als OCR und Bild gelesen; Hashes geprüft. Seitenumbruch der Grafik und Fußnotendatum zusammengeführt, ohne Fremdfall-Evidenz.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Gereon Bollmann",
+        "role_at_event": "Bundestagsabgeordneter (SH); im selben Post ausdrücklich 'Wir als AfD'",
+        "action": "Facebook-Post einschließlich Grafik zu 7000 Gruppenvergewaltigungen",
+        "event_date": "2024-06-11",
+        "pinpoint": "Druck S. 349-350; PDF S. 58-59",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-21ca5f3c97",
+    "candidate": {
+      "finding_id": "FIND-21ca5f3c97",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-21ca5f3c97.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0198.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0198.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0199.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0199.jpg"
+      ],
+      "evidence_quote": "Michalzik, damaliger Beisitzer im Bundesvorstand der Jungen Alternative, äußerte in einem Tweet als Reaktion auf einen Tweet der JUNGEN FREIHEIT, in dem die Publikation schrieb:",
+      "missing_elements": [],
+      "rationale": "S. 198 nennt Kevin Michalzik, seine damalige Rolle als Beisitzer im JA-Bundesvorstand und den Reaktions-Tweet; das Zitat setzt sich auf S. 199 fort. Fußnote 619 datiert denselben Tweet auf den 25.11.2022.",
+      "review_method": "Beide eigenen Primärseiten als OCR und Bild gelesen; Hashes geprüft. Namens-, Rollen-, Zitat- und Datumszuordnung über den Seitenumbruch verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Kevin Michalzik",
+        "role_at_event": "Damaliger Beisitzer im Bundesvorstand der Jungen Alternative",
+        "action": "Tweet als Reaktion auf die JUNGE FREIHEIT mit Bevölkerungsaustausch-Zitat",
+        "event_date": "2022-11-25",
+        "pinpoint": "Druck S. 198-199; PDF S. 7-8; Fußnote 619",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-32c7de4a01",
+    "candidate": {
+      "finding_id": "FIND-32c7de4a01",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-32c7de4a01.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0222.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0222.jpg"
+      ],
+      "evidence_quote": "Im Zusammenhang mit der Gewalttat von Solingen (NW) am 23. August 2024 schrieb der stellvertretende Vorsitzende des AfD-Kreisverbands Reutlingen (BW) und AfD-Kreisrat Hansjörg Schrade auf Telegram:",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild belegt Schrade, beide AfD-Funktionen und das Telegram-Zitat. Fußnote 717 datiert den Beitrag auf den 26.08.2024; der 23.08.2024 bezeichnet im Fließtext ausdrücklich die Gewalttat, nicht den Beitrag, und ist daher kein Widerspruch.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild einschließlich Fußnote 717 gelesen; Hashes geprüft. Tatdatum und Handlungsdatum getrennt normalisiert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hansjörg Schrade",
+        "role_at_event": "Stellvertretender Vorsitzender des AfD-Kreisverbands Reutlingen (BW) und AfD-Kreisrat",
+        "action": "Telegram-Beitrag mit Umvolkung-/Großer-Austausch-Zitat",
+        "event_date": "2024-08-26",
+        "pinpoint": "Druck S. 222; PDF S. 31; Fußnote 717",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-c2249d23a9",
+    "candidate": {
+      "finding_id": "FIND-c2249d23a9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-c2249d23a9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0294.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0294.jpg"
+      ],
+      "evidence_quote": "Der rheinland-pfälzische AfD-Bundestagsabgeordnete Bernd Schattner schrieb im Oktober auf Facebook:",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild nennt Schattner ausdrücklich als AfD-Bundestagsabgeordneter und trennt zwei Facebook-Beiträge. Das vorliegende Messerangriffe-Zitat gehört zum ersten Beitrag; die zugehörige Fußnote datiert ihn auf den 19.10.2022.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild einschließlich beider Datumsfußnoten gelesen; Hashes geprüft. Zitat dem 19.10. und nicht dem 07.11.2022 zugeordnet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Bernd Schattner",
+        "role_at_event": "Rheinland-pfälzischer AfD-Bundestagsabgeordneter",
+        "action": "Erster Facebook-Beitrag zu Messerangriffen und offenen Grenzen",
+        "event_date": "2022-10-19",
+        "pinpoint": "Druck S. 294; PDF S. 3; Fußnote zum 19.10.2022",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-3d5eec9f7c",
+    "candidate": {
+      "finding_id": "FIND-3d5eec9f7c",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-3d5eec9f7c.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0294.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0294.jpg"
+      ],
+      "evidence_quote": "Messerangriff Nummer? Ich vermag es nicht zu sagen. Es sind einfach zu viele.",
+      "missing_elements": [],
+      "rationale": "Dieser Text ist der zweite Schattner-Beitrag auf S. 294, nicht der Beitrag vom 19.10.2022. Die eigene Primärseite nennt seine AfD-Bundestagsrolle; die zweite Datumsfußnote ordnet den Beitrag dem 07.11.2022 zu.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Die zwei Zitatblöcke und zwei Fußnoten einzeln zugeordnet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Bernd Schattner",
+        "role_at_event": "Rheinland-pfälzischer AfD-Bundestagsabgeordneter",
+        "action": "Zweiter Facebook-Beitrag 'Messerangriff Nummer?'",
+        "event_date": "2022-11-07",
+        "pinpoint": "Druck S. 294; PDF S. 3; Fußnote zum 07.11.2022",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-44982d7fb9",
+    "candidate": {
+      "finding_id": "FIND-44982d7fb9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-44982d7fb9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0523.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0523.jpg"
+      ],
+      "evidence_quote": "Am 12. Mai 2021 teilte Falko Keller, AfD-Stadtrat in Aschaffenburg (BY), auf Facebook einen Artikel",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild löst die OCR-Abweichung 'Faiko' auf: Es steht Falko Keller. Ebenfalls belegt sind seine Rolle als AfD-Stadtrat, das Teilen des Artikels mit eigenem Kommentar am 12.05.2021 und Fußnote 1447.",
+      "review_method": "Fallakte, OCR-Text und Seitenbild gelesen; Hashes geprüft. Namensabweichung allein anhand des eigenen Seitenbildes geklärt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Falko Keller",
+        "role_at_event": "AfD-Stadtrat in Aschaffenburg (BY)",
+        "action": "Auf Facebook geteilter Artikel über eine israelische Flaggenverbrennung mit eigenem religionspauschalisierenden Kommentar",
+        "event_date": "2021-05-12",
+        "pinpoint": "Druck S. 523; PDF S. 24; Fußnote 1447",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-078.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7ed3996d8a",
+    "candidate": {
+      "finding_id": "FIND-7ed3996d8a",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-7ed3996d8a.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0468.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0468.jpg"
+      ],
+      "evidence_quote": "Dirk Spaniel (zum damaligen Zeitpunkt MdB, BW) kommentierte die Ramadan-Beleuchtung in Köln zunächst folgendermaßen: „Goldene Sterne, leuchtende Halbmonde, bunte orientalische Ramadan-Laternen [...] Wir als AfD werden solche grünen Gesten der Unterwerfung verhindern.“",
+      "missing_elements": [],
+      "rationale": "Footnote-verifizierte BfV-Seite 468 (Text-/Bild-SHA-256 geprueft; OCR linksseitig truncated, Bild voll lesbar): Spaniel namentlich als Kommentator genannt; Rolle 'zum damaligen Zeitpunkt MdB, BW' plus Fn 1326 ('ist im Oktober 2024 aus der AfD ausgetreten') und 'Wir als AfD' im Zitat belegen den AfD-Bezug zum Ereigniszeitpunkt; Datum 05.03.2024 aus Fn 1327 (deckungsgleich mit rawdate); Pinpoint S. 468/PDF-S. 77, Fusszeile sichtig. Volle Kette im eigenen Evidenzkontext.",
+      "review_method": "Falldatei, page-0468.txt und page-0468.jpg gelesen; SHA-256 von Text/Bild verifiziert; Mapping (77+391=468) und Fusszeile geprueft; fuenf Gate-Elemente (Akteur, Rolle, Handlung/Zitat, Datum, Pinpoint) im Bildkontext der eigenen primary_evidence verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dirk Spaniel",
+        "role_at_event": "zum damaligen Zeitpunkt MdB (BW); AfD-Mitglied bis Oktober 2024 (Fn 1326)",
+        "action": "Telegram-Kommentar zur Ramadan-Beleuchtung in Köln mit Zitat 'Goldene Sterne...' (Fn 1327)",
+        "event_date": "05.03.2024 (Fn 1327: Telegram-Beitrag vom 05.03.2024)",
+        "pinpoint": "Druckseite 468, PDF-S. 77 (Geheimgutachten Teil A, pages 401-500)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-079.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-5fc42eb1fb",
+    "candidate": {
+      "finding_id": "FIND-5fc42eb1fb",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-5fc42eb1fb.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0468.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0468.jpg"
+      ],
+      "evidence_quote": "Wenig später führte Spaniel zudem aus: „Die links-grün-bunte Propaganda will Deutschland als ursprüngliche und eigenständige Nation und Kulturgemeinschaft durch die seit Jahren politisch forcierte Verdrängungsmigration quasi auslöschen [...]“",
+      "missing_elements": [],
+      "rationale": "Dieselbe hash-gepruefte BfV-Seite 468: Das zweite Zitat ist ausdruecklich Spaniel zugeordnet ('Wenig spaeter fuehrte Spaniel zudem aus', Fn 1328: Telegram-Beitrag vom 16.03.2024, deckungsgleich mit rawdate 16.03.2024). Rollenangabe 'zum damaligen Zeitpunkt MdB, BW' und Fn 1326 (AfD-Austritt erst Oktober 2024) auf derselben Seite belegen die AfD-Zugehoerigkeit zum Ereigniszeitpunkt. Alle fuenf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Falldatei, page-0468.txt und page-0468.jpg gelesen; SHA-256 von Text/Bild verifiziert; Mapping/Fusszeile geprueft; Zitatzuordnung ('fuehrte Spaniel zudem aus', Fn 1328) und Datumsdeckung mit rawdate im Bildkontext verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dirk Spaniel",
+        "role_at_event": "zum damaligen Zeitpunkt MdB (BW); AfD-Mitglied bis Oktober 2024 (Fn 1326)",
+        "action": "Telegram-Äußerung 'Die links-grün-bunte Propaganda...' (Fn 1328)",
+        "event_date": "16.03.2024 (Fn 1328: Telegram-Beitrag vom 16.03.2024)",
+        "pinpoint": "Druckseite 468, PDF-S. 77 (Geheimgutachten Teil A, pages 401-500)",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-079.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-ea84c35a95",
+    "candidate": {
+      "finding_id": "FIND-ea84c35a95",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-ea84c35a95.json",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Andreas Kalbitz, bis Mai 2020 brandenburgischer Landesvorsitzender der Klägerin und Beisitzer im Bundesvorstand der Klägerin, war neben Höcke einer der führenden Köpfe des Flügels und Erstunterzeichner der Erfurter Resolution.",
+      "missing_elements": [],
+      "rationale": "VG Rn. 578 nennt Kalbitz’ AfD-Ämter bis Mai 2020; Rn. 579 ordnet ihm das wörtliche Zitat mit 7. Juli 2017 und Gutachten I, S. 74 f. zu. Alle fünf Kettenglieder stehen im eigenen Kontext; direkte Parteizuordnung.",
+      "review_method": "Fallakte, eigener VG-Kontext und Volltext Rn. 578–579 gelesen; Text-SHA256 mit primary_evidence abgeglichen. Positiv-Gate und Codebook angewandt; keine Kreuzfall-Evidenz.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Andreas Kalbitz",
+        "role_at_event": "brandenburgischer AfD-Landesvorsitzender und Beisitzer im AfD-Bundesvorstand (laut VG Rn. 578 bis Mai 2020)",
+        "action": "Wörtliche Äußerung zur „Auflösung“ des Landes/Volkes mit Zitat zu Margot Käßmann und „Ethnodeutschen“",
+        "event_date": "2017-07-07",
+        "pinpoint": "VG Köln, 13 K 326/21, Rn. 578–579; Gutachten I, S. 74 f.",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-081.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-f65ef82913",
+    "candidate": {
+      "finding_id": "FIND-f65ef82913",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-f65ef82913.json",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-02783.md",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.html"
+      ],
+      "evidence_quote": "„Es kann kein Zweifel sein, die Altparteien, die lösen unser Deutschland auf, ob sie das willentlich machen oder weil sie einfach zu blöd sind, um Politik zu betreiben. Sie lösen unser Deutschland auf wie ein Stück Seife unter einem lauwarmen Wasserstrahl“ (Gutachten I, S. 77), 13. September 2017.",
+      "missing_elements": [],
+      "rationale": "VG Köln 13 K 326/21 (NRW-Justiz-Volltext, SHA-256 verifiziert), Rn. 559 f.: 'Björn Höcke, Mitbegründer des Flügels'; Zitat in Rn. 560 mit Datum '13. September 2017' und Pinpoint '(Gutachten I, S. 77)'. Derselbe Volltext weist den Flügel als innerhalb der Klägerin gegründete, der AfD zuzurechnende Teilorganisation aus und Höcke als Sprecher des thüringischen Landesverbandes der Klägerin. Alle fünf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte, Beweisdatei und amtlichen VG-Volltext gelesen (SHA-256 von HTML/TXT verifiziert); Zitatpassage Rn. 559 f. im Volltext lokalisiert und wortgleich geprueft; alle fuenf Gate-Elemente im eigenen Evidenzkontext belegt; Flügel-Zurechnung zur Klägerin im selben Urteil verifiziert; Codebook: direkt.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Björn Höcke",
+        "role_at_event": "Mitbegründer des Flügels (innerparteiliche, der AfD zuzurechnende Teilorganisation laut selben Urteils); Sprecher des thüringischen Landesverbandes der Klägerin",
+        "action": "Äußerung/Zitat in Rn. 560",
+        "event_date": "2017-09-13",
+        "pinpoint": "VG Köln 13 K 326/21, Urt. v. 08.03.2022, Rn. 559 f.; Gutachten I, S. 77",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-083.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8852d14670",
+    "candidate": {
+      "finding_id": "FIND-8852d14670",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-8852d14670.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0417.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0417.jpg"
+      ],
+      "evidence_quote": "So schrieb er am 23. September 2023 auf X:",
+      "missing_elements": [],
+      "rationale": "Das Seitenbild nennt Gnauck als damaligen JA-Bundesvorsitzenden, ordnet ihm den X-Tweet vom 23.09.2023 zu und belegt Druckseite 417/PDF-Seite 26; die direkte JA-Organisationskante ist damit vollständig belegt.",
+      "review_method": "Fallakte, BfV-OCR-Text und Seitenbild gelesen; SHA-256 beider Dateien mit den Fallangaben abgeglichen. Die Kette ist bildseitig vollständig lesbar.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hannes Gnauck",
+        "role_at_event": "damaliger JA-Bundesvorsitzender (MdB, BB)",
+        "action": "Veröffentlichung des X-Tweets mit Forderung nach stringenter Remigration",
+        "event_date": "2023-09-23",
+        "pinpoint": "BfV-Geheimgutachten Teil A, S. 417, PDF-S. 26, Fn. 1214",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-089.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-09c0f243ee",
+    "candidate": {
+      "finding_id": "FIND-09c0f243ee",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-09c0f243ee.json",
+        "/home/error/AfD-Verbotsverfahren-Grundlagenforschung/zitate/afd-verbot.de-2025-07-28-proof-02998.md",
+        "/tmp/afd-review/vg-koeln-13-K-326-21.txt"
+      ],
+      "evidence_quote": "Er schloss sich zudem in einem Facebook-Eintrag vom 21. September 2018 ausdrücklich dem ethnokulturellen Konzept der „Identitären Bewegung Deutschlands“ an und bekundete, die Klägerin setze sich dafür ein, das deutsche Volk als „ethnokulturelle Einheit“ zu erhalten.",
+      "missing_elements": [],
+      "rationale": "Eigene primary_evidence (VG Koeln 13 K 326/21, Volltext SHA-256-verifiziert) enthaelt die volle Kette im selben Kontext: Rn. 640-645 nennen Tillschneider (Kyffhaeuserrede/Fluegel 2018; Rn. 580 'Vertreter des Fluegels'), den Facebook-Eintrag vom 21.09.2018 mit Zitat (Gutachten I, S. 220). Alle fuenf Gate-Elemente belegt; Dossier-Datum 21.09.2018 deckungsgleich, kein Widerspruch.",
+      "review_method": "Case-File gelesen; VG-Volltext vg-koeln-13-K-326-21.txt (SHA-256 deckungsgleich mit Fallakte) an Rn. 580 und 640-646 gegengelesen; gelieferter context wortgleich im amtlichen NRW-Justiz-Volltext; Gate-Elemente actor/role_at_event/action/event_date/pinpoint einzeln verifiziert.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Dr. Hans-Thomas Tillschneider",
+        "role_at_event": "AfD-Landtagsabgeordneter und Vertreter des Flügels (Erstunterzeichner Erfurter Resolution; Kyffhäuserrede 2018), VG Rn. 580, 640 f.",
+        "action": "Facebook-Eintrag vom 21.09.2018 mit Ethnopluralismus-Zitat (VG Rn. 644 f.)",
+        "event_date": "2018-09-21",
+        "pinpoint": "VG Koeln, 13 K 326/21, Urteil v. 08.03.2022, Rn. 644 f.; Zitatnachweis Gutachten I, S. 220",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-090.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-a1695e2df6",
+    "candidate": {
+      "finding_id": "FIND-a1695e2df6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-a1695e2df6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0639.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0639.jpg"
+      ],
+      "evidence_quote": "Auch Carolin Bachmann (MdB, SN) unterstellte in einem am 5. Januar 2024 auf Facebook veröffentlichten Video der Bundesregierung die Zerstörung des Landes:",
+      "missing_elements": [],
+      "rationale": "Eigene BfV-Seite nennt Carolin Bachmann (MdB, SN), das Facebook-Video vom 05.01.2024 und die Zuschreibung an die Bundesregierung; Fußnote 1769 bestätigt Video und Datum. Druck-/PDF-Pinpoint und Hashes sind verifiziert; im AfD-Gutachtenkontext direkte Mandatszuordnung.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 639/40 T=9c0104bbfd3633ba695e08064eb9c4636d423e3f96ed39e4e19b2b4e79e12497 B=d3d86ff7893733e86457510c788ccc73c5a4e2e36e58eb3e30d4bda4a69d11f5. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Carolin Bachmann",
+        "role_at_event": "MdB (SN), im AfD-Gutachtenkontext",
+        "action": "Facebook-Video mit der Aussage über die angebliche Zerstörung des Landes",
+        "event_date": "2024-01-05",
+        "pinpoint": "Druck S. 639; PDF S. 40 (Teil B), Fußnote 1769",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-b19f569338",
+    "candidate": {
+      "finding_id": "FIND-b19f569338",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-b19f569338.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0129.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0129.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0130.jpg"
+      ],
+      "evidence_quote": "Kofner, Fachreferent der AfD-Fraktion im Bayerischen Landtag, äußerte sich in einem im Freilich-Magazin veröffentlichten Kommentar vom Februar 2023 folgendermaßen zum Urteil des Verwaltungsgerichts Köln:",
+      "missing_elements": [],
+      "rationale": "BfV S. 129/130 ordnet den Kommentar Jurij Kofners als Fachreferent der AfD-Fraktion im Bayerischen Landtag zu; Fußnote 429 datiert „Das Volk, der Verfassungsschutz und die AfD“ auf 28.02.2023. Zitat setzt sich auf S. 130 fort; beide Pinpoints und Hashes verifiziert.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 129/38 T=4f6fe4f9537f058e306f2365ca013eec28840b062c5b728e6f369c26c9fac295 B=4552663eadce4519fa970d1f517ec881acc5c6a8f174530cbcc4693236a565f7; 130/39 T=d46557071ac28106ad438395d56192493b82eaf3d2f734e271c961e97f1e8a57 B=8283ee765b322dbe43290dfbbe5cb1da9f0cbe12cda2bca2a4d96fd28bc2d26e. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Jurij Kofner",
+        "role_at_event": "Fachreferent der AfD-Fraktion im Bayerischen Landtag",
+        "action": "Kommentar im Freilich-Magazin zum VG-Köln-Urteil mit volksbegrifflicher Aussage",
+        "event_date": "2023-02-28",
+        "pinpoint": "Druck S. 129–130; PDF S. 38–39 (Teil A), Fußnote 429",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9660e6f541",
+    "candidate": {
+      "finding_id": "FIND-9660e6f541",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases3/FIND-9660e6f541.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0214.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0214.jpg"
+      ],
+      "evidence_quote": "Halemba, Daniel: Tweet vom 01.11.2023, abgerufen am 03.11.2023.",
+      "missing_elements": [],
+      "rationale": "Eigene BfV-Seite 214 nennt Daniel Halemba (MdL BY), einen Tweet im November 2023 und das Zitat; Fußnote 692 präzisiert 01.11.2023. Damit sind Akteur, ereignisbezogene Mandatsrolle im AfD-Kontext, Handlung, Datum und Druck-/PDF-Pinpoint vollständig.",
+      "review_method": "bfv_original_pdf_direct_ocr; OCR+Bild gelesen, SHA-256 OK; Druck/PDF: 214/23 T=8bf93521beba56adcee993e6fe25149408263783e1be052675fbe2677203bf42 B=8bdf12ba818c81bc4cf238e18c033979b2d2f252b306d43a5a20875d32d55fe5. Nur eigener Fallkontext.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Daniel Halemba",
+        "role_at_event": "MdL BY, im AfD-Gutachtenkontext",
+        "action": "Tweet zum behaupteten Bevölkerungsaustausch und Genozid",
+        "event_date": "2023-11-01",
+        "pinpoint": "Druck S. 214; PDF S. 23 (Teil A), Fußnote 692",
+        "all_verified": true
+      },
+      "_source_file": "results-v2-batch-091.jsonl"
+    }
+  }
+]

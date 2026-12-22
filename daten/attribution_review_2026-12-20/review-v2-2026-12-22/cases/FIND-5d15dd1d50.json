@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5d15dd1d50",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Andreas Wild",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5d15dd1d50",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "79479",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Sexismus, Instrumentalisierung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02718-5d15dd1d50",
+    "source_medium": "Tweet",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02718.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Sexismus, Instrumentalisierung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5d15dd1d50",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02718.md",
+    "handakte": "79479",
+    "recovered_actor_label": "Andreas Wild",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "21.02.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "c6f3158fdace4a6b82cd1be38ccef26aae9eea59d948970fd2693bb88533ba47",
+    "proof_block_sha256": "d62ed8a40c0ffe547eee7db4ce7faf476e402bba758430e6106e5934ee95c042",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02718.md",
+  "proof_excerpt": "Handakte 79479 In der Sache gegen Andreas Wild wird in diesem Zusammenhang der Verdacht erhoben, am/im 21.02.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Sexismus, Instrumentalisierung von Menschen. Beweisstück „Jede Frau kann machen was Sie will. Im Schnitt muß sie allerdings 2 Kinder bekommen. Das geht ohne Full-time-Job leichter.“ Quelle: Tweet Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/79479.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #79479 | Andreas Wild",
+    "description": "Andreas Wild sagte: „Jede Frau kann machen was Sie will. Im Schnitt muß sie allerdings 2 Kinder bekommen. Das geht oh...“",
+    "url": "https://afd-verbot.de/beweise/79479",
+    "og:title": "AfD-Akten: Beweis #79479 | Andreas Wild",
+    "og:description": "Andreas Wild sagte: „Jede Frau kann machen was Sie will. Im Schnitt muß sie allerdings 2 Kinder bekommen. Das geht oh...“"
+  },
+  "handakte_sha256": "401fa68ca72b682d082e814aba284fea1811d68d41123dcd3d95aa25be0eb758",
+  "profiles": [
+    {
+      "slug": "andreas-wild",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen.",
+        "url": "https://afd-verbot.de/personen/andreas-wild",
+        "og:title": "AfD-Verbot: Beweise gegen Andreas Wild",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Andreas Wild belegen."
+      },
+      "fields": {
+        "Name": "Andreas Wild",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e50ada85fccbde53c16155efa6ac55ee0031329932b08c9dbd6100c4305db826",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

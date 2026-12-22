@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-22; sequenzieller Abruf der Pflicht-Handakten abgeschlossen; drei HTTP-404-Lücken dokumentiert; fachliche Review weiterhin offen",
+  "stand": "2026-12-22; Pflicht-Handaktenabruf und fachliche Review v2 abgeschlossen; drei HTTP-404-Lücken und 2.478 fallbezogen ungeklärte Zurechnungen mit Procurement-Ziel dokumentiert; 0 technisches unresolved",
   "public_catalog": {
     "pages": 563,
     "status": "complete",
@@ -72,5 +72,33 @@
   ],
   "method": "sequenziell, resumierbar, zwei Sekunden Abstand, Retry-After und exponentielle Wartezeit; keine parallelen Requests; Konsolidierung mit Dry-run, Apply, Hash-Pruefung und Idempotenztest",
   "scope_note": "Das versionierte Paket acquisition-2026-12-22 enthaelt die 2.692 fuer die Baseline erforderlichen numerischen Handakten-Antworten und die Retry-Nachweise. Die 563 Katalogseiten sind separat unter catalog-2026-12-20 versioniert. Die grossen Rohcache-Klassen grid/profile/search werden im sequenziellen Manifest gezaehlt, aber nicht in diesem numeric-Paket dupliziert.",
-  "caution": "Manifestabdeckung und gueltige HTML-Titel sind keine fachliche Zurechnung. Namens-, Zitat- und Kategorieuebereinstimmungen ersetzen keine ereignisspezifische Urheber-/Rollen-/Datums-/Organisationskette; die offenen Review-Faelle bleiben unresolved."
+  "caution": "Manifestabdeckung, gueltige HTML-Titel und 0 technisches unresolved sind keine fachliche Direktzusage. 2.478 Fälle bleiben fachlich unklar mit fallbezogenem Grund und konkretem procurement_target; keine Werte wurden geraten.",
+  "attribution_review_v2": {
+    "status": "complete_technical_reviewed",
+    "reviewed_at": "2026-12-22T22:00:03Z",
+    "metadata_updated_at": "2026-12-22T23:34:45.043Z",
+    "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json",
+    "evidence_package": "daten/attribution_review_2026-12-20/review-v2-2026-12-22",
+    "rows": 2728,
+    "first_results": 2728,
+    "preceding_results": 114,
+    "verification_results": 296,
+    "verification_counts": {
+      "accept": 250,
+      "reject": 46
+    },
+    "codes": {
+      "unklar": 2478,
+      "direkt": 250
+    },
+    "needs_procurement": 2478,
+    "technical_unresolved_remaining": 0,
+    "bfv_ocr_pages": 533,
+    "preceding_cases": 178,
+    "preceding_evidence": 179,
+    "gff_ocr_pages": 2,
+    "official_vg_koeln_full_text": "sources/web/vg-koeln-13-k-326-21-20220308/",
+    "scope_note": "0 technisches unresolved bedeutet nicht 0 fachlich unklar: 2.478 Fälle sind fallbezogen als unklar reviewt und behalten Grund sowie procurement_target. 250 v2-Fälle sind unabhängig als direkt akzeptiert."
+  },
+  "metadata_updated_at": "2026-12-22T23:34:45.043Z"
 }

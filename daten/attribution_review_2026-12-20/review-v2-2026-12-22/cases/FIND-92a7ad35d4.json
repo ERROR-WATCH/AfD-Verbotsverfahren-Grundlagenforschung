@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-92a7ad35d4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christina Baum",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-92a7ad35d4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68287",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Verstoß gegen Grund- und Menschenrechte, Wissenschaftsfeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02893-92a7ad35d4",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02893.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Verstoß gegen Grund- und Menschenrechte, Wissenschaftsfeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-92a7ad35d4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02893.md",
+    "handakte": "68287",
+    "recovered_actor_label": "Christina Baum",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.08.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0533c685e6258faa6efc7638e2ee1d75303cd5afc1c63374f8223d8577584ad7",
+    "proof_block_sha256": "360a41ba19604f00309cb49eb4c0e006cbbdcdeb7068c66fc21e58b9b9992777",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02893.md",
+  "proof_excerpt": "Handakte 68287 In der Sache gegen Christina Baum wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.08.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Homophobie, Transphobie, Verstoß gegen Grund- und Menschenrechte, Wissenschaftsfeindlichkeit. Beweisstück „Die #Transgenderideologie ist nochmals eine Stufe gefährlicher als alles zuvor. Sie ist kriminell, denn sie verführt Kinder zur eigenen, irreversiblen körperlichen Verstümmelung. Dass diese Ideologie staatlicherseits per Gesetz unterstützt werden soll, ist ein Verbrechen.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68287.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68287 | Christina Baum",
+    "description": "Christina Baum sagte: „Die #Transgenderideologie ist nochmals eine Stufe gefährlicher als alles zuvor. \nSie ist krimine...“",
+    "url": "https://afd-verbot.de/beweise/68287",
+    "og:title": "AfD-Akten: Beweis #68287 | Christina Baum",
+    "og:description": "Christina Baum sagte: „Die #Transgenderideologie ist nochmals eine Stufe gefährlicher als alles zuvor. \nSie ist krimine...“"
+  },
+  "handakte_sha256": "99675a0a69903bd9f5471527d4de7a98be9e07a453c730e0d2966789aa2beb93",
+  "profiles": [
+    {
+      "slug": "christina-baum",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen.",
+        "url": "https://afd-verbot.de/personen/christina-baum",
+        "og:title": "AfD-Verbot: Beweise gegen Christina Baum",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christina Baum belegen."
+      },
+      "fields": {
+        "Name": "Christina Baum",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "edfcddcb9ca7edd6418b03a6fa6cc1af21fa88dc64fcd840ba75c5a9f7c4200c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

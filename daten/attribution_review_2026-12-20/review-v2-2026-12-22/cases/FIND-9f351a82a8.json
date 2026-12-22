@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9f351a82a8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Sebastian Münzenmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 219",
+    "finding_id": "FIND-9f351a82a8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "83700",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01098-9f351a82a8",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 219",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01098.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9f351a82a8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01098.md",
+    "handakte": "83700",
+    "recovered_actor_label": "Sebastian Münzenmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "23.02.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "a7f1156097866b3dbaafdd6509fcc4f55bdb651c89d161f177ac19cab47152d1",
+    "proof_block_sha256": "4172469e774227a580c985ac83370adad9ae3b77969a2a43c15b77bce6f695db",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01098.md",
+  "proof_excerpt": "Handakte 83700 In der Sache gegen Sebastian Münzenmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 23.02.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „dann kommt irgendso eine dahergelaufene Wohnungsgesellschaft und sagt 'Wir schmeißen Sie jetzt raus! Eir brauchen Platz für Ausländer!' Deutlicher kann ich einem Volk doch gar nicht mehr sagen, dass sie eigentlich gar nicht erwünscht sind! Und dann sollen wir den Begriff der Umvolkung nicht benutzen dürfen. Grüße an den Verfassungsschutz. Ja, was ist es denn sonst?“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 219",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/83700.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #83700 | Sebastian Münzenmaier",
+    "description": "Sebastian Münzenmaier sagte: „dann kommt irgendso eine dahergelaufene Wohnungsgesellschaft und sagt 'Wir schmeißen Sie jetzt r...“",
+    "url": "https://afd-verbot.de/beweise/83700",
+    "og:title": "AfD-Akten: Beweis #83700 | Sebastian Münzenmaier",
+    "og:description": "Sebastian Münzenmaier sagte: „dann kommt irgendso eine dahergelaufene Wohnungsgesellschaft und sagt 'Wir schmeißen Sie jetzt r...“"
+  },
+  "handakte_sha256": "4585cd33457ae58485ea55f2a0815e6e9952a729c7e0c553ce6719fc242176ac",
+  "profiles": [
+    {
+      "slug": "sebastian-muenzenmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen.",
+        "url": "https://afd-verbot.de/personen/sebastian-muenzenmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Sebastian Münzenmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sebastian Münzenmaier belegen."
+      },
+      "fields": {
+        "Name": "Sebastian Münzenmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Rheinland-Pfalz)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "dd30228ac2cf62181a2d22f8e50796ab4687a2bb81a56c9b18e109fcfb766aaa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 219,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 28,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0219.txt",
+      "image_path": null,
+      "text_sha256": "593dcf8a03e92ac44d3fc9e64bcf545c3d767268973bf8038845ab1404f02a46",
+      "image_sha256": "b726dd8cca98a52e8f78e7290e1c910ff31b398eda18aea77a9547281e6413a6",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

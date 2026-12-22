@@ -1,0 +1,110 @@
+{
+  "finding_id": "FIND-440c12650e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Martin Renner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-440c12650e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60383",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00998-440c12650e",
+    "source_medium": "YouTube-Kanal: Pierre Jung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00998.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-440c12650e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00998.md",
+    "handakte": "60383",
+    "recovered_actor_label": "Martin Renner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/23/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0c88530b544af4ab17707ff2d780ea11549b9da0c07daa2314a60dc4d1255a65",
+    "proof_block_sha256": "befa980c162b4fd89cfd886011de4de5fa6cdfa4cecd1ba1657f4213f8f15e04",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00998.md",
+  "proof_excerpt": "Handakte 60383 In der Sache gegen Martin Renner wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/23/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit, Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Wir haben eine Entwicklung hin […] zu einer hin zu einer von der Drei- Gewaltenteilung zu einer Drei-Gewalten-Einheits-Tyrannis. Wenn ein Verfassungsrichter aus dem Kreis der Legislative gewählt wird, um dem Verfassungsgericht vorzustehen, der aber gleichzeitig auch der Buddy von der Frau Merkel war, also der Exekutive, dann kann man nicht mehr von einem Drei-Gewaltenteilung sprechen. Das sit eine Drei-Gewalten- Einheits-Tyrannis. Und wenn da die Medien sich noch damit hinsetzen, da haben wir nicht mehr eine Drei-Gewalten-Einheits-Tyrannis, sondern eine Vier-Gewalten-Einheits-Tyrannis. Und genau das ist der Zustand unserer heutigen politischen Bundesrepublik.“ Quelle: YouTube-Kanal: Pierre Jung",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60383.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60383 | Martin Renner",
+    "description": "Martin Renner sagte: „Wir haben eine Entwicklung hin […] zu einer hin zu einer von der Drei-Gewaltenteilung zu einer ...“",
+    "url": "https://afd-verbot.de/beweise/60383",
+    "og:title": "AfD-Akten: Beweis #60383 | Martin Renner",
+    "og:description": "Martin Renner sagte: „Wir haben eine Entwicklung hin […] zu einer hin zu einer von der Drei-Gewaltenteilung zu einer ...“"
+  },
+  "handakte_sha256": "aa69f04bfd8b5e67ca08d13cd8b45b862b95b24c83b87ec56cbd77743c241610",
+  "profiles": [
+    {
+      "slug": "martin-renner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen.",
+        "url": "https://afd-verbot.de/personen/martin-renner",
+        "og:title": "AfD-Verbot: Beweise gegen Martin Renner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Martin Renner belegen."
+      },
+      "fields": {
+        "Name": "Martin Renner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "c3c75fd0dc21424d4d8dc60e345f48e91d2f5f48a746c5793e523c51ad690920",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 601,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 2,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0601.txt",
+      "image_path": null,
+      "text_sha256": "e0355967b8333977a56a262a889f5c4b53e5796e7f3a38b94c2c3427d51025f5",
+      "image_sha256": "fa1b7866d8e7d17e0c26d192b7fafd79a662754f257292ec165fa25cb71a4f22",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 82.16,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

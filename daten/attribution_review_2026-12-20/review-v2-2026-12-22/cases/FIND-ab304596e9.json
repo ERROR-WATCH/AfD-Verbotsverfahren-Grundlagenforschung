@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ab304596e9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Hartung",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ab304596e9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "74224",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00751-ab304596e9",
+    "source_medium": "Website: Brigitte Zypries",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00751.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ab304596e9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00751.md",
+    "handakte": "74224",
+    "recovered_actor_label": "Thomas Hartung",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "Juni 2014",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "be84cdfe950344688e569860cbaec760027a01ff83b61958278b2fa5ab7e8b8e",
+    "proof_block_sha256": "1b02bef9c8dd123541e082fdad2727ad9d105da90630fceef12a9b281eae8737",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00751.md",
+  "proof_excerpt": "Handakte 74224 In der Sache gegen Thomas Hartung wird in diesem Zusammenhang der Verdacht erhoben, am/im Juni 2014 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Ich spreche einem Menschen mit Trisomie 21 die Befähigung ab, in Deutschland den Hochschulberuf eines Lehrers zu ergreifen, und gebe kund, dass ich als Nichtbehinderter von einem solchen nicht unterrichtet werden möchte. Dafür muss ich mich im Deutschland des Jahres 2014 rechtfertigen.“ Quelle: Website: Brigitte Zypries Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/74224.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #74224 | Thomas Hartung",
+    "description": "Thomas Hartung sagte: „Ich spreche einem Menschen mit Trisomie 21 die Befähigung ab, in Deutschland den Hochschulberuf ...“",
+    "url": "https://afd-verbot.de/beweise/74224",
+    "og:title": "AfD-Akten: Beweis #74224 | Thomas Hartung",
+    "og:description": "Thomas Hartung sagte: „Ich spreche einem Menschen mit Trisomie 21 die Befähigung ab, in Deutschland den Hochschulberuf ...“"
+  },
+  "handakte_sha256": "09d3585265d602e9195017e6d3689f97f543a12c3ca4b9c0a2889787bf3a8363",
+  "profiles": [
+    {
+      "slug": "thomas-hartung",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Hartung",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Hartung belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-hartung",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Hartung",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Hartung belegen."
+      },
+      "fields": {
+        "Name": "Thomas Hartung",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Ehemals im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "1d7116a0fe3b15a1f94dbf1138a6e315e39c5eff11866ea8fb237290d804e3b6",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

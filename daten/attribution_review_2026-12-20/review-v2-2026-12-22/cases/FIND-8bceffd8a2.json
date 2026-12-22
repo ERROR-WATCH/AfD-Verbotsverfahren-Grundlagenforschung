@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8bceffd8a2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 373",
+    "finding_id": "FIND-8bceffd8a2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98374",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01094-8bceffd8a2",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 373",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01094.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8bceffd8a2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01094.md",
+    "handakte": "98374",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.08.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2ff7f8f13599d6ccd5d1d15ede2571690fac544ee9886c344548f43dd0c05bb8",
+    "proof_block_sha256": "6c41b4cfeec44f8571e6862d4568dbcaf002530b9ae172dcfb10bfff8b9602ed",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01094.md",
+  "proof_excerpt": "Handakte 98374 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.08.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Die erst auf den zweiten Blick freundlichen Herren aus dem Morgenland haben recht: Sie übernehmen den Laden egal, ob [Dänemark-Flagge], [Schweden-Flagge], [Deutschland-Flagge] usw. Sie übernehmen alles, weil wir sie es tun lassen. So einfach ist das.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 373",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98374.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98374 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Die erst auf den zweiten Blick freundlichen Herren aus dem Morgenland haben recht: Sie übernehme...“",
+    "url": "https://afd-verbot.de/beweise/98374",
+    "og:title": "AfD-Akten: Beweis #98374 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Die erst auf den zweiten Blick freundlichen Herren aus dem Morgenland haben recht: Sie übernehme...“"
+  },
+  "handakte_sha256": "04514c564d69626c94fee8eab3fb7fce626b22eecc90f6bc762b6ef8c9a0176b",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 373,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 82,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0373.txt",
+      "image_path": null,
+      "text_sha256": "314ad881f294c1b69405e455eec54b97817ce373b88d3e00d912a9c037c8c3dc",
+      "image_sha256": "8c73dd6ad8ca91520c5a4d5ea083048bb1a685be706a9c02a652596302369422",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

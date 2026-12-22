@@ -1,0 +1,123 @@
+{
+  "finding_id": "FIND-00a360af01",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 135",
+    "finding_id": "FIND-00a360af01",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "90587",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00466-00a360af01",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 135 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00466.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-00a360af01",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00466.md",
+    "handakte": "90587",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.07.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "60c75e08a7be341f3725d447fa3ed246002d400a42a91fd2052dea3004bc8451",
+    "proof_block_sha256": "2d655da239281675a49426b0595b6a60d54819fa3a67e76785fbfaa9de4cb535",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00466.md",
+  "proof_excerpt": "Handakte 90587 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.07.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Instrumentalisierung von Menschen. Beweisstück „Als Osmanin müsste sie es eigentlich besser wissen. Immerhin verbindet uns eine lange Geschichte. Leider wurde sie hier zwar nicht wirklich deutsch, dafür aber links & unwissend. Im Gegensatz zu ihr sind Österreicher immer deutsch und müssen sich dazu nicht einmal assimilieren.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 135 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/90587.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #90587 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Als Osmanin müsste sie es eigentlich besser wissen. Immerhin verbindet uns eine lange Geschichte...“",
+    "url": "https://afd-verbot.de/beweise/90587",
+    "og:title": "AfD-Akten: Beweis #90587 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Als Osmanin müsste sie es eigentlich besser wissen. Immerhin verbindet uns eine lange Geschichte...“"
+  },
+  "handakte_sha256": "734a56808dbe932b80d4bcbf49927ebce87b4ba4bc61d3fdf1b36de8413e99a7",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 135,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 44,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0135.txt",
+      "image_path": null,
+      "text_sha256": "e8821883abd943330b94ea8da9fd6eca3d24118de7d8bc266e837cf5643b5e60",
+      "image_sha256": "4535fba11bdca26d66ee9752913274a1033026240b062168fc934048d1662bd5",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 136,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 45,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0136.txt",
+      "image_path": null,
+      "text_sha256": "23326770200eba4ca5a2cfed942a8e2def403e810b53318c9c3adec669ecf476",
+      "image_sha256": "5c727163bbcb070ee2f15e55c28e3942ecce93bee45910b43c5f9cfdf60d563e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

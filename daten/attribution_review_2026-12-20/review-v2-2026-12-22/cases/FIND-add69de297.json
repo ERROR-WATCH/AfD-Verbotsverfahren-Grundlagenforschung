@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-add69de297",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Hans-Thomas Tillschneider",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-add69de297",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "75217",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03000-add69de297",
+    "source_medium": "Website: Der Flügel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03000.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-add69de297",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03000.md",
+    "handakte": "75217",
+    "recovered_actor_label": "Hans-Thomas Tillschneider",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.01.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "25f2627470c0c6a032248154c197a1abb990d7bf14c456c382d6081f66b03ba1",
+    "proof_block_sha256": "018338f01c8b3f1d86953d3d9042f5fddd168dd3dc5c3ed04fd2e3ad3f808f42",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03000.md",
+  "proof_excerpt": "Handakte 75217 In der Sache gegen Hans-Thomas Tillschneider wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.01.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Indem die multikulturelle Gesellschaft fremde Kulturen in einer Gesellschaft zusammenwirft, führt sie entweder zu gewaltsamen Konflikten, wenn die fremden Kulturen sich nicht assimilieren, oder raubt ihnen, wenn sie sich assimilieren, ihren Charakter. […] kulturelle Vielfalt dagegen ist überhaupt erst in der Abgrenzung der Völker entstanden und setzt, soll sie weiterhin bestehen, eine Welt aus in sich relativ homogenen und gegeneinander abgegrenzten Kulturen voraus.“ Quelle: Website: Der Flügel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/75217.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #75217 | Hans-Thomas Tillschneider",
+    "description": "Hans-Thomas Tillschneider sagte: „Indem die multikulturelle Gesellschaft fremde Kulturen in einer Gesellschaft zusammenwirft, führ...“",
+    "url": "https://afd-verbot.de/beweise/75217",
+    "og:title": "AfD-Akten: Beweis #75217 | Hans-Thomas Tillschneider",
+    "og:description": "Hans-Thomas Tillschneider sagte: „Indem die multikulturelle Gesellschaft fremde Kulturen in einer Gesellschaft zusammenwirft, führ...“"
+  },
+  "handakte_sha256": "82ba67eb62e850b746c6858b8d39e8b2031f50a3e32595593b55117070d50b5f",
+  "profiles": [
+    {
+      "slug": "hans-thomas-tillschneider",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen.",
+        "url": "https://afd-verbot.de/personen/hans-thomas-tillschneider",
+        "og:title": "AfD-Verbot: Beweise gegen Hans-Thomas Tillschneider",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Hans-Thomas Tillschneider belegen."
+      },
+      "fields": {
+        "Name": "Hans-Thomas Tillschneider",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "75c1c2722c8c8fb8339ea2564061f907470bb1d58423967aa88fc28d2cbc128b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

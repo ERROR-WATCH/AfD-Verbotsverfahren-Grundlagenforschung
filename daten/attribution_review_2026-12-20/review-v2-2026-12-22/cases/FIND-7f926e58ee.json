@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7f926e58ee",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas de Jesus Fernandes",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7f926e58ee",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39831",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01929-7f926e58ee",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01929.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7f926e58ee",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01929.md",
+    "handakte": "39831",
+    "recovered_actor_label": "Thomas de Jesus Fernandes",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.08.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "53fc9838202308c25ac46402885c536360f0df8fd291855beb3877beefb527e8",
+    "proof_block_sha256": "de1fc9adbe6a476d8003068b634d7c06347e0bc6b248aa732c208eead4751586",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01929.md",
+  "proof_excerpt": "Handakte 39831 In der Sache gegen Thomas de Jesus Fernandes wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.08.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Unser Rechtssystem läuft Gefahr, belanglos zu werden. Statt Grundgesetz gilt bald die Scharia, statt Polizei regieren islamische Clans die Straßen.“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39831.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39831 | Thomas de Jesus Fernandes",
+    "description": "Thomas de Jesus Fernandes sagte: „Unser Rechtssystem läuft Gefahr, belanglos zu werden. Statt Grundgesetz gilt bald die Scharia, s...“",
+    "url": "https://afd-verbot.de/beweise/39831",
+    "og:title": "AfD-Akten: Beweis #39831 | Thomas de Jesus Fernandes",
+    "og:description": "Thomas de Jesus Fernandes sagte: „Unser Rechtssystem läuft Gefahr, belanglos zu werden. Statt Grundgesetz gilt bald die Scharia, s...“"
+  },
+  "handakte_sha256": "f01dea90fdf1ec0289b380df49ab31749c95b9f19d5f14a70ee7a231c9763b4e",
+  "profiles": [
+    {
+      "slug": "thomas-de-jesus-fernandes",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas de Jesus Fernandes",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas de Jesus Fernandes belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-de-jesus-fernandes",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas de Jesus Fernandes",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas de Jesus Fernandes belegen."
+      },
+      "fields": {
+        "Name": "Thomas de Jesus Fernandes",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "eb33e2527f95323de039ed92c97a76274485a341183a547e97ec4d7b425ee391",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

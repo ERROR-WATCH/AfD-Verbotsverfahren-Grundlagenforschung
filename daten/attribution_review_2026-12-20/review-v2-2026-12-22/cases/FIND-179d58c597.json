@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-179d58c597",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Birgit Bessin",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 397",
+    "finding_id": "FIND-179d58c597",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "21701",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00142-179d58c597",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 397",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00142.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-179d58c597",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00142.md",
+    "handakte": "21701",
+    "recovered_actor_label": "Birgit Bessin",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "05.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4da97a89b8216dc63f129f15039e4ac6161f2562cbfcd5559d6a7a6dfa2e1191",
+    "proof_block_sha256": "8756870ec6462f4a625e38ca4f5445dda667bea13f1bbde97e45fcf12f0e46ac",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00142.md",
+  "proof_excerpt": "Handakte 21701 In der Sache gegen Birgit Bessin wird in diesem Zusammenhang der Verdacht erhoben, am/im 05.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Abschiebungen schafft bezahlbaren Wohnraum und sie schafft vor allem wieder rechtsstaatliche Zustände in Deutschland! Und sie schafft vor allem auch Sicherheit, denn die Fachkräfte des Todes haben in Deutschland einfach nichts zu suchen und das muss man so deutlich auch aussprechen. [...] Deswegen, liebe Freunde wird es Zeit für einen AfD-Innenminister, es wird Zeit für ein Abschiebeministerium in Brandenburg und guten Flug nach Hause! [...] Migrantenrevolte arabischer Zuwanderer aus dem Maghreb, unintegriert, die unsere westlichen Werte ablehnen, die auch unseren Staat und unseren Rechtsstaat ablehnen. Das, was gerade in Frankreich passiert ist, istnureine Frage der Zeit, wann und wo damit in Deutschland zu rechnen ist, wo wir und wann wir das in Deutschland erleben werden, wenn dieser Politik nicht endlich schnell Einhalt geboten wird. Denn die Explosion zugewanderter Kriminalität, die haben wir auf jeden Fall an Silvester erlebt in Berlin. [...] Ich danke euch, dass ihr hier seid, dass ihr uns gemeinsam als letztes Bollwerk für Deutschland gegen diese Migration, gegen diese Massenmigration unterstützt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 397",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/21701.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #21701 | Birgit Bessin",
+    "description": "Birgit Bessin sagte: „Abschiebungen schafft bezahlbaren Wohnraum und sie schafft vor allem wieder rechtsstaatliche Zust...“",
+    "url": "https://afd-verbot.de/beweise/21701",
+    "og:title": "AfD-Akten: Beweis #21701 | Birgit Bessin",
+    "og:description": "Birgit Bessin sagte: „Abschiebungen schafft bezahlbaren Wohnraum und sie schafft vor allem wieder rechtsstaatliche Zust...“"
+  },
+  "handakte_sha256": "6f404824f0c24fb6f0ba24e0a32ba3b9efe959f6df322eb3d9cd6fcc6fa296c3",
+  "profiles": [
+    {
+      "slug": "birgit-bessin",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen.",
+        "url": "https://afd-verbot.de/personen/birgit-bessin",
+        "og:title": "AfD-Verbot: Beweise gegen Birgit Bessin",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Birgit Bessin belegen."
+      },
+      "fields": {
+        "Name": "Birgit Bessin",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "8627d9fd082bbd2db2bb4f6f1a7b1a502b3bb28bef01999daa7b12070467de66",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 397,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 6,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0397.txt",
+      "image_path": null,
+      "text_sha256": "5f4a704dee269785af7bc81eccb76785ad5dd3e915e26dd69d785628036f73c9",
+      "image_sha256": "23ca3a2d27208e1719a8a63ad10796e05659765038288dda9ab70e79b0da8fab",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

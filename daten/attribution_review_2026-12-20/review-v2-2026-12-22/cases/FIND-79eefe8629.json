@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-79eefe8629",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Maximilian Krah",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-79eefe8629",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "89616",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte und Wissenschaftsfeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02167-79eefe8629",
+    "source_medium": "Artikel in: Deutschland-Kurier",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02167.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02167.md",
+      "local_preamble_categories": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Wissenschaftsfeindlichkeit",
+      "local_proof_sha256": "055116c102ffbdfba966b737b62c82c65ae066062d070b64bbbe94f36643b5b5",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=299",
+      "catalog_page": 299,
+      "catalog_row_sha256": "8d6b12cda0b108224097b4f0b03821cecfad6943a77f0ff51685aae11f89d248",
+      "catalog_quote_sha256": "055116c102ffbdfba966b737b62c82c65ae066062d070b64bbbe94f36643b5b5",
+      "proof_url": "https://afd-verbot.de/beweise/89616",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-79eefe8629",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02167.md",
+    "handakte": "89616",
+    "recovered_actor_label": "Maximilian Krah",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "2bd655cc0adb216127d4206669f10b34f0a38f3169ff9e38f332e16ac2342791",
+    "proof_block_sha256": "989e9386fac6eb6c40dad5a720b0ea32b33b5dcf387ede01f18003073112f883",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02167.md",
+  "proof_excerpt": "Handakte 89616 In der Sache gegen Maximilian Krah wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Wissenschaftsfeindlichkeit. Beweisstück „Was wir brauchen ist Grenzschutz. Grenze zu. Wir brauchen Re- Migration derjenigen, die im Land sind und es bis heute nicht geschafft haben aus Hartz IV - jetzt Bürgergeld genannt - herauszuwachsen. Wir brauchen eine ehrliche Debatte, wen wir in Zukunft, wofür ausbilden. Schluss mit den Genderwissenschaftlern, schluss mit der Schwämme der Geisteswissenschaftler und zurück zum Handwerk, denn das hat goldenen Boden, wenn der Computer die Arbeit der Pseudo-Akademiker erfüllt.“ Quelle: Artikel in: Deutschland-Kurier Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/89616.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #89616 | Maximilian Krah",
+    "description": "Maximilian Krah sagte: „Was wir brauchen ist Grenzschutz. Grenze zu. Wir brauchen Re-Migration derjenigen, die im Land si...“",
+    "url": "https://afd-verbot.de/beweise/89616",
+    "og:title": "AfD-Akten: Beweis #89616 | Maximilian Krah",
+    "og:description": "Maximilian Krah sagte: „Was wir brauchen ist Grenzschutz. Grenze zu. Wir brauchen Re-Migration derjenigen, die im Land si...“"
+  },
+  "handakte_sha256": "727307d33d6cef23b2ea998e7a5a88832aec2046533b7ca0fe308d43346e8157",
+  "profiles": [
+    {
+      "slug": "maximilian-krah",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen.",
+        "url": "https://afd-verbot.de/personen/maximilian-krah",
+        "og:title": "AfD-Verbot: Beweise gegen Maximilian Krah",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Maximilian Krah belegen."
+      },
+      "fields": {
+        "Name": "Maximilian Krah",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0855390454112e840a1281f1508355fdf21ed2b943692f88860040726d62a63d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

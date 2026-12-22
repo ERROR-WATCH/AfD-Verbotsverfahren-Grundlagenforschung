@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-5ef1ed6af1",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Richard Graupner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-5ef1ed6af1",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "65455",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00815-5ef1ed6af1",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00815.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-5ef1ed6af1",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00815.md",
+    "handakte": "65455",
+    "recovered_actor_label": "Richard Graupner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "30.09.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "f9e15fd7cd207bd010a94d2dfa8860660efd679a6c7aa3ceebb7ef86f1d2c75e",
+    "proof_block_sha256": "b6fce136d1e8873eab9a5bdab9846a94fe464eca091e2ee83fddd881cfd5652c",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00815.md",
+  "proof_excerpt": "Handakte 65455 In der Sache gegen Richard Graupner wird in diesem Zusammenhang der Verdacht erhoben, am/im 30.09.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Mittelmeerroute: 83 % mehr Illiegale als im Vorjahr. Musk hat recht: Es ist eine Invasion!“ Quelle: Facebook Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/65455.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #65455 | Richard Graupner",
+    "description": "Richard Graupner sagte: „Mittelmeerroute: 83 % mehr Illiegale als im Vorjahr. Musk hat recht: Es ist eine Invasion!“",
+    "url": "https://afd-verbot.de/beweise/65455",
+    "og:title": "AfD-Akten: Beweis #65455 | Richard Graupner",
+    "og:description": "Richard Graupner sagte: „Mittelmeerroute: 83 % mehr Illiegale als im Vorjahr. Musk hat recht: Es ist eine Invasion!“"
+  },
+  "handakte_sha256": "cb8bed41e2399f33493fb59de0372ca7b441ccc9363dabf59d71063431092477",
+  "profiles": [
+    {
+      "slug": "richard-graupner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Richard Graupner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Richard Graupner belegen.",
+        "url": "https://afd-verbot.de/personen/richard-graupner",
+        "og:title": "AfD-Verbot: Beweise gegen Richard Graupner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Richard Graupner belegen."
+      },
+      "fields": {
+        "Name": "Richard Graupner",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "06055c22748844da2c627adeb2d24d50c104d1384d0ba24ec42bfaf097affcbb",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

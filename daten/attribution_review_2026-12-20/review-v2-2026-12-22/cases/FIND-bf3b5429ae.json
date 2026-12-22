@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-bf3b5429ae",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Götz Frömming",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bf3b5429ae",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "71553",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03192-bf3b5429ae",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03192.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bf3b5429ae",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03192.md",
+    "handakte": "71553",
+    "recovered_actor_label": "Götz Frömming",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "22.06.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "efab14c9cee31658df371af6ca7f6b3fc5e165d7f7f115955a89b0e1e06bf95d",
+    "proof_block_sha256": "5ce732733d8c4c9bcbeac0113bd7c1c158c36871bf703788d71ce50254da645d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03192.md",
+  "proof_excerpt": "Handakte 71553 In der Sache gegen Götz Frömming wird in diesem Zusammenhang der Verdacht erhoben, am/im 22.06.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Rechtsextremismus. Beweisstück „Es würde jedenfalls den Eindruck auch unbefangener Beobachter verstärken, dass die von Ihnen praktizierte Erinnerungspolitik insgesamt nicht wirklich aufrichtig ist und eigentlich politischen Zwecken der Gegenwart gilt.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/71553.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #71553 | Götz Frömming",
+    "description": "Götz Frömming sagte: „Es würde jedenfalls den Eindruck auch unbefangener Beobachter verstärken, dass die von Ihnen pr...“",
+    "url": "https://afd-verbot.de/beweise/71553",
+    "og:title": "AfD-Akten: Beweis #71553 | Götz Frömming",
+    "og:description": "Götz Frömming sagte: „Es würde jedenfalls den Eindruck auch unbefangener Beobachter verstärken, dass die von Ihnen pr...“"
+  },
+  "handakte_sha256": "ca2344a904279710be2803c67df0931dfc0da61b9fbff48a88dc2f79406fed44",
+  "profiles": [
+    {
+      "slug": "goetz-froemming",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen.",
+        "url": "https://afd-verbot.de/personen/goetz-froemming",
+        "og:title": "AfD-Verbot: Beweise gegen Götz Frömming",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Götz Frömming belegen."
+      },
+      "fields": {
+        "Name": "Götz Frömming",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "f37cbe4fc0aa1c818da25d2275d5e86a0ce25f366daef542eae9d2fa455893b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

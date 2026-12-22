@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-b906fe75ef",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Matthias Niebel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b906fe75ef",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30075",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02155-b906fe75ef",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02155.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b906fe75ef",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02155.md",
+    "handakte": "30075",
+    "recovered_actor_label": "Matthias Niebel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "18.10.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0a7d8ca03ae05f2864982d55f84dc86165e7b3cdbc766b59f5abc734379db598",
+    "proof_block_sha256": "b0ea11f9d94a4c8eafa490ea3941c19ed2292add3ff4fd262de392dff2c836e9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02155.md",
+  "proof_excerpt": "Handakte 30075 In der Sache gegen Matthias Niebel wird in diesem Zusammenhang der Verdacht erhoben, am/im 18.10.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „[…] Schon heute haben 42 % ALLER Kinder in den westdeutschen Bundesländern eine nichtdeutsche Herkunft. Diese Entwicklung wird sich rasant erhöhen, da die großen Einwanderungswellen aus Afrika erst noch bevorstehen. Ganz klar: Wenn dies nicht gestoppt und umgekehrt wird, sind die Deutschen in absehbarer Zeit eine Minderheit im eigenen Land. Problembewusstsein beim Establishment? Mitnichten. Den Akteuren ist es offenbar egal, in welchem Land ihre Kinder leben werden. Deshalb JETZT AfD unterstützen! Wir sind die einzige Partei, die diese verhängnisvolle Entwicklung stoppen und umkehren will.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30075.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30075 | Matthias Niebel",
+    "description": "Matthias Niebel sagte: „[…] Schon heute haben 42 % ALLER Kinder in den westdeutschen Bundesländern eine nichtdeutsche ...“",
+    "url": "https://afd-verbot.de/beweise/30075",
+    "og:title": "AfD-Akten: Beweis #30075 | Matthias Niebel",
+    "og:description": "Matthias Niebel sagte: „[…] Schon heute haben 42 % ALLER Kinder in den westdeutschen Bundesländern eine nichtdeutsche ...“"
+  },
+  "handakte_sha256": "edce616bee2438f35559b0f56c2baf066c99cc2fcfdc813ae94088a8f199bc03",
+  "profiles": [
+    {
+      "slug": "matthias-niebel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Matthias Niebel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Niebel belegen.",
+        "url": "https://afd-verbot.de/personen/matthias-niebel",
+        "og:title": "AfD-Verbot: Beweise gegen Matthias Niebel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Matthias Niebel belegen."
+      },
+      "fields": {
+        "Name": "Matthias Niebel",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7c4a72476d892febfbc0c13c7e7a9c7f43b13e2cc173cd8359e4ec683fda8f21",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

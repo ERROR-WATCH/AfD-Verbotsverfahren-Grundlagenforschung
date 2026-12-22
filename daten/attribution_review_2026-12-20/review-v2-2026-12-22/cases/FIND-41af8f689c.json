@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-41af8f689c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-41af8f689c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94112",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00870-41af8f689c",
+    "source_medium": "Rede beim Institut für Staatspolitik, Videomitschnitt auf Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00870.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-41af8f689c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00870.md",
+    "handakte": "94112",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.09.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "1872f59f2cb6a05af2e49722265628716c51bef47573e09071e29498c677495c",
+    "proof_block_sha256": "e435685432adada38d9c5b4d1e88e75740cc03cb84047fb3828d4df149365f38",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00870.md",
+  "proof_excerpt": "Handakte 94112 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.09.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Deutschland wird in seiner Substanz zerstört. Und alle machen mit. Und alle klatschen. [...] Grüne Themen bestimmen also die politische Agenda praktisch aller etablierten Parteien in der deutschen politischen Landschaft von der extrem Linken bis zur Merkel-Union, die mit der Bundeskanzlerin zugleich den wichtigsten Vollstrecker grüner Politik stellt. [...] Die Schattenseite des gesellschaftlichen Siegeszugs der 68er- Bewegung ist der von ihnen propagierte Kulturmarxismus, der unter dem Schlagwort der Befreiung einer Vielzahl freiheitsfeindlicher Ideologien den Weg vom exotischen Randphänomen in den Mainstream bereitet hat. Die Ideologie des Gender-Mainstreaming und des Multikulturalismus hat hier ebenso ihre Wurzeln [...]. Die kulturmarxistische, grüne Ideologie versucht über wechselnde Vehikel, sozialistischen Kollektivismus einzuführen. Multikulturalismus, der die bürgerliche Gesellschaft unterhöhlt, indem er das Staatsvolk fragmentiert.“ Quelle: Rede beim Institut für Staatspolitik, Videomitschnitt auf Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94112.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94112 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Deutschland wird in seiner Substanz zerstört. Und alle machen mit. Und alle klatschen. [...] Gr�...“",
+    "url": "https://afd-verbot.de/beweise/94112",
+    "og:title": "AfD-Akten: Beweis #94112 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Deutschland wird in seiner Substanz zerstört. Und alle machen mit. Und alle klatschen. [...] Gr�...“"
+  },
+  "handakte_sha256": "f5cac5ed33f4f26ad867eef21753aa65a3f86508d8f40970c4df223b3d877f8a",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

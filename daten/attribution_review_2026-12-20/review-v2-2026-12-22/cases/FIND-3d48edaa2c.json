@@ -1,0 +1,138 @@
+{
+  "finding_id": "FIND-3d48edaa2c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Miguel Klauß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 221",
+    "finding_id": "FIND-3d48edaa2c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "58816",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02579-3d48edaa2c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 221 f.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02579.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3d48edaa2c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02579.md",
+    "handakte": "58816",
+    "recovered_actor_label": "Miguel Klauß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "12.02.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "75a470aacdaf5008d243d247fbf43b174fa3d39b5d1300182682a253bb9b73b3",
+    "proof_block_sha256": "9f2a9c5ba88b7c17537bd81c52369c155782d84ce20756d4f81acbe88ef3d679",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02579.md",
+  "proof_excerpt": "Handakte 58816 In der Sache gegen Miguel Klauß wird in diesem Zusammenhang der Verdacht erhoben, am/im 12.02.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Sie zerstören mit Absicht unser Land. Selbstverständlich wird niemand nach Ablauf des Visums von 3 Monaten zurück gehen. Genaus wie Ausreisepflichtige, illegale und abgelehnte Asylbewerber nie das Land verlassen. Was von den Altparteien von Anfang an geplant war. Die Umvolkung findet statt auf kosten unseres Landes. Es wird noch viel schlimmer. Nur die #AfD kann diese wahnsinnigen Politiker stoppen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 221 f.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/58816.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #58816 | Miguel Klauß",
+    "description": "Miguel Klauß sagte: „Sie zerstören mit Absicht unser Land. Selbstverständlich wird niemand nach Ablauf des Visums vo...“",
+    "url": "https://afd-verbot.de/beweise/58816",
+    "og:title": "AfD-Akten: Beweis #58816 | Miguel Klauß",
+    "og:description": "Miguel Klauß sagte: „Sie zerstören mit Absicht unser Land. Selbstverständlich wird niemand nach Ablauf des Visums vo...“"
+  },
+  "handakte_sha256": "ddfa1f7768b4dcb317f53a0d7b847b5e1565a569125d854c3ce86536f12d80bf",
+  "profiles": [
+    {
+      "slug": "miguel-klauss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen.",
+        "url": "https://afd-verbot.de/personen/miguel-klauss",
+        "og:title": "AfD-Verbot: Beweise gegen Miguel Klauß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Miguel Klauß belegen."
+      },
+      "fields": {
+        "Name": "Miguel Klauß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "273a085798c4b1e3ca1cb6d289a93c8b2a8c369ece5153c1bf46180ea1e5a39c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 221,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 30,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0221.txt",
+      "image_path": null,
+      "text_sha256": "c1d4d4631c94352375087c253952a8001899ac8ab86efac5cfb428c88f78f098",
+      "image_sha256": "c56e9a987afe9711a0a6118f82936ce54bd5e8b80f7810c285b2ef8e051c1414",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 222,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 31,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0222.txt",
+      "image_path": null,
+      "text_sha256": "58eff9db0c8025f7f46284f4c1787e8618cb601994c8cb167abb7c193665486f",
+      "image_sha256": "b008b493913141745b5e80e9468c91b5312b103079a76be309490bcceaeef0b2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 220,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 29,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0220.txt",
+      "image_path": null,
+      "text_sha256": "5aec4606e54ddf10f8a49fff728da0d05c26c9f2a0967cf5bba28d5efed198a1",
+      "image_sha256": "d4af05374d8abcb27bd863dda6d4ccecccf2732f04c382380a2ad16a65dd069e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

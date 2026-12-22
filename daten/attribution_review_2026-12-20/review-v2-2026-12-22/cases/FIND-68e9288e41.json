@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-68e9288e41",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-68e9288e41",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "61333",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00042-68e9288e41",
+    "source_medium": "Campact, Artikel: Der verlogene Antisemit Höcke",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00042.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-68e9288e41",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00042.md",
+    "handakte": "61333",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/21/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9c917919589c844342a3c21ca9b76eacc7af5a9a19414de2a53570171a074348",
+    "proof_block_sha256": "78800f603a201c1658175f692559def12587f7a26b7b7d7de771401a61399a54",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00042.md",
+  "proof_excerpt": "Handakte 61333 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/21/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Verharmlosung des Holocaust. Beweisstück „Der zweite Krieg [Weltkrieg] war allerdings [von den 'etablierten Machtzentren'] nicht nur ökonomisch motiviert, sondern darf auch als ideologischer Präventivkrieg angesprochen werden, hatte sich im nationalsozialistischen Deutschland doch eine erste Antiglobalisierungsbewegung staatlich etabliert, die, wären ihr mehr Friedensjahre zur Erprobung vergönnt gewesen, wahrscheinlich allerorten Nachahmer gefunden hätte.“ Quelle: Campact, Artikel: Der verlogene Antisemit Höcke",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/61333.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #61333 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Der zweite Krieg [Weltkrieg] war allerdings [von den 'etablierten Machtzentren'] nicht nur ökono...“",
+    "url": "https://afd-verbot.de/beweise/61333",
+    "og:title": "AfD-Akten: Beweis #61333 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Der zweite Krieg [Weltkrieg] war allerdings [von den 'etablierten Machtzentren'] nicht nur ökono...“"
+  },
+  "handakte_sha256": "78d6a4a66b7ccbeb0530f4859836876b922bbfe843ed0c711af6adb25ce57bac",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

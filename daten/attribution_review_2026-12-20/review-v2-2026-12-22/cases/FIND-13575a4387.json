@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-13575a4387",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gerrit Huy",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-13575a4387",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "25770",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03538-13575a4387",
+    "source_medium": "Youtube",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03538.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-13575a4387",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03538.md",
+    "handakte": "25770",
+    "recovered_actor_label": "Gerrit Huy",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "11.05.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0b57c28d2d43a8cf608f06bcfe3cf2e579fae1b53b531dfc20322ca00714f334",
+    "proof_block_sha256": "334516c95c58d228cd8686d04abe277efc6e409659dc9979ce0a075162cb2b1a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03538.md",
+  "proof_excerpt": "Handakte 25770 In der Sache gegen Gerrit Huy wird in diesem Zusammenhang der Verdacht erhoben, am/im 11.05.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Wir waren ganz brav in Potsdam hingegen. Und das hat selbst die Süddeutsche Zeitung irgendwie jetzt gemerkt. Sie hat geschrieben, dass in Potsdam eine Gruppe gewesen wäre und der Martin Sellner dort einem interessierten Publikum Tipps gegeben hat, wie man Massenabschiebung, also Abschiebung von den Leuten, die hier nicht berechtigt sind tatsächlich auch durchführen kann.“ Quelle: Youtube",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/25770.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #25770 | Gerrit Huy",
+    "description": "Gerrit Huy sagte: „Wir waren ganz brav in Potsdam hingegen. Und das hat selbst die Süddeutsche Zeitung irgendwie je...“",
+    "url": "https://afd-verbot.de/beweise/25770",
+    "og:title": "AfD-Akten: Beweis #25770 | Gerrit Huy",
+    "og:description": "Gerrit Huy sagte: „Wir waren ganz brav in Potsdam hingegen. Und das hat selbst die Süddeutsche Zeitung irgendwie je...“"
+  },
+  "handakte_sha256": "d76340943b7a22abe814f8fe533babe3d302145d3bd00c0ef34c59ea7f2c9fc6",
+  "profiles": [
+    {
+      "slug": "gerrit-huy",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gerrit Huy",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerrit Huy belegen.",
+        "url": "https://afd-verbot.de/personen/gerrit-huy",
+        "og:title": "AfD-Verbot: Beweise gegen Gerrit Huy",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gerrit Huy belegen."
+      },
+      "fields": {
+        "Name": "Gerrit Huy",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "0bd4c6045a6eca881bdccfc5a91c28510fb17e4b151f8a97efe35631439a5184",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

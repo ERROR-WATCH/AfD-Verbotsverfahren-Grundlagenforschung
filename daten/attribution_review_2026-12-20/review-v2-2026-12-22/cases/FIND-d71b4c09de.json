@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-d71b4c09de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ulrich Siegmund",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-d71b4c09de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "30363",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen und Rechtlosstellung vulnerabler Gruppen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01967-d71b4c09de",
+    "source_medium": "Rede im Landtag, Transkript",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01967.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01967.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen",
+      "local_proof_sha256": "fa8fa28a64524c6d179b9b47a7e2997d36fb333349656677fd5c8f243bb988e4",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=262",
+      "catalog_page": 262,
+      "catalog_row_sha256": "4294c8fc410976ca53f05ea674df97b3bf2374be8accdbf702acc7e8510b603b",
+      "catalog_quote_sha256": "fa8fa28a64524c6d179b9b47a7e2997d36fb333349656677fd5c8f243bb988e4",
+      "proof_url": "https://afd-verbot.de/beweise/30363",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-d71b4c09de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01967.md",
+    "handakte": "30363",
+    "recovered_actor_label": "Ulrich Siegmund",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "1b9c162c1a8981998d313bcae93ccb77060d8944aa8cc25019aea4946980996b",
+    "proof_block_sha256": "bce1693fb12a5552b5f6ccb1510f6705d047afb97a3bb7e14c6b6250bb17b178",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01967.md",
+  "proof_excerpt": "Handakte 30363 In der Sache gegen Ulrich Siegmund wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Rechtlosstellung vulnerabler Gruppen. Beweisstück „Remigration ist kein Unwort, Remigration ist eine Selbstverständlichkeit und das Gebot der Stunde.“ Quelle: Rede im Landtag, Transkript Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/30363.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #30363 | Ulrich Siegmund",
+    "description": "Ulrich Siegmund sagte: „Remigration ist kein Unwort, Remigration ist eine Selbstverständlichkeit und das Gebot der Stund...“",
+    "url": "https://afd-verbot.de/beweise/30363",
+    "og:title": "AfD-Akten: Beweis #30363 | Ulrich Siegmund",
+    "og:description": "Ulrich Siegmund sagte: „Remigration ist kein Unwort, Remigration ist eine Selbstverständlichkeit und das Gebot der Stund...“"
+  },
+  "handakte_sha256": "e3e4a2d31b32fe85b656d0b7c85fa795aa9ecf20b603abef6a381ca82e12adc7",
+  "profiles": [
+    {
+      "slug": "ulrich-siegmund",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen.",
+        "url": "https://afd-verbot.de/personen/ulrich-siegmund",
+        "og:title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen."
+      },
+      "fields": {
+        "Name": "Ulrich Siegmund",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ac63251f10b4fd32df838aa337f935f9f2cbcac6e63c7b7d53a251bef94d35fc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

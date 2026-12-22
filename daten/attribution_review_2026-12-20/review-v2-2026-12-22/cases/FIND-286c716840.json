@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-286c716840",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / S. 32",
+    "finding_id": "FIND-286c716840",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52245",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01309-286c716840",
+    "source_medium": "Buch: Nie zweimal in denselben Fluß S. 32",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01309.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-286c716840",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01309.md",
+    "handakte": "52245",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2be2b0b30706cf3d1d7034e90a2969a3066eec2540d3aa1583e8173dfde96cbc",
+    "proof_block_sha256": "1e118a2868a16cf0a88c811057918d3266d4d38937066f0738ca5ba54c119c1e",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01309.md",
+  "proof_excerpt": "Handakte 52245 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Heute hilft man als Bundeswehrsoldat, fremde Großmachtstrategien durchzusetzen. […] Wer nur einen Job sucht, sollte sich bei der Bundeswehr umsehen. Wer seinem Land wirklich mit der Waffe dienen will, sollte sich überlegen, ob er nicht auf andere, bessere Zeiten warten möchte.“ Quelle: Buch: Nie zweimal in denselben Fluß S. 32",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52245.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52245 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Heute hilft man als Bundeswehrsoldat, fremde Großmachtstrategien durchzusetzen. […] Wer nur ei...“",
+    "url": "https://afd-verbot.de/beweise/52245",
+    "og:title": "AfD-Akten: Beweis #52245 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Heute hilft man als Bundeswehrsoldat, fremde Großmachtstrategien durchzusetzen. […] Wer nur ei...“"
+  },
+  "handakte_sha256": "e6fe61f7b50a7bd2da25c4e1c5e375b7ca62a9754bb78119100de1319f0cbffa",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-62b5f9ff2f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Steffen Kotré",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-62b5f9ff2f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32254",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Wissenschaftsfeindlichkeit und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02263-62b5f9ff2f",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02263.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02263.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "3e790ea86e961125222ebb45fe0bd5b8587e2316de124862f247d655f98250bc",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=308",
+      "catalog_page": 308,
+      "catalog_row_sha256": "a2c805202ce76aef2db21f5682b0343d4772215016465e7a00c5357198a2d323",
+      "catalog_quote_sha256": "3e790ea86e961125222ebb45fe0bd5b8587e2316de124862f247d655f98250bc",
+      "proof_url": "https://afd-verbot.de/beweise/32254",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-62b5f9ff2f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02263.md",
+    "handakte": "32254",
+    "recovered_actor_label": "Steffen Kotré",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "4c41ee5c2a68adc6aaba4f1bd74af4a13ed6a4fbfe78f685b2d00c863e560d1d",
+    "proof_block_sha256": "9af285e148bcb49d03f79ab448ef0e9fd22fcbe4d1461df8c1f2d366d84ec765",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02263.md",
+  "proof_excerpt": "Handakte 32254 In der Sache gegen Steffen Kotré wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen, Wissenschaftsfeindlichkeit, Verachtung von Andersdenkenden. Beweisstück „Regierungsvertreter und vom Staat alimentierte Nicht-, also doch Regierungsorganisationen planen den Umbau der westlichen Gesellschaft. Digitalisierung, Klima- und Coronahysterie, Energiewende und missbrauchte Jugendliche werden benutzt, um ideologische Konzepte umzusetzen. Wissenschaft, Innovation, Technologie sollen planwirtschaftlich gesteuert werden. Nicht mehr der souveräne Kunde soll entscheiden, was produziert werden muss und soll, sondern Klimaideologen und Funktionäre. Es sollen nur noch Unternehmen unterstützt werden, die sogenannt klima- und umweltfreundlich sind. Unternehmen sollen also nicht mehr in allererster Linie Produkte erstellen, Umsatz und Gewinn machen, um die Gesellschaft zu stützen, sondern im Sinne der Regierung Wohlverhalten zeigen. Das heißt nichts anderes als die Aushöhlung der sozialen Marktwirtschaft hin zu einer ökosozialistischen Planwirtschaft, meine Damen und Herren. Die ersten Vordenker wollen denn auch schon Demokratie und Eigentum abschaffen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32254.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32254 | Steffen Kotré",
+    "description": "Steffen Kotré sagte: „Regierungsvertreter und vom Staat alimentierte Nicht-, also doch Regierungsorganisationen planen ...“",
+    "url": "https://afd-verbot.de/beweise/32254",
+    "og:title": "AfD-Akten: Beweis #32254 | Steffen Kotré",
+    "og:description": "Steffen Kotré sagte: „Regierungsvertreter und vom Staat alimentierte Nicht-, also doch Regierungsorganisationen planen ...“"
+  },
+  "handakte_sha256": "740628390e0a1950cc17eb061d92527712cd35508c59eaf67e87212c7d406c8a",
+  "profiles": [
+    {
+      "slug": "steffen-kotre",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen.",
+        "url": "https://afd-verbot.de/personen/steffen-kotre",
+        "og:title": "AfD-Verbot: Beweise gegen Steffen Kotré",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Steffen Kotré belegen."
+      },
+      "fields": {
+        "Name": "Steffen Kotré",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "34715a30c66fca0902173faf0291264ff622ba19fd9c3aae4476829027375c95",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

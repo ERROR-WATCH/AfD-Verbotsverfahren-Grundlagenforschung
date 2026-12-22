@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-83c37f2cea",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Bernhard",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-83c37f2cea",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "20857",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die AfD, mit 20,8 % zweitstärkste Kraft bei der Wahl und aktuell bei 25%, bleibt außen vor – verleumdet von einem antidemokratischen Parteien- und Medien-Establishment. Statt einer Wende werden wir eine Fortsetzung des bekannten Kartellparteienkurses erleben: Mehr Migration, mehr Schulden, mehr Bürokratie, mehr Bevormundung und weniger Freiheit, weniger Einkommen, weniger Wohlstand und weniger Sicherheit.",
+    "originaltext_auszug": "Die AfD, mit 20,8 % zweitstärkste Kraft bei der Wahl und aktuell bei 25%, bleibt außen vor – verleumdet von einem antidemokratischen Parteien- und Medien-Establishment. Statt einer Wende werden wir eine Fortsetzung des bekannten Kartellparteienkurses erleben: Mehr Migration, mehr Schulden, mehr Bürokratie, mehr Bevormundung und weniger Freiheit, weniger Einkommen, weniger Wohlstand und weniger Sicherheit.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03238-83c37f2cea",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03238.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-83c37f2cea",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03238.md",
+    "handakte": "20857",
+    "recovered_actor_label": "Marc Bernhard",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/6/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "77a0a3a5fe9bfa6ae88371ba12174f49b60cdfd95402664966fe902251152c7e",
+    "proof_block_sha256": "f47f9dac4d7c1bc481d2d83bcb43bb6c1c5bbfdd1bd924c107c5da60687bff36",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03238.md",
+  "proof_excerpt": "Handakte 20857 In der Sache gegen Marc Bernhard wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/6/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems. Beweisstück „Die AfD, mit 20,8 % zweitstärkste Kraft bei der Wahl und aktuell bei 25%, bleibt außen vor – verleumdet von einem antidemokratischen Parteien- und Medien-Establishment. Statt einer Wende werden wir eine Fortsetzung des bekannten Kartellparteienkurses erleben: Mehr Migration, mehr Schulden, mehr Bürokratie, mehr Bevormundung und weniger Freiheit, weniger Einkommen, weniger Wohlstand und weniger Sicherheit.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/20857.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #20857 | Marc Bernhard",
+    "description": "Marc Bernhard sagte: „Die AfD, mit 20,8 % zweitstärkste Kraft bei der Wahl und aktuell bei 25%, bleibt außen vor – ...“",
+    "url": "https://afd-verbot.de/beweise/20857",
+    "og:title": "AfD-Akten: Beweis #20857 | Marc Bernhard",
+    "og:description": "Marc Bernhard sagte: „Die AfD, mit 20,8 % zweitstärkste Kraft bei der Wahl und aktuell bei 25%, bleibt außen vor – ...“"
+  },
+  "handakte_sha256": "4dcf8d11f6894b1e44f97af9aee91b74098c1e24d60697de0194fc6ff6e1f236",
+  "profiles": [
+    {
+      "slug": "marc-bernhard",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen.",
+        "url": "https://afd-verbot.de/personen/marc-bernhard",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Bernhard",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Bernhard belegen."
+      },
+      "fields": {
+        "Name": "Marc Bernhard",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5bbb35e5fe138e59faf16c9db421e38c184a33681f3312104ef9b1c8ddc3148b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

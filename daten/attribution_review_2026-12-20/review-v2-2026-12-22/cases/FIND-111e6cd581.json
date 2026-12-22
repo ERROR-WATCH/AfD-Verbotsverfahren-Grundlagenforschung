@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-111e6cd581",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Ulrich Siegmund",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-111e6cd581",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "73276",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01968-111e6cd581",
+    "source_medium": "Rede im Landtag, Transkript",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01968.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-01968.md",
+      "local_preamble_categories": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "034a82625f89f0ba6552579e62e485e317401bd59fe2bbcf6ab84deb49d4910c",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=262",
+      "catalog_page": 262,
+      "catalog_row_sha256": "93e0d55850724c839ce0573017bf48f766c40973286eb4038097b5ee6ce8dffb",
+      "catalog_quote_sha256": "034a82625f89f0ba6552579e62e485e317401bd59fe2bbcf6ab84deb49d4910c",
+      "proof_url": "https://afd-verbot.de/beweise/73276",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-111e6cd581",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01968.md",
+    "handakte": "73276",
+    "recovered_actor_label": "Ulrich Siegmund",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "0827987fb19242db8aeb7f68a0252a5bacec71f76b8183f896ddd5c41ec99a8b",
+    "proof_block_sha256": "8d21bb92476a7e225471394cd21986459aef9c6ea0df81e91327aea906d456b3",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01968.md",
+  "proof_excerpt": "Handakte 73276 In der Sache gegen Ulrich Siegmund wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen. Beweisstück „Ein Import von Straftätern muss verhindert werden. Hierbei müssen wir auch ausschließen, dass wir fremde Konflikte in unser Land tragen lassen.“ Quelle: Rede im Landtag, Transkript Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/73276.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #73276 | Ulrich Siegmund",
+    "description": "Ulrich Siegmund sagte: „Ein Import von Straftätern muss verhindert werden. Hierbei müssen wir auch ausschließen, dass ...“",
+    "url": "https://afd-verbot.de/beweise/73276",
+    "og:title": "AfD-Akten: Beweis #73276 | Ulrich Siegmund",
+    "og:description": "Ulrich Siegmund sagte: „Ein Import von Straftätern muss verhindert werden. Hierbei müssen wir auch ausschließen, dass ...“"
+  },
+  "handakte_sha256": "0b94acf073667c8dd3dfed3d52fefc82d23cba3e0db44a50118719a481523209",
+  "profiles": [
+    {
+      "slug": "ulrich-siegmund",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen.",
+        "url": "https://afd-verbot.de/personen/ulrich-siegmund",
+        "og:title": "AfD-Verbot: Beweise gegen Ulrich Siegmund",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Ulrich Siegmund belegen."
+      },
+      "fields": {
+        "Name": "Ulrich Siegmund",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "ac63251f10b4fd32df838aa337f935f9f2cbcac6e63c7b7d53a251bef94d35fc",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

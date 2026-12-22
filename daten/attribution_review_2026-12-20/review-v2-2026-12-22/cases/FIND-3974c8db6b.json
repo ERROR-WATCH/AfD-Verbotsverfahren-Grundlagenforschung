@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-3974c8db6b",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Roger Beckamp",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-3974c8db6b",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "17737",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen und Pauschale Agitation gegen Muslime",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03411-3974c8db6b",
+    "source_medium": "Website: in-gl",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03411.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03411.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime",
+      "local_proof_sha256": "1f6ee5cf1eab3a826cca3713ca973da086e6f7fafbd45204dd26fc0547edb5fb",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=542",
+      "catalog_page": 542,
+      "catalog_row_sha256": "ee34424905984eb4bb1c556c439ba52675c48c4c4cddf51c009f8258fcdf82d1",
+      "catalog_quote_sha256": "1f6ee5cf1eab3a826cca3713ca973da086e6f7fafbd45204dd26fc0547edb5fb",
+      "proof_url": "https://afd-verbot.de/beweise/17737",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-3974c8db6b",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03411.md",
+    "handakte": "17737",
+    "recovered_actor_label": "Roger Beckamp",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9ca0ce011c7bb8c80cda3db6a750e105f3c598f1311e731c76c4001f177f2a25",
+    "proof_block_sha256": "2304b7d2a4219303e411932e55b160d7ce15fc3e8a0d5840f34afae9322abc25",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03411.md",
+  "proof_excerpt": "Handakte 17737 In der Sache gegen Roger Beckamp wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Das Problem ist nicht der Norweger, Pole oder sonst wer und auch nicht der Vietnamese. Typischerweise haben wir die Probleme mit einer bestimmten Einwanderung und die kommt typischerweise aus dem Nahen Osten und vom afrikanischen Kontinent.“ Quelle: Website: in-gl Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/17737.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #17737 | Roger Beckamp",
+    "description": "Roger Beckamp sagte: „Das Problem ist nicht der Norweger, Pole oder sonst wer und auch nicht der Vietnamese. Typischerw...“",
+    "url": "https://afd-verbot.de/beweise/17737",
+    "og:title": "AfD-Akten: Beweis #17737 | Roger Beckamp",
+    "og:description": "Roger Beckamp sagte: „Das Problem ist nicht der Norweger, Pole oder sonst wer und auch nicht der Vietnamese. Typischerw...“"
+  },
+  "handakte_sha256": "3776c85207f698462b783dbf9a09d74bc97dd8fd32809fb729a42a58b1f21891",
+  "profiles": [
+    {
+      "slug": "roger-beckamp",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen.",
+        "url": "https://afd-verbot.de/personen/roger-beckamp",
+        "og:title": "AfD-Verbot: Beweise gegen Roger Beckamp",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Roger Beckamp belegen."
+      },
+      "fields": {
+        "Name": "Roger Beckamp",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "585ab5d69d27b02393c60fb87ab58f54f56e7a70a5cc42dee65c32f8c2446553",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

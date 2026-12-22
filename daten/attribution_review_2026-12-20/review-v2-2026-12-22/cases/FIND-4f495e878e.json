@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-4f495e878e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gunnar Beck",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 376",
+    "finding_id": "FIND-4f495e878e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "64890",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00887-4f495e878e",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 376",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00887.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4f495e878e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00887.md",
+    "handakte": "64890",
+    "recovered_actor_label": "Gunnar Beck",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.06.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "2b7b91aa465cdeb7a7de7b5b9af3de8542f124fb15d11a23a33cd763d60f4f98",
+    "proof_block_sha256": "d49c447799241d994347be337d7f4981c262b8c4ef29f37e3badb6ee2093f6ae",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00887.md",
+  "proof_excerpt": "Handakte 64890 In der Sache gegen Gunnar Beck wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.06.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Köln Hauptbahnhof - Wer hier einfährt, lässt jede Hoffnung zurück. Dann nirgends zeigt sich Deutschlands #Zukunft als Siedlungsgebiet für Menschen aus #Afrika und dem #Orient klarer als hier.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 376",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/64890.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #64890 | Gunnar Beck",
+    "description": "Gunnar Beck sagte: „Köln Hauptbahnhof - Wer hier einfährt, lässt jede Hoffnung zurück. Dann nirgends zeigt sich D...“",
+    "url": "https://afd-verbot.de/beweise/64890",
+    "og:title": "AfD-Akten: Beweis #64890 | Gunnar Beck",
+    "og:description": "Gunnar Beck sagte: „Köln Hauptbahnhof - Wer hier einfährt, lässt jede Hoffnung zurück. Dann nirgends zeigt sich D...“"
+  },
+  "handakte_sha256": "ac84d09ea69681c49fd8545b92013a7da079ffa33b52a8992cd560d36c07e82c",
+  "profiles": [
+    {
+      "slug": "gunnar-beck",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gunnar Beck",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Beck belegen.",
+        "url": "https://afd-verbot.de/personen/gunnar-beck",
+        "og:title": "AfD-Verbot: Beweise gegen Gunnar Beck",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gunnar Beck belegen."
+      },
+      "fields": {
+        "Name": "Gunnar Beck",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Europaparlament",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "a28f54d749403777d9c429a77718076f02bb402d3f611f4af6069223911b35aa",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 376,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 85,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0376.txt",
+      "image_path": null,
+      "text_sha256": "165e7750d492c4af69c5e5d97bce8cb3a709c803cd6c1efdb0e902e7987bdbfc",
+      "image_sha256": "e1997f50003d6d8d0e8be09cd3c09edce886e10f87181d40225737afd8a15c30",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 375,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 84,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0375.txt",
+      "image_path": null,
+      "text_sha256": "30d2f5652985fc270a0a5678a73ff35959e0169e60b78de92df5522440262fa7",
+      "image_sha256": "c25f90792212e68e932e1389785eeb6359bfcd5d14f99b261606a02c83c8b4c1",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

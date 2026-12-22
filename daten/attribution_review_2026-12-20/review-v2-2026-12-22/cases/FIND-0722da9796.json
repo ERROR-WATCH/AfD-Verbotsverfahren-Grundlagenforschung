@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0722da9796",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Manfred Schawohl",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0722da9796",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "68588",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01916-0722da9796",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01916.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0722da9796",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01916.md",
+    "handakte": "68588",
+    "recovered_actor_label": "Manfred Schawohl",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "15.05.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9b1450c5f90ef9060d08b1fbbbb6f3c87c5e4f10e88e0bc492b9c4fd81fd8192",
+    "proof_block_sha256": "a865e21525b98415b734ba3242430639bedc7352120a61609fe578149084ca74",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01916.md",
+  "proof_excerpt": "Handakte 68588 In der Sache gegen Manfred Schawohl wird in diesem Zusammenhang der Verdacht erhoben, am/im 15.05.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Pauschale Agitation gegen Muslime. Beweisstück „Die illegale Massenmigration von Muslimen, die sich mehrheitlich wohl nicht integrieren werden [...], uns Christen und Atheisten in der Regel faschistoid als Glaubensfeinde sehen, sich im Sozialstaat einnisten, den unsere deutschen Großeltern durch harte Arbeit mit aufgebaut haben, und heute von hart arbeitenden Steuerzahlern, die am höchsten von allen in der EU besteuert, bzw. vom sozialistischen Staat ausgepresst werden, aufrecht erhalten wird.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/68588.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #68588 | Manfred Schawohl",
+    "description": "Manfred Schawohl sagte: „Die illegale Massenmigration von Muslimen, die sich mehrheitlich wohl nicht integrieren werden [....“",
+    "url": "https://afd-verbot.de/beweise/68588",
+    "og:title": "AfD-Akten: Beweis #68588 | Manfred Schawohl",
+    "og:description": "Manfred Schawohl sagte: „Die illegale Massenmigration von Muslimen, die sich mehrheitlich wohl nicht integrieren werden [....“"
+  },
+  "handakte_sha256": "0dd6ddcf1cdaae3a349afc0e371b9f0baaa79b3c66571ba33b39ad823fb0fec1",
+  "profiles": [
+    {
+      "slug": "manfred-schawohl",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Manfred Schawohl",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Manfred Schawohl belegen.",
+        "url": "https://afd-verbot.de/personen/manfred-schawohl",
+        "og:title": "AfD-Verbot: Beweise gegen Manfred Schawohl",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Manfred Schawohl belegen."
+      },
+      "fields": {
+        "Name": "Manfred Schawohl",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "dcc73327d38ab8b3a7a0bf5d2316dc374b5f2dd8e4a1ce03fd00a9f95e51e2df",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

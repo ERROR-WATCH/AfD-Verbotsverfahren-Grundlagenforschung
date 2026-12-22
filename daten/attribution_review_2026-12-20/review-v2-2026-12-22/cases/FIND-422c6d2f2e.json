@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-422c6d2f2e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-422c6d2f2e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "35647",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02652-422c6d2f2e",
+    "source_medium": "Beitrag in: Deutschlandfunk",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02652.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-422c6d2f2e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02652.md",
+    "handakte": "35647",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "16./17.04.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d43c2307add5b4bb7ef14a4f986210ce40ac2e33e921703ee7811566ce697836",
+    "proof_block_sha256": "c1b07fffdafed55818575d2d30ed8ef84dbb2644c1b4d6426bf7fea8ae0f08d7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02652.md",
+  "proof_excerpt": "Handakte 35647 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 16./17.04.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime, Rechtsextremismus. Beweisstück „Wir sind ein christlich-laizistisches Land, der Islam ist ein Fremdkörper. Einen Euro-Islam gibt es in Wirklichkeit nicht.“ Quelle: Beitrag in: Deutschlandfunk Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/35647.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #35647 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Wir sind ein christlich-laizistisches Land, der Islam ist ein Fremdkörper. Einen Euro-Islam gibt...“",
+    "url": "https://afd-verbot.de/beweise/35647",
+    "og:title": "AfD-Akten: Beweis #35647 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Wir sind ein christlich-laizistisches Land, der Islam ist ein Fremdkörper. Einen Euro-Islam gibt...“"
+  },
+  "handakte_sha256": "e7c51ecde1cdcb23cfa6246e0152f7104b002e61d75aece7bb8ddd763f5269db",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

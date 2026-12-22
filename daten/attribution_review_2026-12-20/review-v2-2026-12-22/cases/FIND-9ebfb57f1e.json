@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-9ebfb57f1e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9ebfb57f1e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "39114",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00565-9ebfb57f1e",
+    "source_medium": "Artikel in: Westdeutsche Zeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00565.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9ebfb57f1e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00565.md",
+    "handakte": "39114",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.10.2019",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e7dc5b7e8f2ad7a5e3ae637b674ca457d51a316d86dcc3efdce99ac9447aaa4a",
+    "proof_block_sha256": "4699e15d00573aa7d3f09eeff98cdb81d93f2688846e4849625e5ed7dc88b5f0",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00565.md",
+  "proof_excerpt": "Handakte 39114 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.10.2019 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Also, Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“ Quelle: Artikel in: Westdeutsche Zeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/39114.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #39114 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Also, Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“",
+    "url": "https://afd-verbot.de/beweise/39114",
+    "og:title": "AfD-Akten: Beweis #39114 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Also, Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“"
+  },
+  "handakte_sha256": "60dc5e1e0dd1d8b4c708006a768638fc010b2a04e2187278f127ed60d1113414",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Also Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“ (G",
+      "context": "en Parteiebenen zeigte sich eine Solidarität mit Andreas Kalbitz. Neben einer Solidarisierung des Flügels kam dies insbesondere durch den brandenburgischen Landesverband zum Ausdruck. Kalbitz wurde öffentlich Solidarität bekundet (Bl. 300 ff. GA 13 L 105/21). Er ist seit der Annullierung seiner Mitgliedschaft nunmehr weiterhin (parteiloses) Mitglied der Landtagsfraktion Brandenburg der Klägerin. Die Landtagsfraktion hat ihre Geschäftsordnung eigens für Andreas Kalbitz entsprechend angepasst (Bl. 299, 587 GA 13 L 105/21). Kalbitz tritt auch weiterhin auf Veranstaltungen des brandenburgischen Landesverbandes der Klägerin auf (Bl. 478 f., 590 GA 13 L 105/21) und wurde von der Landtagsfraktion für einen Sitz in der Parlamentarischen Kontrollkommission aufgestellt (Bl. 579 ff. GA 13 L 105/21). Die stellvertretende Landesvorsitzende aus Brandenburg erklärte, dass der Landesverband auch inhaltlich hinter Kalbitz steht:\n\n\n832\n„Wenn Herr Kalbitz seine Mitgliedschaftsrechte zurückbekommt, ist er wieder Landesvorsitzender in Brandenburg. [...] Er ist weiterhin Mitglied der Landtagsfraktion und wir arbeiten auch weiterhin zusammen.“ (Bl. 528 GA 13 L 105/21)\n\n\n833\nEs hat demnach nicht nur keine Distanzierung von Andreas Kalbitz stattgefunden. Die Annullierung seiner Mitgliedschaft wurde vom Flügel und dem brandenburgischen Landesverband der Klägerin schlicht missachtet und ihm vielmehr Solidarität ausgesprochen.\n\n\n834\nEs existieren überdies Äußerungen, in denen Gauland die Integration des Flügels befürwortet und Höcke als „Mitte der Partei“ bezeichnet:\n\n\n835\n„Er steht mitten in der Partei, das habe ich gesagt. [...] Und wenn jemand als Spitzenkandidat in Thüringen knapp 25 % der Wähler hinter sich vereinigt, dann ist er bestimmt keine Randfigur.“ (Gutachten II, S. 30 Fn. 61)\n\n\n836\n„Also Herr Höcke rückt die Partei nicht nach rechts. Herr Höcke ist die Mitte der Partei.“ (Gutachten II, S. 30 Fn. 62)\n\n\n837\nDer damalige Landesvorsitzende der AfD Nordrhein-Westfalens, Rüdiger Lucassen, bestritt in einem Interview am 27. November 2019, dass es sich beim Flügel um eine extremistische Bestrebung handele und stelle klar, dass dessen Inhalte durch die Programmatik der Klägerin abgedeckt seien (Gutachten III, S. 922).\n\n\n838\nDer Leiter der Arbeitsgruppe Verfassungsschutz sagte am 16. Juni 2020, dass der Flügel als Strömung ein wesentlicher Bestandteil der Partei sei (Gutachten III, S. 922). Vergleichbare Aussagen - der Flügel gehöre zur Klägerin - gab es von dem Bundesvorstandsmitglied Protschka, dem außenpolitischen Sprecher der Bundestagsfraktion Hampel, dem baden-württembergischen Landesvorsitzenden Jongen und der Co-Vorsitzenden der Bundestagsfaktion Weidel (Gutachten III, S. 106 ff.).\n\n\n839\n(Hochrangige) Funktionäre der Klägerin waren auch Teilnehmer an den Flügel-Treffen und hielten zum Teil Reden auf den Kyffhäuser-Treffen, so etwa Gauland und Meuthen (Gutachten I, S. 417 ff.).\n\n\n840\nZudem - und auch das ist ein deutlicher Beleg für die Relevanz des Flügels in der Gesamtpartei - ist der im April 2020 von Meuthen geäußerte Vorschlag, der Flügel solle sich als eigenständige Partei von der Klägerin abspalten, auf nahezu einhellige Ablehnung gestoßen. Widerspruch erntete Meuthen nicht nur von Vertretern des Flügels wie Kalbitz oder Höcke (dazu Gutachten III, S. 123 f.). Deutlich ablehnende Reaktionen gab es unter anderem vom Landesverband Brandenburg, aus der JA Baden-Württemberg und der JA Mecklenburg-Vorpommern (Gutachten III, S. 124 ff.). Der stellvertretende Vorsitzende des Landesverbandes Niedersachsen der Klägerin veröffentlichte einen Antrag an den Bundeskonvent der Niedersächsischen Delegierten, in dem die Äußerungen von Meuthen als „ina",
+      "dossier_pinpoint": "Artikel in: Westdeutsche Zeitung"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

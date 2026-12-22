@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9a62c3290c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9a62c3290c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28148",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02822-9a62c3290c",
+    "source_medium": "Website: Brigitte Zypries",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02822.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02822.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "98b2d427c81b98e72c6d9100f3c2fbaadd2941d6f31857d171bd03317c7fdb20",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=437",
+      "catalog_page": 437,
+      "catalog_row_sha256": "a3b5578ea226425b8d30ee961d865ca8cbc84046b401785d262ef6da879119bb",
+      "catalog_quote_sha256": "98b2d427c81b98e72c6d9100f3c2fbaadd2941d6f31857d171bd03317c7fdb20",
+      "proof_url": "https://afd-verbot.de/beweise/28148",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9a62c3290c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02822.md",
+    "handakte": "28148",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "84170c4fac890f5ea7823237c900286b4d978b32c5137eec342f8fb678b952ea",
+    "proof_block_sha256": "8376de630225c0834f23566e28b98d23c2f055b7c938b5cc3115ef89ae8db35b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02822.md",
+  "proof_excerpt": "Handakte 28148 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Zahllose unserer Mitglieder verstehen die AfD nämlich immer noch und gegen jede Verengungstendenz als grundsätzliche, patriotische und demokratische Alternative zu den etablierten Parteien, als Bewegung unseres Volkes gegen die Gesellschaftsexperimente der letzten Jahrzehnte (Gender Mainstreaming, Multikulturalismus, Erziehungsbeliebigkeit usf.), als Widerstandsbewegung gegen die weitere Aushöhlung der Souveränität und der Identität Deutschlands, als Partei, die den Mut zur Wahrheit und zum wirklich freien Wort besitzt.“ Quelle: Website: Brigitte Zypries",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28148.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28148 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Zahllose unserer Mitglieder verstehen die AfD nämlich immer noch und gegen jede Verengungstenden...“",
+    "url": "https://afd-verbot.de/beweise/28148",
+    "og:title": "AfD-Akten: Beweis #28148 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Zahllose unserer Mitglieder verstehen die AfD nämlich immer noch und gegen jede Verengungstenden...“"
+  },
+  "handakte_sha256": "b1581246b1dba9f4564691a796859f4a766464cceb7e079b61c1dccc77c24aab",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

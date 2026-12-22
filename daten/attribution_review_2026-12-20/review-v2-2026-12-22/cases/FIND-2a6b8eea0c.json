@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-2a6b8eea0c",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jean-Pascal Hohm",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 162",
+    "finding_id": "FIND-2a6b8eea0c",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "67201",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03109-2a6b8eea0c",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 162",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03109.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-2a6b8eea0c",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03109.md",
+    "handakte": "67201",
+    "recovered_actor_label": "Jean-Pascal Hohm",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.03.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ae73ba2e9e27a8cfe7d1928d64f1d5ce201442806848fa1611246e7c09bf19bc",
+    "proof_block_sha256": "ba91430cdf27b302eb28fe0a8da3cea7213195f492c07365ce98f9f8c224c260",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03109.md",
+  "proof_excerpt": "Handakte 67201 In der Sache gegen Jean-Pascal Hohm wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.03.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Versuch der Ausbürgerung von Menschen. Beweisstück „Die AfD hat in meinen Augen die historische Aufgabe, Deutschland als Heimat der Deutschen zu bewahren. Wer will, dass Deutschland als Land der Deutschen eine Zukunft hat, muss AfD wählen. Mit dieser Botschaft werde ich in den Wahlkampf gehen und ich bin optimistisch, dass der Selbstbehauptungswille - besonders in unserer Region - noch groß gnug ist.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 162",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/67201.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #67201 | Jean-Pascal Hohm",
+    "description": "Jean-Pascal Hohm sagte: „Die AfD hat in meinen Augen die historische Aufgabe, Deutschland als Heimat der Deutschen zu bewa...“",
+    "url": "https://afd-verbot.de/beweise/67201",
+    "og:title": "AfD-Akten: Beweis #67201 | Jean-Pascal Hohm",
+    "og:description": "Jean-Pascal Hohm sagte: „Die AfD hat in meinen Augen die historische Aufgabe, Deutschland als Heimat der Deutschen zu bewa...“"
+  },
+  "handakte_sha256": "16f338ea9a246d533680ede45215048849515eb23d9b16b183b5f5875ce898c4",
+  "profiles": [
+    {
+      "slug": "jean-pascal-hohm",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen.",
+        "url": "https://afd-verbot.de/personen/jean-pascal-hohm",
+        "og:title": "AfD-Verbot: Beweise gegen Jean-Pascal Hohm",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jean-Pascal Hohm belegen."
+      },
+      "fields": {
+        "Name": "Jean-Pascal Hohm",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "954e8453ff51316727b6a9e6c1a1498b429681e004746ad88ba34604813f936c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 162,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 71,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0162.txt",
+      "image_path": null,
+      "text_sha256": "074daae8b16c0db0f2be9e51aab971aaeb7c1ee39daeb41eb8ff5245bfeb2c9d",
+      "image_sha256": "0a126e6fc121fdc80b6fb44162324d7b2ad8dc1765dd7b276e9d0baec23267da",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 161,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_101_to_200.pdf",
+      "source_pdf_page": 70,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_101_to_200.pdf: printed = pdf + 91",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0161.txt",
+      "image_path": null,
+      "text_sha256": "93953de7d60fa513230d7e8b56e49b5fae622afb0ebcb4ce7f16bc8f09e6e92b",
+      "image_sha256": "bdff3b781bdf855c2dbafd98511d71a849be28e696935f496b84319474f6d414",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "procurement_evidence_added": true,
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

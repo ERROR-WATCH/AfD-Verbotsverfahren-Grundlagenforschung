@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-755b0bcb38",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernd Pachal",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-755b0bcb38",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59335",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Anschlag auf das friedliche Miteinander der Völker",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00602-755b0bcb38",
+    "source_medium": "85 K 10.13 OB, Urteil Verwaltungsgericht Berlin (21.11.2018)",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00602.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00602.md",
+      "local_preamble_categories": "Anschlag auf das friedliche Miteinander der Völker",
+      "local_proof_sha256": "b83aa0d7b73a09683e1d1226215c645d2144eff03c2a5e2990641703a50545a4",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=57",
+      "catalog_page": 57,
+      "catalog_row_sha256": "13cb90da3fbbf63385fa42fda7c8ea1e620c61c10780dca19bff7a3274104115",
+      "catalog_quote_sha256": "b83aa0d7b73a09683e1d1226215c645d2144eff03c2a5e2990641703a50545a4",
+      "proof_url": "https://afd-verbot.de/beweise/59335",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-755b0bcb38",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00602.md",
+    "handakte": "59335",
+    "recovered_actor_label": "Bernd Pachal",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "9663e59a1e3175b8fa67583395c2e10e99e5018d81d17b9a7bc3dd371e22c6e3",
+    "proof_block_sha256": "50bdea0e9f6372c76302235ff312ba66fa61194e3a679a896c987098431a0b9f",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00602.md",
+  "proof_excerpt": "Handakte 59335 In der Sache gegen Bernd Pachal wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Anschlag auf das friedliche Miteinander der Völker. Beweisstück „Es gibt nur zwei deutsche Großstädte, Berlin und Wien.“ Quelle: 85 K 10.13 OB, Urteil Verwaltungsgericht Berlin (21.11.2018) Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59335.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59335 | Bernd Pachal",
+    "description": "Bernd Pachal sagte: „Es gibt nur zwei deutsche Großstädte, Berlin und Wien.“",
+    "url": "https://afd-verbot.de/beweise/59335",
+    "og:title": "AfD-Akten: Beweis #59335 | Bernd Pachal",
+    "og:description": "Bernd Pachal sagte: „Es gibt nur zwei deutsche Großstädte, Berlin und Wien.“"
+  },
+  "handakte_sha256": "d7f4f13c9bc9e8b7902083e49dffffc0acec923b1f0a9965d371eb415756f6a5",
+  "profiles": [
+    {
+      "slug": "bernd-pachal",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernd Pachal",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Pachal belegen.",
+        "url": "https://afd-verbot.de/personen/bernd-pachal",
+        "og:title": "AfD-Verbot: Beweise gegen Bernd Pachal",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Pachal belegen."
+      },
+      "fields": {
+        "Name": "Bernd Pachal",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "0dbab2d330dfc3ad0268a0f409e3d7fb1869500e08222b465a193f0757eb4d56",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

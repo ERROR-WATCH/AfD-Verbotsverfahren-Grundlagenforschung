@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-66afafa787",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bruno Fuchert",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-66afafa787",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63100",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00818-66afafa787",
+    "source_medium": "Artikel in: Süddeutsche Zeitung",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00818.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00818.md",
+      "local_preamble_categories": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "556f58f8ff1aea14410056eec75a168db2db9c9e467de289e5301430dcbfde5d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=177",
+      "catalog_page": 177,
+      "catalog_row_sha256": "adae92e5416dd6461c22f12f28bc2e4608634f28a41f0208ea84f99ca8ca30cc",
+      "catalog_quote_sha256": "556f58f8ff1aea14410056eec75a168db2db9c9e467de289e5301430dcbfde5d",
+      "proof_url": "https://afd-verbot.de/beweise/63100",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-66afafa787",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00818.md",
+    "handakte": "63100",
+    "recovered_actor_label": "Bruno Fuchert",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "ebff1782adf8985fe2e89e5e0eeaa2b2499a5d90bd1a9104fca6531e81857cca",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00818.md",
+  "proof_excerpt": "Handakte 63100 In der Sache gegen Bruno Fuchert wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verstoß gegen Grund- und Menschenrechte, Bedrohung der Zivilgesellschaft, Verachtung von Andersdenkenden. Beweisstück Wurde wegen Volksverhetzung verurteilt. Quelle: Artikel in: Süddeutsche Zeitung Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63100.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63100 | Bruno Fuchert",
+    "description": "Bruno Fuchert sagte: Wurde wegen Volksverhetzung verurteilt.",
+    "url": "https://afd-verbot.de/beweise/63100",
+    "og:title": "AfD-Akten: Beweis #63100 | Bruno Fuchert",
+    "og:description": "Bruno Fuchert sagte: Wurde wegen Volksverhetzung verurteilt."
+  },
+  "handakte_sha256": "f70219c4627d92963774460b9335142118bd453f4d3921029404c9701e01d91f",
+  "profiles": [
+    {
+      "slug": "bruno-fuchert",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bruno Fuchert",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bruno Fuchert belegen.",
+        "url": "https://afd-verbot.de/personen/bruno-fuchert",
+        "og:title": "AfD-Verbot: Beweise gegen Bruno Fuchert",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bruno Fuchert belegen."
+      },
+      "fields": {
+        "Name": "Bruno Fuchert",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5ae8ab96339fc85508f8c84adca547309fb14c7f23055eb3d51feb1fc30bb0ad",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,124 @@
+{
+  "finding_id": "FIND-004285e7e9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eugen Schmidt",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 558",
+    "finding_id": "FIND-004285e7e9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "48121",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00878-004285e7e9",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 558",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00878.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Demokratiefeindlichkeit.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-004285e7e9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00878.md",
+    "handakte": "48121",
+    "recovered_actor_label": "Eugen Schmidt",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "3/10/22",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "e27bf4d5c01e81d75a397bc1c6d3c187e7ed38653c39c5125f7766824ddc0959",
+    "proof_block_sha256": "7ccda95b2a0305319d372bd299ca1a1c579bf34a1c61a1bea44f53d83d247ae2",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00878.md",
+  "proof_excerpt": "Handakte 48121 In der Sache gegen Eugen Schmidt wird in diesem Zusammenhang der Verdacht erhoben, am/im 3/10/22 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück „Es gibt keine Demokratie in Deutschland, d.h. es wird eine einheitliche Meinung aufgedrängt, und zwar von der regierenden Elite und alle anderen politischen Meinungen werden mit allen möglichen Mitteln unterdrückt: Im Internet, in den Medien, unter anderem auch durch körperliche Übergriffe auf Andersdenkende.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 558",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/48121.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #48121 | Eugen Schmidt",
+    "description": "Eugen Schmidt sagte: „Es gibt keine Demokratie in Deutschland, d.h. es wird eine einheitliche Meinung aufgedrängt, und...“",
+    "url": "https://afd-verbot.de/beweise/48121",
+    "og:title": "AfD-Akten: Beweis #48121 | Eugen Schmidt",
+    "og:description": "Eugen Schmidt sagte: „Es gibt keine Demokratie in Deutschland, d.h. es wird eine einheitliche Meinung aufgedrängt, und...“"
+  },
+  "handakte_sha256": "6964e81aa627e9793bcaf28d87980b7bfdb1972ebf1bd1a2edd2fcd7c50b3ca9",
+  "profiles": [
+    {
+      "slug": "eugen-schmidt",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen.",
+        "url": "https://afd-verbot.de/personen/eugen-schmidt",
+        "og:title": "AfD-Verbot: Beweise gegen Eugen Schmidt",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eugen Schmidt belegen."
+      },
+      "fields": {
+        "Name": "Eugen Schmidt",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "3c93c52b935837387c11b64826be56320416fc1033947a4f76f71254bd4e4b2d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 558,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 59,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0558.txt",
+      "image_path": null,
+      "text_sha256": "3765b19d9c8899af8d4dba8f881bafd38e6c07019838e65d8f8abd7c8bd95760",
+      "image_sha256": "bad48e8988bdbead48fb5d2c1d83b5927a96f66def575bc902a06ef2ccf1d33e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 557,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 58,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0557.txt",
+      "image_path": null,
+      "text_sha256": "88fc945a0e13c03e8cda07673885d2e0e36bd343b77ed3594689baeb8644c364",
+      "image_sha256": "4c834464964046be07e5a966115532634816782fa8b58a013182532354732bc9",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

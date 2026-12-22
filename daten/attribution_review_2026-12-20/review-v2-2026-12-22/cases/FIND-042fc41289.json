@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-042fc41289",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tino Chrupalla",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-042fc41289",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "56594",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03463-042fc41289",
+    "source_medium": "X/Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03463.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-042fc41289",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03463.md",
+    "handakte": "56594",
+    "recovered_actor_label": "Tino Chrupalla",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "08.02.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "29d403f676fa1451646a05e50250ae0d6501b4f8901419e98d5df3bb33215d64",
+    "proof_block_sha256": "fdb0dad2057edb09d9daef056939a399d7f5e8ba4c058395a4150138a2b8a1b9",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03463.md",
+  "proof_excerpt": "Handakte 56594 In der Sache gegen Tino Chrupalla wird in diesem Zusammenhang der Verdacht erhoben, am/im 08.02.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung. Beweisstück „Nach alter FDJ-Schule zerstört die Bundeskanzlerin das Fundament unserer Demokratie: die freie Meinungsäußerung.“ Quelle: X/Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/56594.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #56594 | Tino Chrupalla",
+    "description": "Tino Chrupalla sagte: „Nach alter FDJ-Schule zerstört die Bundeskanzlerin das Fundament unserer Demokratie: die freie M...“",
+    "url": "https://afd-verbot.de/beweise/56594",
+    "og:title": "AfD-Akten: Beweis #56594 | Tino Chrupalla",
+    "og:description": "Tino Chrupalla sagte: „Nach alter FDJ-Schule zerstört die Bundeskanzlerin das Fundament unserer Demokratie: die freie M...“"
+  },
+  "handakte_sha256": "68d83117b9fc56fd3e1870b898e7f3d916b0c04e1fbe379b73daf862068cb11a",
+  "profiles": [
+    {
+      "slug": "tino-chrupalla",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen.",
+        "url": "https://afd-verbot.de/personen/tino-chrupalla",
+        "og:title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen."
+      },
+      "fields": {
+        "Name": "Tino Chrupalla",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "00a43f080a2fbc0d8e2b212b8155277218e731e1e5580e62d5d97dc0b4b1f215",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

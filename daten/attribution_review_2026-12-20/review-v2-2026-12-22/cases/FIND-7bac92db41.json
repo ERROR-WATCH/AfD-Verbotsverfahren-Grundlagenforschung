@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-7bac92db41",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Dubravko Mandic",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-7bac92db41",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "50738",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "[…] ein Quotenn**** wie Obama […]",
+    "originaltext_auszug": "[…] ein Quotenn**** wie Obama […]",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02927-7bac92db41",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02927.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-7bac92db41",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02927.md",
+    "handakte": "50738",
+    "recovered_actor_label": "Dubravko Mandic",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "März 2014",
+    "date_precision": "month_or_period_unverified",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "78f1fd3a2a133e7639b13fb4cd58b2cbfab5fd7bc967adf0afcc8f56e8de5618",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02927.md",
+  "proof_excerpt": "Handakte 50738 In der Sache gegen Dubravko Mandic wird in diesem Zusammenhang der Verdacht erhoben, am/im März 2014 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „[…] ein Quotenn**** wie Obama […]” Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/50738.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #50738 | Dubravko Mandic",
+    "description": "Dubravko Mandic sagte: „[…] ein Quotenn**** wie Obama […]”",
+    "url": "https://afd-verbot.de/beweise/50738",
+    "og:title": "AfD-Akten: Beweis #50738 | Dubravko Mandic",
+    "og:description": "Dubravko Mandic sagte: „[…] ein Quotenn**** wie Obama […]”"
+  },
+  "handakte_sha256": "0cc95ce02e8d0ef22fb580abcc1f98afb1a9f1eb7695f9df82c5ead67ba2a562",
+  "profiles": [
+    {
+      "slug": "dubravko-mandic",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen.",
+        "url": "https://afd-verbot.de/personen/dubravko-mandic",
+        "og:title": "AfD-Verbot: Beweise gegen Dubravko Mandic",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Dubravko Mandic belegen."
+      },
+      "fields": {
+        "Name": "Dubravko Mandic",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "9ef828cb5b2f81c9f3da057a2cd476277eea7884b11b5fd3efadc0022647b8a8",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ec36515be6",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Björn Höcke",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ec36515be6",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "93955",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01660-ec36515be6",
+    "source_medium": "Rede beim Bürgerdialog, Videomitschnitt auf Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01660.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ec36515be6",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01660.md",
+    "handakte": "93955",
+    "recovered_actor_label": "Björn Höcke",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "25.01.2020",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "109b5d1e05331c95598a9d0a24029a6ab757daef3f888cf3841f18a1b6a7fe86",
+    "proof_block_sha256": "761ec7c6b72034e64cdd798574d004f27ed089103ce8a1871eee9abf421190cb",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01660.md",
+  "proof_excerpt": "Handakte 93955 In der Sache gegen Björn Höcke wird in diesem Zusammenhang der Verdacht erhoben, am/im 25.01.2020 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen. Beweisstück „Und, hier schwingt ein wenig Preußen mit, nicht ganz ungewollt, Leistungen der Gemeinschaft nur im wirklichen Bedarfsfall in Anspruch zu nehmen. [...] Mit einer fragmentierten, multikulturellen Gesellschaft unter globalkapitalistischen Wirtschaftsverhältnissen ist das nicht zu schaffen. Liebe Freunde, die ursprüngliche Idee des Sozialstaates als konkreter nationaler Solidargemeinschaft ist im Zuge der totalen Vergesellschaftung und der Multikulturalisierung zu einem ruppigen Verteilungskampf der Einzelinteressen um die sozialen Ressourcen verkommen. Der Sozialstaat fungiert in diesem Spiel nur noch als Melkkuh und als Reparaturbetrieb für die Kollateralschäden eines entfesselten Raubtierkapitalismus. Das bedeutet, wenn wir den Sozialstaat retten wollen, müssen wir uns wieder zur Nation und zur Gemeinschaft entwickeln und eine wirkliche Volkswirtschaft aufbauen.“ Quelle: Rede beim Bürgerdialog, Videomitschnitt auf Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/93955.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #93955 | Björn Höcke",
+    "description": "Björn Höcke sagte: „Und, hier schwingt ein wenig Preußen mit, nicht ganz ungewollt, Leistungen der Gemeinschaft nur ...“",
+    "url": "https://afd-verbot.de/beweise/93955",
+    "og:title": "AfD-Akten: Beweis #93955 | Björn Höcke",
+    "og:description": "Björn Höcke sagte: „Und, hier schwingt ein wenig Preußen mit, nicht ganz ungewollt, Leistungen der Gemeinschaft nur ...“"
+  },
+  "handakte_sha256": "86e48a47d3c86d68f93f03fbcbc559f026ff9160c80915aecc5b3f9195387fbd",
+  "profiles": [
+    {
+      "slug": "bjoern-hoecke",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen.",
+        "url": "https://afd-verbot.de/personen/bjoern-hoecke",
+        "og:title": "AfD-Verbot: Beweise gegen Björn Höcke",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Björn Höcke belegen."
+      },
+      "fields": {
+        "Name": "Björn Höcke",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "542ca9599ce11556506ad0a9ad89e49c61719ea6cca57b27bb38f3f4d6ccf940",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

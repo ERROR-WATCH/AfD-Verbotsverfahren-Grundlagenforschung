@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-67f81d3d55",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Menschenwürde",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Menschenwürde",
+    "exact_fundstelle": "Quelle / S. 424",
+    "finding_id": "FIND-67f81d3d55",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "16418",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00162-67f81d3d55",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 424",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00162.md",
+    "thema": "Menschenwürde",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-67f81d3d55",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00162.md",
+    "handakte": "16418",
+    "recovered_actor_label": "Baden-Württemberg Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "20.01.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "0517339dfa1fc7aef7b8dd123f07d9bc1a49f35e31d75cd5eb0d2894f902d6f9",
+    "proof_block_sha256": "f03b59204a56805f267985a5b4107563098c2a5e8e660ffd9544cdd32262e3bf",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00162.md",
+  "proof_excerpt": "Handakte 16418 In der Sache gegen Baden-Württemberg Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im 20.01.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Zuwanderung beenden. Remigration beginnen.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 424",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/16418.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #16418 | Baden-Württemberg Landesvorstand",
+    "description": "Baden-Württemberg Landesvorstand sagte: „Zuwanderung beenden. Remigration beginnen.“",
+    "url": "https://afd-verbot.de/beweise/16418",
+    "og:title": "AfD-Akten: Beweis #16418 | Baden-Württemberg Landesvorstand",
+    "og:description": "Baden-Württemberg Landesvorstand sagte: „Zuwanderung beenden. Remigration beginnen.“"
+  },
+  "handakte_sha256": "d6cc2702a614c874770601ef609b7bdf4fb0e5e97f3e56c077b2486f883eaf2a",
+  "profiles": [
+    {
+      "slug": "baden-wuerttemberg-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/baden-wuerttemberg-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Baden-Württemberg Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Baden-Württemberg Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Baden-Württemberg Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1764794a4f167d99680ea27c565a9eb6c4cb63f013fdddcdea458759726f23f3",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 424,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_401_to_500.pdf",
+      "source_pdf_page": 33,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_401_to_500.pdf: printed = pdf + 391",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0424.txt",
+      "image_path": null,
+      "text_sha256": "22306af1037a2c3a8f9895fb51e9ab3315d99e413c7f1c164449cbbf89b671c0",
+      "image_sha256": "783c1731d0730f193e2a35d0c09fe8503c0fb3054d6af80ace3f3b87278fa9eb",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-4ba8019805",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-4ba8019805",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "52621",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02271-4ba8019805",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02271.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-4ba8019805",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02271.md",
+    "handakte": "52621",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "73c41b79e7b01c90c326bcb5d9a72fa514b5c5ade59094147d8fa95cb077f90a",
+    "proof_block_sha256": "12e12b7fc6abc890e00101d85c73e75a2beaa031fdd49b37e68ccbfed1a26abc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02271.md",
+  "proof_excerpt": "Handakte 52621 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Verachtung von Andersdenkenden. Beweisstück „Die Linke, die so tut, als hätte sie Menschenrechte, Demokratie und Freizügigkeit erfunden: In Wahrheit waren sie die letzte Partei in Deutschland, die auf Flüchtende mit Maschinenpistolen hat schießen lassen wie auf Karnickel. Sie sollten sich schämen und ausziehen aus diesem Bundestag. Sie haben hier nichts verloren. Das war ein großer historischer Fehler in der DDR, Ihren Misthaufen nicht zu verbieten; das sage ich Ihnen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/52621.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #52621 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „Die Linke, die so tut, als hätte sie Menschenrechte, Demokratie und Freizügigkeit erfunden: In ...“",
+    "url": "https://afd-verbot.de/beweise/52621",
+    "og:title": "AfD-Akten: Beweis #52621 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „Die Linke, die so tut, als hätte sie Menschenrechte, Demokratie und Freizügigkeit erfunden: In ...“"
+  },
+  "handakte_sha256": "5b374447f6439711b40a006944dcdfe3bb9aed32bebaa6797814174e788c94ba",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

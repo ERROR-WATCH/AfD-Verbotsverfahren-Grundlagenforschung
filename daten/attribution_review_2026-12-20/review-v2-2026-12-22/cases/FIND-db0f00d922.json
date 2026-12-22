@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-db0f00d922",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Petr Bystron",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-db0f00d922",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "24097",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03403-db0f00d922",
+    "source_medium": "Artikel in: PI-News",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03403.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-db0f00d922",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03403.md",
+    "handakte": "24097",
+    "recovered_actor_label": "Petr Bystron",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10.04.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "4deef42a60e59fee93917dfe6e08ba70c1d0a0b74b4db8e11a0841a89fd68fb4",
+    "proof_block_sha256": "02a3acd4c9d034377c480c12b88f54e2e006e29064b7dd979516b7fc00814bcd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03403.md",
+  "proof_excerpt": "Handakte 24097 In der Sache gegen Petr Bystron wird in diesem Zusammenhang der Verdacht erhoben, am/im 10.04.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Getrennt [von der IBD] marschieren, gemeinsam zuschlagen.“ Quelle: Artikel in: PI-News",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/24097.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #24097 | Petr Bystron",
+    "description": "Petr Bystron sagte: „Getrennt [von der IBD] marschieren, gemeinsam zuschlagen.“",
+    "url": "https://afd-verbot.de/beweise/24097",
+    "og:title": "AfD-Akten: Beweis #24097 | Petr Bystron",
+    "og:description": "Petr Bystron sagte: „Getrennt [von der IBD] marschieren, gemeinsam zuschlagen.“"
+  },
+  "handakte_sha256": "e8036ef228c9cab3fad2c029dddc071870eacb243fb64d73ea07dae04584b951",
+  "profiles": [
+    {
+      "slug": "petr-bystron",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen.",
+        "url": "https://afd-verbot.de/personen/petr-bystron",
+        "og:title": "AfD-Verbot: Beweise gegen Petr Bystron",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Petr Bystron belegen."
+      },
+      "fields": {
+        "Name": "Petr Bystron",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bc692807997c5a5baf0181e13078269a36bbe68d4356d3af88406b0543bff13d",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

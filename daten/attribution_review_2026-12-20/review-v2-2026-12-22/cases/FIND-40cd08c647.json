@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-40cd08c647",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thorsten Weiß",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 373",
+    "finding_id": "FIND-40cd08c647",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "10534",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01130-40cd08c647",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 373",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01130.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-40cd08c647",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01130.md",
+    "handakte": "10534",
+    "recovered_actor_label": "Thorsten Weiß",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "31.07.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "effc06b3cf65f39a1436109b49cf09447319a594932c0757c08679c50d8afbe1",
+    "proof_block_sha256": "a5123c4b7f94e0d1839882d63c2583d1a7edb18ee466faa00217e9e0780f1af7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01130.md",
+  "proof_excerpt": "Handakte 10534 In der Sache gegen Thorsten Weiß wird in diesem Zusammenhang der Verdacht erhoben, am/im 31.07.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Ich bin mit meinen Kindern gerade auf einer bekannten Erlebnisanlage in Brandenburg. Keine Talahons und keine Kulturfremden mit Drang zur Landnahme weit und breit. Es ist trotz der vielen Kinder ruhig, friedlich und zivilisiert. Das müssen wir uns zurückholen. Überall.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 373",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/10534.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #10534 | Thorsten Weiß",
+    "description": "Thorsten Weiß sagte: „Ich bin mit meinen Kindern gerade auf einer bekannten Erlebnisanlage in Brandenburg. Keine Talaho...“",
+    "url": "https://afd-verbot.de/beweise/10534",
+    "og:title": "AfD-Akten: Beweis #10534 | Thorsten Weiß",
+    "og:description": "Thorsten Weiß sagte: „Ich bin mit meinen Kindern gerade auf einer bekannten Erlebnisanlage in Brandenburg. Keine Talaho...“"
+  },
+  "handakte_sha256": "82f9b9b9aa4d5ae4ba18d46805928b4b0611681528972fe6e07778aa447d7cda",
+  "profiles": [
+    {
+      "slug": "thorsten-weiss",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen.",
+        "url": "https://afd-verbot.de/personen/thorsten-weiss",
+        "og:title": "AfD-Verbot: Beweise gegen Thorsten Weiß",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thorsten Weiß belegen."
+      },
+      "fields": {
+        "Name": "Thorsten Weiß",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "88a2b92fbfede4138727e26aa66c8e03294939f14dbf608e1b52a0dbfd2785b9",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 373,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 82,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0373.txt",
+      "image_path": null,
+      "text_sha256": "314ad881f294c1b69405e455eec54b97817ce373b88d3e00d912a9c037c8c3dc",
+      "image_sha256": "8c73dd6ad8ca91520c5a4d5ea083048bb1a685be706a9c02a652596302369422",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

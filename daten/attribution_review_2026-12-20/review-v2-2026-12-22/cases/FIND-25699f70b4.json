@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-25699f70b4",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-25699f70b4",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "81564",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Dieser von den Kartellparteien regierte Staat, ist in dieser Form nicht mehr zukunftsfähig!",
+    "originaltext_auszug": "Dieser von den Kartellparteien regierte Staat, ist in dieser Form nicht mehr zukunftsfähig!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02570-25699f70b4",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02570.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-25699f70b4",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02570.md",
+    "handakte": "81564",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/5/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b8181ec980160f5afc776d66cc2a2d9448fccb7ad33c176d721dd40bbdd9aa57",
+    "proof_block_sha256": "092af3b104f613a3f203b8ff4e2581b4a135f0e4cc1383077bb70c35595a2db1",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02570.md",
+  "proof_excerpt": "Handakte 81564 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/5/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien. Beweisstück „Dieser von den Kartellparteien regierte Staat, ist in dieser Form nicht mehr zukunftsfähig!\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/81564.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #81564 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Dieser von den Kartellparteien regierte Staat, ist in dieser Form nicht mehr zukunftsfähig!\"",
+    "url": "https://afd-verbot.de/beweise/81564",
+    "og:title": "AfD-Akten: Beweis #81564 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Dieser von den Kartellparteien regierte Staat, ist in dieser Form nicht mehr zukunftsfähig!\""
+  },
+  "handakte_sha256": "40d2cfad7e363aa5dcb29cd82813a0d5c0817d155e3e65b8fc5f602eb15d9228",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-84b60855b8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Fabian Küble",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Demokratieprinzip",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Demokratieprinzip",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-84b60855b8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "32881",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Die Solidarität im Volke mit der @AfD und gegen die gesichert volksfeindlichen, antidemokratischen Kartellparteien ist schon seit längerem deutlich spürbar.",
+    "originaltext_auszug": "Die Solidarität im Volke mit der @AfD und gegen die gesichert volksfeindlichen, antidemokratischen Kartellparteien ist schon seit längerem deutlich spürbar.",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02571-84b60855b8",
+    "source_medium": "X",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02571.md",
+    "thema": "Demokratieprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-84b60855b8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02571.md",
+    "handakte": "32881",
+    "recovered_actor_label": "Fabian Küble",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/4/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "21419c765b44dabd18091f0d57549aafb4232cdf36cce5099055656d5f3eb6a9",
+    "proof_block_sha256": "73d09a55eaaca9341dcd6f6d883a7aa11ad3fd00bb9c7bae38b375fe15606056",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02571.md",
+  "proof_excerpt": "Handakte 32881 In der Sache gegen Fabian Küble wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/4/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Diffamierung demokratischer Parteien, Leugnung der Legitimität der Verfassung oder des politischen Systems, Verachtung von Andersdenkenden. Beweisstück „Die Solidarität im Volke mit der @AfD und gegen die gesichert volksfeindlichen, antidemokratischen Kartellparteien ist schon seit längerem deutlich spürbar.\" Quelle: X",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/32881.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #32881 | Fabian Küble",
+    "description": "Fabian Küble sagte: „Die Solidarität im Volke mit der @AfD und gegen die gesichert volksfeindlichen, antidemokratisch...“",
+    "url": "https://afd-verbot.de/beweise/32881",
+    "og:title": "AfD-Akten: Beweis #32881 | Fabian Küble",
+    "og:description": "Fabian Küble sagte: „Die Solidarität im Volke mit der @AfD und gegen die gesichert volksfeindlichen, antidemokratisch...“"
+  },
+  "handakte_sha256": "3371df2889fc0b5d2c31d290721ecf1876707651c16a98de5e05ea23d2babbce",
+  "profiles": [
+    {
+      "slug": "fabian-kueble",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen.",
+        "url": "https://afd-verbot.de/personen/fabian-kueble",
+        "og:title": "AfD-Verbot: Beweise gegen Fabian Küble",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Fabian Küble belegen."
+      },
+      "fields": {
+        "Name": "Fabian Küble",
+        "In welcher Institution sitzt er / sie?": "Im Kreistag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "bdc555576fc4a9f2ff5649f8a7e0ce1a0bd9afce2bcdfff7f41bb6238cd2d000",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

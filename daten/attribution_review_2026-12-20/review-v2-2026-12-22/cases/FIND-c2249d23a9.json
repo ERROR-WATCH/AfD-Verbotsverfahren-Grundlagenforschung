@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-c2249d23a9",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Bernd Schattner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 294",
+    "finding_id": "FIND-c2249d23a9",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "85095",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02615-c2249d23a9",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 294",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02615.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-c2249d23a9",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02615.md",
+    "handakte": "85095",
+    "recovered_actor_label": "Bernd Schattner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "19.10.2022",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "9674776c392b437ca37fcc88ad2455b8d230b49d781d015a80f62cd40f7faaa3",
+    "proof_block_sha256": "580ca0157d7161cbde9944cc44b7945dfc525c962535d1df66b8117d7862593a",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02615.md",
+  "proof_excerpt": "Handakte 85095 In der Sache gegen Bernd Schattner wird in diesem Zusammenhang der Verdacht erhoben, am/im 19.10.2022 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Es ist gefährlich geworden in Deutschland. Messerangriffe gehören quasi zur Tagesordnung. Kandel. Würzburg. Ludwigshafen. Zwei Menschen mussten gestern ihr Leben geben, weil unsere Regierung stur an der Politik der offenen Grenzen festhält. Wer seine Grenzen nicht kontrolliert, riskiert den Import tickender Zeitbomben! [...] Es wirkt, als habe sich Deutschland an Messermorde gewöhnt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 294",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/85095.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #85095 | Bernd Schattner",
+    "description": "Bernd Schattner sagte: „Es ist gefährlich geworden in Deutschland. Messerangriffe gehören quasi zur Tagesordnung. Kande...“",
+    "url": "https://afd-verbot.de/beweise/85095",
+    "og:title": "AfD-Akten: Beweis #85095 | Bernd Schattner",
+    "og:description": "Bernd Schattner sagte: „Es ist gefährlich geworden in Deutschland. Messerangriffe gehören quasi zur Tagesordnung. Kande...“"
+  },
+  "handakte_sha256": "271c23e5dd4bc6ef74cb9c664b3a2f5195b435754fb371f7671f14f664cfe4ce",
+  "profiles": [
+    {
+      "slug": "bernd-schattner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Bernd Schattner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Schattner belegen.",
+        "url": "https://afd-verbot.de/personen/bernd-schattner",
+        "og:title": "AfD-Verbot: Beweise gegen Bernd Schattner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Bernd Schattner belegen."
+      },
+      "fields": {
+        "Name": "Bernd Schattner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "1bc7051e9e56a05ecc540030f127a64400c8c11f14015a4e79dd67c59e508845",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 294,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_301_to_400.pdf",
+      "source_pdf_page": 3,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_301_to_400.pdf: printed = pdf + 291",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0294.txt",
+      "image_path": null,
+      "text_sha256": "885d3124fb41dec5bab38fc41424a47cb67fde2e69440e91b7e9de8d8122534d",
+      "image_sha256": "e023f60b1405bd5570ed2ea2be0203d9125ee36ec9dc5970efff0b0cb88bd161",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

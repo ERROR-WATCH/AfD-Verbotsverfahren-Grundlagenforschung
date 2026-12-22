@@ -1,0 +1,111 @@
+{
+  "finding_id": "FIND-1c18140017",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alexander Gauland",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1c18140017",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "29464",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01778-1c18140017",
+    "source_medium": "Artikel in: Spiegel",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01778.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1c18140017",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01778.md",
+    "handakte": "29464",
+    "recovered_actor_label": "Alexander Gauland",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "27.06.2016",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3f8d852a3ff209818301c0ed5f4d0ab7709303ffdf206fb3bab6e8028ac4ad7c",
+    "proof_block_sha256": "110280d7069a6fd4f12dde37807b819a606f7afdda26be4d41e423d8f743c46a",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01778.md",
+  "proof_excerpt": "Handakte 29464 In der Sache gegen Alexander Gauland wird in diesem Zusammenhang der Verdacht erhoben, am/im 27.06.2016 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Versuch der Ausbürgerung von Menschen, Verstoß gegen Grund- und Menschenrechte. Beweisstück „Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es für richtig, wenn mein Freund Björn Höcke sagt: Indem ich die deutsche Grenze überschreite und einen deutschen Pass habe, bin ich noch kein Deutscher.“ Quelle: Artikel in: Spiegel",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/29464.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #29464 | Alexander Gauland",
+    "description": "Alexander Gauland sagte: „Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es fü...“",
+    "url": "https://afd-verbot.de/beweise/29464",
+    "og:title": "AfD-Akten: Beweis #29464 | Alexander Gauland",
+    "og:description": "Alexander Gauland sagte: „Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es fü...“"
+  },
+  "handakte_sha256": "772e55c98cf91945455d820799f7103ac1da37dd4ca6f5109f673e981e2b1f53",
+  "profiles": [
+    {
+      "slug": "alexander-gauland",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen.",
+        "url": "https://afd-verbot.de/personen/alexander-gauland",
+        "og:title": "AfD-Verbot: Beweise gegen Alexander Gauland",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alexander Gauland belegen."
+      },
+      "fields": {
+        "Name": "Alexander Gauland",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "ec88cdfb56e3661588db7e3f7e8d2f4e1d8b5cc517c49fccb51d2b1ee55d6365",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "official_vg_koeln_full_text",
+      "court": "Verwaltungsgericht Köln",
+      "case_number": "13 K 326/21",
+      "decision_date": "2022-03-08",
+      "url": "https://nrwe.justiz.nrw.de/ovgs/vg_koeln/j2022/13_K_326_21_Urteil_20220308.html",
+      "html_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.html",
+      "text_path": "sources/web/vg-koeln-13-k-326-21-20220308/vg-koeln-13-k-326-21-20220308.txt",
+      "html_sha256": "f24dac5e1d31c53d8847f553cb97e7ea92894e8ae90c6953ed58b3dcf5fa4f2a",
+      "text_sha256": "030ddbc7822427da3e897e28bc28e6101b99d131bd2df19f606254ab3842c4e8",
+      "retrieved_at": "2026-12-22T22:00:03Z",
+      "quote_match_score": 100.0,
+      "matched_text": "Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es für richtig, wenn mein Freund Björn Höcke sagt: Indem ich die deutsche Grenze überschreite und einen deutschen Pass habe, bin ich noch kein Deutscher“. (G",
+      "context": "ass-deutsch - hat der Innenminister Mitleid.“ (Gutachten III, S. 196)\n\n\n852\nDie Unterscheidung zwischen Deutschen und bloßen „Passdeutschen“, die auch bei der JA und dem Flügel anzutreffen ist, offenbart ein ethnisches Volksverständnis. Ein „richtiger“ Deutscher ist demnach derjenige, der einem Volk im ethnischen Sinne angehört und nicht derjenige, der zugewandert ist.\n\n\n853\nEin Resettlement-Programm der UN kommentierte die Klägerin damit, der UN-Migrationspakt öffne „dem Austausch der schon länger hier Lebenden langfristig Tür und Tor“ (Gutachten III, S. 272) und rekurrierte damit offenbar auf den Terminus des „Großen Austauschs“.\n\n\n854\nIm Programm des Thüringer Landesverbandes zur Landtagswahl 2019 wurde das Volk als eine „über Generationen gewachsene Vertrauensgesellschaft“ beschrieben. Die Landesregierung betreibe eine „Veränderung des Staatsvolks“. (Gutachten III, S. 195, 303 f.). Damit wird wiederum an den Begriff des „Großen Austauschs“ angeknüpft.\n\n\n855\nDie Landtagsfraktion Sachsen-Anhalt benutzte auch den Begriff des „Passdeutschen“ (Gutachten III, S. 216, 354).\n\n\n856\nDie Co-Vorsitzende der Bundestagsfraktion Weidel verwendete diesen Begriff ebenfalls im Zusammenhang mit Berichten über eine Gruppenvergewaltigung:\n\n\n857\n„Bei den mutmaßlichen Tätern soll es sich um vier Männer aus Hessen handeln die in den Medien als ,Deutsche' kolportiert werden. Richtigerweise handelt es sich bei den Vergewaltigern jedoch um Passdeutsche bzw. Deutsch-Türken“. (Gutachten III, S. 323)\n\n\n858\nAuch Gauland brachte mehrfach sein ethnisches Volksverständnis zum Ausdruck:\n\n\n859\n„Der Profifußball folgt eben anderen Regeln, und eine deutsche oder eine englische Nationalmannschaft sind eben schon lange nicht mehr deutsch oder englisch im klassischen Sinne“. (Gutachten III, S. 207)\n\n\n860\n„Entscheidend ist natürlich auch die Frage: Wie anpassungsbereit ist der Mensch? Ich halte es für richtig, wenn mein Freund Björn Höcke sagt: Indem ich die deutsche Grenze überschreite und einen deutschen Pass habe, bin ich noch kein Deutscher“. (Gutachten III, S. 934)\n\n\n861\nEr differenziert also ebenfalls zwischen „richtigen“ Deutschen und „Passdeutschen“ und sieht letzter demnach als nicht ebenbürtig an.\n\n\n862\n„Ludwig der 14., der Sonnenkönig, hätte sich nicht getraut, was sie sich traut, dass sie ein Volk völlig umkrempelt und viele fremde Menschen uns aufpfropft und uns zwingt, die als eigenes anzuerkennen. Das geht nicht und das geht auch nicht ohne Bundestag und ohne dass Sie gefragt werden, und keiner von uns ist gefragt worden. [...] Das ist leider auch die Politik vieler gesellschaftlicher Kräfte und der Kirchen und es ist ihre Aufgabe, in den Kirchen dagegen zu wirken, dass dieses Land von der Erde verschwindet und sozusagen nur noch irgendeine uns fremde Bevölkerung hier lebt. Wir sind die Deutschen und wir wollen das bleiben“. (Gutachten III, S. 934)\n\n\n863\nVöllig offensichtlich wird seine Haltung in einer Äußerung in seiner Kyffhäuserrede 2016:\n\n\n864\n„Identität, Nationales, Kultur kann man nicht verändern. Sie ist uns angeboren und sie ist etwas, was wir alle zum Leben brauchen“ (Gutachten III, S. 933)\n\n\n865\nDa Kultur laut Gauland angeboren ist, wird deutlich, dass auch das kulturelle Element des Volksverständnisses letztlich abstammungsmäßig begründet wird.\n\n\n866\nGauland bediente sich auch der Formel des „Austauschs“ und des „Umvolkungs“-Vorwurfs (Gutachten III, S. 933 f.).\n\n\n867\nDer Bundestagsabgeordnete Hessenkemper verwendete ebenfalls den „Umvolkungs“-Vorwurf (Gutachten III, S. 712 f.). Der Europaabgeordnete Krah sprach sich für eine möglichst ethnische Homogenität des Volkes aus (Gutachten III, S. 199).\n\n\n868\nEs finden sich auch Tiermetaphern, die zum Ausdruck bringen sollen, dass Migranten mit der Einbürgerung gleichwohl keine Deutschen werden:\n\n\n869\n„Wie wird eine Taube zum Pferd? Ach ja stimm",
+      "dossier_pinpoint": "Artikel in: Spiegel"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

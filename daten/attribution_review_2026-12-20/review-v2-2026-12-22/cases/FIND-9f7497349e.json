@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-9f7497349e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Stephan Brandner",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 260",
+    "finding_id": "FIND-9f7497349e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59940",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01118-9f7497349e",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 260",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01118.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9f7497349e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01118.md",
+    "handakte": "59940",
+    "recovered_actor_label": "Stephan Brandner",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "26.07.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "de855f2a480e5980faf37825835a7d94ae18e8d55286f55a87abe40c866d2c55",
+    "proof_block_sha256": "2bb6569a4e109766bc4faeac7ee9c41e42b464a8639775093051c48d27a087fa",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01118.md",
+  "proof_excerpt": "Handakte 59940 In der Sache gegen Stephan Brandner wird in diesem Zusammenhang der Verdacht erhoben, am/im 26.07.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „#Gewaltexplosion durch #Nordafrikaner? Da helfen #Grenzkontrollen! #deshalbAfD“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 260",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59940.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59940 | Stephan Brandner",
+    "description": "Stephan Brandner sagte: „#Gewaltexplosion durch #Nordafrikaner? Da helfen #Grenzkontrollen! #deshalbAfD“",
+    "url": "https://afd-verbot.de/beweise/59940",
+    "og:title": "AfD-Akten: Beweis #59940 | Stephan Brandner",
+    "og:description": "Stephan Brandner sagte: „#Gewaltexplosion durch #Nordafrikaner? Da helfen #Grenzkontrollen! #deshalbAfD“"
+  },
+  "handakte_sha256": "96c88a4a467d1ea8e23d5e3d396ef2b59c88b9441fe4e46437a032ef14eb8b74",
+  "profiles": [
+    {
+      "slug": "stephan-brandner",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen.",
+        "url": "https://afd-verbot.de/personen/stephan-brandner",
+        "og:title": "AfD-Verbot: Beweise gegen Stephan Brandner",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Stephan Brandner belegen."
+      },
+      "fields": {
+        "Name": "Stephan Brandner",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals im Bundesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "881802c5e1e6b1e599b9913592a66ea0b02825356397cfde9955b259c45a4013",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 260,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil A_pages_201_to_300.pdf",
+      "source_pdf_page": 69,
+      "mapping_rule": "Geheimgutachten_Teil A_pages_201_to_300.pdf: printed = pdf + 191",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0260.txt",
+      "image_path": null,
+      "text_sha256": "467e76a3f69dac2de464f31047301b70ebbaf70b2c122eb4736d8e14bc73d94c",
+      "image_sha256": "600294469c95f4adad95ed41672573cdd108e9543d9ed36a14292edf8279ba98",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

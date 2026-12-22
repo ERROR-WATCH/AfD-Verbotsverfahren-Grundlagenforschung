@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-143b351186",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Gereon Bollmann",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-143b351186",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "43172",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02605-143b351186",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02605.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-143b351186",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02605.md",
+    "handakte": "43172",
+    "recovered_actor_label": "Gereon Bollmann",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/20/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "9a636777cf2b7d34beb255fc644a6eb7d86f9bab602086debfba53ee74a1b419",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02605.md",
+  "proof_excerpt": "Handakte 43172 In der Sache gegen Gereon Bollmann wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/20/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Versuch der Ausbürgerung von Menschen. Beweisstück „Mehr als das Zünglein an der Waage: 12 Prozent der Wahlberechtigten haben Migrationshintergrund [...] Die Zahl der Wahlberechtigten mit Migrationshintergrund ist in Deutschland in den letzten Jahren kontinuierlich gestiegen. Das ist nicht zuletzt eine Folge der von den Altparteien geradezu aggressiv betriebenen Einbürgerungspolitik. Ein offenes Geheimnis ist dabei, daß durch ein 'neues', nämlich eingebürgertes, Wahlvolk links-grüne Mehrheiten zementiert werden sollen. Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/43172.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #43172 | Gereon Bollmann",
+    "description": "Gereon Bollmann sagte: „Mehr als das Zünglein an der Waage: 12 Prozent der Wahlberechtigten haben Migrationshintergrund ...“",
+    "url": "https://afd-verbot.de/beweise/43172",
+    "og:title": "AfD-Akten: Beweis #43172 | Gereon Bollmann",
+    "og:description": "Gereon Bollmann sagte: „Mehr als das Zünglein an der Waage: 12 Prozent der Wahlberechtigten haben Migrationshintergrund ...“"
+  },
+  "handakte_sha256": "6d6c937c1f54952011ec41cbd84358fcb165bc740f57a8a5b7013b229ff86818",
+  "profiles": [
+    {
+      "slug": "gereon-bollmann",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Gereon Bollmann",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gereon Bollmann belegen.",
+        "url": "https://afd-verbot.de/personen/gereon-bollmann",
+        "og:title": "AfD-Verbot: Beweise gegen Gereon Bollmann",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Gereon Bollmann belegen."
+      },
+      "fields": {
+        "Name": "Gereon Bollmann",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "60ea64140a3879e6af6bf6e42000860da19b1206a3f748a3c92dcea27cdaa642",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

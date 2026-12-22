@@ -7,15 +7,15 @@
   "quote_hashes": 2544,
   "proof_block_hashes": 2669,
   "overlay_status_counts": {
-    "unresolved_pending_event_specific_chain": 2685,
-    "verified_direct": 6,
-    "unresolved_identity_conflict": 2,
-    "unresolved_source_conflict": 2
+    "reviewed_direkt": 250,
+    "reviewed_unklar": 2478,
+    "unresolved_source_conflict": 2,
+    "verified_direct": 6
   },
-  "productive_unresolved_afd_zurechnung": 2709,
+  "productive_unresolved_afd_zurechnung": 0,
   "productive_verified_direct": 6,
   "productive_unresolved_source_conflict": 2,
-  "productive_unklar": 84,
+  "productive_unklar": 2562,
   "four_recovered_handakten": [
     "FIND-c78e26daeb",
     "FIND-70b5a187e2",
@@ -55,10 +55,14 @@
       "FIND-040d6fc32b",
       "FIND-d80b336a64"
     ],
-    "note": "Feste Baseline 546f7ca mit SHA-256-Prüfung. Dokumentierte Migrations-/Review-Felder werden nur nach Abgleich mit ihren Originalnachweisen zurückgesetzt; Manipulations-Negativtests stehen in tests/attribution-review.test.mjs."
+    "note": "Feste Baseline 546f7ca mit SHA-256-Prüfung. Dokumentierte Migrations-/Review-Felder werden nur nach Abgleich mit ihren Originalnachweisen zurückgesetzt; Manipulations-Negativtests stehen in tests/attribution-review.test.mjs.",
+    "migrated_v2_rows": 2728,
+    "untouched_byte_identical_rows": 1140,
+    "idempotent_second_run": true,
+    "second_run_changed_rows": 0
   },
-  "note": "Sechs Fälle sind mit Ereignisdatum/Rolle und Gegenkontext als direkt verifiziert; zwei bisherige Direktcodierungen wurden wegen Quellenkonflikten auf unklar zurückgestuft. Alle 403 Kategorieplatzhalter sind quellenbasiert repariert. Alle 3868 Ausgangszeilen sind roundtrip-restaurierbar. Handakte 25162 ist aktuell HTTP 404; der Inhalt ist durch Handakte 86632 und BfV S. 114–115 belegt.",
-  "productive_source_inventory_records": 10863,
+  "note": "Review v2 abgeschlossen: 2.728 zuvor technische offene Fälle sind jetzt 250 direkt und 2.478 fallbezogen unklar mit Grund und Procurement-Ziel; 0 technisches unresolved. Gesamtbestand: 1.281 direkt, 25 indirekt, 2.562 unklar. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar; 1.140 unberührte Zeilen blieben byte-identisch, der zweite Migrationslauf änderte 0 Zeilen. source_master.jsonl blieb unverändert. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.",
+  "productive_source_inventory_records": 10864,
   "new_web_archive_files": [
     "afd_verbot_beweis_18426_melvin_schwede_20261220.html",
     "afd_verbot_beweis_84665_siegbert_droese_20261220.html",
@@ -79,6 +83,72 @@
       "evidence_path": "daten/attribution_review_2026-12-20/evidence/afd-verbot-25162-http-404-20261220.html"
     }
   },
-  "overlay_entries": 2695,
-  "overlay_scope_note": "2693 ursprüngliche Token-Fälle plus FIND-c78e26daeb und FIND-227755f27f, die während der gezielten Nachprüfung als eigene Review-Fälle mit Quellenkonflikt ergänzt wurden."
+  "overlay_entries": 2736,
+  "overlay_scope_note": "2.728 abschließend reviewte v2-Fälle plus acht ältere manuelle Reviews; 41 bisher nicht im Haupt-Overlay enthaltene VG-/CG-/Gerichts-/sonstige Findings wurden aus den versionierten Fallakten ergänzt. Prior-Status bleibt je Eintrag erhalten.",
+  "updated_at": "2026-12-22T23:34:45.043Z",
+  "productive_afd_zurechnung_counts": {
+    "direkt": 1281,
+    "indirekt": 25,
+    "unklar": 2562
+  },
+  "productive_mapping_status_counts": {
+    "None": 1117,
+    "reviewed": 2728,
+    "reviewed_alias": 23
+  },
+  "productive_reviewed_v2": 2728,
+  "productive_direct_code_total": 1281,
+  "productive_manual_verified_direct": 6,
+  "technical_unresolved_by_mapping_status": 0,
+  "review_v2": {
+    "status": "complete_technical_reviewed",
+    "reviewed_at": "2026-12-22T22:00:03Z",
+    "metadata_updated_at": "2026-12-22T23:34:45.043Z",
+    "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json",
+    "evidence_package": "daten/attribution_review_2026-12-20/review-v2-2026-12-22",
+    "rows": 2728,
+    "first_results": 2728,
+    "preceding_results": 114,
+    "verification_results": 296,
+    "verification_counts": {
+      "accept": 250,
+      "reject": 46
+    },
+    "codes": {
+      "unklar": 2478,
+      "direkt": 250
+    },
+    "needs_procurement": 2478,
+    "technical_unresolved_remaining": 0,
+    "bfv_ocr_pages": 533,
+    "preceding_cases": 178,
+    "preceding_evidence": 179,
+    "gff_ocr_pages": 2,
+    "official_vg_koeln_full_text": "sources/web/vg-koeln-13-k-326-21-20220308/",
+    "scope_note": "0 technisches unresolved bedeutet nicht 0 fachlich unklar: 2.478 Fälle sind fallbezogen als unklar reviewt und behalten Grund sowie procurement_target. 250 v2-Fälle sind unabhängig als direkt akzeptiert."
+  },
+  "validation": {
+    "schema_dialect": "https://json-schema.org/draft/2020-12/schema",
+    "files": [
+      {
+        "path": "daten/findings_art21.jsonl",
+        "schema": "schema/findings_art21.schema.json",
+        "lines": 3868,
+        "errors": 0,
+        "unresolved": {},
+        "error_details": []
+      },
+      {
+        "path": "daten/source_inventory.jsonl",
+        "schema": "schema/source_inventory.schema.json",
+        "lines": 10864,
+        "errors": 0,
+        "unresolved": {},
+        "error_details": []
+      }
+    ],
+    "findings_sha256": "9b2633a65d1d6ab5cccc6268c908912ec82eb0c78e0be252a991d6c566ccaba4",
+    "source_master_sha256": "d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c",
+    "source_master_unchanged": true
+  }
 }

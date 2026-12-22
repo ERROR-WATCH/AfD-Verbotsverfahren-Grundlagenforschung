@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-a17978d7e3",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Thomas Ehrhorn",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a17978d7e3",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12354",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen und Schwerwiegender Angriff auf die Pressefreiheit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00749-a17978d7e3",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00749.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00749.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Schwerwiegender Angriff auf die Pressefreiheit",
+      "local_proof_sha256": "ccfbd27d033bd06d6a74de25840b4f5b9750c7089c0f998d93251de3480e0846",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=72",
+      "catalog_page": 72,
+      "catalog_row_sha256": "6a721796f8cfad314428ebd7ae8a77ffb9f3be7822e46732efbcacc2c2ef354b",
+      "catalog_quote_sha256": "ccfbd27d033bd06d6a74de25840b4f5b9750c7089c0f998d93251de3480e0846",
+      "proof_url": "https://afd-verbot.de/beweise/12354",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a17978d7e3",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00749.md",
+    "handakte": "12354",
+    "recovered_actor_label": "Thomas Ehrhorn",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "410d344f12a8036aac0f2fd987670e49f009a23ec3687881efbc4caebfa1fc75",
+    "proof_block_sha256": "9306c16c1b3a0b5ad225c14253ad5a87fc96bad9ed94cbbdd498f263b5948dc6",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00749.md",
+  "proof_excerpt": "Handakte 12354 In der Sache gegen Thomas Ehrhorn wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Demokratiefeindlichkeit, Verstoß gegen die Menschenwürde und das Diskriminierungsverbot, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Versuch der Ausbürgerung von Menschen, Schwerwiegender Angriff auf die Pressefreiheit. Beweisstück „Erlauben Sie mir einen ganz kurzen Rückblick. Erinnern wir uns an die Studentenunruhen der 68er. An den Universitäten war man sich einig: Man wollte den sozialistischen Umbruch. Damals ist dieser Umsturz gescheitert, und einige glaubten, der Spuk sei damit vorbei. Aber weit gefehlt; denn der Kampf ging weiter, und der wird bis zum heutigen Tag von den Grünen und anderen Kommunisten, die aus den tiefroten Truppen dieser Zeit hervorgegangen sind, weitergeführt. [...] Die Kontrolle der Informationskanäle ist die alles dominierende Waffe im Kampf um den gesellschaftlichen Umbau; denn die Medien sind es, die aus schwarz weiß machen können. Sie können aus einem Ermordeten in Chemnitz Hetzjagden auf Ausländer machen. Sie können selbst aus Analphabeten eine Fachkraft, aus Wirtschaftsmigranten Flüchtlinge und aus Terroristen Aktivisten machen. Wer nun aber glaubt, es ginge hier tatsächlich um Einwanderung oder um Humanität oder gar um die Rettung der Umwelt, dem muss ich an dieser Stelle leider sagen, dass er nicht ansatzweise verstanden hatt, welcher Film hier gerade läuft. Denn tatsächlich befindet sich unser Land, ja ganz Europa, in der entscheidenden Phase eines kulturmarxistischen Umbruchs, einer Transformation, die, wenn es denn erreicht ist, allerdings des wenigsten gefallen wird.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12354.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12354 | Thomas Ehrhorn",
+    "description": "Thomas Ehrhorn sagte: „Erlauben Sie mir einen ganz kurzen Rückblick. Erinnern wir uns an die Studentenunruhen der 68er....“",
+    "url": "https://afd-verbot.de/beweise/12354",
+    "og:title": "AfD-Akten: Beweis #12354 | Thomas Ehrhorn",
+    "og:description": "Thomas Ehrhorn sagte: „Erlauben Sie mir einen ganz kurzen Rückblick. Erinnern wir uns an die Studentenunruhen der 68er....“"
+  },
+  "handakte_sha256": "ed51213ceb8510673aad0e17be7983b4eb19594b4bf5d8c4a50eab853b7f171f",
+  "profiles": [
+    {
+      "slug": "thomas-ehrhorn",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen.",
+        "url": "https://afd-verbot.de/personen/thomas-ehrhorn",
+        "og:title": "AfD-Verbot: Beweise gegen Thomas Ehrhorn",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Thomas Ehrhorn belegen."
+      },
+      "fields": {
+        "Name": "Thomas Ehrhorn",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "415d318d8c59d03043be0247022b65733909ee1047a7937be4f8a55c5fa12cf5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

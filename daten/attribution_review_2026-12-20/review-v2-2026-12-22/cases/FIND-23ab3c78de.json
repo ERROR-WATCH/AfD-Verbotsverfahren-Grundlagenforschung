@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-23ab3c78de",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christian Wirth",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-23ab3c78de",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "44547",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02501-23ab3c78de",
+    "source_medium": "Bundestagsrede",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02501.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-23ab3c78de",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02501.md",
+    "handakte": "44547",
+    "recovered_actor_label": "Christian Wirth",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "07.06.2024",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "6b457ab38ee7ba80c1f82b4b8b0c47d9c0ec98ea0b83e275b7383e19297f61cc",
+    "proof_block_sha256": "ac7b70415ff60a7a95a1019645eefcc1b79c97aa6e9e55cd3fac9bafe1b4ed0b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02501.md",
+  "proof_excerpt": "Handakte 44547 In der Sache gegen Christian Wirth wird in diesem Zusammenhang der Verdacht erhoben, am/im 07.06.2024 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Offene Grenzen und das feige Wegducken vor illegaler, insbesondere kulturfremder Einwanderung haben dieses Land verändert.“ Quelle: Bundestagsrede Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/44547.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #44547 | Christian Wirth",
+    "description": "Christian Wirth sagte: „Offene Grenzen und das feige Wegducken vor illegaler, insbesondere kulturfremder Einwanderung hab...“",
+    "url": "https://afd-verbot.de/beweise/44547",
+    "og:title": "AfD-Akten: Beweis #44547 | Christian Wirth",
+    "og:description": "Christian Wirth sagte: „Offene Grenzen und das feige Wegducken vor illegaler, insbesondere kulturfremder Einwanderung hab...“"
+  },
+  "handakte_sha256": "4834b12fa1b3c0325795697343e9bc384c91f32be9ff960223f74b66a8a614b9",
+  "profiles": [
+    {
+      "slug": "christian-wirth",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christian Wirth",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Wirth belegen.",
+        "url": "https://afd-verbot.de/personen/christian-wirth",
+        "og:title": "AfD-Verbot: Beweise gegen Christian Wirth",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christian Wirth belegen."
+      },
+      "fields": {
+        "Name": "Christian Wirth",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Saarland)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "66033e8b94b0e8be87263246cc134a977e71b59e980c45baa30b7acad147ac06",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

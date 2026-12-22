@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-b53aca2576",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Jürgen Braun",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-b53aca2576",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "60363",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03377-b53aca2576",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03377.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03377.md",
+      "local_preamble_categories": "Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "ccea7f1db8c4be941d2287def5a28fd87b33b532ff8802ba78229edda6d33a0d",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=539",
+      "catalog_page": 539,
+      "catalog_row_sha256": "b202076030153c12b98e0cfaa0f93bf5f1e2a0a8206fb48a6d8b3333df6330e3",
+      "catalog_quote_sha256": "ccea7f1db8c4be941d2287def5a28fd87b33b532ff8802ba78229edda6d33a0d",
+      "proof_url": "https://afd-verbot.de/beweise/60363",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-b53aca2576",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03377.md",
+    "handakte": "60363",
+    "recovered_actor_label": "Jürgen Braun",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "4db70cf07b94641a3f8dd5b8c40da375b58352c6c75b2d7b744692b215c7cf3f",
+    "proof_block_sha256": "6ba8c39f49056da7466d89ff7811e2108a79bedcd63f669e180bd396d5bc6bcc",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03377.md",
+  "proof_excerpt": "Handakte 60363 In der Sache gegen Jürgen Braun wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen. Beweisstück „Mannschaft statt Nationalmannschaft, Koranverse statt Nationalhymne, Marketingsprüche statt Fußball, Multikulti statt Integration in die deutsche Leitkultur.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/60363.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #60363 | Jürgen Braun",
+    "description": "Jürgen Braun sagte: „Mannschaft statt Nationalmannschaft, Koranverse statt Nationalhymne, Marketingsprüche statt Fuß...“",
+    "url": "https://afd-verbot.de/beweise/60363",
+    "og:title": "AfD-Akten: Beweis #60363 | Jürgen Braun",
+    "og:description": "Jürgen Braun sagte: „Mannschaft statt Nationalmannschaft, Koranverse statt Nationalhymne, Marketingsprüche statt Fuß...“"
+  },
+  "handakte_sha256": "0e3cd1889664ec80fce34a1ea4b3fc3bab7d4a25b92e3d2ca6a9493747556942",
+  "profiles": [
+    {
+      "slug": "juergen-braun",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen.",
+        "url": "https://afd-verbot.de/personen/juergen-braun",
+        "og:title": "AfD-Verbot: Beweise gegen Jürgen Braun",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Jürgen Braun belegen."
+      },
+      "fields": {
+        "Name": "Jürgen Braun",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Ehemals im Bundestag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "9a54b066aab3196a1332d0081fec5daca0251d3829ff7f9dc2e9efec47026d0e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

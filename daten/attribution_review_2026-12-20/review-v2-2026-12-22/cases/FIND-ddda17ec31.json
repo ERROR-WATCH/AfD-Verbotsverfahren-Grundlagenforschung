@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-ddda17ec31",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Carsten Härle",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-ddda17ec31",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97164",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02873-ddda17ec31",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02873.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-ddda17ec31",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02873.md",
+    "handakte": "97164",
+    "recovered_actor_label": "Carsten Härle",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "03.03.2017",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "d3a2d177d73194ce7e7ba3e08f54a44593928efa279c00e62b7cab94f7af332a",
+    "proof_block_sha256": "1f0e580bea99a67b003867c27e692dfabe12a228b6e76412b7f06f57a2d484c5",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02873.md",
+  "proof_excerpt": "Handakte 97164 In der Sache gegen Carsten Härle wird in diesem Zusammenhang der Verdacht erhoben, am/im 03.03.2017 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Abwertung, Diffamierung, Verleumdung von Menschen, Rechtlosstellung vulnerabler Gruppen, Verstoß gegen Grund- und Menschenrechte, Rechtsextremismus. Beweisstück „Der langfristige Genozid am deutschen Volk ist damit faktisch beschlossen, aber fast niemand bemerkt es. Ein nahezu genialer, weil unsichtbarer Krieg gegen Deutschland und Europa. Die einzig richtige Obergrenze liegt bei MINUS 1-2 Millionen pro Jahr und selbst dann dauert es noch einige Jahre um alle illegalen Migranten und Sozialtouristen aus dem Land zu schaffen. Deutschland und Europa werden als Festung überleben, oder gar nicht.“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97164.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97164 | Carsten Härle",
+    "description": "Carsten Härle sagte: „Der langfristige Genozid am deutschen Volk ist damit faktisch beschlossen, aber fast niemand beme...“",
+    "url": "https://afd-verbot.de/beweise/97164",
+    "og:title": "AfD-Akten: Beweis #97164 | Carsten Härle",
+    "og:description": "Carsten Härle sagte: „Der langfristige Genozid am deutschen Volk ist damit faktisch beschlossen, aber fast niemand beme...“"
+  },
+  "handakte_sha256": "5869d99968d0c714bfba9c0f8c6f16bc9c6fb11c49b622458da90b4f14bd0270",
+  "profiles": [
+    {
+      "slug": "carsten-haerle",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Carsten Härle",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Härle belegen.",
+        "url": "https://afd-verbot.de/personen/carsten-haerle",
+        "og:title": "AfD-Verbot: Beweise gegen Carsten Härle",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Carsten Härle belegen."
+      },
+      "fields": {
+        "Name": "Carsten Härle",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "91892d23426cb279ef7f7da1e5c947b6742c9c7bdce9a3ebb7d63c2dc76b41b5",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

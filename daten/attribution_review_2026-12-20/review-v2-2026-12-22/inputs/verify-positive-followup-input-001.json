@@ -1,0 +1,206 @@
+[
+  {
+    "finding_id": "FIND-a4305c7bd6",
+    "candidate": {
+      "finding_id": "FIND-a4305c7bd6",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-a4305c7bd6.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0421.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0422.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0420.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0421.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0422.jpg"
+      ],
+      "evidence_quote": "Auch Hannes Gnauck (damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundesvorstand und MdB, BB,) äußerte sich auf dem Familienfest in Neuruppin (BB) am 15. September 2024 auf ähnliche Weise, erhöhte jedoch die geforderte Zahl der Obergrenze auf \"minus eine halbe Million im Jahr\":",
+      "missing_elements": [],
+      "rationale": "Bild S. 421 (hash-verifiziert) zeigt die durch OCR-Beschnitt verlorene Zeile voll: Akteur \"Hannes Gnauck\" mit expliziter Rolle \"damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundesvorstand und MdB, BB\" und Datum 15.09.2024 im selben Satz; Zitat S. 421 f. mit Fn 1228 (\"Gnauck, Hannes: Rede auf dem Familienfest in Neuruppin vom 15.09.2024\"), dossierdeckungsgleich (Rohdatum 15.09.2024). Alle fuenf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte cases4 gelesen; primary_evidence per SHA-256 verifiziert (Hashes ok); OCR-Text links beschnitten, entscheidende Stellen an den hash-verifizierten Seitenbildern gelesen. Zeile und Fn 1228 an Bildern 421/422 gelesen; Dossierabgleich. 5-Elemente-Gate inkl. Vorseite als eigener Kontext und Codebook angewendet; Dossier-Metadaten keine Primaerquelle; keine OCR-Luecken ergaenzt; read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Hannes Gnauck",
+        "role_at_event": "damaliger JA-Bundesvorsitzender, Beisitzer im AfD-Bundesvorstand und MdB, BB (Bild S. 421)",
+        "action": "Rede auf dem Familienfest in Neuruppin (BB) mit Obergrenzen-Zitat (Fn 1228)",
+        "event_date": "2024-09-15",
+        "pinpoint": "Drucks. 421 f., PDF-S. 30 f. (Geheimgutachten_Teil A_pages_401_to_500.pdf), Fn 1228",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-7f323530f9",
+    "candidate": {
+      "finding_id": "FIND-7f323530f9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-7f323530f9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0582.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0581.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0582.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0581.jpg"
+      ],
+      "evidence_quote": "Der sächsische AfD-Bundestagsabgeordnete Karsten Hilse sagte in einer Rede am 19. Juni 2021:",
+      "missing_elements": [],
+      "rationale": "Vorseite 581 (Bild, hash-verifiziert) liefert den durch OCR-Beschnitt verlorenen Einleitungssatz mit Akteur, expliziter AfD-Rolle und Datum im selben Satz; S. 582 belegt Zitat (\"Zwei sozialistische Diktaturen auf deutschem Boden sind genug.\"), Analyse (\"diffamiert Hilse ...\") und Fn 1600 (\"Hilse, Karsten: Redebeitrag in Bernsdorf (SN) am 19.06.2021\"). Dossier (Akteur Hilse, Rohdatum 6/19/21, Zitat) deckungsgleich. Alle fuenf Gate-Elemente belegt.",
+      "review_method": "Fallakte cases4 gelesen; primary_evidence per SHA-256 verifiziert (Hashes ok); OCR-Text links beschnitten, entscheidende Stellen an den hash-verifizierten Seitenbildern gelesen. Einleitung Bild 581, Zitat/Fn 1600 Bild 582 gelesen; Dossierabgleich. 5-Elemente-Gate inkl. Vorseite als eigener Kontext und Codebook angewendet; Dossier-Metadaten keine Primaerquelle; keine OCR-Luecken ergaenzt; read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Karsten Hilse",
+        "role_at_event": "sächsischer AfD-Bundestagsabgeordneter (Einleitungssatz S. 581, Bild)",
+        "action": "Redebeitrag in Bernsdorf (SN) mit Zitat \"Zwei sozialistische Diktaturen auf deutschem Boden sind genug.\" (Fn 1600)",
+        "event_date": "2021-06-19",
+        "pinpoint": "Drucks. 581 f., PDF-S. 82 f. (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1600",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-8b8bfd9242",
+    "candidate": {
+      "finding_id": "FIND-8b8bfd9242",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-8b8bfd9242.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0777.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0776.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0777.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0776.jpg"
+      ],
+      "evidence_quote": "Im März 2023 fand Beckamp lobende Worte für eine Aktion der Revolte Rheinland: \"Gute Arbeit, Revolte Rheinland: REMIGRATION STATT UNTERWERFUNG!",
+      "missing_elements": [],
+      "rationale": "Vorseite 776 (Bild) rahmt den Beckamp-Abschnitt ausdruecklich als AfD-Handeln: \"Mehrere Bundestagsabgeordnete der AfD äußerten ... ihre Sympathie für die IB und ihre Protagonisten. Der damalige Bundestagsabgeordnete Roger Beckamp (NW) ...\". S. 777 belegt Zitat und Fn 2334 (\"Beckamp, Roger: Facebook-Eintrag vom 27.03.2023\"), Dossier (3/27/23) deckungsgleich. Rolle, Handlung und Datum dem Akteur zugeordnet, Parteikontext im eigenen Evidenzkontext. Alle fuenf Gate-Elemente belegt.",
+      "review_method": "Fallakte cases4 gelesen; primary_evidence per SHA-256 verifiziert (Hashes ok); OCR-Text links beschnitten, entscheidende Stellen an den hash-verifizierten Seitenbildern gelesen. Satzuebergang 776/777 und Fn 2334 an Bildern gelesen; Dossierabgleich. 5-Elemente-Gate inkl. Vorseite als eigener Kontext und Codebook angewendet; Dossier-Metadaten keine Primaerquelle; keine OCR-Luecken ergaenzt; read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Roger Beckamp",
+        "role_at_event": "damaliger Bundestagsabgeordneter (NW) im Rahmen \"Bundestagsabgeordnete der AfD\" (S. 776 f., Bild)",
+        "action": "Facebook-Eintrag mit lobenden Worten zur Revolte Rheinland: \"Gute Arbeit, Revolte Rheinland: REMIGRATION STATT UNTERWERFUNG!\" (Fn 2334)",
+        "event_date": "2023-03-27",
+        "pinpoint": "Drucks. 776 f., PDF-S. 77 f. (Geheimgutachten_Teil B_pages_201_to_300.pdf), Fn 2334",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-19736eb0f9",
+    "candidate": {
+      "finding_id": "FIND-19736eb0f9",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-19736eb0f9.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0577.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0578.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0577.jpg"
+      ],
+      "evidence_quote": "In einem am 26. November 2022 auf Facebook veröffentlichten Video äußerte sich Tino Chrupalla (Co-Bundessprecher und MdB, SN) etwa zum Umgang mit der Symbolik der LGBTQI+-Community",
+      "missing_elements": [],
+      "rationale": "Vorseite 577 (Bild) liefert Einleitungssatz mit Akteur, Rolle (\"Co-Bundessprecher und MdB, SN\"), Handlung und Datum 26.11.2022 im selben Satz - eingebettet in die ausdrueckliche Rahmung \"Vertreterinnen und Vertreter der AfD\" (S. 577). S. 578 belegt Armbinden-Zitat und Fn 1588 (\"Chrupalla, Tino: Videostatement; ... Facebook-Eintrag vom 26.11.2022\"), Dossier (11/26/22) deckungsgleich. Alle fuenf Gate-Elemente im eigenen Evidenzkontext belegt.",
+      "review_method": "Fallakte cases4 gelesen; primary_evidence per SHA-256 verifiziert (Hashes ok); OCR-Text links beschnitten, entscheidende Stellen an den hash-verifizierten Seitenbildern gelesen. Einleitung/Rahmung Bild 577, Zitat/Fn 1588 Bild 578 gelesen (Randzoom); Dossierabgleich. 5-Elemente-Gate inkl. Vorseite als eigener Kontext und Codebook angewendet; Dossier-Metadaten keine Primaerquelle; keine OCR-Luecken ergaenzt; read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Tino Chrupalla",
+        "role_at_event": "Co-Bundessprecher und MdB, SN (Einleitungssatz S. 577 im Abschnitt über \"Vertreterinnen und Vertreter der AfD\", Bild)",
+        "action": "Facebook-Video mit Armbinden-Vergleich (Faeser/Nationalsozialisten), Zitat S. 578 (Fn 1588)",
+        "event_date": "2022-11-26",
+        "pinpoint": "Drucks. 577 f., PDF-S. 78 f. (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1588",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9c95b11bc0",
+    "candidate": {
+      "finding_id": "FIND-9c95b11bc0",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-9c95b11bc0.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0525.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0524.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0525.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0524.jpg"
+      ],
+      "evidence_quote": "Florian Jäger, ehemaliger Bundestagsabgeordneter der AfD und zum damaligen Zeitpunkt Vorsitzer des AfD-Kreisverbands Fürstenfeldbruck (BY), veröffentlichte im Dezember 2021 Beiträge auf seinem Facebook-Profil",
+      "missing_elements": [],
+      "rationale": "Vorseite 524 (Bild) liefert Einleitungssatz mit Akteur und ausdruecklicher AfD-Rolle zum Ereigniszeitpunkt (\"ehemaliger Bundestagsabgeordneter der AfD und zum damaligen Zeitpunkt Vorsitzer des AfD-Kreisverbands Fürstenfeldbruck (BY)\"), eingebettet in die Rahmung \"bei der AfD vermehrt Aussagen ...\". S. 525 belegt Facebook-Post mit Zitat (Fn 1454: \"Jäger, Florian: Facebook-Eintrag vom 06.12.2021\"), Dossier (12/6/21) deckungsgleich. Alle fuenf Gate-Elemente belegt.",
+      "review_method": "Fallakte cases4 gelesen; primary_evidence per SHA-256 verifiziert (Hashes ok); OCR-Text links beschnitten, entscheidende Stellen an den hash-verifizierten Seitenbildern gelesen. Einleitung Bild 524, Zitat/Fn 1453/1454 Bild 525 gelesen; Dossierabgleich. 5-Elemente-Gate inkl. Vorseite als eigener Kontext und Codebook angewendet; Dossier-Metadaten keine Primaerquelle; keine OCR-Luecken ergaenzt; read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Florian Jäger",
+        "role_at_event": "ehemaliger Bundestagsabgeordneter der AfD und zum damaligen Zeitpunkt Vorsitzer des AfD-Kreisverbands Fürstenfeldbruck (BY) (Bild S. 524)",
+        "action": "Facebook-Post zum Videobeitrag mit Pogromnacht-Vergleich (Fn 1454)",
+        "event_date": "2021-12-06",
+        "pinpoint": "Drucks. 524 f., PDF-S. 25 f. (Geheimgutachten_Teil B_pages_1_to_100.pdf), Fn 1453/1454",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-001.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-9c4877dc06",
+    "candidate": {
+      "finding_id": "FIND-9c4877dc06",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-9c4877dc06.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0155.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0154.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0154.jpg"
+      ],
+      "evidence_quote": "In diesem Sinne schrieb Michael Adam, Bundesvorstandsmitglied der Christen in der AfD, im Januar 2023 in seinem Text „Der kulturfremde Deutsche – Ein Rechtsproblem“ über die Entwicklung Deutschlands im letzten Jahrtausend:",
+      "missing_elements": [],
+      "rationale": "S.154 nennt Adam ausdrücklich Bundesvorstandsmitglied der Christen in der AfD und datiert den Text auf Januar 2023. S.155 setzt die Handlungszuordnung ('Als Lösungsansätze nennt Adam Folgendes') und das Zitat fort; Fn.497 datiert den Facebook-Eintrag auf 13.01.2023. Über die freigegebene Vorseite ist die Kette vollständig; die dokumentierte Funktion begründet 'direkt'.",
+      "review_method": "Cases4-Fallakte sowie OCR-Text und Seitenbild der eigenen Haupt- und Vorseite(n) gelesen; Text-/Bild-SHA256, Footer und Pinpoint geprüft. Akteur, Rolle zum Ereignis, Handlung/Zitat, Datum und Pinpoint ausschließlich im eigenen Evidenzkontext gegen das Positiv-Gate geprüft; Dossier/Overlay nicht als Primärbeleg verwendet.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "Michael Adam",
+        "role_at_event": "Bundesvorstandsmitglied der Christen in der AfD",
+        "action": "Text/Facebook-Eintrag 'Der kulturfremde Deutsche – Ein Rechtsproblem'; Adam nennt das auf S.155 abgedruckte Zitat als Lösungsansatz, Fn.497–499",
+        "event_date": "2023-01-13",
+        "pinpoint": "BfV Druck S.154/PDF63 (Rolle/Textanfang) und S.155/PDF64 (Zitat, Fn.497–499), Teil A_pages_101_to_200.pdf",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-002.jsonl"
+    }
+  },
+  {
+    "finding_id": "FIND-5cdaf018dd",
+    "candidate": {
+      "finding_id": "FIND-5cdaf018dd",
+      "code": "direkt",
+      "evidence_paths": [
+        "/tmp/afd-review/cases4/FIND-5cdaf018dd.json",
+        "/tmp/afd-review/cited-ocr-v2/page-0608.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0608.jpg",
+        "/tmp/afd-review/cited-ocr-v2/page-0607.txt",
+        "/tmp/afd-review/cited-ocr-v2/page-0607.jpg"
+      ],
+      "evidence_quote": "René Springer, AfD-Bundestagsabgeordneter und stellvertretender AfD-Landesvorsitzender Brandenburg, bezeichnete so etwa in einem Redebeitrag auf einer AfD-Kundgebung am 22. August 2021 in Eberswalde (BB)",
+      "missing_elements": [],
+      "rationale": "Vorseite 607 schliesst die Kette: Sie nennt Rene Springer im Ereignissatz mit ausdruecklichen AfD-Rollen („AfD-Bundestagsabgeordneter und stellvertretender AfD-Landesvorsitzender Brandenburg“) und datiert den Redebeitrag auf der AfD-Kundgebung am 22.08.2021 in Eberswalde; das Zitat folgt auf S. 608 mit FN 1661 (Livestream der AfD Brandenburg vom 22.08.2021), wortgleich mit dem Finding. Alle fuenf Elemente im eigenen Kontext (S. 607 f.), keine widersprechende Datumsmarkierung.",
+      "review_method": "Fallakte cases4 gelesen; OCR S. 607 f. und beide Seitenbilder gesichtet; SHA-256 verifiziert (Match). Zitat wortgleich mit proof_excerpt abgeglichen; Dossierdatum 8/22/21 = 22.08.2021. Positiv-Gate: alle fuenf Elemente im eigenen Kontext (Vorseite context_role=preceding_page zulaessig), keine Datumsmarkierung dagegen. Read-only.",
+      "needs_procurement": false,
+      "procurement_target": "",
+      "chain": {
+        "actor": "René Springer",
+        "role_at_event": "AfD-Bundestagsabgeordneter und stellvertretender AfD-Landesvorsitzender Brandenburg (S. 607, im Satz zur Kundgebung vom 22.08.2021)",
+        "action": "Redebeitrag auf einer AfD-Kundgebung am 22.08.2021 in Eberswalde (BB); Zitat auf S. 608 mit FN 1661 (Facebook-Video-Livestream der AfD Brandenburg vom 22.08.2021)",
+        "event_date": "2021-08-22",
+        "pinpoint": "Druck S. 607 f.; PDF S. 8 f. (Geheimgutachten_Teil B_pages_101_to_200.pdf); FN 1661",
+        "all_verified": true
+      },
+      "_source_file": "results-preceding-003.jsonl"
+    }
+  }
+]

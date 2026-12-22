@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-42f5d1494d",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Karsten Hilse",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-42f5d1494d",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "98845",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus und Verachtung von Andersdenkenden",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00700-42f5d1494d",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00700.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-00700.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Verachtung von Andersdenkenden",
+      "local_proof_sha256": "063e060c715251fbd1d6b5324b6a0b4c3c3bb8e572242d6ab83201e5c2847af6",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=67",
+      "catalog_page": 67,
+      "catalog_row_sha256": "552a26d42b3ca9bc10bb07118d96bd3b0420c08f4e8d74343eafa4717889456e",
+      "catalog_quote_sha256": "063e060c715251fbd1d6b5324b6a0b4c3c3bb8e572242d6ab83201e5c2847af6",
+      "proof_url": "https://afd-verbot.de/beweise/98845",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-42f5d1494d",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00700.md",
+    "handakte": "98845",
+    "recovered_actor_label": "Karsten Hilse",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "c605a588f8105ae31e83ceb08fe86476e53e337df2c5c790df18f3cbe1343b05",
+    "proof_block_sha256": "5dbbc68366054b281a94ec9367516df6cca490fd6a32c655b5db65c9910c6596",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00700.md",
+  "proof_excerpt": "Handakte 98845 In der Sache gegen Karsten Hilse wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Rechtsextremismus, Verachtung von Andersdenkenden. Beweisstück „Unter diesem grünen Mäntelchen haben sich in der Geschichte Ihrer Partei Pädophile, Inzestverharmloser, Kommunisten, Maoisten und bis zum heutigen Tag Deutschlandhasser und Deutschlandabschaffer versteckt. Die Linke und ihre Antifa tragen ihren Deutschlandhass wenigstens offen vor sich her. [...] Dass die SPD mitmarschiert ist klar. Sie haben in Ihrer Geschichte Deutschland nicht nur einmal verraten. [...] Sie [zur CDU] haben einfach zu viel Platz im Schritt, um gegen diesen ideologischen Irrsinn offen zu opponieren. Seit Merkels Machtübernahme in der CDU wird diese geflutet von roten und grünen Systemlingen, die die noch verbliebenen konservativen Werte, die Sie einmal ausgemacht haben, von innen wie ein Krebsgeschwür auffressen.“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/98845.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #98845 | Karsten Hilse",
+    "description": "Karsten Hilse sagte: „Unter diesem grünen Mäntelchen haben sich in der Geschichte Ihrer Partei Pädophile, Inzestverh...“",
+    "url": "https://afd-verbot.de/beweise/98845",
+    "og:title": "AfD-Akten: Beweis #98845 | Karsten Hilse",
+    "og:description": "Karsten Hilse sagte: „Unter diesem grünen Mäntelchen haben sich in der Geschichte Ihrer Partei Pädophile, Inzestverh...“"
+  },
+  "handakte_sha256": "d2adb526d1797103b3e9c5f7abca3d9277615dac45181d0fa2991538283bfeda",
+  "profiles": [
+    {
+      "slug": "karsten-hilse",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen.",
+        "url": "https://afd-verbot.de/personen/karsten-hilse",
+        "og:title": "AfD-Verbot: Beweise gegen Karsten Hilse",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Karsten Hilse belegen."
+      },
+      "fields": {
+        "Name": "Karsten Hilse",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Im Bundestag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "f5dc4ab7dc42f6c75403504a51651beb63c977a0a1703166f3cb6ef9cc61137c",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

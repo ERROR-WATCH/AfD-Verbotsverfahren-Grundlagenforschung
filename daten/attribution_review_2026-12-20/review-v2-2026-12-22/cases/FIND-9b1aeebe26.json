@@ -1,0 +1,126 @@
+{
+  "finding_id": "FIND-9b1aeebe26",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Tino Chrupalla",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-9b1aeebe26",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "59218",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00341-9b1aeebe26",
+    "source_medium": "Sezession: 9. Mai? Ein Gespräch mit Tino Chrupalla",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00341.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-9b1aeebe26",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00341.md",
+    "handakte": "59218",
+    "recovered_actor_label": "Tino Chrupalla",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "5/11/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "ff3e517fc0b8c15ecc1ae1dc6ab8c318e7d059199f9b9e79e0eb41956bfeecc2",
+    "proof_block_sha256": "87cf23a5fdbef978eca9391acd651c5712601a43adac6664494bb0806dc3a684",
+    "attribution_review_status": "reviewed_direkt",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00341.md",
+  "proof_excerpt": "Handakte 59218 In der Sache gegen Tino Chrupalla wird in diesem Zusammenhang der Verdacht erhoben, am/im 5/11/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Wir leben in einer Zeit großer Umbrüche. Historische Schuld sollte unser Handeln nicht länger bestimmen.“ Quelle: Sezession: 9. Mai? Ein Gespräch mit Tino Chrupalla",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/59218.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #59218 | Tino Chrupalla",
+    "description": "Tino Chrupalla sagte: „Wir leben in einer Zeit großer Umbrüche. Historische Schuld sollte unser Handeln nicht länger ...“",
+    "url": "https://afd-verbot.de/beweise/59218",
+    "og:title": "AfD-Akten: Beweis #59218 | Tino Chrupalla",
+    "og:description": "Tino Chrupalla sagte: „Wir leben in einer Zeit großer Umbrüche. Historische Schuld sollte unser Handeln nicht länger ...“"
+  },
+  "handakte_sha256": "211dcba53f98f1c75ccc42a3d37fed73a69329d56236a1cbf67b32147f3b1dfd",
+  "profiles": [
+    {
+      "slug": "tino-chrupalla",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen.",
+        "url": "https://afd-verbot.de/personen/tino-chrupalla",
+        "og:title": "AfD-Verbot: Beweise gegen Tino Chrupalla",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Tino Chrupalla belegen."
+      },
+      "fields": {
+        "Name": "Tino Chrupalla",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "00a43f080a2fbc0d8e2b212b8155277218e731e1e5580e62d5d97dc0b4b1f215",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 685,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 86,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0685.txt",
+      "image_path": null,
+      "text_sha256": "3e2573973a4adce9932133e5ce276df644249ad043d2639c3782eaf38d298b57",
+      "image_sha256": "9d465bf19a6df158b139bb655706a125779819c1d87792a8ee8497f84d3956b2",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_legacy_ocr": 100.0,
+      "direct_ocr_verified_after_legacy_match": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 684,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 85,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0684.txt",
+      "image_path": null,
+      "text_sha256": "7f313fe090e4d9cecd7f3fb2945b445d2b4cd0244c5d381fc0c9befa44b1f3c9",
+      "image_sha256": "1088c3d7134eea55c771cf8977dd847d85bcdbef6a687ac2acafde0c090f5f91",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

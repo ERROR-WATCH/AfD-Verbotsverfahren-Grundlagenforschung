@@ -1,0 +1,125 @@
+{
+  "finding_id": "FIND-80b4d0d761",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Alice Weidel",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-80b4d0d761",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "22531",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01252-80b4d0d761",
+    "source_medium": "WELT, Artikel: Weidel stellt die nach 1945 gezogenen Grenzen infrage",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01252.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-80b4d0d761",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01252.md",
+    "handakte": "22531",
+    "recovered_actor_label": "Alice Weidel",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "7/29/24",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "fe4c373fdc0387ab994fbfeaec155510635356580f5a54735bdc82f75ebcc1ca",
+    "proof_block_sha256": "64f1123adc48a4d0985815226487d08d58a8381d623cff3a7271d3d571c3a514",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01252.md",
+  "proof_excerpt": "Handakte 22531 In der Sache gegen Alice Weidel wird in diesem Zusammenhang der Verdacht erhoben, am/im 7/29/24 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus. Beweisstück „Weidel ist ein oberschlesischer Name, meine Familie väterlicherseits kommt aus Leobschütz. Ich habe mich immer geweigert, nachzuschauen, wie der polnische Name der Stadt lautet, und diese Stadt umzubenennen.“ Quelle: WELT, Artikel: Weidel stellt die nach 1945 gezogenen Grenzen infrage",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/22531.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #22531 | Alice Weidel",
+    "description": "Alice Weidel sagte: „Weidel ist ein oberschlesischer Name, meine Familie väterlicherseits kommt aus Leobschütz. Ich ...“",
+    "url": "https://afd-verbot.de/beweise/22531",
+    "og:title": "AfD-Akten: Beweis #22531 | Alice Weidel",
+    "og:description": "Alice Weidel sagte: „Weidel ist ein oberschlesischer Name, meine Familie väterlicherseits kommt aus Leobschütz. Ich ...“"
+  },
+  "handakte_sha256": "a698a3a8f514780078de66a43cd83b0f2eb07b9e1faf1eda34de51f2488872dd",
+  "profiles": [
+    {
+      "slug": "alice-weidel",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen.",
+        "url": "https://afd-verbot.de/personen/alice-weidel",
+        "og:title": "AfD-Verbot: Beweise gegen Alice Weidel",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Alice Weidel belegen."
+      },
+      "fields": {
+        "Name": "Alice Weidel",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzende des Bundesvorstands",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "de75b5bb6481431099556d9a14cad16363b3730c838883f3055dda7a6605328b",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 692,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 93,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0692.txt",
+      "image_path": null,
+      "text_sha256": "10205523b71dc1d2116322a9c2f6e291d30d919949b852c8b384426492dd931c",
+      "image_sha256": "18e7f3ea5486228ed9e5d5160f852d371e689694ec35ab9882c3fc458f1c6b8f",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "quote_match_score_direct_ocr": 100.0,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    },
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "context_role": "preceding_page",
+      "printed_page": 691,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_101_to_200.pdf",
+      "source_pdf_page": 92,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_101_to_200.pdf: printed = pdf + 599",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0691.txt",
+      "image_path": null,
+      "text_sha256": "80200004e16434bcba11424e1e764f8634eb899c99d65073aa1898983d4e8a5a",
+      "image_sha256": "6a188f66fc05724daa936570dbfddd6a4c94b55db5982c42109c43d391005f79",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 1
+}

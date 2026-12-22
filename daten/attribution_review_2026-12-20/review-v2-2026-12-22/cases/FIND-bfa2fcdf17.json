@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-bfa2fcdf17",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Markus Frohnmaier",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-bfa2fcdf17",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "70913",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02104-bfa2fcdf17",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02104.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-bfa2fcdf17",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02104.md",
+    "handakte": "70913",
+    "recovered_actor_label": "Markus Frohnmaier",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "29.09.2018",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "b69b39c7b7debcdbcd6037e772b6e13e11a8448ede99212041f84cecbbf67744",
+    "proof_block_sha256": "a00158ac0aadd047709b73c54f76fe217ecde6729214e825dd094618060308b7",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02104.md",
+  "proof_excerpt": "Handakte 70913 In der Sache gegen Markus Frohnmaier wird in diesem Zusammenhang der Verdacht erhoben, am/im 29.09.2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen. Beweisstück „Vom Land der Dichter und Denker zur Messerrepublik!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/70913.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #70913 | Markus Frohnmaier",
+    "description": "Markus Frohnmaier sagte: „Vom Land der Dichter und Denker zur Messerrepublik!“",
+    "url": "https://afd-verbot.de/beweise/70913",
+    "og:title": "AfD-Akten: Beweis #70913 | Markus Frohnmaier",
+    "og:description": "Markus Frohnmaier sagte: „Vom Land der Dichter und Denker zur Messerrepublik!“"
+  },
+  "handakte_sha256": "a21515ce3a4209aef297f22f8c32f8269abfe7645e68a15e46d606339b1d71a5",
+  "profiles": [
+    {
+      "slug": "markus-frohnmaier",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen.",
+        "url": "https://afd-verbot.de/personen/markus-frohnmaier",
+        "og:title": "AfD-Verbot: Beweise gegen Markus Frohnmaier",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Markus Frohnmaier belegen."
+      },
+      "fields": {
+        "Name": "Markus Frohnmaier",
+        "In welcher Institution sitzt er / sie?": "Im Deutschen Bundestag",
+        "Höchste Funktion": "Vorsitzender eines Landesverbands (Baden-Württemberg)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "cf606e35ff25cd63a41f7755500817bccb1e869ee9d2fcc88a2ea9ed04ff180a",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

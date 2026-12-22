@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-36bcf60813",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Rausch",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-36bcf60813",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "28583",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Rechtsextremismus, Angriff auf die Kunstfreiheit, Bedrohung der Zivilgesellschaft.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00822-36bcf60813",
+    "source_medium": "Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00822.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Rechtsextremismus, Angriff auf die Kunstfreiheit, Bedrohung der Zivilgesellschaft.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-36bcf60813",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00822.md",
+    "handakte": "28583",
+    "recovered_actor_label": "Daniel Rausch",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "2018",
+    "date_precision": "year",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "758e75f2717069a87323d0262a909e6be2bc1de5b8b58980a41265a741b74339",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00822.md",
+  "proof_excerpt": "Handakte 28583 In der Sache gegen Daniel Rausch wird in diesem Zusammenhang der Verdacht erhoben, am/im 2018 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Rechtsextremismus, Angriff auf die Kunstfreiheit, Bedrohung der Zivilgesellschaft. Beweisstück Aüßerte, dass junge Leute von dem Intendanten des Impuls-Festivals, Hans Rotman politisch verführt würden. Anfang 2020 erhielt der Intendant handgeschriebene Briefe mit antisemitischen Beleidigungen und beigefügten Patronen. Quelle: Laudenbach, Peter: Volkstheater. Der rechte Angriff auf die Kunstfreiheit.",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/28583.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #28583 | Daniel Rausch",
+    "description": "Daniel Rausch sagte: Aüßerte, dass junge Leute von dem Intendanten des Impuls-Festivals, Hans Rotman politisch verführ...“",
+    "url": "https://afd-verbot.de/beweise/28583",
+    "og:title": "AfD-Akten: Beweis #28583 | Daniel Rausch",
+    "og:description": "Daniel Rausch sagte: Aüßerte, dass junge Leute von dem Intendanten des Impuls-Festivals, Hans Rotman politisch verführ...“"
+  },
+  "handakte_sha256": "f29fd489466e6ce8ec6f24f31e12911f1c333c23ce025558ef08b666e418027d",
+  "profiles": [
+    {
+      "slug": "daniel-rausch",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Rausch",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Rausch belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-rausch",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Rausch",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Rausch belegen."
+      },
+      "fields": {
+        "Name": "Daniel Rausch",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "5b3995f8552d93e140c0d5499d0d9dec8adb8ebdf2426b1de021171a99193dea",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

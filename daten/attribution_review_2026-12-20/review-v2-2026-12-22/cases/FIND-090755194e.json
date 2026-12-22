@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-090755194e",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Marc Jongen",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-090755194e",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "97689",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien und Versuch der Ausbürgerung von Menschen",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-02082-090755194e",
+    "source_medium": "Rede im Bundestag",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02082.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-02082.md",
+      "local_preamble_categories": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen",
+      "local_proof_sha256": "97194ac4af147c6a119745d58d829309db3292a3b9cc415675d9253f3edd579f",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=290",
+      "catalog_page": 290,
+      "catalog_row_sha256": "f96aea0e155449462539cfaf8e23a8097105452bf7b6ddb7233cf225fa5c5d23",
+      "catalog_quote_sha256": "97194ac4af147c6a119745d58d829309db3292a3b9cc415675d9253f3edd579f",
+      "proof_url": "https://afd-verbot.de/beweise/97689",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-090755194e",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-02082.md",
+    "handakte": "97689",
+    "recovered_actor_label": "Marc Jongen",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "a9b1cf2be36f65b5bdd0c38726d32ccda751c75b8a07224005e9461c27e23ca8",
+    "proof_block_sha256": "ab6945d7c93b2ca9f5a81f68ffb2918fd45e4146b51c85e87e8689e0450fd27b",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-02082.md",
+  "proof_excerpt": "Handakte 97689 In der Sache gegen Marc Jongen wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Versuch der Ausbürgerung von Menschen. Beweisstück „Aber die Rache der DDR an der Bundesrepublik ist heute an sehr vielen Stellen zu konstatieren. Die Bundesregierung beispielsweise fördert die Amadeu-Antonio-Stiftung mit Millionenbeträgen, die sich die Zensur des Internets und die Diffamierung und Ausgrenzung aller, die sich der Multikulti-Staatsdoktrin nicht unterwerfen wollen, zur Aufgabe gemacht hat. Die Vorsitzende dieser Stiftung, Frau Anette Kahane, war schon zu DDR-Zeiten als IM Victoria für die Stasi in Sachen Bürgerbespitzelung aktiv. Ein Skandal in Permanenz ist das, und das ist nur ein Beispiel für die gespensterische Wiederkehr von DDR-artigen Verhältnissen in dieser Republik unter Frau Merkel. [...] Cui bono? Wem nützt es? Könnte es sein, dass in Zeiten schrumpfender Volksparteien ein Klima geschaffen werden soll, in dem auch Koalitionen mit den geistigen und materiellen Erben der Mauerschützenpartei SED, nämlich mit der Linken, den Bürgern schmackhaft gemacht werden sollen?“ Quelle: Rede im Bundestag",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/97689.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #97689 | Marc Jongen",
+    "description": "Marc Jongen sagte: „Aber die Rache der DDR an der Bundesrepublik ist heute an sehr vielen Stellen zu konstatieren. Di...“",
+    "url": "https://afd-verbot.de/beweise/97689",
+    "og:title": "AfD-Akten: Beweis #97689 | Marc Jongen",
+    "og:description": "Marc Jongen sagte: „Aber die Rache der DDR an der Bundesrepublik ist heute an sehr vielen Stellen zu konstatieren. Di...“"
+  },
+  "handakte_sha256": "a80d4ddf6b334e90d1a2320710c0a02feaabd14cd4527cd021db3e4e6208d137",
+  "profiles": [
+    {
+      "slug": "marc-jongen",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen.",
+        "url": "https://afd-verbot.de/personen/marc-jongen",
+        "og:title": "AfD-Verbot: Beweise gegen Marc Jongen",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Marc Jongen belegen."
+      },
+      "fields": {
+        "Name": "Marc Jongen",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Bundesvorstand",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "e167bd7e8024c313bdfaa3947cb5947096371402101d2558a86219a712152900",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

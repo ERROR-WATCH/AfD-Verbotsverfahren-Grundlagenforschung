@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-12fdc4afa2",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Eric Weber",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-12fdc4afa2",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "82438",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Demokratiefeindlichkeit",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-03438-12fdc4afa2",
+    "source_medium": "Website: Bazonline",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03438.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": null,
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    },
+    "relevanzbegruendung_review": {
+      "status": "repaired_from_matching_local_proof_and_catalog",
+      "original": "Aus dem Quote-Korpus extrahierter Einzelfund.",
+      "local_source_path": "zitate/afd-verbot.de-2025-07-28-proof-03438.md",
+      "local_preamble_categories": "Demokratiefeindlichkeit",
+      "local_proof_sha256": "ef93aceff10ece7055d0255a94c5c98db481638a7b376906dec67672723e4f06",
+      "catalog_url": "https://afd-verbot.de/api/accusations?page=545",
+      "catalog_page": 545,
+      "catalog_row_sha256": "698033024e1174eb875cd6dcaab6d07745a38e74609396e445c9a4b7d8d01bb2",
+      "catalog_quote_sha256": "ef93aceff10ece7055d0255a94c5c98db481638a7b376906dec67672723e4f06",
+      "proof_url": "https://afd-verbot.de/beweise/82438",
+      "proof_text_match": true,
+      "category_match": true,
+      "scope": "Nur Kategorienfeld; keine Aussage zu Urheber, Rolle, Zurechnung, Datum oder Rechtsstatus."
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-12fdc4afa2",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-03438.md",
+    "handakte": "82438",
+    "recovered_actor_label": "Eric Weber",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": null,
+    "proof_block_sha256": "98a09ff3c2a77ed3505b58d87ff4046e4295c046e16b4c93c13c82e961bcad4d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-03438.md",
+  "proof_excerpt": "Handakte 82438 In der Sache gegen Eric Weber wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Demokratiefeindlichkeit. Beweisstück Wurde wegen wiederkehrender und fortgesetzter Urkundenfälschung verurteilt und für fünf Jahre amtsunfähig erklärt. Quelle: Website: Bazonline Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/82438.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #82438 | Eric Weber",
+    "description": "Eric Weber sagte: Wurde wegen wiederkehrender und fortgesetzter Urkundenfälschung verurteilt und für fünf Jahre amt...“",
+    "url": "https://afd-verbot.de/beweise/82438",
+    "og:title": "AfD-Akten: Beweis #82438 | Eric Weber",
+    "og:description": "Eric Weber sagte: Wurde wegen wiederkehrender und fortgesetzter Urkundenfälschung verurteilt und für fünf Jahre amt...“"
+  },
+  "handakte_sha256": "ac2775fbd21740ab8f2bbf7dc47bed4de134d266363c3b380ab6dba9a9646958",
+  "profiles": [
+    {
+      "slug": "eric-weber",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Eric Weber",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eric Weber belegen.",
+        "url": "https://afd-verbot.de/personen/eric-weber",
+        "og:title": "AfD-Verbot: Beweise gegen Eric Weber",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Eric Weber belegen."
+      },
+      "fields": {
+        "Name": "Eric Weber",
+        "In welcher Institution sitzt er / sie?": "Beweise",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "48a72846b39da090559a14f2cf4d74ad63c31fc703c1d567776a7923ebc6d190",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

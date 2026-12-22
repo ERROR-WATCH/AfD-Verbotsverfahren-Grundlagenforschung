@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-1c234c56c8",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Christine Anderson",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-1c234c56c8",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "12803",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00211-1c234c56c8",
+    "source_medium": "Facebook",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00211.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-1c234c56c8",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00211.md",
+    "handakte": "12803",
+    "recovered_actor_label": "Christine Anderson",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "1/26/25",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "3b5bbb87d44675bec36299c42f1a3a6b347896f0edd3cb803fb9514c398bf7c7",
+    "proof_block_sha256": "db3c1e8cd75dbc9265fe91dd693fe49638d657a10a033bd22e92fdd4887c7a5d",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00211.md",
+  "proof_excerpt": "Handakte 12803 In der Sache gegen Christine Anderson wird in diesem Zusammenhang der Verdacht erhoben, am/im 1/26/25 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Leugnung der Legitimität einer demokratisch gewählten Regierung, Diffamierung demokratischer Parteien, Abwertung, Diffamierung, Verleumdung von Menschen, Kriminalisierung und Herabwürdigung von Bevölkerungsgruppen, Verachtung von Andersdenkenden. Beweisstück „Blut klebt an den Händen der Kartell-Politiker. Wie viele tote oder vergewaltigte Kinder, Frauen und Männer wollen wir noch hinnehmen, während unsere Grenzen weiter ungeschützt offenstehen? Wie lange wollen wir uns noch von hunderttausenden -längst abschiebepflichtigen Illegalen ausnutzen und auf der Nase herumtanzen lassen? Wer die Grenzen nicht schützt und Migration nicht kontrolliert, reißt unser Land absichtlich ins Chaos. Alle Statistiken beweisen es. CDU Kanzlerkandidat Friedrich Merz ist ein Lügner, ein Schwätzer und ein erbärmlicher Wendehals. Wir brauchen keine machtgeilen Politdarsteller. Wir brauchen STACHELDRAHT, BETON und PUSHBACKS! Jetzt!“ Quelle: Facebook",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/12803.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #12803 | Christine Anderson",
+    "description": "Christine Anderson sagte: „Blut klebt an den Händen der Kartell-Politiker. Wie viele tote oder vergewaltigte Kinder, Frauen...“",
+    "url": "https://afd-verbot.de/beweise/12803",
+    "og:title": "AfD-Akten: Beweis #12803 | Christine Anderson",
+    "og:description": "Christine Anderson sagte: „Blut klebt an den Händen der Kartell-Politiker. Wie viele tote oder vergewaltigte Kinder, Frauen...“"
+  },
+  "handakte_sha256": "27068b7bd7b375a03272acc01f4b45a9ca5fa7d503998849b895dc76d8b475e5",
+  "profiles": [
+    {
+      "slug": "christine-anderson",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen.",
+        "url": "https://afd-verbot.de/personen/christine-anderson",
+        "og:title": "AfD-Verbot: Beweise gegen Christine Anderson",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Christine Anderson belegen."
+      },
+      "fields": {
+        "Name": "Christine Anderson",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Im Landesvorstand",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "28c5ac75e16a21dab13f34c3996213b18992599c54f335e968930f9f7d10907e",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

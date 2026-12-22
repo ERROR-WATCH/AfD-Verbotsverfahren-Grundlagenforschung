@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-a98ffd1435",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Daniel Halemba",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Ethnischer Volksbegriff / Remigration",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Ethnischer Volksbegriff / Remigration",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-a98ffd1435",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "63643",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": "Islamistendemo in Essen [.] Kalifatfahnen wehen zu hunderten an Demos in Deutschland! Dieser Zustand ist die Folge einer jahrzehntelangen falschen Einwanderungspolitik! Nur Remigration wird Deutschland vor der Islamisierung bewahren!",
+    "originaltext_auszug": "Islamistendemo in Essen [.] Kalifatfahnen wehen zu hunderten an Demos in Deutschland! Dieser Zustand ist die Folge einer jahrzehntelangen falschen Einwanderungspolitik! Nur Remigration wird Deutschland vor der Islamisierung bewahren!",
+    "pruefstatus": "geprueft",
+    "quellenart": "Social-Media",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00797-a98ffd1435",
+    "source_medium": "Twitter",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00797.md",
+    "thema": "Ethnischer Volksbegriff / Remigration",
+    "unsicherheit": "niedrig",
+    "unterthema": "Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-a98ffd1435",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00797.md",
+    "handakte": "63643",
+    "recovered_actor_label": "Daniel Halemba",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "04.11.2023",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": null,
+    "proof_block_sha256": "3c6eaff220ff0a64b182d97877bf3dfbb04e3266d726664cfb12ab263e95aafd",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00797.md",
+  "proof_excerpt": "Handakte 63643 In der Sache gegen Daniel Halemba wird in diesem Zusammenhang der Verdacht erhoben, am/im 04.11.2023 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Versuch der Ausbürgerung von Menschen, Pauschale Agitation gegen Muslime. Beweisstück „Islamistendemo in Essen [.] Kalifatfahnen wehen zu hunderten an Demos in Deutschland! Dieser Zustand ist die Folge einer jahrzehntelangen falschen Einwanderungspolitik! Nur Remigration wird Deutschland vor der Islamisierung bewahren!” Quelle: Twitter",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/63643.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #63643 | Daniel Halemba",
+    "description": "Daniel Halemba sagte: „Islamistendemo in Essen [.] Kalifatfahnen wehen zu hunderten an Demos in Deutschland! Dieser Zust...“",
+    "url": "https://afd-verbot.de/beweise/63643",
+    "og:title": "AfD-Akten: Beweis #63643 | Daniel Halemba",
+    "og:description": "Daniel Halemba sagte: „Islamistendemo in Essen [.] Kalifatfahnen wehen zu hunderten an Demos in Deutschland! Dieser Zust...“"
+  },
+  "handakte_sha256": "1de793b12016e16e245ce6c084e689cf961abb604ed5079f0b61571253249814",
+  "profiles": [
+    {
+      "slug": "daniel-halemba",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Daniel Halemba",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Halemba belegen.",
+        "url": "https://afd-verbot.de/personen/daniel-halemba",
+        "og:title": "AfD-Verbot: Beweise gegen Daniel Halemba",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Daniel Halemba belegen."
+      },
+      "fields": {
+        "Name": "Daniel Halemba",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Im Landtag",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "2cf20aa15ee8150396876384a792599ef76240f5924d07c14f144f950579e1f7",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

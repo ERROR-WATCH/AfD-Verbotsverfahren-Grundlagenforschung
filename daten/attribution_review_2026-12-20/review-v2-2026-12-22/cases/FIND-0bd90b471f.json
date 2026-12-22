@@ -1,0 +1,94 @@
+{
+  "finding_id": "FIND-0bd90b471f",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": null,
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Verfassungsfeindliche Zielrichtung",
+    "beweistufe": "E",
+    "bundesland": null,
+    "bverfg_prueffeld": "Verfassungsfeindliche Zielrichtung",
+    "exact_fundstelle": "Quelle / lokaler Quote-Block",
+    "finding_id": "FIND-0bd90b471f",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "57787",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "sonstig",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Anschlag auf das friedliche Miteinander der Völker, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-01545-0bd90b471f",
+    "source_medium": "10-Punkte-Plan zum Thema Asyl",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01545.md",
+    "thema": "Verfassungsfeindliche Zielrichtung",
+    "unsicherheit": "niedrig",
+    "unterthema": "Anschlag auf das friedliche Miteinander der Völker, Abwertung, Diffamierung, Verleumdung von Menschen.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-0bd90b471f",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-01545.md",
+    "handakte": "57787",
+    "recovered_actor_label": "Sachsen-Anhalt Landesvorstand",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": null,
+    "date_precision": null,
+    "date_review_status": "not_stated_in_proof_preamble",
+    "quote_sha256": "565c4e93ca6e7cb115e8ecbe70c3f769987f52a2c7625363cbcdf913ab093506",
+    "proof_block_sha256": "29030eaf1db3df4fd6d74f6735cd638a52ed510fdae5aad1481209e050b0d058",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-01545.md",
+  "proof_excerpt": "Handakte 57787 In der Sache gegen Sachsen-Anhalt Landesvorstand wird in diesem Zusammenhang der Verdacht erhoben, am/im folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Anschlag auf das friedliche Miteinander der Völker, Abwertung, Diffamierung, Verleumdung von Menschen. Beweisstück „Es sind sofortige Grenzkontrollen durchzuführen. Das Schengener Abkommen ist bis auf weiteres auszusetzen und es sind, zumindest an bekannten Brennpunkten, Grenzkontrollen durchzuführen um illegale Grenzübertritte zu verhindern.“ Quelle: 10-Punkte-Plan zum Thema Asyl Links anzeigen",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/57787.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #57787 | Sachsen-Anhalt Landesvorstand",
+    "description": "Sachsen-Anhalt Landesvorstand sagte: „Es sind sofortige Grenzkontrollen durchzuführen. Das Schengener Abkommen ist bis auf weiteres au...“",
+    "url": "https://afd-verbot.de/beweise/57787",
+    "og:title": "AfD-Akten: Beweis #57787 | Sachsen-Anhalt Landesvorstand",
+    "og:description": "Sachsen-Anhalt Landesvorstand sagte: „Es sind sofortige Grenzkontrollen durchzuführen. Das Schengener Abkommen ist bis auf weiteres au...“"
+  },
+  "handakte_sha256": "88f596b9378e3be1563ab8de89233d32c4f1f42b101a7517d8bafae2f96e2dd1",
+  "profiles": [
+    {
+      "slug": "sachsen-anhalt-landesvorstand",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen.",
+        "url": "https://afd-verbot.de/personen/sachsen-anhalt-landesvorstand",
+        "og:title": "AfD-Verbot: Beweise gegen Sachsen-Anhalt Landesvorstand",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Sachsen-Anhalt Landesvorstand belegen."
+      },
+      "fields": {
+        "Name": "Sachsen-Anhalt Landesvorstand",
+        "In welcher Institution sitzt er / sie?": "Im Landtag",
+        "Höchste Funktion": "Naziverbindungen",
+        "Naziverbindungen": "Vermutet",
+        "Beweise": "Personen"
+      },
+      "sha256": "7ac1947d050625f9145b610aaddd2c0f4903cd5962a9508128d3e9d7bec68643",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}

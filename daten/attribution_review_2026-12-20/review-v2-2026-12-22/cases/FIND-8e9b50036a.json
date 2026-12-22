@@ -1,0 +1,109 @@
+{
+  "finding_id": "FIND-8e9b50036a",
+  "row": {
+    "afd_zurechnung": null,
+    "akteur": "Siegbert Droese",
+    "akteursebene": "aus_belegpfad_zu_normalisieren",
+    "art_21_element": "Rechtsstaatsprinzip",
+    "beweistufe": "A",
+    "bundesland": null,
+    "bverfg_prueffeld": "Rechtsstaatsprinzip",
+    "exact_fundstelle": "Quelle / S. 586",
+    "finding_id": "FIND-8e9b50036a",
+    "finding_level": "quote",
+    "granularity": "quote",
+    "handakte": "94143",
+    "kommentar": "Aus dem lokalen Zitate-Korpus extrahierter Befund.",
+    "originaltext": null,
+    "originaltext_auszug": null,
+    "pruefstatus": "geprueft",
+    "quellenart": "amtlich / gerichtlich",
+    "rechtsstatus": null,
+    "relevanzbegruendung": "Verharmlosung des Holocaust.",
+    "source_id": "SRC-AFD-VERBOT-DE-2025-07-28-PROOF-00319-8e9b50036a",
+    "source_medium": "Verfassungsschutz-Gutachten April 2025, S. 586",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00319.md",
+    "thema": "Rechtsstaatsprinzip",
+    "unsicherheit": "niedrig",
+    "unterthema": "Verharmlosung des Holocaust.",
+    "zeitraum": null,
+    "zielgruppe": null,
+    "afd_zurechnung_detail": {
+      "original": "belegtes_akteurs_quellen_finding",
+      "source_field": "afd_zurechnung",
+      "mapping_status": "unresolved",
+      "reason": "Der Token belegt einen Akteurs-/Quellenbefund, aber keine der fuenf Zurechnungskategorien. Keine Direktzuordnung aus dem Vornamen oder Thema ableiten.",
+      "added": false,
+      "derived_from": null
+    }
+  },
+  "overlay": {
+    "finding_id": "FIND-8e9b50036a",
+    "source_path": "zitate/afd-verbot.de-2025-07-28-proof-00319.md",
+    "handakte": "94143",
+    "recovered_actor_label": "Siegbert Droese",
+    "actor_label_role": "dossier_subject_not_necessarily_quote_author",
+    "raw_event_date": "10/18/23",
+    "date_precision": "day_unverified_format",
+    "date_review_status": "raw_recovered_requires_normalization",
+    "quote_sha256": "26f240e7c4cc97adfc845013e963afce80d60042f044d90cbd0930ffa4c10cf1",
+    "proof_block_sha256": "be11056fe01d7da56adc2771013eca673ec23510c24ed6668271a2cbe109f035",
+    "attribution_review_status": "reviewed_unklar",
+    "prior_attribution_review_status": "unresolved_pending_event_specific_chain",
+    "attribution_reviewed_at": "2026-12-22T22:00:03Z",
+    "attribution_resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json"
+  },
+  "local_proof_path": "zitate/afd-verbot.de-2025-07-28-proof-00319.md",
+  "proof_excerpt": "Handakte 94143 In der Sache gegen Siegbert Droese wird in diesem Zusammenhang der Verdacht erhoben, am/im 10/18/23 folgender verfassungsfeindlichen Bestrebung/en nachgegangen zu sein: Verharmlosung des Holocaust. Beweisstück „Ist Roderich Kiesewetter (CDU) ein Nazi? Der hatte gestern bei #AnneWill einen denkwürdigen Auftritt. Soviel widerlichen Russenhass hat man in D wahrscheinlich das letzte mal unter Himmlers Rassenkriegern erlebt.“ Quelle: Verfassungsschutz-Gutachten April 2025, S. 586",
+  "handakte_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/numeric/94143.html",
+  "handakte_meta": {
+    "title": "AfD-Akten: Beweis #94143 | Siegbert Droese",
+    "description": "Siegbert Droese sagte: „Ist Roderich Kiesewetter (CDU) ein Nazi? Der hatte gestern bei #AnneWill einen denkwürdigen Auft...“",
+    "url": "https://afd-verbot.de/beweise/94143",
+    "og:title": "AfD-Akten: Beweis #94143 | Siegbert Droese",
+    "og:description": "Siegbert Droese sagte: „Ist Roderich Kiesewetter (CDU) ein Nazi? Der hatte gestern bei #AnneWill einen denkwürdigen Auft...“"
+  },
+  "handakte_sha256": "958b34369ac2fbdb30e728f50195892030aaf0791b46a0da401f3dfa26681415",
+  "profiles": [
+    {
+      "slug": "siegbert-droese",
+      "path": null,
+      "meta": {
+        "title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen.",
+        "url": "https://afd-verbot.de/personen/siegbert-droese",
+        "og:title": "AfD-Verbot: Beweise gegen Siegbert Droese",
+        "og:description": "Sammlung von Beweisen, die die Verfassungsfeindlichkeit vom AfD-Funktionär Siegbert Droese belegen."
+      },
+      "fields": {
+        "Name": "Siegbert Droese",
+        "In welcher Institution sitzt er / sie?": "Im Europaparlament",
+        "Höchste Funktion": "Ehemals Vorsitzender eines Landesverbands (Sachsen)",
+        "Naziverbindungen": "Gesichert",
+        "Beweise": "Personen"
+      },
+      "sha256": "bb2b91e28c0c404406530bc372fe4323e0bbe1c46d4f16b048680d665207799f",
+      "path_status": "Arbeitskopie nicht committed; Metadaten und SHA-256 bleiben in dieser Fallakte erhalten"
+    }
+  ],
+  "primary_evidence": [
+    {
+      "source_type": "bfv_original_pdf_direct_ocr",
+      "printed_page": 586,
+      "source_pdf": "geheimgutachten/Geheimgutachten_Teil B_pages_1_to_100.pdf",
+      "source_pdf_page": 87,
+      "mapping_rule": "Geheimgutachten_Teil B_pages_1_to_100.pdf: printed = pdf + 499",
+      "text_path": "daten/attribution_review_2026-12-20/review-v2-2026-12-22/bfv-ocr/page-0586.txt",
+      "image_path": null,
+      "text_sha256": "e5b17fa13a84706aa7864f391a5aadceee1f93f670518df371b31ba9300f199f",
+      "image_sha256": "625a5ed028e7571b169f3268c1541412cf28c5356162cebe996ece52042dfd9e",
+      "ocr": "pdftoppm 250 dpi JPEG + tesseract deu psm3; OMP_THREAD_LIMIT=1",
+      "footer_verified": true,
+      "working_image_retention": "nicht committed; aus source_pdf/source_pdf_page mit pdftoppm 250 dpi reproduzierbar"
+    }
+  ],
+  "evidence_warnings": [],
+  "evidence_index_version": "v2-footer-verified-2026-12-22",
+  "review_gate": "positive_only_with_own_actor_role_action_date_pinpoint_chain",
+  "preceding_pages_added": 0
+}
