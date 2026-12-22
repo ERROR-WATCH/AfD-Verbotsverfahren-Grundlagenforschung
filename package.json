@@ -15,6 +15,8 @@
     "codebooks:check": "node scripts/build-codebooks.mjs --check",
     "codebooks:migrate": "node scripts/migrate-codebooks.mjs",
     "attribution:resolve": "node scripts/apply-attribution-resolutions.mjs",
+    "theme:check": "node scripts/build-theme-css.mjs --check",
+    "theme:test:browser": "python3 scripts/test-theme-browser.py",
     "release:source-master": "node scripts/build-source-master-release.mjs"
   },
   "devDependencies": {

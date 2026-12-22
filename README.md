@@ -15,18 +15,20 @@
 
 **Release `source-master-2026.12.20` (20.12.2026):** [`daten/source_master.jsonl`](./daten/source_master.jsonl) mit **11.188 Einträgen**, 6.721.100 Bytes und SHA-256 `d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c`.
 
-- [Release-Manifest](./daten/release_manifest.json) · [Citation](./CITATION.cff) · [lokales Release-Paket](./releases/source-master-2026.12.20/SHA256SUMS.txt)
+- [Release-Manifest](./daten/release_manifest.json) · [Citation](./CITATION.cff) · [lokales Release-Paket](./releases/source-master-2026.12.20/SHA256SUMS.txt) · [GitHub-Release](https://github.com/ERROR-WATCH/AfD-Verbotsverfahren-Grundlagenforschung/releases/tag/source-master-2026.12.20) · [Publikationsnachweis](./daten/release_publication_2026_12_22.json)
+
+Der Manifest-Text und das lokale Release-Paket bleiben unverändert; Publikationszeitpunkt und die byte-identisch verifizierten fünf Asset-Downloads sind separat im Publikationsnachweis dokumentiert.
 - [Kanonische Codebooks](./methodik/codebooks.json) · [Zurechnung](./methodik/CODEBOOK_ZURECHNUNG.md) · [A–F-Quellenstärke](./methodik/CODEBOOK_BEWEISSTAERKE.md) · [separate A–E-Beweisklassen](./methodik/CODEBOOK_BEWEISKLASSEN.md)
 - [Generierte Schema-Definitionen](./schema/codebooks.generated.json) · [Validierungsreport](./reports/schema-validation.json)
 
 **Zitierbeispiel:** AfD-Watch: *AfD-Verbotsverfahren-Grundlagenforschung – source_master*, Version 2026.12.20, 20.12.2026, Tag `source-master-2026.12.20`, 11.188 Einträge, SHA-256 `d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c`.
 
-Die Schemas koppeln `afd_zurechnung` und die A–F-`beweistufe` technisch an die kanonischen Codebooks. `beweisklasse` bildet separat die A–E-Klassen für die Anlagenprüfung ab; eine automatische Umrechnung findet nicht statt. Originalwerte und Mapping-Gründe bleiben in Detailobjekten erhalten. Die Validierung umfasst 3.868 Findings und 10.863 Inventareinträge mit jeweils 0 Schemafehlern; **2.709 Zurechnungsfälle sind technisch weiterhin `unresolved`**. Sechs Einzelfälle sind mit Ereignisdatum/Rolle und Gegenkontext als `direkt` verifiziert; zwei weitere bisherige Direktcodierungen wurden wegen konkreter Quellenkonflikte auf `unklar` zurückgestuft. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie für das gesamte Repo.
+Die Schemas koppeln `afd_zurechnung` und die A–F-`beweistufe` technisch an die kanonischen Codebooks. `beweisklasse` bildet separat die A–E-Klassen für die Anlagenprüfung ab; eine automatische Umrechnung findet nicht statt. Originalwerte und Mapping-Gründe bleiben in Detailobjekten erhalten. **Review v2 abgeschlossen:** Von 2.728 zuvor technisch offenen Fällen sind 250 `direkt` und 2.478 fallbezogen begründet `unklar` mit konkretem Procurement-Ziel; **0 technisch `unresolved`**. Gesamtbestand: 1.281 `direkt`, 25 `indirekt`, 2.562 `unklar`. Die Validierung umfasst 3.868 Findings und 10.864 Inventareinträge mit jeweils 0 Schemafehlern. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar; 1.140 unberührte Zeilen blieben byte-identisch, der zweite Migrationslauf änderte 0 Zeilen. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie für das gesamte Repo.
 
-- [Attribution Review mit Rohdaten, vier verifizierten Direktfällen, zwei Quellenkonflikten und offener Prüfliste](./daten/attribution_review_2026-12-20/README.md)
+- [Attribution Review mit finaler Resolution, Evidenzpaket und historischem Prüfstand](./daten/attribution_review_2026-12-20/README.md) · [Finale Resolution](./daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json) · [Review-v2-Paket](./daten/attribution_review_2026-12-20/review-v2-2026-12-22/README.md)
 - [Saarland 2024: vollständige 147-seitige OCR-PDF und Provenienz](./sources/web/saarland-verfassungsschutzbericht-2024-20261220/README.md)
 
-Prüfkommandos: `npm test`, `npm run validate:schemas`, `npm run codebooks:check`. Das Release-Paket wird mit `npm run release:source-master` neu erzeugt und gegen das Manifest geprüft. Im vollständigen Worktree melden Pages-Linkcheck und Statistikvalidator derzeit **0 fehlende Links sowie 0 Fatal/Warnungen**; der Secret-Scan meldet 0 nicht freigegebene Treffer bei einer dokumentierten Archiv-Ausnahme.
+Prüfkommandos: `npm test`, `npm run validate:schemas`, `npm run codebooks:check`, `npm run attribution:resolve` (Dry-run), `npm run theme:check` und `npm run theme:test:browser` (Chromium + Python Playwright). Das Release-Paket wird mit `npm run release:source-master` neu erzeugt und gegen das Manifest geprüft. Im vollständigen Worktree melden Pages-Linkcheck und Statistikvalidator derzeit **0 fehlende Links sowie 0 Fatal/Warnungen**; der Secret-Scan meldet 0 nicht freigegebene Treffer bei einer dokumentierten Archiv-Ausnahme.
 
 ## Neue maschinenlesbare Masterregister
 

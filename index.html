@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="zVKLqGu7SPeWKCiX9q34NLS2gjTQBbATJHFZ3Hqw7Mc" />
+    <script src="./assets/js/theme.js"></script>
     <title>Forschungsportal: AfD-Verbotsverfahren</title>
     <link rel="icon" href="./favicon.ico" sizes="any">
     <link rel="shortcut icon" href="./favicon.ico">
@@ -15,6 +16,7 @@
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script>
         tailwind.config = {
+            darkMode: 'class',
             theme: {
                 extend: {
                     colors: {
@@ -99,6 +101,7 @@
             opacity: 1;
         }
     </style>
+    <link rel="stylesheet" href="./assets/css/theme.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
 
@@ -107,13 +110,20 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <div class="flex items-center space-x-3">
                 <i class="fa-solid fa-scale-balanced text-brand-gold text-2xl"></i>
-                <span class="font-bold text-lg tracking-wider uppercase">AfD-Verbotsverfahren Forschungsportal</span>
+                <span class="hidden sm:inline font-bold text-lg tracking-wider uppercase">AfD-Verbotsverfahren Forschungsportal</span>
+                <span class="sm:hidden font-bold text-sm tracking-wider uppercase">AfD-Forschungsportal</span>
             </div>
-            <nav class="hidden md:flex space-x-6 text-sm font-medium">
-                <a href="#about" class="hover:text-brand-gold transition">Über das Projekt</a>
-                <a href="#portal" class="hover:text-brand-gold transition">Portal-Dashboard</a>
-                <a href="https://github.com/ERROR-WATCH/AfD-Verbotsverfahren-Grundlagenforschung" target="_blank" class="bg-brand-red text-white px-3 py-1.5 rounded hover:bg-red-700 transition"><i class="fa-brands fa-github mr-1"></i> GitHub Repo</a>
-            </nav>
+            <div class="flex items-center gap-3 sm:gap-6">
+                <nav class="hidden md:flex space-x-6 text-sm font-medium" aria-label="Hauptnavigation">
+                    <a href="#about" class="hover:text-brand-gold transition">Über das Projekt</a>
+                    <a href="#portal" class="hover:text-brand-gold transition">Portal-Dashboard</a>
+                    <a href="https://github.com/ERROR-WATCH/AfD-Verbotsverfahren-Grundlagenforschung" target="_blank" class="bg-brand-red text-white px-3 py-1.5 rounded hover:bg-red-700 transition"><i class="fa-brands fa-github mr-1"></i> GitHub Repo</a>
+                </nav>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Zum dunklen Theme wechseln">
+                    <i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i>
+                    <span data-theme-label>Dunkel</span>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -162,8 +172,9 @@
             <div class="bg-emerald-50 border-l-4 border-emerald-600 rounded-r-xl p-6 shadow-sm">
                 <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">🧭 Methodik & Datenrelease · 20.12.2026</p>
                 <h2 id="methodik-release-title" class="mt-2 text-2xl font-extrabold text-brand-blue">Codebooks technisch gekoppelt – source_master versioniert</h2>
-                <p class="mt-3 text-sm md:text-base text-slate-700 leading-relaxed">Release <strong><code>source-master-2026.12.20</code></strong>: <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/source_master.jsonl" target="_blank" rel="noopener noreferrer">source_master.jsonl</a> mit <strong>11.188 Einträgen</strong>, 6.721.100 Bytes und SHA-256 <code class="break-all">d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c</code>. Dazu: <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/release_manifest.json" target="_blank" rel="noopener noreferrer">Release-Manifest</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./CITATION.cff" target="_blank" rel="noopener noreferrer">Zitierdatei</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./releases/source-master-2026.12.20/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">Prüfsummen</a>.</p>
-                <p class="mt-3 text-sm text-slate-700 leading-relaxed"><a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_ZURECHNUNG.md" target="_blank" rel="noopener noreferrer">Zurechnungs-Codebook</a> und <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_BEWEISSTAERKE.md" target="_blank" rel="noopener noreferrer">A–F-Quellenstärke</a> sind jetzt mit Definitionen, Abgrenzungen und Beispielen dokumentiert und technisch per Enum mit den <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./schema/codebooks.generated.json" target="_blank" rel="noopener noreferrer">JSON-Schemas</a> gekoppelt. Die <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_BEWEISKLASSEN.md" target="_blank" rel="noopener noreferrer">A–E-Beweisklassen</a> bleiben eine separate Dimension. <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./reports/schema-validation.json" target="_blank" rel="noopener noreferrer">Validierungsreport</a>: 3.868 Findings und 10.863 Inventareinträge mit jeweils 0 Schemafehlern; <strong>2.709 Zurechnungsfälle sind technisch weiterhin `unresolved`</strong>. Sechs Einzelfälle sind mit Ereignisdatum/Rolle und Gegenkontext als `direkt` verifiziert; zwei weitere bisherige Direktcodierungen wurden wegen konkreter Quellenkonflikte auf `unklar` zurückgestuft. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar. <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/attribution_review_2026-12-20/README.md" target="_blank" rel="noopener noreferrer">Attribution Review und offene Prüfliste</a>. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.</p>
+                <p class="mt-3 text-sm md:text-base text-slate-700 leading-relaxed">Release <strong><code>source-master-2026.12.20</code></strong>: <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/source_master.jsonl" target="_blank" rel="noopener noreferrer">source_master.jsonl</a> mit <strong>11.188 Einträgen</strong>, 6.721.100 Bytes und SHA-256 <code class="break-all">d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c</code>. Dazu: <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/release_manifest.json" target="_blank" rel="noopener noreferrer">Release-Manifest</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./CITATION.cff" target="_blank" rel="noopener noreferrer">Zitierdatei</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./releases/source-master-2026.12.20/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">Prüfsummen</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="https://github.com/ERROR-WATCH/AfD-Verbotsverfahren-Grundlagenforschung/releases/tag/source-master-2026.12.20" target="_blank" rel="noopener noreferrer">GitHub-Release</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/release_publication_2026_12_22.json" target="_blank" rel="noopener noreferrer">Publikationsnachweis</a>.</p>
+                <p class="mt-3 text-sm text-slate-700 leading-relaxed"><a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_ZURECHNUNG.md" target="_blank" rel="noopener noreferrer">Zurechnungs-Codebook</a> und <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_BEWEISSTAERKE.md" target="_blank" rel="noopener noreferrer">A–F-Quellenstärke</a> sind mit Definitionen, Abgrenzungen und Beispielen dokumentiert und technisch per Enum mit den <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./schema/codebooks.generated.json" target="_blank" rel="noopener noreferrer">JSON-Schemas</a> gekoppelt. Die <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./methodik/CODEBOOK_BEWEISKLASSEN.md" target="_blank" rel="noopener noreferrer">A–E-Beweisklassen</a> bleiben eine separate Dimension. <strong>Review v2 abgeschlossen:</strong> Von 2.728 zuvor technisch offenen Fällen sind 250 nach unabhängiger Verifikation `direkt` und 2.478 fallbezogen begründet `unklar` mit konkreten Procurement-Zielen; <strong>0 technisch `unresolved`</strong>. Gesamtbestand: 1.281 `direkt`, 25 `indirekt`, 2.562 `unklar`. <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json" target="_blank" rel="noopener noreferrer">Finale Resolution</a> · <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/attribution_review_2026-12-20/review-v2-2026-12-22/README.md" target="_blank" rel="noopener noreferrer">Evidenzpaket und Datenqualitätsbefunde</a>.</p>
+                <p class="mt-3 text-sm text-slate-700 leading-relaxed"><a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./reports/schema-validation.json" target="_blank" rel="noopener noreferrer">Validierungsreport</a>: 3.868 Findings und 10.864 Inventareinträge mit jeweils 0 Schemafehlern und 0 technisch `unresolved`. 296 unabhängige Positivprüfungen: 250 accept / 46 reject. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar; 1.140 unberührte Zeilen blieben byte-identisch, der zweite Migrationslauf änderte 0 Zeilen. <a class="font-semibold text-brand-blue underline hover:text-brand-red" href="./daten/attribution_review_2026-12-20/README.md" target="_blank" rel="noopener noreferrer">Attribution Review und historischer Prüfstand</a>. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.</p>
             </div>
         </section>
 
