@@ -14,6 +14,14 @@ Wichtig: `In der Sache gegen …` nennt das Dossier-Subjekt und beweist nicht au
 - **481 Fälle ohne Datumsangabe** in der Präambel; `raw_event_date` bleibt `null`.
 - **2.544 wörtliche Quote-Hashes** und **2.669 Proof-Block-Hashes**. Berichtstext ohne schließende Anführungszeichen erhält nur einen Block-Hash, keinen vorgetäuschten Zitat-Hash.
 
+## Beschaffungsstand 22.12.2026
+
+Der sequenzielle Abruf der für die Baseline erforderlichen numerischen Handakten ist jetzt **technisch abgeschlossen und versioniert**: `acquisition-2026-12-22/` enthält **2.692/2.692 eindeutige Pflicht-IDs**, 2.689 Antworten mit passendem `Beweis #…`-Titel und 14 aus dem Sample-Bestand übernommene Dateien. Die unabhängige Prüfung fand 0 fehlende IDs und 0 Hash-Abweichungen; ein zweiter Apply-Lauf war idempotent.
+
+Drei IDs bleiben als **dokumentierte HTTP-404-Lücken** bestehen: `25162`, `81044` und `93593`. Auch die sequenziellen Retry-Abrufe am 22.12.2026 lieferten jeweils `Not Found` mit identischem SHA-256; die Antworten und das Retry-Manifest sind im Paket erhalten. Das ist keine erfundene Volltextbeschaffung.
+
+Die Downloadabdeckung ändert **keine** fachliche Zurechnung. Die offene ereignisspezifische Prüfung und die unten ausgewiesenen `unresolved`-Fälle bleiben bestehen. Das Paket dupliziert nicht die großen Rohcache-Klassen `grid`, `profile` und `search`; der Katalog bleibt separat unter `catalog-2026-12-20/` versioniert.
+
 ## Sechs manuell verifizierte Direktzuordnungen
 
 ### FIND-4105a92e37
@@ -94,7 +102,8 @@ Besonders zu prüfende Konfliktklassen:
 
 ## Dateien
 
-- `acquisition-status.json`: maschinenlesbarer Zwischenstand des öffentlichen Abrufs. Katalog/Profile/Suchen sind vollständig erfasst; der numerische Handaktenabruf läuft noch und ist ausdrücklich **nicht** als abgeschlossene Vollbeschaffung oder automatische Zurechnung auszuweisen.
+- `acquisition-status.json`: maschinenlesbarer Stand des öffentlichen Abrufs. Katalog/Profile/Suchen sind vollständig erfasst; der numerische Pflicht-Handaktenabruf ist mit 2.692/2.692 IDs abgeschlossen, drei HTTP-404-Lücken sind ausgewiesen. Das ist weiterhin **keine** automatische oder abgeschlossene fachliche Zurechnung.
+- `acquisition-2026-12-22/`: versioniertes, hash-verifiziertes Paket der 2.692 erforderlichen numerischen Handakten-Antworten einschließlich Manifest, Metadaten, SHA256SUMS und der drei Retry-Nachweise vom 22.12.2026.
 - `findings-overlay.json`: Review-Overlay je Finding mit Rohdaten, Hash-Art, Prüfstatus und den verifizierten Korrekturen.
 - `recovered-actors.json`: rekonstruierte Dossier-Akteurslabels.
 - `recovered-raw-dates.json`: unnormalisierte Rohdaten aus den Proof-Präambeln.

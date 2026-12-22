@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-20; laufender sequenzieller Abruf, nicht abschliessend",
+  "stand": "2026-12-22; sequenzieller Abruf der Pflicht-Handakten abgeschlossen; drei HTTP-404-Lücken dokumentiert; fachliche Review weiterhin offen",
   "public_catalog": {
     "pages": 563,
     "status": "complete",
@@ -13,28 +13,64 @@
     "profile": 537,
     "search": 363,
     "catalog": 563,
-    "numeric_proof": 841
+    "numeric_proof": 2693
   },
   "numeric_handakten": {
     "required_unique": 2692,
-    "manifest_entries": 841,
-    "covered_required": 841,
-    "remaining_required": 1851,
+    "manifest_entries": 2693,
+    "consolidated_manifest_entries": 2692,
+    "unique_manifest_ids": 2692,
+    "covered_required": 2692,
+    "remaining_required": 0,
+    "valid_proof_titles": 2689,
+    "sample_only_files": 14,
+    "consolidated_bytes": 314170748,
     "http_status_counts": {
-      "200": 840,
-      "404": 1
+      "200": 2690,
+      "404": 3
+    },
+    "consolidated_http_status_counts": {
+      "200": 2689,
+      "404": 3
     },
     "rate_limited_responses": 0,
-    "invalid_titles_other_than_404": 0
+    "invalid_titles_other_than_404": 0,
+    "duplicate_source_manifest_keys": [
+      "numeric:86632"
+    ],
+    "versioned_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-22/",
+    "verification": {
+      "destination_source_hash_mismatches": 0,
+      "required_id_set_matches": true,
+      "second_apply_idempotent": true,
+      "retry_attempted": 3,
+      "retry_http_404": 3
+    }
   },
   "http_404": [
     {
       "handakte": "25162",
       "url": "https://afd-verbot.de/beweise/25162",
       "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
-      "note": "Aktuell nicht online; lokaler Proof und Ersatzbelege bleiben gesondert zu pruefen."
+      "last_retry_date": "2026-12-22",
+      "note": "Auch am 22.12.2026 HTTP 404; lokaler Proof und die gesondert dokumentierten Ersatzbelege 86632/BfV S. 114–115 bleiben massgeblich."
+    },
+    {
+      "handakte": "81044",
+      "url": "https://afd-verbot.de/beweise/81044",
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "last_retry_date": "2026-12-22",
+      "note": "Auch am 22.12.2026 HTTP 404; die lokale Proof-/Quellenakte bleibt gesondert zu pruefen, kein Online-Volltext erfunden."
+    },
+    {
+      "handakte": "93593",
+      "url": "https://afd-verbot.de/beweise/93593",
+      "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+      "last_retry_date": "2026-12-22",
+      "note": "Auch am 22.12.2026 HTTP 404; die lokale Proof-/Quellenakte bleibt gesondert zu pruefen, kein Online-Volltext erfunden."
     }
   ],
-  "method": "sequenziell, resumierbar, zwei Sekunden Abstand, Retry-After und exponentielle Wartezeit; keine parallelen Requests",
-  "caution": "Manifestabdeckung ist keine fachliche Zurechnung. Namens-, Zitat- und Kategorieübereinstimmungen ersetzen keine ereignisspezifische Urheber-/Rollen-/Datums-/Organisationskette."
+  "method": "sequenziell, resumierbar, zwei Sekunden Abstand, Retry-After und exponentielle Wartezeit; keine parallelen Requests; Konsolidierung mit Dry-run, Apply, Hash-Pruefung und Idempotenztest",
+  "scope_note": "Das versionierte Paket acquisition-2026-12-22 enthaelt die 2.692 fuer die Baseline erforderlichen numerischen Handakten-Antworten und die Retry-Nachweise. Die 563 Katalogseiten sind separat unter catalog-2026-12-20 versioniert. Die grossen Rohcache-Klassen grid/profile/search werden im sequenziellen Manifest gezaehlt, aber nicht in diesem numeric-Paket dupliziert.",
+  "caution": "Manifestabdeckung und gueltige HTML-Titel sind keine fachliche Zurechnung. Namens-, Zitat- und Kategorieuebereinstimmungen ersetzen keine ereignisspezifische Urheber-/Rollen-/Datums-/Organisationskette; die offenen Review-Faelle bleiben unresolved."
 }
