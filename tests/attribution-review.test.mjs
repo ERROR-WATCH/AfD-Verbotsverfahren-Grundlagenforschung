@@ -126,6 +126,21 @@ test('Roundtrip-Negativfaelle erkennen manipulierte Werte und Review-Metadaten',
   }
 });
 
+test('Roundtrip-Negativfall erkennt manipulierte Review-Historie', () => {
+  const target = findings.find(row => row.afd_zurechnung_detail?.review_history?.length);
+  assert.ok(target, 'Mindestens ein historisierter Review-Fall wird erwartet');
+  const baseline = execFileSync('git', ['show', `${ATTRIBUTION_BASELINE_COMMIT}:daten/findings_art21.jsonl`], {
+    cwd: root,
+    encoding: 'utf8',
+    maxBuffer: 16 * 1024 * 1024,
+  }).trimEnd().split('\n').map(line => JSON.parse(line));
+  const current = findings.map(row => JSON.parse(JSON.stringify(row)));
+  const row = current.find(item => item.finding_id === target.finding_id);
+  row.afd_zurechnung_detail.review_history[0].reason = 'Manipulierte Historie';
+  const report = restoreAttributionRows({ baseline, current, reviewDir });
+  assert.ok(report.mismatched_ids.includes(target.finding_id));
+});
+
 test('Roundtrip bricht bei falscher Baseline mit Hash-Fehler ab', () => {
   const temporary = fs.mkdtempSync(path.join(root, '.git', 'wrong-baseline-'));
   const file = path.join(temporary, 'findings.jsonl');

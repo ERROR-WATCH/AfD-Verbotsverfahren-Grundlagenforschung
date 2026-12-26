@@ -123,6 +123,10 @@ test('Finale Resolution, Fallakten, Haupt-Overlay und produktive Findings sind s
   assert.equal(Object.keys(overlay).length, 2736);
   const findings = fs.readFileSync(path.join(root, 'daten/findings_art21.jsonl'), 'utf8').trimEnd().split('\n').map(line => JSON.parse(line));
   const productive = new Map(findings.map(row => [row.finding_id, row]));
+  const procurementRelative = 'daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-23.json';
+  const procurementDoc = readJson(path.join(root, procurementRelative));
+  assert.equal(procurementDoc.supersedes, resolutionRelative);
+  const superseded = procurementDoc.resolutions;
   const codes = { direkt: 0, unklar: 0 };
   for (const [findingId, resolution] of Object.entries(resolutions)) {
     for (const evidencePath of resolution.evidence_paths) {
@@ -135,13 +139,21 @@ test('Finale Resolution, Fallakten, Haupt-Overlay und produktive Findings sind s
     assert.equal(item.overlay.attribution_review_status, `reviewed_${resolution.code}`, findingId);
     assert.equal(item.overlay.attribution_resolution_path, resolutionRelative, findingId);
     assert.equal(typeof item.overlay.prior_attribution_review_status, 'string', findingId);
-    assert.equal(overlay[findingId].attribution_review_status, `reviewed_${resolution.code}`, findingId);
+    const activeResolution = superseded[findingId] || resolution;
+    assert.equal(overlay[findingId].attribution_review_status, `reviewed_${activeResolution.code}`, findingId);
     assert.equal(typeof overlay[findingId].prior_attribution_review_status, 'string', findingId);
     const row = productive.get(findingId);
-    assert.equal(row.afd_zurechnung, resolution.code, findingId);
+    assert.equal(row.afd_zurechnung, activeResolution.code, findingId);
     assert.equal(row.afd_zurechnung_detail.mapping_status, 'reviewed', findingId);
-    assert.equal(row.afd_zurechnung_detail.reason, resolution.reason, findingId);
-    assert.equal(row.afd_zurechnung_detail.review.needs_procurement, resolution.needs_procurement, findingId);
+    assert.equal(row.afd_zurechnung_detail.reason, activeResolution.reason, findingId);
+    assert.equal(row.afd_zurechnung_detail.review.needs_procurement, activeResolution.needs_procurement, findingId);
+    if (superseded[findingId]) {
+      assert.ok(Array.isArray(row.afd_zurechnung_detail.review_history) && row.afd_zurechnung_detail.review_history.length >= 1, findingId);
+      const prev = row.afd_zurechnung_detail.review_history.at(-1);
+      assert.equal(prev.code, resolution.code, findingId);
+      assert.equal(prev.reason, resolution.reason, findingId);
+      assert.equal(prev.review.needs_procurement, resolution.needs_procurement, findingId);
+    }
     codes[resolution.code] += 1;
   }
   assert.deepEqual(codes, { direkt: 250, unklar: 2478 });

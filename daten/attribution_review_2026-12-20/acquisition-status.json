@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-22; Pflicht-Handaktenabruf und fachliche Review v2 abgeschlossen; drei HTTP-404-Lücken und 2.478 fallbezogen ungeklärte Zurechnungen mit Procurement-Ziel dokumentiert; 0 technisches unresolved",
+  "stand": "2026-12-23; 2.478 Unklar-Fälle in 82 Batches beschafft/reviewt und streng adjudiciert: 337 Accepts, 445 Candidate-Rejects; 2141 fachlich unklar (498 not_procurable); 0 technisch unresolved",
   "public_catalog": {
     "pages": 563,
     "status": "complete",
@@ -72,7 +72,7 @@
   ],
   "method": "sequenziell, resumierbar, zwei Sekunden Abstand, Retry-After und exponentielle Wartezeit; keine parallelen Requests; Konsolidierung mit Dry-run, Apply, Hash-Pruefung und Idempotenztest",
   "scope_note": "Das versionierte Paket acquisition-2026-12-22 enthaelt die 2.692 fuer die Baseline erforderlichen numerischen Handakten-Antworten und die Retry-Nachweise. Die 563 Katalogseiten sind separat unter catalog-2026-12-20 versioniert. Die grossen Rohcache-Klassen grid/profile/search werden im sequenziellen Manifest gezaehlt, aber nicht in diesem numeric-Paket dupliziert.",
-  "caution": "Manifestabdeckung, gueltige HTML-Titel und 0 technisches unresolved sind keine fachliche Direktzusage. 2.478 Fälle bleiben fachlich unklar mit fallbezogenem Grund und konkretem procurement_target; keine Werte wurden geraten.",
+  "caution": "Nur 337 streng adjudicierte Accepts wurden hochgestuft. 2141 Fälle bleiben fachlich unklar mit fallbezogenem Grund und procurement_target; Datums-, Akteurs- und inhaltliche Zitatkonflikte wurden nicht hochgestuft. Keine Werte geraten.",
   "attribution_review_v2": {
     "status": "complete_technical_reviewed",
     "reviewed_at": "2026-12-22T22:00:03Z",
@@ -100,5 +100,45 @@
     "official_vg_koeln_full_text": "sources/web/vg-koeln-13-k-326-21-20220308/",
     "scope_note": "0 technisches unresolved bedeutet nicht 0 fachlich unklar: 2.478 Fälle sind fallbezogen als unklar reviewt und behalten Grund sowie procurement_target. 250 v2-Fälle sind unabhängig als direkt akzeptiert."
   },
-  "metadata_updated_at": "2026-12-22T23:34:45.043Z"
+  "metadata_updated_at": "2026-12-26T04:06:08Z",
+  "procurement_2026_12_23": {
+    "status": "complete_procurement_and_strict_adjudication",
+    "reviewed_at": "2026-12-26T04:03:45Z",
+    "metadata_updated_at": "2026-12-26T04:06:08Z",
+    "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-23.json",
+    "evidence_package": "daten/attribution_review_2026-12-20/acquisition-2026-12-23",
+    "rows": 2478,
+    "batches": 82,
+    "verification_counts": {
+      "accept": 337,
+      "not_candidate": 1449,
+      "not_required_no_candidate": 247,
+      "reject": 445
+    },
+    "codes": {
+      "direkt": 337,
+      "unklar": 2141
+    },
+    "statuses": {
+      "candidate": 337,
+      "not_procurable": 498,
+      "still_unclear": 1643
+    },
+    "needs_procurement": 2141,
+    "technical_unresolved_remaining": 0,
+    "evidence_files": 2350,
+    "evidence_bytes": 1676434516,
+    "evidence_sha256": "d30810cfced44dc6553ddb544ac82517a586304e58c4cdb3767dc42b0d35ad17",
+    "migrated_rows": 2478,
+    "untouched_byte_identical_rows": 1390,
+    "review_history_rows": 2478,
+    "idempotent_second_run": true,
+    "second_run_changed_rows": 0,
+    "roundtrip_mismatched_rows": 0,
+    "schema_errors": 0,
+    "validation_report_path": "daten/attribution_review_2026-12-20/procurement-validation-2026-12-23.json",
+    "migration_report_path": "daten/attribution_review_2026-12-20/procurement-migration-2026-12-23.json",
+    "idempotency_report_path": "daten/attribution_review_2026-12-20/procurement-migration-idempotency-2026-12-23.json",
+    "scope_note": "Nur streng adjudicierte Accepts ohne Dossier-Datums-, Akteurs- oder inhaltliche Zitatkonflikte wurden hochgestuft. Verbleibende Unklar-/Not-procurable-Fälle sind begründet offen; keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie."
+  }
 }

@@ -1,0 +1,1095 @@
+{
+  "generated_at": "2026-12-26T04:03:45Z",
+  "batches": 82,
+  "findings": 2478,
+  "target_findings": 2478,
+  "missing_target_findings": 0,
+  "codes": {
+    "direkt": 337,
+    "unklar": 2141
+  },
+  "statuses": {
+    "candidate": 337,
+    "not_procurable": 498,
+    "still_unclear": 1643
+  },
+  "verdicts": {
+    "accept": 337,
+    "not_candidate": 1449,
+    "not_required_no_candidate": 247,
+    "reject": 445
+  },
+  "evidence_files": 2350,
+  "evidence_bytes": 1676434516,
+  "evidence_sha256": "d30810cfced44dc6553ddb544ac82517a586304e58c4cdb3767dc42b0d35ad17",
+  "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-23.json",
+  "resolution_sha256": "a200ef6b6e7d68f40c53c320cf9feaa29a4848fa586567a33314f1b6b1db0d55",
+  "batch_summaries": [
+    {
+      "batch": "batch-001",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-001.jsonl",
+      "verified": false,
+      "counts": {
+        "still_unclear": 40,
+        "verdict_not_required_no_candidate": 40
+      }
+    },
+    {
+      "batch": "batch-002",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-002.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 40,
+        "verdict_not_candidate": 36,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-003",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-003.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "still_unclear": 34,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 22,
+        "verdict_reject": 12
+      }
+    },
+    {
+      "batch": "batch-004",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-004.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "still_unclear": 37,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 33,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-005",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-005.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "still_unclear": 38,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 31,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-006",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-006.jsonl",
+      "verified": false,
+      "counts": {
+        "still_unclear": 40,
+        "verdict_not_required_no_candidate": 40
+      }
+    },
+    {
+      "batch": "batch-007",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-007.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 14,
+        "still_unclear": 26,
+        "verdict_accept": 14,
+        "verdict_not_candidate": 7,
+        "verdict_reject": 19
+      }
+    },
+    {
+      "batch": "batch-008",
+      "records": 40,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-008.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 17,
+        "still_unclear": 23,
+        "verdict_accept": 17,
+        "verdict_not_candidate": 8,
+        "verdict_reject": 15
+      }
+    },
+    {
+      "batch": "batch-009",
+      "records": 37,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-009.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 15,
+        "still_unclear": 22,
+        "verdict_accept": 15,
+        "verdict_not_candidate": 12,
+        "verdict_reject": 10
+      }
+    },
+    {
+      "batch": "batch-010",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-010.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 26,
+        "not_procurable": 1,
+        "still_unclear": 3,
+        "verdict_accept": 26,
+        "verdict_not_candidate": 2,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-011",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-011.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 19,
+        "still_unclear": 11,
+        "verdict_accept": 19,
+        "verdict_not_candidate": 7,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-012",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-012.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 18,
+        "still_unclear": 12,
+        "verdict_accept": 18,
+        "verdict_not_candidate": 4,
+        "verdict_reject": 8
+      }
+    },
+    {
+      "batch": "batch-013",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-013.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 13,
+        "not_procurable": 3,
+        "still_unclear": 14,
+        "verdict_accept": 13,
+        "verdict_not_candidate": 6,
+        "verdict_reject": 11
+      }
+    },
+    {
+      "batch": "batch-014",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-014.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 30,
+        "verdict_not_candidate": 25,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-015",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-015.jsonl",
+      "verified": false,
+      "counts": {
+        "still_unclear": 30,
+        "verdict_not_required_no_candidate": 30
+      }
+    },
+    {
+      "batch": "batch-016",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-016.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "still_unclear": 27,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 9
+      }
+    },
+    {
+      "batch": "batch-017",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-017.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "not_procurable": 3,
+        "still_unclear": 21,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 5,
+        "verdict_reject": 19
+      }
+    },
+    {
+      "batch": "batch-018",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-018.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 7,
+        "not_procurable": 6,
+        "still_unclear": 17,
+        "verdict_accept": 7,
+        "verdict_not_candidate": 20,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-019",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-019.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "still_unclear": 24,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 3,
+        "verdict_reject": 21
+      }
+    },
+    {
+      "batch": "batch-020",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-020.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 10,
+        "still_unclear": 20,
+        "verdict_accept": 10,
+        "verdict_not_candidate": 1,
+        "verdict_reject": 19
+      }
+    },
+    {
+      "batch": "batch-021",
+      "records": 30,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-021.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 13,
+        "not_procurable": 2,
+        "still_unclear": 15,
+        "verdict_accept": 13,
+        "verdict_not_candidate": 6,
+        "verdict_reject": 11
+      }
+    },
+    {
+      "batch": "batch-022",
+      "records": 2,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-022.jsonl",
+      "verified": true,
+      "counts": {
+        "not_procurable": 1,
+        "still_unclear": 1,
+        "verdict_not_candidate": 1,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-023",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-023.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 1,
+        "still_unclear": 21,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 17,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-024",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-024.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "not_procurable": 6,
+        "still_unclear": 13,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 17,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-025",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-025.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 1,
+        "still_unclear": 23,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 19,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-026",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-026.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 4,
+        "still_unclear": 19,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-027",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-027.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 6,
+        "still_unclear": 16,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 21,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-028",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-028.jsonl",
+      "verified": false,
+      "counts": {
+        "still_unclear": 25,
+        "verdict_not_required_no_candidate": 25
+      }
+    },
+    {
+      "batch": "batch-029",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-029.jsonl",
+      "verified": false,
+      "counts": {
+        "still_unclear": 25,
+        "verdict_not_required_no_candidate": 25
+      }
+    },
+    {
+      "batch": "batch-030",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-030.jsonl",
+      "verified": false,
+      "counts": {
+        "not_procurable": 20,
+        "still_unclear": 5,
+        "verdict_not_required_no_candidate": 25
+      }
+    },
+    {
+      "batch": "batch-031",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-031.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 25,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-032",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-032.jsonl",
+      "verified": true,
+      "counts": {
+        "not_procurable": 8,
+        "still_unclear": 17,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-033",
+      "records": 12,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-033.jsonl",
+      "verified": false,
+      "counts": {
+        "not_procurable": 5,
+        "still_unclear": 7,
+        "verdict_not_required_no_candidate": 12
+      }
+    },
+    {
+      "batch": "batch-034",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-034.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 34,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 25,
+        "verdict_reject": 9
+      }
+    },
+    {
+      "batch": "batch-035",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-035.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 5,
+        "not_procurable": 1,
+        "still_unclear": 29,
+        "verdict_accept": 5,
+        "verdict_not_candidate": 27,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-036",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-036.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 16,
+        "still_unclear": 16,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 27,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-037",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-037.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 8,
+        "not_procurable": 13,
+        "still_unclear": 14,
+        "verdict_accept": 8,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-038",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-038.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 5,
+        "still_unclear": 29,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 32,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-039",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-039.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 35,
+        "verdict_not_candidate": 30,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-040",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-040.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 7,
+        "not_procurable": 4,
+        "still_unclear": 24,
+        "verdict_accept": 7,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-041",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-041.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 21,
+        "still_unclear": 13,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 33,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-042",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-042.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 21,
+        "still_unclear": 12,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 31,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-043",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-043.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 5,
+        "not_procurable": 2,
+        "still_unclear": 28,
+        "verdict_accept": 5,
+        "verdict_not_candidate": 25,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-044",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-044.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 4,
+        "still_unclear": 31,
+        "verdict_accept": 4,
+        "verdict_not_candidate": 29,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-045",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-045.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 16,
+        "still_unclear": 18,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 27,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-046",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-046.jsonl",
+      "verified": true,
+      "counts": {
+        "not_procurable": 10,
+        "still_unclear": 25,
+        "verdict_not_candidate": 27,
+        "verdict_reject": 8
+      }
+    },
+    {
+      "batch": "batch-047",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-047.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 8,
+        "not_procurable": 20,
+        "still_unclear": 7,
+        "verdict_accept": 8,
+        "verdict_not_candidate": 22,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-048",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-048.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 12,
+        "still_unclear": 23,
+        "verdict_accept": 12,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 5
+      }
+    },
+    {
+      "batch": "batch-049",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-049.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 34,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 34
+      }
+    },
+    {
+      "batch": "batch-050",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-050.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 5,
+        "not_procurable": 10,
+        "still_unclear": 20,
+        "verdict_accept": 5,
+        "verdict_not_candidate": 27,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-051",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-051.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 8,
+        "not_procurable": 12,
+        "still_unclear": 15,
+        "verdict_accept": 8,
+        "verdict_not_candidate": 20,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-052",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-052.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 4,
+        "still_unclear": 29,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 20,
+        "verdict_reject": 13
+      }
+    },
+    {
+      "batch": "batch-053",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-053.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 23,
+        "still_unclear": 9,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 31,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-054",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-054.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 35,
+        "verdict_not_candidate": 31,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-055",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-055.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 15,
+        "still_unclear": 18,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 26,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-056",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-056.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 4,
+        "not_procurable": 19,
+        "still_unclear": 12,
+        "verdict_accept": 4,
+        "verdict_not_candidate": 28,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-057",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-057.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 11,
+        "still_unclear": 23,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 22,
+        "verdict_reject": 12
+      }
+    },
+    {
+      "batch": "batch-058",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-058.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 4,
+        "not_procurable": 11,
+        "still_unclear": 20,
+        "verdict_accept": 4,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-059",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-059.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "not_procurable": 26,
+        "still_unclear": 3,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 28,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-060",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-060.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 4,
+        "not_procurable": 25,
+        "still_unclear": 6,
+        "verdict_accept": 4,
+        "verdict_not_candidate": 29,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-061",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-061.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 17,
+        "still_unclear": 15,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 24,
+        "verdict_reject": 8
+      }
+    },
+    {
+      "batch": "batch-062",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-062.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "not_procurable": 19,
+        "still_unclear": 10,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 20,
+        "verdict_reject": 9
+      }
+    },
+    {
+      "batch": "batch-063",
+      "records": 35,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-063.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 5,
+        "not_procurable": 23,
+        "still_unclear": 7,
+        "verdict_accept": 5,
+        "verdict_not_candidate": 26,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-064",
+      "records": 19,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-064.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 5,
+        "still_unclear": 13,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 11,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-065",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-065.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 4,
+        "still_unclear": 18,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 15,
+        "verdict_reject": 7
+      }
+    },
+    {
+      "batch": "batch-066",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-066.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 6,
+        "not_procurable": 7,
+        "still_unclear": 12,
+        "verdict_accept": 6,
+        "verdict_not_candidate": 17,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-067",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-067.jsonl",
+      "verified": true,
+      "counts": {
+        "still_unclear": 25,
+        "verdict_not_candidate": 17,
+        "verdict_reject": 8
+      }
+    },
+    {
+      "batch": "batch-068",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-068.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 24,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 6
+      }
+    },
+    {
+      "batch": "batch-069",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-069.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 24,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 21,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-070",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-070.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 4,
+        "not_procurable": 1,
+        "still_unclear": 20,
+        "verdict_accept": 4,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 3
+      }
+    },
+    {
+      "batch": "batch-071",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-071.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 1,
+        "still_unclear": 23,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 18,
+        "verdict_reject": 6
+      }
+    },
+    {
+      "batch": "batch-072",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-072.jsonl",
+      "verified": false,
+      "counts": {
+        "not_procurable": 25,
+        "verdict_not_required_no_candidate": 25
+      }
+    },
+    {
+      "batch": "batch-073",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-073.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "not_procurable": 18,
+        "still_unclear": 6,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 22,
+        "verdict_reject": 2
+      }
+    },
+    {
+      "batch": "batch-074",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-074.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 5,
+        "not_procurable": 3,
+        "still_unclear": 17,
+        "verdict_accept": 5,
+        "verdict_not_candidate": 8,
+        "verdict_reject": 12
+      }
+    },
+    {
+      "batch": "batch-075",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-075.jsonl",
+      "verified": false,
+      "counts": {
+        "not_procurable": 2,
+        "still_unclear": 23,
+        "verdict_not_required_no_candidate": 25
+      }
+    },
+    {
+      "batch": "batch-076",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-076.jsonl",
+      "verified": true,
+      "counts": {
+        "not_procurable": 2,
+        "still_unclear": 23,
+        "verdict_not_candidate": 21,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-077",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-077.jsonl",
+      "verified": true,
+      "counts": {
+        "not_procurable": 11,
+        "still_unclear": 14,
+        "verdict_not_candidate": 21,
+        "verdict_reject": 4
+      }
+    },
+    {
+      "batch": "batch-078",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-078.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 3,
+        "still_unclear": 20,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 22,
+        "verdict_reject": 1
+      }
+    },
+    {
+      "batch": "batch-079",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-079.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 3,
+        "not_procurable": 4,
+        "still_unclear": 18,
+        "verdict_accept": 3,
+        "verdict_not_candidate": 11,
+        "verdict_reject": 11
+      }
+    },
+    {
+      "batch": "batch-080",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-080.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 2,
+        "not_procurable": 1,
+        "still_unclear": 22,
+        "verdict_accept": 2,
+        "verdict_not_candidate": 17,
+        "verdict_reject": 6
+      }
+    },
+    {
+      "batch": "batch-081",
+      "records": 25,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-081.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 24,
+        "verdict_accept": 1,
+        "verdict_not_candidate": 14,
+        "verdict_reject": 10
+      }
+    },
+    {
+      "batch": "batch-082",
+      "records": 3,
+      "result_path": "daten/attribution_review_2026-12-20/acquisition-2026-12-23/results/batch-082.jsonl",
+      "verified": true,
+      "counts": {
+        "candidate": 1,
+        "still_unclear": 2,
+        "verdict_accept": 1,
+        "verdict_reject": 2
+      }
+    }
+  ]
+}

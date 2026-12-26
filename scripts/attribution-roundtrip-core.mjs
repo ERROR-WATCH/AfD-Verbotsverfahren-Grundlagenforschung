@@ -45,9 +45,13 @@ export function restoreAttributionRows({ baseline, current, reviewDir, debug = f
     field,
     { config, rules: new Map(config.rules.map(rule => [rule.original, rule])) },
   ]));
-  const resolutionPath = path.join(reviewDir, 'attribution-resolutions-2026-12-22.json');
-  const resolutionDocument = fs.existsSync(resolutionPath) ? readJson(resolutionPath) : null;
-  const attributionResolutions = resolutionDocument?.resolutions || {};
+  const resolutionDocuments = [
+    'attribution-resolutions-2026-12-22.json',
+    'attribution-resolutions-2026-12-23.json',
+  ]
+    .map(name => path.join(reviewDir, name))
+    .filter(file => fs.existsSync(file))
+    .map(file => ({ path: file, document: readJson(file) }));
 
   if (baseline.length !== current.length) throw new Error(`Zeilenzahl abweichend: ${baseline.length} != ${current.length}`);
   const changedIds = [];
@@ -70,10 +74,30 @@ export function restoreAttributionRows({ baseline, current, reviewDir, debug = f
       }
     }
     if (detail?.mapping_status === 'reviewed') {
-      const resolution = attributionResolutions[copy.finding_id];
-      const expectedReview = resolution && resolutionDocument ? reviewPayload(resolution, resolutionDocument.reviewed_at) : null;
+      const chain = resolutionDocuments.filter(({ document }) => document.resolutions?.[copy.finding_id]);
+      const latest = chain.at(-1);
+      const resolution = latest?.document.resolutions[copy.finding_id];
+      const expectedReview = resolution && latest ? reviewPayload(resolution, latest.document.reviewed_at) : null;
       if (!resolution || copy.afd_zurechnung !== resolution.code || detail.reason !== resolution.reason || JSON.stringify(canonical(detail.review)) !== JSON.stringify(canonical(expectedReview))) {
         markChanged(copy.finding_id, 'reviewed-resolution-check');
+      }
+      const history = Array.isArray(detail.review_history) ? detail.review_history : [];
+      if (history.length !== Math.max(0, chain.length - 1)) {
+        markChanged(copy.finding_id, 'reviewed-history-length');
+      }
+      for (let chainIndex = 0; chainIndex < chain.length - 1; chainIndex += 1) {
+        const previous = chain[chainIndex].document;
+        const next = chain[chainIndex + 1].document;
+        const previousResolution = previous.resolutions[copy.finding_id];
+        const expectedHistory = {
+          code: previousResolution.code,
+          reason: previousResolution.reason,
+          review: reviewPayload(previousResolution, previous.reviewed_at),
+          superseded_at: next.reviewed_at,
+        };
+        if (JSON.stringify(canonical(history[chainIndex])) !== JSON.stringify(canonical(expectedHistory))) {
+          markChanged(copy.finding_id, `reviewed-history-${chainIndex}`);
+        }
       }
       if (Object.hasOwn(detail, 'original')) {
         if (detail.added) delete copy.afd_zurechnung;

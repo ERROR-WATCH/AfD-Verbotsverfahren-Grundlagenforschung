@@ -1,0 +1,674 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns:eli-dl="http://data.europa.eu/eli/eli-draft-legislation-ontology#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:epvoc="https://data.europarl.europa.eu/def/epvoc#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:ep-aut="https://data.europarl.europa.eu/def/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:euvoc="http://publications.europa.eu/ontology/euvoc#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:vcard="http://www.w3.org/2006/vcard/ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:dcat="http://www.w3.org/ns/dcat#"
+    xmlns:person="http://www.w3.org/ns/person#"
+    xmlns:org="http://www.w3.org/ns/org#"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+  <foaf:Person rdf:about="https://data.europarl.europa.eu/person/197481">
+    <foaf:familyName>Krah</foaf:familyName>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-165958">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >165958</skos:notation>
+        <dcterms:identifier>197481-f-165958</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20220120-20220322">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-01-20</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-03-22</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6361"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167589">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167589</skos:notation>
+        <dcterms:identifier>197481-f-167589</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20220323-20220911">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-03-23</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-09-11</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6352"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167802">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167802</skos:notation>
+        <dcterms:identifier>197481-f-167802</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20220909-20240522">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-09-09</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-05-22</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6365"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-153599">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >153599</skos:notation>
+        <dcterms:identifier>197481-f-153599</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20190702-20240715">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2019-07-02</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-15</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/ep-9"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/EU_INSTITUTION"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167805">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167805</skos:notation>
+        <dcterms:identifier>197481-f-167805</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220909-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6361"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-176861">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >176861</skos:notation>
+        <dcterms:identifier>197481-f-176861</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20240919-20250324">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-09-19</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-03-24</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6575"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/DELEGATION_PARLIAMENTARY_ASSEMBLY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-169897">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >169897</skos:notation>
+        <dcterms:identifier>197481-f-169897</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20240716-20250324">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-16</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-03-24</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/ep-10"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/EU_INSTITUTION"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-160334">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >160334</skos:notation>
+        <dcterms:identifier>197481-f-160334</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20190911-20240522">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2019-09-11</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-05-22</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5145"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/DELEGATION_PARLIAMENTARY_ASSEMBLY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-173366">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >173366</skos:notation>
+        <dcterms:identifier>197481-f-173366</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20240719-20250324">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-19</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-03-24</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6564"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <foaf:img rdf:resource="https://www.europarl.europa.eu/mepphoto/197481.jpg"/>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164782">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164782</skos:notation>
+        <dcterms:identifier>197481-f-164782</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20211213-20220119">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2021-12-13</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-01-19</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5081"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-176745">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >176745</skos:notation>
+        <dcterms:identifier>197481-f-176745</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20240919-20250324"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6573"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/DELEGATION_PARLIAMENTARY_ASSEMBLY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <vcard:hasHonorificPrefix rdf:resource="http://publications.europa.eu/resource/authority/honorific/MR"/>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-156633">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >156633</skos:notation>
+        <dcterms:identifier>197481-f-156633</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20190702-20220119">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2019-07-02</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-01-19</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5083"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-177364">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >177364</skos:notation>
+        <dcterms:identifier>197481-f-177364</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20241008-20250205">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-10-08</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-02-05</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6583"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-166193">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >166193</skos:notation>
+        <dcterms:identifier>197481-f-166193</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6365"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <vcard:bday rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+    >1977-01-28</vcard:bday>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167826">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167826</skos:notation>
+        <dcterms:identifier>197481-f-167826</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20220912-20240522">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-09-12</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-05-22</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6369"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164438">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164438</skos:notation>
+        <dcterms:identifier>197481-f-164438</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20210520-20220119">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2021-05-20</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-01-19</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5102"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-179883">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >179883</skos:notation>
+        <dcterms:identifier>197481-f-179883</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20250204-20250324">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-02-04</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2025-03-24</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/7885"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/INTERGROUPS"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167824">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167824</skos:notation>
+        <dcterms:identifier>197481-f-167824</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220912-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6371"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164436">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164436</skos:notation>
+        <dcterms:identifier>197481-f-164436</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20210520-20211212">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2021-05-20</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2021-12-12</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5081"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-173387">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >173387</skos:notation>
+        <dcterms:identifier>197481-f-173387</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20240719-20241007">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-19</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-10-07</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6567"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <foaf:givenName>Maximilian</foaf:givenName>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-166428">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >166428</skos:notation>
+        <dcterms:identifier>197481-f-166428</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6366"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictPersonId"
+    >197481</skos:notation>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164297">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164297</skos:notation>
+        <dcterms:identifier>197481-f-164297</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20200121-20240715">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2020-01-21</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-15</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6314"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/INTERGROUPS"/>
+      </org:Membership>
+    </org:hasMembership>
+    <epvoc:upperFamilyName>KRAH</epvoc:upperFamilyName>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-161727">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >161727</skos:notation>
+        <dcterms:identifier>197481-f-161727</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20200914-20220323">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2020-09-14</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-03-23</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6179"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_TEMPORARY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-171968">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >171968</skos:notation>
+        <dcterms:identifier>197481-f-171968</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20240716-20250324"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6802"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/NATIONAL_POLITICAL_GROUP"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-162750">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >162750</skos:notation>
+        <dcterms:identifier>197481-f-162750</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20200217-20240715">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2020-02-17</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-15</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6291"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/INTERGROUPS"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-166748">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >166748</skos:notation>
+        <dcterms:identifier>197481-f-166748</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6371"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167828">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167828</skos:notation>
+        <dcterms:identifier>197481-f-167828</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220912-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6352"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-169385">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >169385</skos:notation>
+        <dcterms:identifier>197481-f-169385</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20240523-20240715">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-05-23</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-07-15</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5152"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/EU_POLITICAL_GROUP"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-m-17056">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictMandateId"
+        >17056</skos:notation>
+        <dcterms:identifier>197481-m-17056</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20240716-20250324"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_PARLIAMENT"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/ep-10"/>
+        <euvoc:represents rdf:resource="http://publications.europa.eu/resource/authority/country/DEU"/>
+      </org:Membership>
+    </org:hasMembership>
+    <epvoc:sortLabel>KRAH</epvoc:sortLabel>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-157450">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >157450</skos:notation>
+        <dcterms:identifier>197481-f-157450</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20190702-20220119"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5091"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-166633">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >166633</skos:notation>
+        <dcterms:identifier>197481-f-166633</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6369"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164437">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164437</skos:notation>
+        <dcterms:identifier>197481-f-164437</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20210520-20220119"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5101"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_SUB"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-169899">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >169899</skos:notation>
+        <dcterms:identifier>197481-f-169899</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20240716-20250324"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6561"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/EU_POLITICAL_GROUP"/>
+      </org:Membership>
+    </org:hasMembership>
+    <dcterms:identifier>197481</dcterms:identifier>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167804">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167804</skos:notation>
+        <dcterms:identifier>197481-f-167804</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220909-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6366"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-157545">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >157545</skos:notation>
+        <dcterms:identifier>197481-f-157545</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20190702-20220119"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5092"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-m-16040">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictMandateId"
+        >16040</skos:notation>
+        <dcterms:identifier>197481-m-16040</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20190702-20240715"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_PARLIAMENT"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/ep-9"/>
+        <euvoc:represents rdf:resource="http://publications.europa.eu/resource/authority/country/DEU"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-159015">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >159015</skos:notation>
+        <dcterms:identifier>197481-f-159015</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20190702-20240522">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2019-07-02</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2024-05-22</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5117"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/DELEGATION_PARLIAMENTARY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <person:citizenship rdf:resource="http://publications.europa.eu/resource/authority/country/DEU"/>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-175475">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >175475</skos:notation>
+        <dcterms:identifier>197481-f-175475</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20240919-20250324"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6601"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/DELEGATION_PARLIAMENTARY"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-155583">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >155583</skos:notation>
+        <dcterms:identifier>197481-f-155583</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20190702-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5588"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/EU_POLITICAL_GROUP"/>
+      </org:Membership>
+    </org:hasMembership>
+    <vcard:hasGender rdf:resource="http://publications.europa.eu/resource/authority/human-sex/MALE"/>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-167806">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >167806</skos:notation>
+        <dcterms:identifier>197481-f-167806</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220909-20240522"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6349"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-165080">
+        <dcterms:identifier>197481-f-165080</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6352"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >165080</skos:notation>
+      </org:Membership>
+    </org:hasMembership>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-160739">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >160739</skos:notation>
+        <dcterms:identifier>197481-f-160739</dcterms:identifier>
+        <org:memberDuring>
+          <dcterms:PeriodOfTime rdf:about="https://data.europarl.europa.eu/time-period/20191202-20220119">
+            <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2019-12-02</dcat:startDate>
+            <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date"
+            >2022-01-19</dcat:endDate>
+          </dcterms:PeriodOfTime>
+        </org:memberDuring>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5086"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <epvoc:upperGivenName>MAXIMILIAN</epvoc:upperGivenName>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-164845">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >164845</skos:notation>
+        <dcterms:identifier>197481-f-164845</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20220120-20220322"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER_SUBSTITUTE"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/6349"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/COMMITTEE_PARLIAMENTARY_STANDING"/>
+      </org:Membership>
+    </org:hasMembership>
+    <rdfs:label>Maximilian KRAH</rdfs:label>
+    <person:placeOfBirth>Dresden</person:placeOfBirth>
+    <org:hasMembership>
+      <org:Membership rdf:about="https://data.europarl.europa.eu/membership/197481-f-153600">
+        <skos:notation rdf:datatype="https://data.europarl.europa.eu/def/epvoc#codictFunctionId"
+        >153600</skos:notation>
+        <dcterms:identifier>197481-f-153600</dcterms:identifier>
+        <org:memberDuring rdf:resource="https://data.europarl.europa.eu/time-period/20190702-20240715"/>
+        <org:role rdf:resource="https://data.europarl.europa.eu/def/ep-roles/MEMBER"/>
+        <org:organization rdf:resource="https://data.europarl.europa.eu/org/5369"/>
+        <epvoc:membershipClassification rdf:resource="https://data.europarl.europa.eu/def/ep-entities/NATIONAL_POLITICAL_GROUP"/>
+      </org:Membership>
+    </org:hasMembership>
+  </foaf:Person>
+</rdf:RDF>

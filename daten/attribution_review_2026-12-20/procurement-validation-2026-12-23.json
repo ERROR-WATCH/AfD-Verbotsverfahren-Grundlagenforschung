@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "batches": 82,
+  "findings": 2478,
+  "codes": {
+    "direkt": 337,
+    "unklar": 2141
+  },
+  "statuses": {
+    "candidate": 337,
+    "not_procurable": 498,
+    "still_unclear": 1643
+  },
+  "verdicts": {
+    "accept": 337,
+    "not_candidate": 1449,
+    "not_required_no_candidate": 247,
+    "reject": 445
+  },
+  "evidence_files": 2350,
+  "evidence_bytes": 1676434516,
+  "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-23.json",
+  "resolution_sha256": "a200ef6b6e7d68f40c53c320cf9feaa29a4848fa586567a33314f1b6b1db0d55",
+  "evidence_index_version": "procurement-results-sha256:6de09c397242e8f240b676ce047952218a98d638441507d5c6ea7fb04f5a1625",
+  "note": "Nur streng adjudicierte Positivfälle ohne Dossier-Datums-, Akteurs- oder inhaltliche Zitatkonflikte wurden hochgestuft. Verbleibende unklar/not_procurable-Fälle sind begründet offen, nicht als fehlerfrei oder gerichtsfest dargestellt."
+}

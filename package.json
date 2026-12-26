@@ -12,6 +12,7 @@
     "validate:pages": "node scripts/validate-pages-links.mjs",
     "test": "node --test tests/*.test.mjs",
     "validate:schemas": "node scripts/validate-schemas.mjs",
+    "validate:procurement": "node scripts/validate-procurement-2026-12-23.mjs",
     "codebooks:check": "node scripts/build-codebooks.mjs --check",
     "codebooks:migrate": "node scripts/migrate-codebooks.mjs",
     "attribution:resolve": "node scripts/apply-attribution-resolutions.mjs",

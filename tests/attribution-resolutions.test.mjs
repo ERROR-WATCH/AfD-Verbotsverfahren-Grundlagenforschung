@@ -95,3 +95,42 @@ test('Resolution fuer einen nicht offenen oder unbekannten Fall wird abgelehnt',
   assert.throws(() => applyAttributionResolutions(input, document({ 'FIND-CLOSED': resolution('unklar') })), /nicht offenen Fall/);
   assert.throws(() => applyAttributionResolutions(input, document({ 'FIND-UNKNOWN': resolution('unklar') })), /ohne passende Finding-Zeile/);
 });
+
+test('Historisierte Nachreview aktualisiert nur belegte Vorgaenger und erhaelt Original sowie Historie', () => {
+  const original = {
+    finding_id: 'FIND-OPEN-1', source_id: 'SRC-X', afd_zurechnung: 'belegtes_akteurs_quellen_finding',
+    afd_zurechnung_detail: { original: 'belegtes_akteurs_quellen_finding', source_field: 'afd_zurechnung', mapping_status: 'unresolved', reason: 'alt', added: false, derived_from: null },
+  };
+  const untouched = { finding_id: 'FIND-UNCHANGED', source_id: 'SRC-Y', afd_zurechnung: 'direkt' };
+  const input = `${JSON.stringify(original)}\n${JSON.stringify(untouched)}\n`;
+  const oldDocument = document({ 'FIND-OPEN-1': resolution('unklar') });
+  const oldResult = applyAttributionResolutions(input, oldDocument);
+  const newReviewedAt = '2026-12-23T12:00:00Z';
+  const newDocument = {
+    reviewed_at: newReviewedAt,
+    supersedes: 'daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-22.json',
+    resolutions: { 'FIND-OPEN-1': resolution('direkt', { reason: 'Neue Primaerquelle belegt die vollstaendige Kette.' }) },
+  };
+  const updated = applyAttributionResolutions(oldResult.text, newDocument, { previousDocument: oldDocument });
+  const lines = updated.text.trimEnd().split('\n');
+  const row = JSON.parse(lines[0]);
+  assert.equal(lines[1], JSON.stringify(untouched));
+  assert.equal(row.afd_zurechnung, 'direkt');
+  assert.equal(row.afd_zurechnung_detail.original, 'belegtes_akteurs_quellen_finding');
+  assert.equal(row.afd_zurechnung_detail.review.reviewed_at, newReviewedAt);
+  assert.equal(row.afd_zurechnung_detail.review_history.length, 1);
+  assert.equal(row.afd_zurechnung_detail.review_history[0].code, 'unklar');
+  assert.equal(row.afd_zurechnung_detail.review_history[0].review.reviewed_at, reviewedAt);
+  assert.equal(row.afd_zurechnung_detail.review_history[0].superseded_at, newReviewedAt);
+  assert.equal(updated.report.updated_previously_reviewed_rows, 1);
+
+  const repeated = applyAttributionResolutions(updated.text, newDocument, { previousDocument: oldDocument });
+  assert.equal(repeated.text, updated.text);
+  assert.equal(repeated.changes.length, 0);
+  assert.throws(() => applyAttributionResolutions(oldResult.text, newDocument), /Vorgaenger-Resolution|weicht von der Resolution ab/);
+
+  const tampered = JSON.parse(oldResult.text.trimEnd().split('\n')[0]);
+  tampered.afd_zurechnung_detail.reason = 'Manipuliert';
+  const tamperedInput = `${JSON.stringify(tampered)}\n${JSON.stringify(untouched)}\n`;
+  assert.throws(() => applyAttributionResolutions(tamperedInput, newDocument, { previousDocument: oldDocument }), /Vorgaenger-Resolution/);
+});

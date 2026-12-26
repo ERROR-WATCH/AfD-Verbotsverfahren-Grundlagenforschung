@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+	<head>
+		<meta charset="utf-8">
+		<!--
+Realisierung : christoph runkel | internetprojekte 2026
+Gestaltung : VH7 Medienküche GmbH
+This website is powered by TYPO3 - inspiring people to share!
+TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+Information and contribution at https://typo3.org/
+-->
+		<link rel="icon" href="/fileadmin/favicon.ico?ff301bd50d1a26a3e4edf724ad67b1960e9a8a30" type="image/x-icon">
+		<title>Antisemitismus und Verschwörungstheorien | LPB</title>
+		<meta name="description" content="Warum sind auch heute ausgerechnet Juden in den meisten Verschwörungstheorien immer noch das Feindbild Nummer Eins?">
+		<meta name="robots" content="INDEX, FOLLOW">
+		<meta name="keywords" content="Juden, Verschwörungstheorien, Antisemitismus, Zionismus, Israel">
+		<meta property="og:title" content="Antisemitismus und Verschwörungstheorien">
+		<meta property="og:description" content="Warum sind auch heute ausgerechnet Juden in den meisten Verschwörungstheorien immer noch das Feindbild Nummer Eins?">
+		<meta name="twitter:card" content="summary">
+		<meta name="revisit-after" content="15 days">
+		<meta name="google-site-verification" content="yGeexJTm2Nraobk3GH8a-vjbMQEsJaT82YQXn4IhBKQ">
+		<link rel="stylesheet" href="/typo3conf/generated_css/lpb.css" media="all">
+		<link rel="stylesheet" href="/typo3temp/assets/css/84d79ff0e5b195437f3f6f20b05595e7.css?1797332923" media="all">
+		<link rel="stylesheet" href="/fileadmin/lpb_templates/standard/css/colorbox.css?06e08b21ccc0161abc557d9ecb2ee85327d0b688" media="all">
+		<link rel="stylesheet" href="/fileadmin/lpb_templates/standard/css/print.css?e67cbb92b8ce7da12ac010382b524ab4e1a8efa7" media="print">
+		<link rel="stylesheet" href="/fileadmin/lpb_templates/standard/css/owl.carousel.css?0dcce0860b26bae8d161fab14ac22a14ac108012" media="all">
+		<link rel="stylesheet" href="/fileadmin/lpb_templates/standard/css/owl.theme.default.css?d4b4c6e5f9b2fa4e11a0c7d8d8b626454d2371ac" media="all">
+		<link rel="stylesheet" href="/typo3conf/ext/wacon_cookie_management/Resources/Public/Css/waconcookiemanagement.css?1796199434" media="screen">
+		<link rel="stylesheet" href="/typo3conf/ext/shop/Resources/Public/Styles/confirmOrder.css?1797317110" media="all">
+		<link rel="stylesheet" href="/typo3conf/ext/ns_t3as/Resources/Public/Css/search.css?1796739989" media="all">
+		<script src="/fileadmin/lpb_templates/standard/js/jquery-3.3.1.min.js?0dc32db4aa9c5f03f3b38c47d883dbd4fed13aae"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/bootstrap.min.js?8fb8a9319055253d085edfc3bb72d20f614ec709"></script>
+		<meta name="viewport" content="width=device-width,initial-scale=1.0001">
+		<meta name="google-site-verification" content="qnH9RqyL13PyoDXrxXw9QpU7stHkp5zizNhlFi3YINs">
+		<link rel="canonical" href="https://www.lpb-bw.de/antisemitismus">
+	</head>
+	<body id="uid14848" class="standard level4">
+		<div id="wrapper" class="standard template-15">
+			<div class="page-container">
+				<header id="sticky-header" class="header">
+					<div class="header-container">
+						<div class="container-fluid">
+							<div class="container">
+								<div class="header-top">
+									<div id="tcontainer-2">
+										<nav class="" aria-label="Sprunglinks" style="float:left">
+											<ul class="list-inline ">
+												<li><a href="#main-navigation" class="btn btn-default sr-only sr-only-focusable">Zur Navigation springen</a></li>
+												<li><a href="#main-content" class="btn btn-default sr-only sr-only-focusable">Zum Hauptinhalt springen</a></li>
+												<li><a href="#main-content" class="btn btn-default sr-only sr-only-focusable">Funktionen und Rechtliches</a></li>
+											</ul>
+										</nav>
+										<div class="collapse navbar-collapse" id="suche">
+											<div class="suche header-suchbox ">
+												<form method="get" class="col-12 col-xs-12" autocomplete="off" id="form_kesearch_pi1" name="form_kesearch_pi1" action="/index.php">
+													<fieldset class="kesearch_searchbox">
+														<input type="hidden" name="configpid" value="14300">
+														<input type="hidden" name="id" value="972">
+														<div class="kesearchbox">
+															<input type="search" id="ke_search_sword" title="Stichwort oder Frage" name="tx_kesearch_pi1[sword]" value="" class="input_search text" placeholder="Stichwort oder Frage" minlength="4">
+															<input class="btn btn-default" alt="Suche Starten" title="Suche starten" type="image" src="/fileadmin/lpb_templates/standard/images/icons/icon_lupe-weiss.svg" width="25" height="25">
+															<ul class="proposal-list" id="vorschlaege"></ul>
+														</div>
+														<input id="kesearchpagenumber" type="hidden" name="tx_kesearch_pi1[page]" value="1">
+														<input id="resetFilters" type="hidden" name="tx_kesearch_pi1[resetFilters]" value="0">
+													</fieldset>
+												</form>
+												<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('form_kesearch_pi1');
+    const searchInput = document.getElementById('ke_search_sword');
+    const searchButton = form.querySelector('input[type="image"]');
+    searchButton.addEventListener('click', function (event) {
+        const searchValue = searchInput.value.trim();
+        const spaceCount = (searchValue.match(/\s/g) || []).length;
+        if (spaceCount > 1) {
+            event.preventDefault(); // normales Absenden verhindern
+            const encodedQuery = encodeURIComponent(searchValue).replace(/%20/g, '+');
+            window.location.href = '/lpb-ki-suche?tx_kiassistant_kiassistant[query][sword]=' + encodedQuery;
+        }
+        // sonst normales Submit zulassen
+    });
+});
+</script>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="header">
+									<div class="logos">
+										<div class="logolinks">
+											<div class="logo hidden-xs hidden-sm">
+												<div id="c54070" class=" frame default frame-type-image layout-0 ">
+													<div class="ce-body ">
+														<div class="ce-image ce-left ce-above">
+															<div class="media-svg enabled-0 ce-gallery" data-ce-columns="1" data-ce-images="1">
+																<div class="ce-row">
+																	<div class="ce-column">
+																		<figure class="image">
+																			<a href="/index.php" title="Logo Landeszentrale für politische Bildung">
+																				<img class="image-embed-item" alt="Logo Landeszentrale für politische Bildung" title="Logo Landeszentrale für politische Bildung" src="/fileadmin/lpb_templates/standard/images/Logo_LPB_2zeilig.svg" width="280" height="84" decoding="async">
+																			</a>
+																		</figure>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="signet">
+												<div id="c30784" class=" frame default frame-type-html layout-10 ">
+													<div class="ce-body ">
+														<div class="csc-default">
+															<div class="csc-textpic csc-textpic-left csc-textpic-above">
+																<div class="csc-textpic-imagewrap" data-csc-images="1" data-csc-cols="2">
+																	<a href="/" title="Zur Startseite">
+																		<img src="/fileadmin/bootstrap/template/images/Logo_LPB.svg" width="77" height="55" alt="Logo Landeszentrale für politische Bildung">
+																	</a>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="logorechts"></div>
+									</div>
+									<div class="buttons visible-xs visible-sm">
+										<button value="Toolbar einblenden" id="button-search" class="navbar-toggler such-button" type="button" onclick=" $('#button-burger').addClass('collapsed'); $('#mainnavbar').removeClass('in'); $('#suche').collapse('toggle'); $(this).toggleClass('suche-offen'); $('body').toggleClass('overflow-hidden'); ">
+											<img class="icon-lupe" src="/fileadmin/lpb_templates/standard/images/icons/icon_lupe-weiss.svg" alt="Suche" width="25" height="25">
+											<img class="icon-lupe-close" src="/fileadmin/lpb_templates/standard/images/icons/icon_lupe-mit-kreuz-weiss.svg" alt="Suche" width="25" height="25">
+										</button>
+										<div class="navibutton hidden-md hidden-lg">
+											<div class="navbar-header" >
+												<button value="Navigation" id ="button-burger" class="navbar-toggler collapsed" type="button" onclick=" $('#suche').collapse('hide'); $('.such-button').removeClass('suche-offen'); $('#mainnavbar').collapse('toggle'); $(this).toggleClass('collapsed'); $('body').toggleClass('overflow-hidden'); " aria-expanded="false" aria-label="Toggle navigation">
+													<span class="animated-icon d-block">
+														<span></span><span></span><span></span><span></span>
+													</span>
+												</button>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="navbar-container">
+						<div class="container-fluid">
+							<div class="container">
+								<div id="tcontainer" class="print-links"></div>
+								<nav id="main-navigation" aria-label="Hauptnavigation" class="navbar navbar-navx navbar-default">
+									<div class="navbar-collapse" id="bs-example-navbar-collapse-1">
+										<div class="collapse navbar-collapse" id="mainnavbar">
+											<ul class="offcanvas-menu">
+												<li class="nav-item dropdown level1-ifsub active level1-act">
+													<a href="/themenuebersicht" class="nav-link dropdown-toggle" data-target="#submenu-13" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="menu-13">Themen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu-13" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+													<div class="submenu submenu-level2" id="submenu-13">
+														<div class="container">
+															<ul class="row ">
+																<li class="hidden-md hidden-lg col-sm-12 col-xs-12 "><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Themen</a></li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/baden-wuerttemberg" class="nav-link ">Baden-Württemberg</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16155" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16155">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Baden-Württemberg</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/landespolitik" class="nav-link">Landespolitik</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/landtagswahl" class="nav-link">Landtagswahl</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/landeskunde" class="nav-link">Landeskunde</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/kommunalpolitik" class="nav-link">Kommunalpolitik</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/kommunalwahlen" class="nav-link">Kommunalwahlen</a></li>
+																			<li class="nav-item "><a href="/themen/baden-wuerttemberg/gedenkstaetten" class="nav-link">Gedenkstätten</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/demokratie-und-wahlen" class="nav-link ">Demokratie und Wahlen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16171" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16171">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Demokratie und Wahlen</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/demokratie-und-beteiligung" class="nav-link">Demokratie und Beteiligung</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/politisches-system" class="nav-link">Politisches System</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/rechtsstaat" class="nav-link">Rechtsstaat</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/bundestagswahl" class="nav-link">Bundestagswahl</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/wahlen" class="nav-link">Weitere Wahlen</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/gesellschaft" class="nav-link ">Gesellschaft</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16187" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16187">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Gesellschaft</a></li>
+																			<li class="nav-item "><a href="/themen/demokratie-und-wahlen/bildung" class="nav-link">Bildung</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/medien-kommunikation" class="nav-link">Medien und Kommunikation</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/ethik-und-werte" class="nav-link">Ethik und Werte</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/geschlechtergerechtigkeit" class="nav-link">Geschlechtergerechtigkeit</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/migration-und-integration" class="nav-link">Migration und Integration</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/religionen" class="nav-link">Religionen</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/kultur-und-sport" class="nav-link">Kultur und Sport</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/gesellschaftliche-gruppen" class="nav-link ">Gesellschaftliche Gruppen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16351" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16351">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Gesellschaftliche Gruppen</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaftliche-gruppen/kinder-und-jugendliche" class="nav-link">Kinder und Jugendliche</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaftliche-gruppen/familien" class="nav-link">Familien</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaftliche-gruppen/frauen" class="nav-link">Frauen</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaftliche-gruppen/senioren" class="nav-link">Senior:innen</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaftliche-gruppen/behinderung-inklusion" class="nav-link">Menschen mit Behinderung</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/wirtschaft-und-umwelt" class="nav-link ">Wirtschaft und Umwelt</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16347" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16347">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Wirtschaft und Umwelt</a></li>
+																			<li class="nav-item "><a href="/themen/wirtschaft-und-umwelt/arbeit-wirtschaft-soziales" class="nav-link">Arbeit, Wirtschaft und Soziales</a></li>
+																			<li class="nav-item "><a href="/themen/wirtschaft-und-umwelt/umwelt-und-klima" class="nav-link">Umwelt und Klima</a></li>
+																			<li class="nav-item "><a href="/themen/wirtschaft-und-umwelt/nachhaltigkeit" class="nav-link">Nachhaltigkeit</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/digitalisierung" class="nav-link ">Digitalisierung</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16354" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16354">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Digitalisierung</a></li>
+																			<li class="nav-item "><a href="/themen/digitalisierung/digitalisierung-datenschutz" class="nav-link">Digitalisierung und Datenschutz</a></li>
+																			<li class="nav-item "><a href="/themen/digitalisierung/kuenstliche-intelligenz" class="nav-link">Künstliche Intelligenz</a></li>
+																			<li class="nav-item "><a href="/themen/digitalisierung/social-media" class="nav-link">Social Media</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/gefaehrdung-demokratie" class="nav-link ">Gefährdung der Demokratie</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16195" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16195">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Gefährdung der Demokratie</a></li>
+																			<li class="nav-item "><a href="/themen/gefaehrdung-demokratie/antisemitismus" class="nav-link">Antisemitismus</a></li>
+																			<li class="nav-item "><a href="/themen/gefaehrdung-demokratie/rassismus" class="nav-link">Rassismus</a></li>
+																			<li class="nav-item "><a href="/themen/gesellschaft/extremismus" class="nav-link">Extremismus und Populismus</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/europa" class="nav-link ">Europa</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16179" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16179">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Europa</a></li>
+																			<li class="nav-item "><a href="/themen/europa/europa" class="nav-link">Europa</a></li>
+																			<li class="nav-item "><a href="/themen/europa/europawahl" class="nav-link">Europawahl</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/internationales" class="nav-link ">Internationales</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16182" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16182">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Internationales</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/internationale-politik" class="nav-link">Internationale Politik</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/laenderkunde" class="nav-link">Länderkunde</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/frieden-sicherheit" class="nav-link">Frieden und Sicherheit</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/konflikte-kriege" class="nav-link">Konflikte und Kriege</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/globale-gerechtigkeit" class="nav-link">Globale Gerechtigkeit</a></li>
+																			<li class="nav-item "><a href="/themen/internationales/usa-wahlen" class="nav-link">USA und US-Wahlen</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/geschichte" class="nav-link ">Geschichte</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16202" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16202">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Geschichte</a></li>
+																			<li class="nav-item "><a href="/themen/geschichte/19-jahrhundert" class="nav-link">19. Jahrhundert</a></li>
+																			<li class="nav-item "><a href="/themen/geschichte/20-jahrhundert" class="nav-link">20. Jahrhundert</a></li>
+																			<li class="nav-item "><a href="/themen/geschichte/nationalsozialismus" class="nav-link">Nationalsozialismus</a></li>
+																			<li class="nav-item "><a href="/themen/geschichte/ddr-deutsche-einheit" class="nav-link">DDR / Deutsche Einheit</a></li>
+																			<li class="nav-item "><a href="/themen/geschichte/zeitgeschichte" class="nav-link">Zeitgeschichte nach 1945</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/themen/politische-bildung" class="nav-link ">Politische Bildung</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16206" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16206">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Politische Bildung</a></li>
+																			<li class="nav-item "><a href="/themen/politische-bildung/politische-medienbildung" class="nav-link">Politische Medienbildung</a></li>
+																			<li class="nav-item "><a href="/themen/politische-bildung/didaktik-methodik" class="nav-link">Didaktik und Methodik</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/infos-in-leichter-sprache" class="nav-link">Infos in Leichter Sprache</a>
+																	<p class="description hidden-xs hidden-sm"> Infos zu Wahlen, Demokratie und Gesetzen ...</p>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</li>
+												<li class="nav-item dropdown level1-ifsub ">
+													<a href="/landeszentrale-uebersicht" class="nav-link dropdown-toggle" data-target="#submenu-16" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="menu-16">Landeszentrale</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu-16" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+													<div class="submenu submenu-level2" id="submenu-16">
+														<div class="container">
+															<ul class="row ">
+																<li class="hidden-md hidden-lg col-sm-12 col-xs-12 "><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Landeszentrale</a></li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/landeszentrale-auf-einen-blick" class="nav-link ">Auf einen Blick</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-24" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-24">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Auf einen Blick</a></li>
+																			<li class="nav-item "><a href="/bekanntmachung-lpb" class="nav-link">Bekanntmachung des Präsidenten des Landtags</a></li>
+																			<li class="nav-item "><a href="/leitbild" class="nav-link">Leitbild der Landeszentrale</a></li>
+																			<li class="nav-item dropdown level3-ifsub ">
+																				<a href="/beutelsbacher-konsens" class="nav-link" id="menu-57">Beutelsbacher Konsens</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu4-57" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																				<div class="submenu submenu-level4" id="submenu4-57">
+																					<ul>
+																						<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Beutelsbacher Konsens</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens-wortlaut" class="nav-link">Der Beutelsbacher Konsens</a></li>
+																						<li class="nav-item "><a href="/entstehung-beutelsbacher-konsens" class="nav-link">Zur Entstehung des Beutelsbacher Konsenses</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/warum-beutelsbach" class="nav-link">Warum Beutelsbach?</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/vorgeschichte-beutelsbacher-konsens" class="nav-link">Vorgeschichte zum Beutelsbacher Konsens</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-gespraeche-chronologie" class="nav-link">Chronologie der Beutelsbacher Gespräche</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/jubilaeumsrede" class="nav-link">Jubiläumsrede 50 Jahre Beutelsbacher Konsens</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/neutralitaet-in-der-schule" class="nav-link">Neutralität in der Schule aus rechtlicher Sicht</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/wie-politisch-duerfen-lehrkraefte-sein" class="nav-link">Neutralität in der Schule aus pädagogischer Sicht</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/praxis-test" class="nav-link">Praxis-Test: Fallbeispiele Beutelsbacher Konsens</a></li>
+																						<li class="nav-item "><a href="/beutelsbacher-konsens/beutelsbach-trio" class="nav-link">Beutelsbach-Trio</a></li>
+																					</ul>
+																				</div>
+																			</li>
+																			<li class="nav-item "><a href="/stellungnahmen-der-zentralen-fuer-politische-bildung" class="nav-link">Stellungnahmen der Zentralen für politische Bildung</a></li>
+																			<li class="nav-item "><a href="/muenchner-manifest" class="nav-link">Münchner Manifest</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/kontakt-oeffnungszeiten" class="nav-link ">Kontakt / Öffnungszeiten</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-23" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-23">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Kontakt / Öffnungszeiten</a></li>
+																			<li class="nav-item "><a href="/direktion-lpb" class="nav-link">Direktion</a></li>
+																			<li class="nav-item dropdown level3-ifsub ">
+																				<a href="/abteilungen" class="nav-link" id="menu-22">Abteilungen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu4-22" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																				<div class="submenu submenu-level4" id="submenu4-22">
+																					<ul>
+																						<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Abteilungen</a></li>
+																						<li class="nav-item "><a href="/st-demokratie-staerken" class="nav-link">Demokratie stärken!</a></li>
+																						<li class="nav-item "><a href="/st-kommunikationumarketing" class="nav-link">Kommunikation und Marketing</a></li>
+																						<li class="nav-item "><a href="/abt-1-zentralerservice" class="nav-link">Abt. 1: Zentraler Service</a></li>
+																						<li class="nav-item "><a href="/abt-2-hada" class="nav-link">Abt. 2: Haus auf der Alb</a></li>
+																						<li class="nav-item "><a href="/abt3-demokratisches-engagement" class="nav-link">Abt. 3: Demokratisches Engagement</a></li>
+																						<li class="nav-item "><a href="/abt-4-medien-methoden" class="nav-link">Abt. 4: Medien</a></li>
+																						<li class="nav-item "><a href="/abt-5-regionale-arbeit" class="nav-link">Abt. 5: Regionale Arbeit</a></li>
+																					</ul>
+																				</div>
+																			</li>
+																			<li class="nav-item "><a href="/aussenstellen" class="nav-link">Außenstellen</a></li>
+																			<li class="nav-item "><a href="/hada" class="nav-link">Tagungszentrum Haus auf den Alb</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/kuratorium" class="nav-link">Kuratorium</a>
+																	<p class="description hidden-xs hidden-sm">Die Überparteilichkeit der Arbeit der Landeszentrale wird durch ein Kuratorium sichergestellt.</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/landesnetzwerk-pol-bildung" class="nav-link">Landesnetzwerk</a>
+																	<p class="description hidden-xs hidden-sm">In dem Bündnis engagieren sich 20 politische, gesellschaftliche und kirchliche Einrichtungen der Politischen Bildung</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/presse" class="nav-link ">Aktuelle Pressemitteilungen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-78" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-78">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Aktuelle Pressemitteilungen</a></li>
+																			<li class="nav-item dropdown level3-ifsub ">
+																				<a href="/presse-archiv-lpb" class="nav-link" id="menu-12226">Presse Archiv</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu4-12226" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																				<div class="submenu submenu-level4" id="submenu4-12226">
+																					<ul>
+																						<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Presse Archiv</a></li>
+																						<li class="nav-item "><a href="/presse-archiv-lpb/2026-presse" class="nav-link">2026 - Presse</a></li>
+																						<li class="nav-item "><a href="/2025-presse" class="nav-link">2025 - Presse</a></li>
+																						<li class="nav-item "><a href="/2024-presse" class="nav-link">2024 - Presse</a></li>
+																						<li class="nav-item "><a href="/2023-presse" class="nav-link">2023 - Presse</a></li>
+																						<li class="nav-item "><a href="/2022-presse" class="nav-link">2022 - Presse</a></li>
+																						<li class="nav-item "><a href="/2021-presse" class="nav-link">2021 - Presse</a></li>
+																						<li class="nav-item "><a href="/2020-presse" class="nav-link">2020 - Presse</a></li>
+																						<li class="nav-item "><a href="/2019-presse" class="nav-link">2019 - Presse</a></li>
+																						<li class="nav-item "><a href="/2018-presse" class="nav-link">2018 - Presse</a></li>
+																						<li class="nav-item "><a href="/2017-presse" class="nav-link">2017 - Presse</a></li>
+																						<li class="nav-item "><a href="/2016-presse" class="nav-link">2016 - Presse</a></li>
+																						<li class="nav-item "><a href="/2015-presse" class="nav-link">2015 - Presse</a></li>
+																						<li class="nav-item "><a href="/2014-presse" class="nav-link">2014 - Presse</a></li>
+																						<li class="nav-item "><a href="/2013-presse" class="nav-link">2013 - Presse</a></li>
+																						<li class="nav-item "><a href="/2012-presse" class="nav-link">2012 - Presse</a></li>
+																						<li class="nav-item "><a href="/2011-presse" class="nav-link">2011 - Presse</a></li>
+																						<li class="nav-item "><a href="/2010-presse" class="nav-link">2010 - Presse</a></li>
+																					</ul>
+																				</div>
+																			</li>
+																			<li class="nav-item "><a href="/logo-lpb" class="nav-link">LpB-Logo</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/newsletter-archiv/newsletter-aktuell" class="nav-link ">Newsletter</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-1579" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-1579">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Newsletter</a></li>
+																			<li class="nav-item "><a href="/newsletter-archiv/newsletter-aktuell" class="nav-link">Newsletter aktuell</a></li>
+																			<li class="nav-item "><a href="/nl-verwaltung1" class="nav-link">Newsletter Anmeldung</a></li>
+																			<li class="nav-item "><a href="/nl-verwaltung" class="nav-link">Newsletter Abmeldung</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/stellenboerse/freie-stellen" class="nav-link ">Stellenbörse</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-3147" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-3147">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Stellenbörse</a></li>
+																			<li class="nav-item "><a href="/stellenboerse/freie-stellen" class="nav-link">Freie Stellen</a></li>
+																			<li class="nav-item "><a href="/freiwilliges-soziales-jahr-fsj" class="nav-link">Freiwilliges Soziales Jahr (FSJ)</a></li>
+																			<li class="nav-item "><a href="/praktika" class="nav-link">Praktika in der LpB</a></li>
+																			<li class="nav-item "><a href="/freie-mitarbeit" class="nav-link">Freie Mitarbeit</a></li>
+																		</ul>
+																	</div>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</li>
+												<li class="nav-item dropdown level1-ifsub ">
+													<a href="/shop" class="nav-link dropdown-toggle" data-target="#submenu-15" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="menu-15">Publikationen/Shop</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu-15" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+													<div class="submenu submenu-level2" id="submenu-15">
+														<div class="container">
+															<ul class="row ">
+																<li class="hidden-md hidden-lg col-sm-12 col-xs-12 "><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Publikationen/Shop</a></li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/shop" class="nav-link">Alle Produkte</a>
+																	<p class="description hidden-xs hidden-sm">Hier finden Sie unsere aktuellen Produkte mit Suchfunktion und Bestellmöglichkeit.</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/zeitschriften" class="nav-link ">Zeitschriften</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-32" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-32">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Zeitschriften</a></li>
+																			<li class="nav-item "><a href="/bis" class="nav-link">Bürger &amp; Staat</a></li>
+																			<li class="nav-item "><a href="/due" class="nav-link">Deutschland &amp; Europa</a></li>
+																			<li class="nav-item "><a href="/puu" class="nav-link">Politik &amp; Unterricht</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/buchreihen" class="nav-link ">Buchreihen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-33" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-33">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Buchreihen</a></li>
+																			<li class="nav-item "><a href="/didaktische-reihe" class="nav-link">Didaktische Reihe</a></li>
+																			<li class="nav-item "><a href="/landeskundliche-reihe" class="nav-link">Schriften zur politischen Landeskunde</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/spiele" class="nav-link">Spiele</a>
+																	<p class="description hidden-xs hidden-sm">Spiele und (Mini-)Puzzles zur politischen Bildung.</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/lernmedien" class="nav-link ">Lernmedien</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-6073" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-6073">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Lernmedien</a></li>
+																			<li class="nav-item "><a href="/publikationen/machs-klar" class="nav-link">mach&#039;s klar</a></li>
+																			<li class="nav-item "><a href="/lernmedien/friedensbildung" class="nav-link">Friedensbildung</a></li>
+																			<li class="nav-item "><a href="/planspiele-lpb" class="nav-link">Planspiele</a></li>
+																			<li class="nav-item "><a href="/lernmedien/unterrichts-bausteine" class="nav-link">Unterrichts-Bausteine</a></li>
+																			<li class="nav-item "><a href="/lernmedien/gedenkstaetten-materialien" class="nav-link">Gedenkstätten-Materialien</a></li>
+																			<li class="nav-item "><a href="/lernmedien/orientierungskurse" class="nav-link">Orientierungskurse</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/download-aktuell" class="nav-link">Downloadbereich</a>
+																	<p class="description hidden-xs hidden-sm">Alle Produkte zum Herunterladen</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/podcasts" class="nav-link ">Podcasts</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-16045" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-16045">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Podcasts</a></li>
+																			<li class="nav-item dropdown level3-ifsub ">
+																				<a href="/podcast-politisch-bildet" class="nav-link" id="menu-11826">Podcast „Politisch bildet“</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu4-11826" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																				<div class="submenu submenu-level4" id="submenu4-11826">
+																					<ul>
+																						<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Podcast „Politisch bildet“</a></li>
+																						<li class="nav-item "><a href="/podcast-politisch-bildet/wahl-spezial-zur-landtagswahl" class="nav-link">Wahl-Spezial zur Landtagswahl Baden-Württemberg</a></li>
+																						<li class="nav-item "><a href="/podcast-lpb" class="nav-link">Podcast zu politischen Themen</a></li>
+																						<li class="nav-item "><a href="/leichte-sprache-podcast" class="nav-link">Podcast in leichter Sprache</a></li>
+																					</ul>
+																				</div>
+																			</li>
+																			<li class="nav-item "><a href="/podcasts/tatort-baden-wuerttemberg" class="nav-link">Tatort Baden-Württemberg - Podcast</a></li>
+																		</ul>
+																	</div>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</li>
+												<li class="nav-item dropdown level1-ifsub ">
+													<a href="/uebersicht-veranstaltungen" class="nav-link dropdown-toggle" data-target="#submenu-14" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="menu-14">Veranstaltungen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu-14" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+													<div class="submenu submenu-level2" id="submenu-14">
+														<div class="container">
+															<ul class="row ">
+																<li class="hidden-md hidden-lg col-sm-12 col-xs-12 "><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Veranstaltungen</a></li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/alle-veranstaltungen" class="nav-link">Alle Veranstaltungen</a>
+																	<p class="description hidden-xs hidden-sm">Übersicht aller Veranstaltungen</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/offene-veranstaltungen" class="nav-link">Offene Veranstaltungen</a>
+																	<p class="description hidden-xs hidden-sm">Angebote für alle Interessierten aus Baden-Württemberg</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/veranstaltungen-jugend" class="nav-link ">Für bestimmte Zielgruppen</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-1815" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-1815">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Für bestimmte Zielgruppen</a></li>
+																			<li class="nav-item "><a href="/veranstaltungen-jugend" class="nav-link">Jugendbildung</a></li>
+																			<li class="nav-item "><a href="/veranstaltungen-frauen" class="nav-link">Frauen</a></li>
+																			<li class="nav-item "><a href="/veranstaltungen-multiplikatoren" class="nav-link">Multiplikatoren</a></li>
+																			<li class="nav-item "><a href="/lehrkraefte-an-schulen" class="nav-link">Lehrkräfte an Schulen</a></li>
+																		</ul>
+																	</div>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/politische-tage" class="nav-link">Politische Tage für Schulen</a>
+																	<p class="description hidden-xs hidden-sm">Für Schulklassen aller Schularten</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/elearning-kurse" class="nav-link">E-Learning</a>
+																	<p class="description hidden-xs hidden-sm">Online Lernen zu verschiedenen politischen Themen</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/ausstellungen" class="nav-link">Ausstellungen</a>
+																	<p class="description hidden-xs hidden-sm">Wanderausstellungen zur politischen Bildung, auch zum Verleih</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item dropdown level2-ifsub level2 ">
+																	<a href="/veranstaltungen-rueckschau" class="nav-link ">Archiv/Downloads</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu3-14093" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+																	<div class="submenu submenu-level3" id="submenu3-14093">
+																		<ul>
+																			<li class="hidden-md hidden-lg"><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Archiv/Downloads</a></li>
+																			<li class="nav-item "><a href="/veranstaltungen-rueckblicke" class="nav-link">Veranstaltungen: Rückblicke</a></li>
+																		</ul>
+																	</div>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</li>
+												<li class="nav-item dropdown level1-ifsub ">
+													<a href="/projekte-uebersicht" class="nav-link dropdown-toggle" data-target="#submenu-12" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="menu-12">Projekte</a><a tabindex="0" title="Untermenü anzeigen/verbergen" data-target="#submenu-12" href="javascript:void(0)" class="hidden-md hidden-lg dropdown-toggle" role="button" data-toggle="dropdown" aria-expanded="true"></a>
+													<div class="submenu submenu-level2" id="submenu-12">
+														<div class="container">
+															<ul class="row ">
+																<li class="hidden-md hidden-lg col-sm-12 col-xs-12 "><a class="back" href="#" tabindex="0" title="Zurück zur letzten Stufe">Projekte</a></li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/projekte-uebersicht" class="nav-link">Übersicht</a>
+																	<p class="description hidden-xs hidden-sm">Die Projekte der LpB im Überblick</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/safe" class="nav-link">Safe!</a>
+																	<p class="description hidden-xs hidden-sm">Demokratie- und Medienbildung für Schüler:innen aller Altersstufen</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/projekt-laeuftbeidir" class="nav-link">Läuft bei Dir!</a>
+																	<p class="description hidden-xs hidden-sm">Werteorientierte Demokratiebildung für Jugendliche am Übergang zwischen Schule und Beruf</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/projekt-beteiligungs-dings" class="nav-link">Beteiligungs-Dings</a>
+																	<p class="description hidden-xs hidden-sm">Workshop-Reihe zur kommunalen Kinder- und Jugendbeteiligung</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/i-punkt" class="nav-link">Integrationsprojekt i-Punkt</a>
+																	<p class="description hidden-xs hidden-sm">i-punkt ist ein Integrationsprojekt, das von der Landesstiftung Baden-Württemberg gefördert wurde. Neben Materialien&hellip;</p>
+																</li>
+																<li class="col-md-3 col-sm-12 col-xs-12 nav-item level2 ">
+																	<a href="/aktionstage-netzpolitik" class="nav-link">Aktionstage Netzpolitik</a>
+																	<p class="description hidden-xs hidden-sm">Wer macht die digitalen Regeln? Wie verändert das Netz die Politik? </p>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</li>
+											</ul>
+											<div id="tools">
+												<nav aria-label="Zusatzseiten und Funktionen" class="navbar navbar-default toolbar" >
+													<ul class="navbar-nav toolbar-links hidden-md hidden-lg">
+														<li class="icon-tool">
+															<a href="/gebaerdensprache" class="toolbar-link title-Gebärdensprache" title="Gebärdensprache">
+																<img src="/fileadmin/lpb_templates/standard/images/icons/gebaerdensprache.svg" alt="Gebärdensprache gebaerdensprache.svg" title="Gebärdensprache" width="25" height="25">
+																<span class="text d-none">Gebärdensprache</span>
+															</a>
+														</li>
+														<li class="icon-tool">
+															<a href="/leichte-sprache" class="toolbar-link title-Leichte Sprache" title="Leichte Sprache">
+																<img src="/fileadmin/lpb_templates/standard/images/icons/screenreader.svg" alt="In Leichter Sprache screenreader.svg" title="Leichte Sprache" width="25" height="25">
+																<span class="text d-none">Leichte Sprache</span>
+															</a>
+														</li>
+														<li class="toolbar-icon">
+															<div class="contrastmenu contrast-aus icon-tool">
+																<div class="label choch">
+																	<a href="/antisemitismus?kontrast=1&amp;cHash=7f5c2cceaa2c43fae30cf8a1eedbc04f440172653e75d058902e1bd458537101" title="Kontrastansicht: aus - Zum Einschalten klicken"><span class="ktext d-none">Kontrastansicht aus</span></a>
+																</div>
+															</div>
+														</li>
+														<li class="icon-tool pdf-druck">
+															<a href="index.php?id=8752&amp;tx_webkitpdf_pi1%5Burls%5D%5B0%5D=https%3A%2F%2Fwww.lpb-bw.de%2Findex.php?pdfdruck=1%26id=14848" target="_blank" rel="nofollow">
+																<img title="PDF Druckansicht" alt="PDF Druckansicht" width="25" height="25" src="/fileadmin/lpb_templates/standard/images/icons/icon_PDF-erzeugen.svg">
+																<span class="text d-none">PDF-Druckansicht</span>
+															</a>
+														</li>
+													</ul>
+												</nav>
+											</div>
+										</div>
+									</div>
+								</nav>
+							</div>
+						</div>
+					</div>
+				</header>
+				<div class="content-container">
+					<div class="container">
+						<div class="inhaltsbereich">
+							<div class="row">
+								<div class="subnavi col-md-3 hidden-xs hidden-sm">
+									<ul class="submenu nav nav-stacked">
+										<li class="current"><a href="/antisemitismus">Antisemitismus und Verschwörungstheorien</a></li>
+										<li><a href="/reichsbuerger" >Reichsbürger</a></li>
+									</ul>
+									<div class="inhalt_subnavi">
+										<!-- TYPO3SEARCH_begin -->
+										<div class="content">
+											<!-- TYPO3SEARCH_end -->
+										</div>
+									</div>
+								</div>
+								<main class="inhalt col-md-9 col-sm-12 col-xs-12">
+									<nav aria-label="breadcrumb">
+										<ol class="breadcrumb">
+											<li class="breadcrumb-item"><a href="/" class="breadcrumb-links">Landeszentrale für politische Bildung BW</a></li>
+											<li class="breadcrumb-item"><a href="/themenuebersicht" class="breadcrumb-links">Themen</a></li>
+											<li class="breadcrumb-item"><a href="/verschwoerungstheorien" class="breadcrumb-links">Verschwörungstheorien</a></li>
+											<li class="breadcrumb-item active" aria-current="page"><a href="/antisemitismus" class="breadcrumb-links">Antisemitismus und Verschwörungstheorien</a></li>
+										</ol>
+									</nav>
+									<!-- TYPO3SEARCH_begin -->
+									<div id="c98152" class=" frame default frame-type-textpic layout-10 ">
+										<header class="csc-header header-1 ">
+											<h1 class=""> Antisemitismus und Verschwörungstheorien </h1>
+										</header>
+										<div class="ce-body ">
+											<div class="ce-textpic ce-left ce-above imglayout-2">
+												<div class="media-jpg enabled-0 ce-gallery" data-ce-columns="1" data-ce-images="1">
+													<div class="ce-row">
+														<div class="ce-column">
+															<figure class="image">
+																<img class="image-embed-item" alt="Antisemitisches Graffito an Hauswand. Foto: Giovanni Dall&#039;Orto/Wikimedia/gemeinfrei." title="Antisemitisches Graffito an Hauswand. Foto: Giovanni Dall&#039;Orto/Wikimedia/gemeinfrei." src="/fileadmin/_processed_/5/7/csm_graffito_116b684af0.webp" width="1000" height="526">
+																<figcaption class="image-caption"> Antisemitisches Graffito an Hauswand. Foto: Giovanni Dall&#039;Orto/Wikimedia/gemeinfrei. </figcaption>
+															</figure>
+														</div>
+													</div>
+												</div>
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p><strong>Wenn es um die „bösen Mächte“ im Hintergrund geht, die nach den Verschwörungstheorien die Fäden in der Welt ziehen, wird häufig wieder ein uraltes Feindbild ausgepackt. Teilweise sehr direkt und unmissverständlich, teilweise aber auch nur indirekt und nicht sofort erkenntlich ist immer wieder von „den Juden“ die Rede, die global an den Schaltzentren der Macht sitzen sollen. Die Geschichte hat gezeigt, wie fatal derartige Verschwörungstheorien sein können. Warum sind auch heute ausgerechnet Juden in den meisten Verschwörungstheorien immer noch das Feindbild Nummer Eins?</strong></p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div id="c98156" class=" frame default frame-type-textpic layout-10 ">
+										<header class="csc-header header-2 xxx">
+											<h2 class=""> Die lange Geschichte der Judenfeindlichkeit </h2>
+										</header>
+										<div class="ce-body ">
+											<div class="ce-textpic ce-center ce-above imglayout-0">
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p>
+															Kaum eine andere Gruppe wurde in der Geschichte der Menschheit so oft für Verbrechen, Seuchen und Unheil aller Art verantwortlich gemacht&nbsp;wie Menschen jüdischen Glaubens. Schon in der vorchristlichen Zeit lässt sich Judenfeindlichkeit finden. Damals wurden den Juden in erster Linie die Selbstliebe und die Missachtung anderer Religionen vorgeworfen. Mit der Ablösung des Christentums&nbsp;vom Judentum spitzte sich der Konflikt zu. Es entstand ein Konkurrenzkampf zwischen beiden Religionen um Anhängerschaft und Anerkennung. Die Christen, die sich als „Verus Israel“ („Wahres Israel“) verstanden, warfen den Juden vor,&nbsp; Jesus Christus verraten und gekreuzigt zu haben. Der Vorwurf als „Christus-Mörder“ hält sich teilweise bis heute, widerspricht aber der historischen Quellenbasis (Quelle: <a href="https://www.welt.de/kultur/article3533987/Es-waren-die-Roemer-die-Jesus-ermordeten.html" target="_blank" class="extern" rel="noreferrer">Welt Online</a>).
+															<br>
+															<br>
+															 Die Ausgrenzung der Juden wurde im Mittelalter konsequent weitergeführt. Auf kirchlichen Synoden und Konzilen wurden zahlreiche Gesetze erlassen, wie etwa ein Heiratsverbot zwischen Juden und Christen, die Vorschrift einer äußeren Kennzeichnung, die auf den jüdischen Glauben aufmerksam machen sollte, oder die Einschränkung der Bewegungsfreiheit durch gesonderte jüdische Viertel. Da die jüdischen Gemeinden als Folge dieser Restriktionen in der mittelalterlichen Gesellschaft nur wenig integriert waren, fiel es leicht, sie als Sündenböcke zu instrumentalisieren. Bei Seuchen, die nicht erklärt werden konnten, galten die Juden etwa als „Brunnenvergifter“ und wurden verfolgt. Weit verbreitet war auch die Ritualmordlegende. Als Feinde der Christenheit sollen Juden im Mittelalter hin und wieder Christen entführt und ermordet haben, um ihr Blut für magische oder medizinische Zwecke zu missbrauchen. Vor allem Kinder sollen angeblich ein beliebtes Opfer dieser rituellen Handlungen gewesen sein. Als Folge dieser Vorwürfe waren Menschen jüdischen Glaubens einer ständigen Existenzbedrohung ausgesetzt – Judenpogrome, bei denen Gewalt gegen Juden bis hin zum Mord ausgeübt wurde, setzten sich bis ins 20. Jahrhundert fort.
+														</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div id="c98153" class=" frame default frame-type-textpic layout-10 ">
+										<header class="csc-header header-2 xxx">
+											<h2 class=""> Der neue Antisemitismus </h2>
+										</header>
+										<div class="ce-body ">
+											<div class="ce-textpic ce-left ce-above imglayout-2">
+												<div class="media-jpg enabled-0 ce-gallery" data-ce-columns="1" data-ce-images="1">
+													<div class="ce-row">
+														<div class="ce-column">
+															<figure class="image">
+																<img class="image-embed-item" alt="Antisemitische Demonstration in Berlin am 17. Juli 2014: Der Teilnehmer mit Palästinensertuch hat „88“ am rechten Unterarm eintätowiert - ein Nazi-Zahlencode für den Hitlergruß, darüber ein Lob auf die Palästinenser, die sich „als einzige … gegen den Zionisten wehren“ " src="/fileadmin/_processed_/5/8/csm_Openly_antisemitic_Protester_in_Berlin_a6a44cc9ea.webp" width="1000" height="604">
+																<figcaption class="image-caption">
+																	 Antisemitische Demonstration in Berlin am 17. Juli 2014. Foto: Boris Niehaus/CC BY-SA 4.0.
+																	<br />
+																</figcaption>
+															</figure>
+														</div>
+													</div>
+												</div>
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p>Nach dem Ende des Zweiten Weltkriegs und der millionenfachen Ermordung von Juden durch das NS-Regime wurde der Antisemitismus in nahezu allen westlichen Gesellschaften mehrheitlich geächtet. Besonders in Deutschland hatte es der Antisemitismus aufgrund der historischen Verantwortung des Landes schwer, wieder Fuß zu fassen. Jedoch hat der Antisemitismus – vor allem im Netz in Verbindung zu Verschwörungstheorien – in den vergangenen Jahren wieder stark zugenommen &nbsp; (Quelle: <a href="https://www.tagesspiegel.de/politik/studie-zu-judenhass-antisemitismus-im-internet-nimmt-massiv-zu/22814154.html" target="_blank" class="extern" rel="noreferrer">Tagesspiegel</a>). Wie äußert sich dieser neue Antisemitismus?</p>
+														<p>Zunächst gibt es eine Veränderung der Sprache. Vorbehalte gegen Juden werden nicht mehr direkt geäußert. Kaum ist noch direkt die Rede von „den Juden“ oder „dem Weltjudentum“. Es werden stattdessen andere Begriffe verwendet, die aber auf ähnliche Vorstellungen hinauslaufen. So sind es zum Beispiel „die Zionisten“, „die zionistische Lobby“ oder „die Rothschilds“, die angeblich im Verborgenen die Welt kontrollieren. Diese bezeichnet man als Chiffren oder Codewörter, die den Antisemitismus verschleiern sollen. Häufig verbindet sich Antisemitismus auch mit Antiamerikanismus und vermeintlicher Kapitalismuskritik. So wird das „raffgierige Kapital“, die „Schaltzentren der amerikanischen Ostküste“ und teilweise auch die Investmentbank „Goldmann Sachs“ mit dem internationalen Finanzjudentum assoziiert. Antisemitische Verschwörungstheorien sind deshalb sowohl auf dem rechten als auch auf dem linken politischen Spektrum zu finden.</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<p class="csc-linkToTop" ><a href="javascript:window.scrollTo({ top: 0, behavior: 'smooth' });">Nach oben</a></p>
+									<div id="c98388" class=" frame well border-primary frame-type-textpic layout-30 ">
+										<div class="ce-body ">
+											<div class="ce-textpic ce-left ce-intext ce-nowrap imglayout-26">
+												<div class="media-svg enabled-0 ce-gallery no-scale" data-ce-columns="1" data-ce-images="1">
+													<div class="ce-row">
+														<div class="ce-column">
+															<figure class="image">
+																<img class="image-embed-item" alt="Icon Pfeil" title="Icon Pfeil" src="/fileadmin/lpb_hauptportal/icons/rot/icon-solid-dartpfeil-auszeichnung.svg" width="50" height="50" decoding="async">
+															</figure>
+														</div>
+													</div>
+												</div>
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<header class="csc-header header-2 xxx">
+															<h2 class=""> Zionismus </h2>
+														</header>
+														<div class="ce-body ">
+															<div class="ce-textpic ce-center ce-above imglayout-0 hallo">
+																<div class="ce-textpic-text">
+																	<div class="ce-bodytext datisser">
+																		<p>Zionismus bedeutet das Streben nach einem unabhängigen jüdischen Staat. Das Wort leitet sich ab von Zion, dem Namen des Tempelberges in Jerusalem. Doch längst nicht alle Jüdinnen und Juden leben in Israel, und nicht alle Menschen, die in Israel leben, sind jüdisch.</p>
+																		<p>Weitere Informationen bekommen Sie auf <a href="https://www.annefrank.org/de/themen/antisemitismus/sind-alle-juden-zionisten/" target="_blank" class="extern" rel="noreferrer" title="Link zur webseite annefrank.org [Link öffnet sich in neuem Tab]">annefrank.org</a></p>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div id="c98386" class=" frame default frame-type-textpic layout-10 ">
+										<div class="ce-body ">
+											<div class="ce-textpic ce-center ce-above imglayout-0">
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p>Eine weitere Erscheinungsform des neuen Antisemitismus ist die israelbezogene Judenfeindlichkeit. Israel sei nach den Verschwörungstheorien kein normaler Staat wie jeder andere, sondern habe eine Sonderstellung in der Welt. Durch angebliche Verbindungen zu den mächtigsten Akteuren&nbsp;der Welt habe Israel einen so großen Einfluss auf die Weltpolitik, die es sie angeblich maßgeblich bestimmen würde. Das Schlagwort „Zionist Occupied Government“, das von modernen Antisemiten gerne verwendet wird, spielt ebenfalls&nbsp;darauf an, dass eine Regierung von Israel fremdbeherrscht werde. Auch hierbei werden häufig antisemitische Chiffren wie „die Zionisten“ bedient, die mit ihrer ursprünglichen Bedeutung nichts gemein haben. Der israelbezogene Antisemitismus findet sich in allen Gesellschaftsschichten wieder, ist aber vor allem in islamisch geprägten Gesellschaften sehr präsent. Besonders in islamischen Verschwörungstheorien dient Israel und das damit assoziierte Judentum als das Feindbild Nummer Eins.</p>
+														<p>
+															Nicht für jeden ist sofort erkennbar, was tatsächliche legitime Kritik am Finanzsystem oder an der israelischen Politik ist und was Antisemitismus ist. Kontrovers diskutierte und auch schwer zu durchschauende Themengebiete machen es Verschwörungstheoretikern und ihrer Komplexitätsreduzierung leichter, ihre antisemitischen Verschwörungsideologien zu verbreiten. Der moderne Antisemitismus ist deshalb kein ausschließliches Problem von strammen Neonazis und Holocaust-Leugnern, sondern reicht vom rechten und linken Spektrum bis in die Mitte der Gesellschaft hinein.
+															<br>
+															 Die Universitäten in Bielefeld und Leipzig untersuchen seit Jahren die Verbreitung antisemitischer Einstellungen in Deutschland. 21,6 Prozent der von den Bielefelder Wissenschaftlern Befragten warfen den Juden 2018 vor, die Verbrechen der Nazis zu ihrem Vorteil ausnutzen zu wollen („sekundärer Antisemitismus“). 40 Prozent äußerten Verständnis dafür, dass Juden wegen der israelischen Politik abgelehnt würden. Und 25 Prozent verglichen die israelische Politik mit jener der Nazis.
+														</p>
+														<p>BMI: <a href="https://www.bmi.bund.de/SharedDocs/downloads/DE/publikationen/themen/heimat-integration/expertenkreis-antisemitismus/expertenbericht-antisemitismus-in-deutschland.html" target="_blank" class="extern" rel="noreferrer"> Antisemitismus in Deutschland – aktuelle Entwicklungen</a> (2017)</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div id="c98154" class=" frame default frame-type-textpic layout-10 ">
+										<header class="csc-header header-2 xxx">
+											<h2 class=""> Die Protokolle der Weisen von Zion </h2>
+										</header>
+										<div class="ce-body ">
+											<div class="ce-textpic ce-left ce-above imglayout-2">
+												<div class="media-jpg enabled-0 ce-gallery" data-ce-columns="1" data-ce-images="1">
+													<div class="ce-row">
+														<div class="ce-column">
+															<figure class="image">
+																<img class="image-embed-item" alt="US-Amerikanische Ausgabe der „Protokolle“ aus dem Jahr 1934, die fälschlicherweise angibt, dass der Besitz in Sowjetrussland mit dem Tode bestraft werde." src="/fileadmin/_processed_/c/6/csm_1934_Protocols_Patriotic_Pub_bc6f90d192.webp" width="1000" height="593">
+																<figcaption class="image-caption"> US-Amerikanische Ausgabe der „Protokolle“ aus dem Jahr 1934. Foto: Wikipedia/gemeinfrei. </figcaption>
+															</figure>
+														</div>
+													</div>
+												</div>
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p>Eine Sonderstellung bei den antisemitischen Verschwörungstheorien nimmt das Buch „<a href="https://de.wikipedia.org/wiki/Protokolle_der_Weisen_von_Zion" target="_blank" class="extern" rel="noreferrer">Die Protokolle der Weisen von Zion</a>“ ein.</p>
+														<p>Die erste Version des Buches aus dem Anfang des 20. Jahrhunderts stammt aus dem russischen Kaiserreich und soll angeblich eine Mitschrift des Zionismus-Kongresses von Basel aus dem Jahr 1897 sein. Demnach sei dort ausgiebig diskutiert worden, mit welchem Plan eine geheime jüdische Weltherrschaft herbeigeführt werden könne. Die „Protokolle“ wurden aber schon früh in den Jahren 1934/45 in einem Schweizer Gerichtsverfahren eindeutig als plumpe Fälschung entlarvt, da sie sich hauptsächlich auf fiktive Romantexte aus dem 19. Jahrhundert bezogen.</p>
+														<p>Dennoch entwickelten sich die „Protokolle“ im Laufe der Zeit zu einer Art „Bibel für alle Antisemiten“. Exemplare wurden in mehreren Sprachen weltweit verbreitet, in den USA ließ beispielsweise der Unternehmer Henry Ford auf eigene Kosten Auflagen drucken und verteilen. Die Nazis nutzten die Schrift später für ihre Propaganda und als Rechtfertigung für den Holocaust. Schon in „Mein Kampf“ bezog sich Adolf Hitler direkt auf die angebliche Echtheit der „Protokolle“, um seinen mörderischen Antisemitismus zu rechtfertigen. Auch für die Entstehung des Staats Israel wurde das Werk als Erklärungsgrundlage herangezogen. Die „Protokolle“ sind deshalb nicht nur in westlichen rechtsextremen Kreisen beliebt, sondern auch in der islamischen Welt weit verbreitet. Dort wird das Buch in erster Linie als Propagandainstrument gegen Israel eingesetzt.</p>
+														<p>In Deutschland sind die „Protokolle“ verboten und seit 2001 auf dem Index der jugendgefährdenden Schriften zu finden. Wer das Buch verbreitet, wird wegen des Aufrufs zur Volksverhetzung strafrechtlich verfolgt.</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<p class="csc-linkToTop" ><a href="javascript:window.scrollTo({ top: 0, behavior: 'smooth' });">Nach oben</a></p>
+									<div id="c98155" class=" frame default frame-type-textpic layout-10 ">
+										<header class="csc-header header-2 xxx">
+											<h2 class=""> Antisemitische Verschwörungstheorien im Landtag von Baden-Württemberg: Der Fall Gedeon </h2>
+										</header>
+										<div class="ce-body ">
+											<div class="ce-textpic ce-left ce-above imglayout-2">
+												<div class="media-jpg enabled-0 ce-gallery" data-ce-columns="1" data-ce-images="1">
+													<div class="ce-row">
+														<div class="ce-column">
+															<figure class="image">
+																<img class="image-embed-item" alt="Plenarsitzung im Landtag Baden-Württemberg." src="/fileadmin/_processed_/a/e/csm_P_Plenarsitzung_12.05_010e998835.webp" width="1000" height="478">
+																<figcaption class="image-caption"> Plenarsitzung. Foto: Landtag von Baden-Württemberg. </figcaption>
+															</figure>
+														</div>
+													</div>
+												</div>
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p>Für bundesweites Aufsehen sorgte im Jahr 2016 der Fall des Abgeordneten Wolfgang Gedeon im Landtag von Baden-Württemberg. Der Politiker der Partei Alternative für Deutschland (AfD) hatte in seiner Vergangenheit Publikationen mit antisemitischem Gedankengut veröffentlicht, von denen er sich nicht distanzierte.</p>
+														<p>Unter dem Pseudonym „W.G. Meister“ veröffentliche Gedeon 2009 die dreibändige Monographie „Christlich-europäische Leitkultur. Die Herausforderung Europas durch Säkularismus, Zionismus und Islam“. Im zweiten Teil der Trilogie, „Über Geschichte, Zionismus und Verschwörungspolitik“, sind mehrere Abschnitte zu den „Protokollen der Weisen von Zion“ enthalten. Schon zu Beginn konstatiert Gedeon: „Die Protokolle sind mutmaßlich keine Fälschung“ (S. 466). Weiter heißt es: „Wer die Geschichte und Politik der letzten 100 Jahre betrachtet, muss konzedieren, dass viele der in den Protokollen aufgeführten Elemente und Praktiken schon tatsächlich umgesetzt wurden“ (S. 480).</p>
+														<p>Diese Ausführungen lassen sich kaum anders deuten, als dass der Autor an die Existenz einer jüdischen Weltverschwörung glaubt. Dass es sich hierbei nicht um einen „Ausrutscher“ des Autors handelt, zeigt die 2012 veröffentlichte Monographie „Der grüne Kommunismus und die Diktatur der Minderheiten: Eine Kritik des westlichen Zeitgeists“. Im Gegensatz zum Vorgängerwerk wurde das Buch unter Gedeons Klarnamen veröffentlicht. Gedeon bekräftigt darin, seinen Glauben an den Wahrheitsgehalt der „Protokolle“. Weiter schreibt er, dass es „[…] aber nirgendwo ersichtlich [wird], dass die Urheber der Protokolle, die auch auf dem Baseler Zionistenkongress von 1897 nicht offen, sondern nur in einer geheimen Parallelveranstaltung aufgetreten sind, in irgendeiner Weise repräsentativ für das jüdische Weltkollektiv wären“ (S. 277 f.). Nach diesem Satz meint Gedeon die Autoren der Protokolle zu kennen, nennt aber keine Belege. Weiterhin seien nicht „die Juden“, sondern „Zionisten“ die Urheber der „Protokolle“.</p>
+														<p>
+															Nach Armin Pfahl-Traughber und weiteren Gutachten (Quellen:&nbsp;&nbsp;<a href="http://www.hagalil.com/2016/05/wolfgang-gedeon/" target="_blank" class="extern" rel="noreferrer"> haGalil.com&nbsp;&nbsp;</a><a href="http://www.israelnationalnews.com/Articles/Article.aspx/19174" target="_blank" class="extern" rel="noreferrer"> Israel Nation News</a>) ist Gedeons Differenzierung zwischen „Juden“ und „Zionisten“ aber nicht glaubwürdig. Die Funktion der „Protokolle“ als judenfeindliches Pamphlet und Fälschung ist historisch eindeutig belegt. Begriffe wie das „jüdische Weltkollektiv“ sind untrennbar mit dem Glauben an eine jüdische Weltverschwörung verbunden. Werke, auf die sich Gedeon in seinen Publikationen bezieht, sind zudem eindeutig dem rechtsextremistischen Spektrum zuzurechnen.
+															<br>
+															 Nach Werner J. Patzelts Einschätzung ist Gedeons Position ausdrücklich antizionistisch, und zwar darin, dass er das Handeln des Staates Israel sowie jüdischer Netzwerke als abträglich für Deutschland und die internationalen Beziehungen ansieht &nbsp;(Quelle: <a href="http://wjpatzelt.de/2016/07/05/gedeon-und-der-antisemitismus-gutachten/" target="_blank" class="extern" rel="noreferrer">Werner J. Patzelt: Gedeon und der Antisemitismus</a>).
+														</p>
+														<p>
+															Als Reaktion auf die Antisemitismusvorwürfe veranlasste der damalige AfD-Fraktionsvorsitzende Jörg Meuthen ein Fraktionsausschlussverfahren gegen Gedeon. Allerdings konnte die dafür erforderliche Zweidrittelmehrheit in der Fraktion nicht erreicht werden. Wegen der Differenzen im Umgang mit der „Causa Gedeon“ spaltete sich die AfD-Landtagsfraktion 2016 in die beiden Fraktionen „Alternative für Deutschland“ und „Alternative für Baden-Württemberg“. Noch im selben Jahr trat Gedeon aber freiwillig aus der ursprünglichen AfD-Fraktion aus. Mittlerweile sind beide Fraktionen wiedervereint.
+															<br>
+															 Im Frühjahr 2018 machte Gedeon erneut auf sich aufmerksam, als er forderte, Stolpersteine zum Gedenken der NS-Opfer abzuschaffen. Wochen zuvor bezeichnete Josef Schuster, Präsident des Zentralrats der Juden, Gedeon in einem Zeitungsartikel als „Holocaust-Leugner“. Gedeon klagte dagegen, im Januar 2018 entschied aber das Landgericht Berlin, dass eine Bezeichnung des AfD-Politikers als „Holocaust-Leugner“ unter den Schutz der freien Meinungsäußerung fällt (Quelle: <a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2018-02/afd-wolfgang-gedeon-stolpersteine-gedenken-ns-opfer" target="_blank" class="extern" rel="noreferrer">Zeit Online</a>).
+														</p>
+														<p>Erst im März 2020 hat das Bundesschiedsgericht der AfD entschieden, Wolfgang Gedeon aus der Partei auszuschließen. Mit seinen antisemitischen Äußerungen habe er das Ansehen der Partei stark beschädigt, hieß es in der Begründung. Gedeon war anschließend bis zum Ende der Legislaturperiode einzelner und parteiloser Abgeordneter im Landtag von Baden-Württemberg&nbsp; (Quelle: <a href="https://www.zeit.de/politik/deutschland/2020-03/afd-antisemitismus-wolfgang-gedeon-austritt" target="_blank" class="extern" rel="noreferrer">Zeit Online</a>).</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<p class="csc-linkToTop" ><a href="javascript:window.scrollTo({ top: 0, behavior: 'smooth' });">Nach oben</a></p>
+									<div id="c98203" class=" frame default frame-type-textpic layout-10 ">
+										<div class="ce-body ">
+											<div class="ce-textpic ce-center ce-above imglayout-0">
+												<div class="ce-textpic-text">
+													<div class="ce-bodytext">
+														<p><a href="/verschwoerungstheorien" target="_blank" class="intern" title="Link zum Dossier Verschwörungstheorien">Zurück zum Dossier Verschwörungstheorien</a></p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<!-- TYPO3SEARCH_end -->
+								</main>
+							</div>
+						</div>
+					</div>
+				</div>
+				<footer class="footer-container">
+					<div class="container">
+						<ul class="footernavi">
+							<li class="kapitel">
+								<a href="/themenuebersicht" class="main">Themen</a>
+								<ul>
+									<li><a href="/themen/baden-wuerttemberg" class="sub">Baden-Württemberg</a></li>
+									<li><a href="/themen/demokratie-und-wahlen" class="sub">Demokratie und Wahlen</a></li>
+									<li><a href="/themen/gesellschaft" class="sub">Gesellschaft</a></li>
+									<li><a href="/themen/gesellschaftliche-gruppen" class="sub">Gesellschaftliche Gruppen</a></li>
+									<li><a href="/themen/wirtschaft-und-umwelt" class="sub">Wirtschaft und Umwelt</a></li>
+									<li><a href="/themen/digitalisierung" class="sub">Digitalisierung</a></li>
+									<li><a href="/themen/gefaehrdung-demokratie" class="sub">Gefährdung der Demokratie</a></li>
+									<li><a href="/themen/europa" class="sub">Europa</a></li>
+									<li><a href="/themen/internationales" class="sub">Internationales</a></li>
+									<li><a href="/themen/geschichte" class="sub">Geschichte</a></li>
+									<li><a href="/themen/politische-bildung" class="sub">Politische Bildung</a></li>
+									<li><a href="/infos-in-leichter-sprache" class="sub">Infos in Leichter Sprache</a></li>
+								</ul>
+							</li>
+							<li class="kapitel">
+								<a href="/landeszentrale-uebersicht" class="main">Landeszentrale</a>
+								<ul>
+									<li><a href="/landeszentrale-auf-einen-blick" class="sub">Auf einen Blick</a></li>
+									<li><a href="/kontakt-oeffnungszeiten" class="sub">Kontakt / Öffnungszeiten</a></li>
+									<li><a href="/kuratorium" class="sub">Kuratorium</a></li>
+									<li><a href="/landesnetzwerk-pol-bildung" class="sub">Landesnetzwerk</a></li>
+									<li><a href="/presse" class="sub">Aktuelle Pressemitteilungen</a></li>
+									<li><a href="/newsletter-archiv/newsletter-aktuell" class="sub">Newsletter</a></li>
+									<li><a href="/stellenboerse/freie-stellen" class="sub">Stellenbörse</a></li>
+								</ul>
+							</li>
+							<li class="kapitel">
+								<a href="/shop" class="main">Publikationen/Shop</a>
+								<ul>
+									<li><a href="/shop" class="sub">Alle Produkte</a></li>
+									<li><a href="/zeitschriften" class="sub">Zeitschriften</a></li>
+									<li><a href="/buchreihen" class="sub">Buchreihen</a></li>
+									<li><a href="/spiele" class="sub">Spiele</a></li>
+									<li><a href="/lernmedien" class="sub">Lernmedien</a></li>
+									<li><a href="/download-aktuell" class="sub">Downloadbereich</a></li>
+									<li><a href="/podcasts" class="sub">Podcasts</a></li>
+								</ul>
+							</li>
+							<li class="kapitel">
+								<a href="/uebersicht-veranstaltungen" class="main">Veranstaltungen</a>
+								<ul>
+									<li><a href="/alle-veranstaltungen" class="sub">Alle Veranstaltungen</a></li>
+									<li><a href="/offene-veranstaltungen" class="sub">Offene Veranstaltungen</a></li>
+									<li><a href="/veranstaltungen-jugend" class="sub">Für bestimmte Zielgruppen</a></li>
+									<li><a href="/politische-tage" class="sub">Politische Tage für Schulen</a></li>
+									<li><a href="/elearning-kurse" class="sub">E-Learning</a></li>
+									<li><a href="/ausstellungen" class="sub">Ausstellungen</a></li>
+									<li><a href="/veranstaltungen-rueckschau" class="sub">Archiv/Downloads</a></li>
+								</ul>
+							</li>
+							<li class="kapitel">
+								<a href="/projekte-uebersicht" class="main">Projekte</a>
+								<ul>
+									<li><a href="/projekte-uebersicht" class="sub">Übersicht</a></li>
+									<li><a href="/safe" class="sub">Safe!</a></li>
+									<li><a href="/projekt-laeuftbeidir" class="sub">Läuft bei Dir!</a></li>
+									<li><a href="/projekt-beteiligungs-dings" class="sub">Beteiligungs-Dings</a></li>
+									<li><a href="/i-punkt" class="sub">Integrationsprojekt i-Punkt</a></li>
+									<li><a href="/aktionstage-netzpolitik" class="sub">Aktionstage Netzpolitik</a></li>
+								</ul>
+							</li>
+						</ul>
+						 &nbsp; 
+					</div>
+				</footer>
+				<div class="toolbar-unten">
+					<div class="container">
+						<div class="row">
+							<div class="col-xs-12 col-lg-8 col-md-7 col-sm-12 pt-2 toolbarfooter">
+								<nav aria-label="Footer-Navigation" class="navbar navbar-default toolbar" >
+									<div class="show navbar-collapse" id="tools">
+										<ul class="navbar-nav toolbar-links" id="toolbaruid2">
+											<li class="toolbar-link title-Kontakt"><a href="/kontakt" title="Kontakt" >Kontakt</a></li>
+											<li class="toolbar-link title-Newsletter"><a href="/nl-verwaltung1" title="Newsletter" >Newsletter</a></li>
+											<li class="toolbar-link title-Presse"><a href="/presse" title="Presse" >Presse</a></li>
+											<li class="toolbar-link title-Impressum"><a href="/impressum" title="Impressum" >Impressum</a></li>
+											<li class="toolbar-link title-Datenschutz"><a href="/datenschutz-lpb" title="Datenschutz" >Datenschutz</a></li>
+											<li class="toolbar-link title-Barrierefreiheit"><a href="/barrierefreiheit" title="Barrierefreiheit" >Barrierefreiheit</a></li>
+										</ul>
+									</div>
+								</nav>
+								<div id="c66633" class=" frame default frame-type-waconcookiemanagement_cookiefreigabe list-type-waconcookiemanagement_cookiefreigabe layout-0 ">
+									<div class="ce-body ">
+										<div class="cookie-set" tabindex="0">Cookieeinstellungen</div>
+										<section class="waconcookiemanagement " aria-label="cookie-consent">
+											<div id="CookieBox" class="cookiemanagement" >
+												<div class="middle-center">
+													<div class="intro">
+														<div tabindex="0" class="cookieclose" aria-label="Schließen" role="button"></div>
+														<p class="h2">Wir verwenden Cookies</p>
+														<p >Wir nutzen auf unseren Websites Cookies. Einige sind notwendig, während andere uns helfen, eine komfortable Nutzung diese Website zu ermöglichen. Einige Cookies werden ggf. für den Abruf eingebetteter Dienste und Inhalte Dritter (z.B. YouTube) von den jeweiligen Anbietern vorausgesetzt und von diesen gesetzt. Gegebenenfalls werden in diesen Fällen auch personenbezogene Informationen an Dritte übertragen. Bitte entscheiden Sie, welche Kategorien Sie zulassen möchten.</p>
+														<p class="cookie-accept-container" ><a href="" class="cookie-accept cookie-btn cursor none" id="data-cookie-accept" role="button">Ich akzeptiere</a></p>
+														<p class="cookie-management-container" ><a href="" class="cookie-management cookie-btn cursor" id="data-cookie-individual" role="button" >Individuelle Cookie Einstellungen</a></p>
+														<p class="cookie-refuse-container" ><a href="" class="cookie-refuse cookie-btn cursor" id="data-cookie-refuse" role="button" >Nur notwendige Cookies akzeptieren</a></p>
+														<p class="text-right cookie-legal"><a href="/datenschutz-lpb">Datenschutzerklärung</a> <a href="/impressum">Impressum</a></p>
+													</div>
+													<div class="box-cookie-management">
+														<div tabindex="0" class="cookieclose" aria-label="Schließen"></div>
+														<div class="box-cookie-management-in">
+															<p class="h2">Datenschutzeinstellungen</p>
+															<p>Hier finden Sie eine Übersicht über alle verwendeten Cookies. Sie können Ihre Zustimmung zu ganzen Kategorien geben oder sich weitere Informationen anzeigen lassen und so nur bestimmte Cookies auswählen.</p>
+														</div>
+													</div>
+													<div class="cookie-fix">
+														<p class=" cookie-save"><a tabindex="0" class="cookie-btn cursor text-center" id="data-cookie-accept" role="button">Speichern</a></p>
+														<p class="text-back-right"><a class="cookieback cookie-btn" tabindex="0" role="button">Zurück</a><a tabindex="0" class="cookie-refuse cookie-btn" role="button" >Nur notwendige Cookies akzeptieren</a></p>
+														<p class="text-right cookie-legal"><a tabindex="0" href="/datenschutz-lpb">Datenschutzerklärung</a> <a href="/impressum">Impressum</a></p>
+													</div>
+												</div>
+											</div>
+										</section>
+									</div>
+								</div>
+							</div>
+							<div class="col-xs-12 col-lg-4 col-12 col-md-5 col-sm-12 pt-2">
+								<div class="social-media">
+									<span class="small">Folgen Sie uns auf</span>
+									<div id="c34794" class=" frame default frame-type-html layout-10 ">
+										<div class="ce-body ">
+											<a target="_blank" href="https://www.facebook.com/lpb.bw.de">
+												<img src="/fileadmin/bootstrap/template/images/icons/facebook_farbig.png" alt="Facebook-Icon" width="25" height="25">
+											</a><a target="_blank" href="https://www.instagram.com/lpb.bw">
+												<img src="/fileadmin/bootstrap/template/images/icons/instagram_icon_farbig.png" width="25" height="25" alt="Instagram-Icon">
+											</a><a target="_blank" href="https://xn--baw-joa.social/@lpb">
+												<img src="/fileadmin/bootstrap/template/images/icons/icon_mastodon.png" width="25" height="25" alt="Mastodon-Icon">
+											</a><a target="_blank" href="https://www.youtube.com/user/lpbbw">
+												<img src="/fileadmin/bootstrap/template/images/icons/youtube_icon_farbig.png" width="60" height="25" alt="Youtube-Icon">
+											</a><a target="_blank" href="https://de.linkedin.com/company/landeszentrale-für-politische-bildung-baden-württemberg">
+												<img src="/fileadmin/bootstrap/template/images/icons/Linkedin-icon-farbig.png" style="width:25px !important" width="25" height="25" alt="Linkedin-Icon">
+											</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="panelsright" class="hidden-xs hidden-sm pt-2 pb-2" >
+			<div class="asyncsection" data-id="ajax-logout"></div>
+			<div class="text-center icon-tool ">
+				<a href="/gebaerdensprache" title="Gebärdensprache" >
+					<img src="/fileadmin/lpb_templates/standard/images/icons/gebaerdensprache.svg" alt="Gebärdensprache gebaerdensprache.svg" title="Gebärdensprache" width="25" height="25">
+				</a>
+			</div>
+			<div class="text-center icon-tool ">
+				<a href="/leichte-sprache" title="Leichte Sprache" >
+					<img src="/fileadmin/lpb_templates/standard/images/icons/screenreader.svg" alt="In Leichter Sprache screenreader.svg" title="In Leichter Sprache" width="25" height="25">
+				</a>
+			</div>
+			<div class=" contrast-aus icon-tool">
+				<div class="label choch">
+					<a href="/antisemitismus?kontrast=1&amp;cHash=7f5c2cceaa2c43fae30cf8a1eedbc04f440172653e75d058902e1bd458537101" title="Kontrastansicht: aus - Zum Einschalten klicken"><span class="ktext d-none">Kontrastansicht aus</span></a>
+				</div>
+			</div>
+			<div class="text-center icon-tool pdf-druck">
+				<a href="index.php?id=8752&amp;no_cache=1&amp;tx_webkitpdf_pi1%5Burls%5D%5B0%5D=https%3A%2F%2Fwww.lpb-bw.de%2Findex.php?pdfdruck=1%26id=14848" target="_blank" rel="nofollow">
+					<img title="PDF Druckansicht" alt="PDF Druckansicht" width="25" height="25" src="/fileadmin/lpb_templates/standard/images/icons/icon_PDF-erzeugen.svg">
+				</a>
+			</div>
+			<button id="btnscrolltotop" class="text-center icon-tool" tabindex="0" title="Zurück zum Seitenanfang">
+				<img src="/fileadmin/lpb_templates/standard/images/icons/link_toTop.svg" alt="Nach oben" title="Nach oben" width="25" height="25">
+			</button>
+		</div>
+		<div id="c148244" class=" frame default frame-type-html layout-10 ">
+			<div class="ce-body ">
+				<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//www.jugendforum-europawahl.de/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '3']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+				<noscript>
+					<p>
+						<img referrerpolicy="no-referrer-when-downgrade" src="//www.jugendforum-europawahl.de/matomo.php?idsite=3&amp;rec=1" style="border:0;" alt="">
+					</p>
+				</noscript>
+			</div>
+		</div>
+		<script src="/typo3conf/ext/shop/Resources/Public/Contrib/CodingMs/logger.min.js?1797317110"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/jquery.flexslider-min.js?56cffde8b9ca0b7e3161714b786651ac2b87a953"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/jquery.easing.min.js?7767b356530e39cd76ec259320b0b2774b4097a8"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/owl.carousel.min.js?31f86cab5c460225c3f0d3f1a0b4d234e19f6492"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/jquery.touchSwipe.min.js?0808ec7bc3783ce6687927b6329ffe44eee3c90b"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/jquery.colorbox-min-de.js?3ce6a5cda80704f66b7edceb4b51e713ef7a4d75"></script>
+		<script src="/typo3conf/ext/wacon_cookie_management/Resources/Public/JavaScript/waconcookiemanagement.js?1796199434"></script>
+		<script src="/fileadmin/lpb_templates/standard/js/custom.js?b283ad26067c00c36251de38c2e1045389cc8c22"></script>
+		<script src="/typo3conf/ext/shop/Resources/Public/JavaScript/Shop.js?1797317110"></script>
+		<script src="/typo3conf/ext/shop/Resources/Public/Contrib/CodingMs/translate.min.js?1797317110"></script>
+		<script src="/typo3conf/ext/shop/Resources/Public/Contrib/CodingMs/flashmessage.min.js?1797317110"></script>
+		<script src="/typo3conf/ext/shop/Resources/Public/JavaScript/NumberFormat.js?1797317110"></script>
+		<script src="/typo3conf/ext/ns_t3as/Resources/Public/JavaScript/search.js?1796205118"></script>
+		<script src="/typo3conf/ext/ns_t3as/Resources/Public/JavaScript/ai-search-injector.js?1796205118"></script>
+	</body>
+</html>

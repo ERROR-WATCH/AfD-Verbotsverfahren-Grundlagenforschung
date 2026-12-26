@@ -1,0 +1,3540 @@
+<!DOCTYPE html>
+<html lang="de"  xmlns:v-bind="https://vuejs.org/v-bind" xmlns:v-on="https://vuejs.org/v-on">
+    <head >
+
+        <meta charset="utf-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+        <meta name="version" content="prod">
+                    <title>Gunnar Lindemann – Abgeordnetenhaus Berlin</title>
+                
+
+        <meta name="apple-mobile-web-app-capable" content="yes"/>
+        <meta name="format-detection" content="telephone=no"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+                    <meta name="contenttyp" content="Inhaltsseite" />
+            <meta name="subtyp" content="Abgeordnete" />
+            <meta name="pubdate" content="2021-02-22" />
+        
+        <link href="/static/generated/styles.css?version=1793112021" rel="stylesheet"/>
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/static/img/appicons/apple-touch-icon.png">
+        <link rel="apple-touch-icon-precomposed" sizes="180x180"
+              href="/static/img/appicons/apple-touch-icon-precomposed.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/static/img/appicons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/static/img/appicons/favicon-16x16.png">
+        <link rel="manifest" href="/static/img/appicons/site.webmanifest">
+        <link rel="mask-icon" href="/static/img/appicons/safari-pinned-tab.svg" color="#b0ca0a">
+        <link rel="shortcut icon" href="/static/img/appicons/favicon.ico">
+        <meta name="msapplication-TileColor" content="#b0ca0a">
+        <meta name="msapplication-TileImage" content="/static/img/appicons/mstile-144x144.png">
+        <meta name="msapplication-config" content="/static/img/appicons/browserconfig.xml">
+        <meta name="theme-color" content="#ffffff">
+
+        <meta class="foundation-mq">
+    </head>
+
+
+<body class="">
+
+
+    <div class="page" id="main-app">
+        <div class="fixed-header-area">
+            
+<ol class="b-page-anchors u-reset-list">
+            <li class="page-anchors-item">
+            <a href="#search-form" class="page-anchors-anchor u-block" title="zur seiteninternen Suche springen">
+                zur Suche
+            </a>
+        </li>
+            <li class="page-anchors-item">
+            <a href="#main-nav" class="page-anchors-anchor u-block" title="zur Hauptnavigation springen">
+                zur Hauptnavigation
+            </a>
+        </li>
+            <li class="page-anchors-item">
+            <a href="#main-content" class="page-anchors-anchor u-block" title="zum Inhalt der Seite springen">
+                zum Inhalt
+            </a>
+        </li>
+            <li class="page-anchors-item">
+            <a href="#footer-menu" class="page-anchors-anchor u-block" title="zum Bereichsmenü springen">
+                zum Bereichsmenü
+            </a>
+        </li>
+    </ol>
+            <banner-notification></banner-notification>
+            
+
+
+                    
+
+<header class="b-page-header u-relative">
+    <div class="page-header-logo-wrapper">
+        <a href="/" class="page-header-logo-link u-reset-link" title="Gehe zur Startseite Abgeordnetenhaus Berlin">
+            <span class="u-visuallyhidden">Gehe zur Startseite Abgeordnetenhaus Berlin</span>
+            <img src="/static/img/logo.svg" class="page-header-logo" alt="Logo Abgeordnetenhaus Berlin">
+        </a>
+    </div>
+    <div class="page-header-mobile">
+            <form class="page-header-search" action="/suche" name="search" method="GET">
+        <input name="q" class="page-header-search-input" id="" type="search" placeholder="Volltextsuche" aria-label="Volltextsuche">
+        <button type="submit" class="page-header-search-submit u-hide-text" title="Mit Klick auf das Lupensymbol wird die Volltextsuche gestartet">
+            Suche starten
+        </button>
+    </form>
+
+        <mobile-nav-toggle class="page-header-menu-toggle u-hide-text"></mobile-nav-toggle>
+    </div>
+        <nav
+        aria-label="Hauptnavigation"
+        class="page-header-nav"
+        v-bind:class="{
+            'is-visible': mobileNavOpen,
+        }"
+        v-bind:hidden="!mobileNavOpen"
+        ref="mainNavigation"
+    >
+        <div class="page-header-main-nav">
+                                        <ul
+            ref="mainNavList"
+            class="page-header-main-nav-list u-layout-width u-reset-list"
+            id="main-nav"
+                
+        >
+                                                                
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/das-parlament"
+            
+        title="Gehe zur Seite „Das Parlament“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Das Parlament</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Das Parlament“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Das Parlament“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/arbeitsweise"
+            
+        title="Gehe zur Seite „Arbeitsweise“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Arbeitsweise    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/die-praesidentin"
+            
+        title="Gehe zur Seite „Die Präsidentin“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Die Präsidentin    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/das-praesidium"
+            
+        title="Gehe zur Seite „Das Präsidium“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Das Präsidium    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/der-aeltestenrat"
+            
+        title="Gehe zur Seite „Der Ältestenrat“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Der Ältestenrat    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/plenum"
+            
+        title="Gehe zur Seite „Plenum“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Plenum    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/ausschuesse"
+            
+        title="Gehe zur Seite „Ausschüsse“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Ausschüsse    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/fraktionen"
+            
+        title="Gehe zur Seite „Fraktionen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Fraktionen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/abgeordnete"
+            
+        title="Gehe zur Seite „Abgeordnete“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Abgeordnete    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/petitionen"
+            
+        title="Gehe zur Seite „Petitionen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Petitionen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/enquete-kommission"
+            
+        title="Gehe zur Seite „Enquete-Kommission“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Enquete-Kommission    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/parlamentarische-konferenz-berlin-brandenburg"
+            
+        title="Gehe zur Seite „Parlamentarische Konferenz Berlin-Brandenburg“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Parlamentarische Konferenz Berlin-Brandenburg    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/studienstiftung"
+            
+        title="Gehe zur Seite „Studienstiftung“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Studienstiftung    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/europa"
+            
+        title="Gehe zur Seite „Europa“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Europa    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/louise-schroeder-medaille"
+            
+        title="Gehe zur Seite „Louise-Schroeder-Medaille“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Louise-Schroeder-Medaille    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-parlament/verwaltung"
+            
+        title="Gehe zur Seite „Verwaltung“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Verwaltung    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/dokumente"
+            
+        title="Gehe zur Seite „Dokumente“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Dokumente</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Dokumente“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Dokumente“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/drucksachen"
+            
+        title="Gehe zur Seite „Drucksachen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Drucksachen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/plenarmaterialien"
+            
+        title="Gehe zur Seite „Plenarunterlagen (Protokolle, etc.)“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Plenarunterlagen (Protokolle, etc.)    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/parlamentsdokumentation"
+            
+        title="Gehe zur Seite „Parlamentsdokumentation“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Parlamentsdokumentation    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/rechtsgrundlagen"
+            
+        title="Gehe zur Seite „Rechtsgrundlagen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Rechtsgrundlagen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/parlamentarische-anfragen"
+            
+        title="Gehe zur Seite „Parlamentarische Anfragen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Parlamentarische Anfragen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/lobbyregister"
+            
+        title="Gehe zur Seite „Lobbyregister“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Lobbyregister    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/sitzungsuebersicht"
+            
+        title="Gehe zur Seite „Ausschüsse: Einladungen und Protokolle“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Ausschüsse: Einladungen und Protokolle    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/vorgangsuebersicht"
+            
+        title="Gehe zur Seite „Ausschüsse: Vorgänge“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Ausschüsse: Vorgänge    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/open-data"
+            
+        title="Gehe zur Seite „Open Data“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Open Data    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/dokumente/archiv"
+            
+        title="Gehe zur Seite „Archiv“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Archiv    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/aktuelles-presse"
+            
+        title="Gehe zur Seite „Aktuelles &amp; Presse“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Aktuelles &amp; Presse</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Aktuelles &amp; Presse“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Aktuelles &amp; Presse“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/pressebilder-zum-download"
+            
+        title="Gehe zur Seite „Pressebilder zum Download“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Pressebilder zum Download    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/kontakt"
+            
+        title="Gehe zur Seite „Kontakt“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Kontakt    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/aktuelle-meldungen"
+            
+        title="Gehe zur Seite „Aktuelle Meldungen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Aktuelle Meldungen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/akkreditierung"
+            
+        title="Gehe zur Seite „Akkreditierung“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Akkreditierung    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/parlamentarische-anfragen"
+            
+        title="Gehe zur Seite „Parlamentarische Anfragen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Parlamentarische Anfragen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/landespressedienst"
+            
+        title="Gehe zur Seite „Landespressedienst“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Landespressedienst    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/aktuelles-presse/nachrichtenarchiv"
+            
+        title="Gehe zur Seite „Nachrichtenarchiv“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Nachrichtenarchiv    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/service"
+            
+        title="Gehe zur Seite „Service“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Service</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Service“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Service“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/karriere"
+            
+        title="Gehe zur Seite „Karriere“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Karriere    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/besucherdienst"
+            
+        title="Gehe zur Seite „Besucherdienst“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Besucherdienst    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/bibliothek"
+            
+        title="Gehe zur Seite „Bibliothek“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Bibliothek    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/publikationen-informationsmaterial"
+            
+        title="Gehe zur Seite „Publikationen / Informationsmaterial“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Publikationen / Informationsmaterial    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/lexikon"
+            
+        title="Gehe zur Seite „Lexikon“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Lexikon    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/rss-feeds"
+            
+        title="Gehe zur Seite „RSS-Feeds“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        RSS-Feeds    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/e-mail-abo"
+            
+        title="Gehe zur Seite „E-Mail-Abo“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        E-Mail-Abo    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/weiterfuehrende-links"
+            
+        title="Gehe zur Seite „Weiterführende Links“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Weiterführende Links    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/service/kantine"
+            
+        title="Gehe zur Seite „Kantine“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Kantine    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+                
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle is-dein-agh"
+        href="/deinagh"
+            
+        title="Gehe zur Seite „#deinAGH“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">#deinAGH</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „#deinAGH“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „#deinAGH“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/deinagh/willkommen"
+            
+        title="Gehe zur Seite „Willkommen“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Willkommen    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/deinagh/fuer-kinder-und-jugendliche"
+            
+        title="Gehe zur Seite „Für Kinder und Jugendliche“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Für Kinder und Jugendliche    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/deinagh/fuer-paedagogen"
+            
+        title="Gehe zur Seite „Für pädagogische Fachkräfte“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Für pädagogische Fachkräfte    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/deinagh/faq"
+            
+        title="Gehe zur Seite „FAQ“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        FAQ    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/deinagh/kontakt"
+            
+        title="Gehe zur Seite „Kontakt“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Kontakt    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/das-haus"
+            
+        title="Gehe zur Seite „Das Haus“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Das Haus</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Das Haus“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Das Haus“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/audioguide"
+            
+        title="Gehe zur Seite „Audioguide“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Audioguide    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/360-grad-rundgang"
+            
+        title="Gehe zur Seite „360°-Rundgang“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        360°-Rundgang    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/aghauspost"
+            
+        title="Gehe zur Seite „#AGHauspost“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        #AGHauspost    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/standort"
+            
+        title="Gehe zur Seite „Standort“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Standort    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/geschichte"
+            
+        title="Gehe zur Seite „Geschichte“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Geschichte    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/berlin-und-die-mauer"
+            
+        title="Gehe zur Seite „Berlin und die Mauer“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Berlin und die Mauer    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/architektur"
+            
+        title="Gehe zur Seite „Architektur“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Architektur    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/dauerausstellung"
+            
+        title="Gehe zur Seite „Dauerausstellung“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Dauerausstellung    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/ausstellungen-im-parlament"
+            
+        title="Gehe zur Seite „Ausstellungen im Parlament“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Ausstellungen im Parlament    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/buestengalerie"
+            
+        title="Gehe zur Seite „Büstengalerie“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Büstengalerie    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/berliner-ehrenbuerger"
+            
+        title="Gehe zur Seite „Berliner Ehrenbürger“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Berliner Ehrenbürger    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/bienen-auf-dem-dach"
+            
+        title="Gehe zur Seite „Bienen auf dem Dach“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Bienen auf dem Dach    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/das-haus/veranstaltungen"
+            
+        title="Gehe zur Seite „Veranstaltungen“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Veranstaltungen    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                        
+                                        
+
+        <li      class="has-children page-header-main-nav-item">                    
+    
+        
+                
+    
+    
+    <a
+        class="page-header-main-nav-link is-next-to-subnav-toggle"
+        href="/mediathek"
+            
+        title="Gehe zur Seite „Mediathek“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+                    <span class="u-relative">Mediathek</span>
+            </a>
+                    <button
+        type="button"
+        class="page-header-subnav-toggle u-focus-outline"
+        v-on:click="toggleSubnav"
+        title="Unterpunkte von „Mediathek“"
+        aria-expanded="false"
+        v-on:keyup.esc="closeSubnavAndFocusParentItem"
+    >
+        <span class="u-visuallyhidden">Unterpunkte von „Mediathek“ anzeigen</span>
+    </button>
+
+                                                <ul      class="page-header-subnav-1 page-header-subnav u-reset-list">
+                                                                
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/mediathek/parlament-live"
+            
+        title="Gehe zur Seite „Parlament live!“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Parlament live!    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/mediathek/archiv"
+            
+        title="Gehe zur Seite „Archiv“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Archiv    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/mediathek/podcast"
+            
+        title="Gehe zur Seite „Podcast“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Podcast    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/mediathek/bilder"
+            
+        title="Gehe zur Seite „Bilder“"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Bilder    </a>
+                                
+        </li>
+    
+                        
+                                
+
+        <li      class="page-header-subnav-item">                    
+    
+        
+    
+    
+    
+    <a
+        class="page-header-subnav-link u-reset-link u-focus-outline"
+        href="/mediathek/videos"
+            
+        title="Gehe zur Seite „Videos“"
+                    v-on:keydown.tab.exact="closeSubnav"
+                v-on:keyup.esc="closeSubnavAndFocusParentItem"
+                
+    >
+        Videos    </a>
+                                
+        </li>
+    
+                
+        </ul>
+    
+        </li>
+    
+                
+        </ul>
+    
+        </div>
+        <div class="page-header-top-nav u-layout-width">
+            <ul class="page-header-meta is-mobile u-reset-list">
+                                    <li>
+                        <a
+                            href="/impressum"
+                            class="page-header-meta-mobile-link u-reset-link"
+                            title="Gehe zur Seite „Impressum“"
+                        >
+                            Impressum
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="/kontakt"
+                            class="page-header-meta-mobile-link u-reset-link"
+                            title="Gehe zur Seite „Kontakt“"
+                        >
+                            Kontakt
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="/datenschutz"
+                            class="page-header-meta-mobile-link u-reset-link"
+                            title="Gehe zur Seite „Datenschutz“"
+                        >
+                            Datenschutz
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="/barrierefreiheit"
+                            class="page-header-meta-mobile-link u-reset-link"
+                            title="Gehe zur Seite „Barrierefreiheit“"
+                        >
+                            Barrierefreiheit
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="/inhaltsuebersicht"
+                            class="page-header-meta-mobile-link u-reset-link"
+                            title="Gehe zur Seite „Inhalt“"
+                        >
+                            Inhalt
+                        </a>
+                    </li>
+                            </ul>
+            <ul class="page-header-meta u-reset-list">
+                                    <li>
+                                                    <a
+                                href="/english"
+                                hreflang="en"
+                                lang="en"
+                                class="page-header-meta-link is-english u-reset-link"
+                                title="Main facts in english"
+                            >
+                                Main facts in english
+                            </a>
+                                            </li>
+                                    <li>
+                                                    <a
+                                href="/angebote-mit-gebaerdensprache"
+                                class="page-header-meta-link is-dgs u-reset-link"
+                                title="Gehe zur Seite „Angebote mit Gebärdensprache“"
+                            >
+                                Angebote mit Gebärdensprache
+                            </a>
+                                            </li>
+                                    <li>
+                                                    <a
+                                href="/leichte-sprache"
+                                class="page-header-meta-link is-simple-language u-reset-link"
+                                title="Gehe zur Seite „Leichte Sprache“"
+                            >
+                                Leichte Sprache
+                            </a>
+                                            </li>
+                                    <li>
+                                                                                <button
+                                type="button"
+                                onclick="javascript:self.print();"
+                                class="page-header-meta-link is-print u-reset-link u-reset-button"
+                                title="Seite drucken"
+                            >
+                                Druckansicht
+                            </button>
+                                            </li>
+                            </ul>
+                <form class="page-header-search" action="/suche" name="search" method="GET">
+        <input name="q" class="page-header-search-input" id="search-form" type="search" placeholder="Volltextsuche" aria-label="Volltextsuche">
+        <button type="submit" class="page-header-search-submit u-hide-text" title="Mit Klick auf das Lupensymbol wird die Volltextsuche gestartet">
+            Suche starten
+        </button>
+    </form>
+
+            <ul class="page-header-meta is-social u-reset-list">
+                                    <li>
+                        <a
+                            href="https://twitter.com/agh_berlin"
+                            class="page-header-meta-link u-hide-text is-twitter"
+                            title="Öffne X-Profil des Abgeordnetenhauses in einem neuen Fenster"
+                            target="_blank"
+                        >
+                            X-Profil des Abgeordnetenhauses
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="https://www.instagram.com/agh_berlin/"
+                            class="page-header-meta-link u-hide-text is-instagram"
+                            title="Öffne Instagram-Profil des Abgeordnetenhauses in einem neuen Fenster"
+                            target="_blank"
+                        >
+                            Instagram-Profil des Abgeordnetenhauses
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="https://www.facebook.com/aghberlin/"
+                            class="page-header-meta-link u-hide-text is-facebook"
+                            title="Öffne Facebook-Profil des Abgeordnetenhauses in einem neuen Fenster"
+                            target="_blank"
+                        >
+                            Facebook-Profil des Abgeordnetenhauses
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="https://www.youtube.com/channel/UCxQc6GwaiSanFM7v5DypbTA"
+                            class="page-header-meta-link u-hide-text is-youtube"
+                            title="Öffne YouTube-Kanal des Abgeordnetenhauses in einem neuen Fenster"
+                            target="_blank"
+                        >
+                            YouTube-Kanal des Abgeordnetenhauses
+                        </a>
+                    </li>
+                                    <li>
+                        <a
+                            href="https://www.parlament-berlin.de/mediathek/podcast"
+                            class="page-header-meta-link u-hide-text is-podcast"
+                            title="Öffne Podcast des Abgeordnetenhauses in einem neuen Fenster"
+                            target="_blank"
+                        >
+                            Podcast des Abgeordnetenhauses
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    </nav>
+</header>
+                        </div>
+
+        <div class="page-content">
+                
+
+                <div class="b-page-hero">
+        
+    <img alt="Blick in den Plenarsaal und hauptsächlich die Flaggen für Deutschland, Berlin und Europa" title="" src="https://www.parlament-berlin.de/upload/media/default/0001/02/thumb_1561_default_hero_large.jpeg" width="" height="" srcset="https://www.parlament-berlin.de/upload/media/default/0001/02/thumb_1561_default_hero_medium.jpeg 900w, https://www.parlament-berlin.de/upload/media/default/0001/02/thumb_1561_default_hero_small.jpeg 640w, https://www.parlament-berlin.de/upload/media/default/0001/02/thumb_1561_default_hero_large.jpeg 1170w, https://www.parlament-berlin.de/upload/media/default/0001/02/e7e64d77aebe34d137f15546acb926ed8c9f061f.jpeg 1170w" sizes="(max-width: 1170px) 100vw, 1170px" class="page-hero-img" />
+
+            </div>
+            <nav aria-label="Seitenpfad" class="b-breadcrumbs u-layout-width">
+    <ol class="breadcrumbs-list u-reset-list">
+                    <li class="breadcrumbs-item">
+                <a href="/" title="Gehe zur Seite „Home“" class="breadcrumbs-link">
+                    Home
+                </a>
+            </li>
+                    <li class="breadcrumbs-item">
+                <a href="/das-parlament" title="Gehe zur Seite „Das Parlament“" class="breadcrumbs-link">
+                    Das Parlament
+                </a>
+            </li>
+                    <li class="breadcrumbs-item">
+                <a href="/das-parlament/abgeordnete" title="Gehe zur Seite „Abgeordnete“" class="breadcrumbs-link">
+                    Abgeordnete
+                </a>
+            </li>
+                    <li class="breadcrumbs-item">
+                <a href="https://www.parlament-berlin.de/Abgeordnete/gunnar-lindemann" title="Gehe zur Seite „ Gunnar Lindemann, AfD“" class="breadcrumbs-link">
+                     Gunnar Lindemann, AfD
+                </a>
+            </li>
+            </ol>
+</nav>
+        
+                                                                
+
+    
+    
+
+
+<div class="b-column-layout u-layout-width">
+                            <nav class="b-sub-navigation" aria-label="Unterseiten">
+                
+    <ul class="u-reset-list">
+                                                                    <li>
+                    <a
+                    href="/das-parlament/arbeitsweise"
+                title="Gehe zur Seite „Arbeitsweise“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Arbeitsweise
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/die-praesidentin"
+                title="Gehe zur Seite „Die Präsidentin“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Die Präsidentin
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/das-praesidium"
+                title="Gehe zur Seite „Das Präsidium“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Das Präsidium
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/der-aeltestenrat"
+                title="Gehe zur Seite „Der Ältestenrat“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Der Ältestenrat
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/plenum"
+                title="Gehe zur Seite „Plenum“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Plenum
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/ausschuesse"
+                title="Gehe zur Seite „Ausschüsse“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Ausschüsse
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/fraktionen"
+                title="Gehe zur Seite „Fraktionen“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Fraktionen
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/abgeordnete"
+                title="Gehe zur Seite „Abgeordnete“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline is-current"
+                
+    >
+        Abgeordnete
+                    <span class="u-visuallyhidden"> (Aktuelle Seite)</span>
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/petitionen"
+                title="Gehe zur Seite „Petitionen“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Petitionen
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/enquete-kommission"
+                title="Gehe zur Seite „Enquete-Kommission“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Enquete-Kommission
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/parlamentarische-konferenz-berlin-brandenburg"
+                title="Gehe zur Seite „Parlamentarische Konferenz Berlin-Brandenburg“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Parlamentarische Konferenz Berlin-Brandenburg
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/studienstiftung"
+                title="Gehe zur Seite „Studienstiftung“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Studienstiftung
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/europa"
+                title="Gehe zur Seite „Europa“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Europa
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/louise-schroeder-medaille"
+                title="Gehe zur Seite „Louise-Schroeder-Medaille“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Louise-Schroeder-Medaille
+            </a>
+
+                    </li>
+    
+                                <li>
+                    <a
+                    href="/das-parlament/verwaltung"
+                title="Gehe zur Seite „Verwaltung“"
+        class="sub-navigation-link u-reset-link u-block u-focus-outline"
+                
+    >
+        Verwaltung
+            </a>
+
+                    </li>
+    
+                
+    </ul>
+</nav>
+    
+        <main class="column-layout-main" id="main-content">
+        <div class="column-layout-main-column">
+                                <a href="#sidebar" class="column-layout-jumper u-hide-text is-direction-bottom" 
+        >
+        Nach unten
+    </a>
+
+            
+                                                                                                        
+                    <div>
+                        <h1 class="b-page-title u-float-left"> Gunnar Lindemann, AfD</h1>                        
+
+    
+
+        
+    
+<ul class="b-button-list u-reset-list u-float-right">
+            <li class="u-inline-block">
+            <a
+                href="/Abgeordnete/antonio-leonhardt"
+                class="button-list-link u-block u-link "
+                title="Gehe zur vorherigen Seite"
+            >
+                <span aria-hidden="true">«</span><span class="u-visuallyhidden">Zurück zur vorherigen Seite</span>
+            </a>
+        </li>
+            <li class="u-inline-block">
+            <a
+                href="/Abgeordnete/tamara-ludke"
+                class="button-list-link u-block u-link "
+                title="Gehe zur nächsten Seite"
+            >
+                <span aria-hidden="true">»</span><span class="u-visuallyhidden">Weiter zur nächsten Seite</span>
+            </a>
+        </li>
+    </ul>                    </div>
+                                                                                        
+
+
+
+
+
+
+
+<div class="b-text-image has-image_left u-anchor-target">
+    
+
+
+<div class="b-text  " >
+            
+                    <div class="text-content" >
+                                            <figure class="text-image-image-caption-container">
+                                        <button
+                        type="button"
+                        class="text-image-image-lightbox-toggle"
+                        v-overlay.lightbox="{
+                            caption: &quot;&quot;,
+                            srcset: &quot;                        https:\/\/www.parlament-berlin.de\/upload\/media\/default\/0001\/03\/thumb_2699_default_huge.jpeg 1280w,\n                        https:\/\/www.parlament-berlin.de\/upload\/media\/default\/0001\/03\/thumb_2699_default_large.jpeg 800w,\n                        https:\/\/www.parlament-berlin.de\/upload\/media\/default\/0001\/03\/thumb_2699_default_big.jpeg 500w,\n                        https:\/\/www.parlament-berlin.de\/upload\/media\/default\/0001\/03\/thumb_2699_default_medium.jpeg 300w,\n                    &quot;,
+                            alt: &quot;Portrait von Gunnar Lindemann&quot;,
+                            detailedDescription: null,
+                        }"
+                                            >
+                        <span class="u-visuallyhidden">Vergrößerte Abbildung anzeigen</span>
+                                                                        
+    <img alt="Portrait von Gunnar Lindemann" title="Vergrößerte Abbildung anzeigen" src="https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_big.jpeg" width="" height="" srcset="https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_small.jpeg 100w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_medium.jpeg 300w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_big.jpeg 500w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_large.jpeg 800w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_huge.jpeg 1280w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_category.jpeg 300w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_hero_small.jpeg 106w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_hero_medium.jpeg 148w, https://www.parlament-berlin.de/upload/media/default/0001/03/thumb_2699_default_hero_large.jpeg 192w, https://www.parlament-berlin.de/upload/media/default/0001/03/2d06191c7bcddb329ad03e4681cbebecb698bdbf.jpeg 1600w" sizes="(max-width: 641px) 100vw, 40vw" class="text-image-image" />
+
+                    </button>
+                                                        </figure>
+                        									<p>Betriebsplaner Ostdeutsche Eisenbahn</p>
+										<p>
+						geb.
+			1970
+	in
+		Wuppertal
+	, ledig, 1 Kinder
+				</p>
+							
+                
+    
+    
+    <dl class="b-delegate-facts" >
+                                            <dt class="delegate-facts-title">gewählt über:</dt>
+                <dd class="u-no-margin">Direktwahl</dd>
+                                                <dt class="delegate-facts-title">Wahlbezirk:</dt>
+                <dd class="u-no-margin">Marzahn-Hellersdorf</dd>
+                                                <dt class="delegate-facts-title">Wahlkreis:</dt>
+                <dd class="u-no-margin">1</dd>
+                        </dl>
+	
+                    </div>
+            </div>
+</div>
+
+
+
+
+<div class="b-text  " >
+            
+                    <div class="text-content" >
+                		<p>Seit 2022 Bezirksvorsitzender der AFD Marzahn-Hellersodorf.&nbsp;<br />
+<br />
+Mitglied des Abgeordnetenhauses seit 27. Oktober 2016.</p>
+	            </div>
+            </div>
+
+	
+
+
+<section class="b-text  " >
+                        <h2
+                class="text-title"
+                            >
+                 
+                                                                                    Angaben zu den Verhaltensregeln gem. § 5a Landesabgeordnetengesetz
+    
+                                                </h2>
+        
+                    <div class="text-content" >
+                			
+		            </div>
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+        <ul class="b-linklist u-reset-list has-radius  ">
+            </ul>
+
+
+    
+
+            
+                </div>
+
+                    <aside class="column-layout-sidebar" id="sidebar">
+                <h2 class="u-visuallyhidden">Weitere Informationen</h2>
+                    <a href="#main-content" class="column-layout-jumper u-hide-text is-direction-top" 
+        tabindex="-1">
+        Nach oben
+    </a>
+
+                <div>
+                                            
+<div class="b-sidebar-calendar u-relative">
+    
+
+
+
+    <section class="b-content-box  ">
+            <h2 class="content-box-title">
+                            Sprechstunde
+                    </h2>
+        <div class="content-box-content has-no-padding">
+                    <calendar
+                :default-calendar="{&quot;label&quot;:&quot;Sprechstunde&quot;,&quot;value&quot;:&quot;consultingHoursOfDelegates&quot;,&quot;committee&quot;:&quot;&quot;}"
+                :filter-events="{&quot;delegate&quot;:&quot;gunnar-lindemann&quot;}"
+            >
+                                <template v-slot:bottom="calendarProps">
+                    <div class="sidebar-calendar-content-wrapper">
+                        <a
+                            :href="`/termine/ical/${calendarProps.calendar.value}/${calendarProps.calendar.committee}`"
+                            class="sidebar-calendar-subscribe-link u-link u-block"
+                            title="Kalender abonnieren"
+                        >
+                            Kalender abonnieren
+                        </a>
+                    </div>
+                </template>
+            </calendar>
+            </div>
+    </section>
+</div>
+
+
+
+
+    <section class="b-content-box  ">
+            <h2 class="content-box-title">
+                            Kontakt
+                    </h2>
+        <div class="content-box-content ">
+                 Gunnar Lindemann
+
+                    <br>Abgeordnetenhaus von Berlin
+            <br>Margot-Friedländer-Platz            <br>10117 Berlin
+                
+        
+        
+                    <br><a href="mailto:afd.lindemann@yahoo.de" title="Schreiben Sie  Gunnar Lindemann eine Nachricht">E-Mail</a>
+                            <br><a href="www.gunnar-lindemann.de" title="Öffnet die Webseite  Gunnar Lindemann in einem neuen Fenster" target="_blank" rel="noopener noreferrer">Website</a>
+        
+                    <br>
+                            <a href="https://www.youtube.com/@gunnarlindemannmdaafd8112" title="Youtube" target="_blank"><svg width="25px" height="25px" viewBox="0 0 24 24" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+ <g transform="translate(0 -1028.4)">
+  <g fill="#2980b9">
+   <path d="m12 1039.4c-3.0105 0-5.2407 0.1-6.7256 0.2-0.4788 0.1-0.9101 0.3-1.2672 0.6-0.357 0.3-0.6012 0.7-0.7148 1.1-0.211 0.9-0.2924 2.2-0.2924 4 0 1.9 0.0814 3.2 0.2924 4.1 0.1055 0.5 0.3578 0.8 0.7148 1.2 0.3652 0.3 0.764 0.5 1.2347 0.5 1.493 0.2 3.7476 0.3 6.7581 0.3 3.01 0 5.265-0.1 6.758-0.3 0.471 0 0.91-0.2 1.267-0.5 0.357-0.4 0.569-0.7 0.683-1.2 0.211-0.9 0.292-2.2 0.292-4.1 0-1.8-0.081-3.1-0.292-4-0.106-0.4-0.318-0.8-0.683-1.1-0.357-0.3-0.796-0.5-1.267-0.6-1.493-0.1-3.748-0.2-6.758-0.2z" fill="#c0392b"/>
+   <path d="m12 1038.4c-3.0105 0-5.2407 0.1-6.7256 0.2-0.4788 0.1-0.9101 0.3-1.2672 0.6-0.357 0.3-0.6012 0.7-0.7148 1.1-0.211 0.9-0.2924 2.2-0.2924 4 0 1.9 0.0814 3.2 0.2924 4.1 0.1055 0.5 0.3578 0.8 0.7148 1.2 0.3652 0.3 0.764 0.5 1.2347 0.5 1.493 0.2 3.7476 0.3 6.7581 0.3 3.01 0 5.265-0.1 6.758-0.3 0.471 0 0.91-0.2 1.267-0.5 0.357-0.4 0.569-0.7 0.683-1.2 0.211-0.9 0.292-2.2 0.292-4.1 0-1.8-0.081-3.1-0.292-4-0.106-0.4-0.318-0.8-0.683-1.1-0.357-0.3-0.796-0.5-1.267-0.6-1.493-0.1-3.748-0.2-6.758-0.2z" fill="#e74c3c"/>
+   <path d="m6.5 1l1.5 5v3h1v-3l1.5-5h-1l-1 3.3438-1-3.3438h-1zm6 2c-0.828 0-1.5 0.6716-1.5 1.5v3c0 0.8284 0.672 1.5 1.5 1.5s1.5-0.6716 1.5-1.5v-3c0-0.8284-0.672-1.5-1.5-1.5zm2.5 0v0.3438 1.6562 2.75c0 0.3821 0.036 0.664 0.094 0.8438 0.093 0.277 0.325 0.4063 0.656 0.4062 0.359 0.0001 0.869-0.2232 1.25-0.6875v0.25 0.4375h1v-6h-1v4.5 0.0938c-0.216 0.322-0.587 0.5-0.781 0.5-0.13 0-0.197-0.0852-0.219-0.25-0.007-0.015 0-0.1591 0-0.4063v-2.4375-1.6562-0.3438h-1zm-2.5 1c0.276 0 0.5 0.2239 0.5 0.5v3c0 0.2761-0.224 0.5-0.5 0.5s-0.5-0.2239-0.5-0.5v-3c0-0.2761 0.224-0.5 0.5-0.5z" transform="translate(0 1028.4)" fill="#202020"/>
+   <g fill="#ecf0f1">
+    <rect height="1" width="4" y="1040.4" x="4.5"/>
+    <rect height="7" width="1" y="1041.4" x="6"/>
+    <path d="m8 1042.4v0.3 1.7 2.7c0 0.4 0.0362 0.7 0.0938 0.9 0.0934 0.2 0.3256 0.4 0.6562 0.4 0.3594 0 0.8691-0.3 1.25-0.7v0.2 0.5h1v-6h-1v4.5 0.1c-0.2156 0.3-0.5872 0.5-0.7812 0.5-0.1294 0-0.1972-0.1-0.2188-0.3-0.0072 0 0-0.2 0-0.4v-2.4-1.7-0.3h-1z"/>
+    <path d="m12 12v2 6h1v-0.438-0.25c0.381 0.465 0.891 0.688 1.25 0.688 0.331 0 0.563-0.129 0.656-0.406 0.058-0.18 0.094-0.462 0.094-0.844v-1.75-1.75c0-0.382-0.036-0.664-0.094-0.844-0.093-0.277-0.325-0.406-0.656-0.406-0.359 0-0.869 0.223-1.25 0.688v-0.688-2h-1zm1.781 2.906c0.13 0 0.197 0.085 0.219 0.25 0.007 0.015 0 0.159 0 0.406v1.438 1.438c0 0.247 0.007 0.391 0 0.406-0.022 0.165-0.089 0.25-0.219 0.25-0.194 0-0.565-0.178-0.781-0.5v-0.094-3.094c0.216-0.322 0.587-0.5 0.781-0.5z" transform="translate(0 1028.4)"/>
+    <path d="m17.5 14c-0.828 0-1.5 0.672-1.5 1.5v3c0 0.828 0.672 1.5 1.5 1.5s1.5-0.672 1.5-1.5v-0.5h-1v0.5c0 0.276-0.224 0.5-0.5 0.5s-0.5-0.224-0.5-0.5v-0.5-1h1 1v-1.5c0-0.828-0.672-1.5-1.5-1.5zm0 1c0.276 0 0.5 0.224 0.5 0.5v0.5h-1v-0.5c0-0.276 0.224-0.5 0.5-0.5z" transform="translate(0 1028.4)"/>
+   </g>
+  </g>
+ </g>
+</svg></a>
+                            <a href="https://wa.me/49151727257772" title="WhatsApp" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg></a>
+                            <a href="https://www.instagram.com/gunnar_norbert_Lindemann_mda" title="Instagram" target="_blank"><svg width="25px" height="25px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C9.284 2 8.944 2.01133 7.87733 2.06C6.81267 2.10867 6.08533 2.278 5.44933 2.52533C4.78267 2.776 4.178 3.16933 3.678 3.67867C3.16948 4.17809 2.77591 4.78233 2.52467 5.44933C2.27867 6.08533 2.10867 6.81333 2.06 7.878C2.012 8.944 2 9.28333 2 12C2 14.7167 2.01133 15.056 2.06 16.1227C2.10867 17.1873 2.278 17.9147 2.52533 18.5507C2.776 19.2173 3.16933 19.822 3.67867 20.322C4.1781 20.8305 4.78234 21.2241 5.44933 21.4753C6.08533 21.722 6.81267 21.8913 7.87733 21.94C8.944 21.9887 9.284 22 12 22C14.716 22 15.056 21.9887 16.1227 21.94C17.1873 21.8913 17.9147 21.722 18.5507 21.4747C19.2173 21.224 19.822 20.8307 20.322 20.3213C20.8305 19.8219 21.2241 19.2177 21.4753 18.5507C21.722 17.9147 21.8913 17.1873 21.94 16.1227C21.9887 15.056 22 14.716 22 12C22 9.284 21.9887 8.944 21.94 7.87733C21.8913 6.81267 21.722 6.08533 21.4747 5.44933C21.2236 4.78204 20.83 4.17755 20.3213 3.678C19.8219 3.16948 19.2177 2.77591 18.5507 2.52467C17.9147 2.27867 17.1867 2.10867 16.122 2.06C15.056 2.012 14.7167 2 12 2ZM12 3.802C14.67 3.802 14.9867 3.812 16.0413 3.86C17.016 3.90467 17.5453 4.06667 17.898 4.20467C18.3647 4.38533 18.698 4.60267 19.048 4.952C19.398 5.302 19.6147 5.63533 19.7953 6.102C19.9327 6.45467 20.0953 6.984 20.14 7.95867C20.188 9.01333 20.198 9.33 20.198 12C20.198 14.67 20.188 14.9867 20.14 16.0413C20.0953 17.016 19.9333 17.5453 19.7953 17.898C19.6353 18.3324 19.3799 18.7253 19.048 19.048C18.7254 19.38 18.3324 19.6354 17.898 19.7953C17.5453 19.9327 17.016 20.0953 16.0413 20.14C14.9867 20.188 14.6707 20.198 12 20.198C9.32933 20.198 9.01333 20.188 7.95867 20.14C6.984 20.0953 6.45467 19.9333 6.102 19.7953C5.66764 19.6353 5.27467 19.3799 4.952 19.048C4.62012 18.7253 4.36475 18.3323 4.20467 17.898C4.06733 17.5453 3.90467 17.016 3.86 16.0413C3.812 14.9867 3.802 14.67 3.802 12C3.802 9.33 3.812 9.01333 3.86 7.95867C3.90467 6.984 4.06667 6.45467 4.20467 6.102C4.38533 5.63533 4.60267 5.302 4.952 4.952C5.27463 4.62003 5.66761 4.36465 6.102 4.20467C6.45467 4.06733 6.984 3.90467 7.95867 3.86C9.01333 3.812 9.33 3.802 12 3.802Z" fill="#000000"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 15.3367C11.5618 15.3367 11.128 15.2504 10.7231 15.0827C10.3183 14.915 9.95047 14.6692 9.64064 14.3594C9.3308 14.0495 9.08502 13.6817 8.91734 13.2769C8.74965 12.8721 8.66335 12.4382 8.66335 12C8.66335 11.5618 8.74965 11.1279 8.91734 10.7231C9.08502 10.3183 9.3308 9.95046 9.64064 9.64062C9.95047 9.33078 10.3183 9.08501 10.7231 8.91732C11.128 8.74964 11.5618 8.66333 12 8.66333C12.885 8.66333 13.7336 9.01487 14.3594 9.64062C14.9851 10.2664 15.3367 11.1151 15.3367 12C15.3367 12.8849 14.9851 13.7336 14.3594 14.3594C13.7336 14.9851 12.885 15.3367 12 15.3367ZM12 6.86C10.6368 6.86 9.32942 7.40153 8.36549 8.36547C7.40155 9.32941 6.86002 10.6368 6.86002 12C6.86002 13.3632 7.40155 14.6706 8.36549 15.6345C9.32942 16.5985 10.6368 17.14 12 17.14C13.3632 17.14 14.6706 16.5985 15.6345 15.6345C16.5985 14.6706 17.14 13.3632 17.14 12C17.14 10.6368 16.5985 9.32941 15.6345 8.36547C14.6706 7.40153 13.3632 6.86 12 6.86ZM18.6353 6.76667C18.6353 7.0889 18.5073 7.39794 18.2795 7.6258C18.0516 7.85366 17.7426 7.98167 17.4204 7.98167C17.0981 7.98167 16.7891 7.85366 16.5612 7.6258C16.3334 7.39794 16.2053 7.0889 16.2053 6.76667C16.2053 6.44443 16.3334 6.13539 16.5612 5.90753C16.7891 5.67968 17.0981 5.55167 17.4204 5.55167C17.7426 5.55167 18.0516 5.67968 18.2795 5.90753C18.5073 6.13539 18.6353 6.44443 18.6353 6.76667Z" fill="#000000"/>
+</svg></a>
+                            <a href="https://x.com/AfDLindemann?lang=de" title="X" target="_blank"><svg width="22" height="22" viewBox="0 0 1200 1227" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z" fill="black"/></svg></a>
+                            </div>
+    </section>
+
+
+    
+    
+
+
+
+    <section class="b-content-box  ">
+            <h2 class="content-box-title">
+                            Wahlkreisbüro
+                    </h2>
+        <div class="content-box-content ">
+                         Gunnar Lindemann     <br>
+                                    <br>Marzahner Chaussee 197                    <br>12681 Berlin
+                                            <br>Tel.: 030 52686873
+                                                            <br>
+                                        </div>
+    </section>
+
+    
+
+
+
+            
+
+
+
+    <section class="b-content-box  ">
+            <h2 class="content-box-title">
+                            Aktuelle Dokumente
+                    </h2>
+        <div class="content-box-content ">
+                            <ul class="b-linklist u-reset-list has-radius  is-in-sidebar">
+                    
+                                        
+            <li class="linklist-item">
+                <a
+                                            href="https://www.parlament-berlin.de/upload/media/default/0001/01/a72fa2b8bb6537bb63bbfbae524606d0451d750c.pdf"
+                                        title="Gehe zu „Verhaltensregeln gem. §5a Landesabgeordneten­gesetz“"
+                    class="linklist-link u-reset-link u-print-url  "
+                            
+                >
+                                        Verhaltensregeln gem. §5a Landesabgeordneten­gesetz
+                                            <span class="linklist-link-extra-line u-block">        
+                                
+                    323,6 KB
+            
+ (application/pdf)</span>
+                                    </a>
+            </li>
+            </ul>
+
+                </div>
+    </section>
+    
+    
+                        </div>
+            </aside>
+            </main>
+</div>
+        </div>
+
+        
+
+
+                <footer class="b-page-footer" id="footer-menu">
+    <p class="u-text-centered u-layout-width">
+        Auf dieser Website ist die Webstatistik Matomo (Piwik) datenschutzkonform installiert. <a href="/datenschutz#ifmatomo" class="u-link" title="Gehe zu den Datenschutzbestimmungen">Mehr Infos</a>
+    </p>
+    <nav class="page-footer-meta-nav u-layout-width" aria-label="Wichtige Links">
+                    <a
+                href="/impressum"
+                class="page-footer-meta-nav-link u-link"
+                title="Gehe zur Seite „Impressum“"
+            >
+                Impressum
+            </a>
+                    <a
+                href="/kontakt"
+                class="page-footer-meta-nav-link u-link"
+                title="Gehe zur Seite „Kontakt“"
+            >
+                Kontakt
+            </a>
+                    <a
+                href="/datenschutz"
+                class="page-footer-meta-nav-link u-link"
+                title="Gehe zur Seite „Datenschutz“"
+            >
+                Datenschutz
+            </a>
+                    <a
+                href="/barrierefreiheit"
+                class="page-footer-meta-nav-link u-link"
+                title="Gehe zur Seite „Barrierefreiheit“"
+            >
+                Barrierefreiheit
+            </a>
+                    <a
+                href="/inhaltsuebersicht"
+                class="page-footer-meta-nav-link u-link"
+                title="Gehe zur Seite „Inhalt“"
+            >
+                Inhalt
+            </a>
+                            <cookie-form-trigger-button></cookie-form-trigger-button>
+            </nav>
+    <div class="page-footer-dark-area">
+        <div class="page-footer-dark-area-inner u-layout-width">
+            <nav class="page-footer-main-nav" aria-label="Seitenbaum">
+                                    <ul class="page-footer-main-nav-list u-reset-list">
+                                                                                
+                                <li>
+                        
+    <a
+        href="/das-parlament"
+        title="Gehe zur Seite „Das Parlament“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Das Parlament
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/das-parlament/arbeitsweise"
+        title="Gehe zur Seite „Arbeitsweise“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Arbeitsweise
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/die-praesidentin"
+        title="Gehe zur Seite „Die Präsidentin“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Die Präsidentin
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/das-praesidium"
+        title="Gehe zur Seite „Das Präsidium“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Das Präsidium
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/der-aeltestenrat"
+        title="Gehe zur Seite „Der Ältestenrat“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Der Ältestenrat
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/plenum"
+        title="Gehe zur Seite „Plenum“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Plenum
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/ausschuesse"
+        title="Gehe zur Seite „Ausschüsse“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Ausschüsse
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/fraktionen"
+        title="Gehe zur Seite „Fraktionen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Fraktionen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/abgeordnete"
+        title="Gehe zur Seite „Abgeordnete“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Abgeordnete
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/petitionen"
+        title="Gehe zur Seite „Petitionen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Petitionen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/enquete-kommission"
+        title="Gehe zur Seite „Enquete-Kommission“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Enquete-Kommission
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/parlamentarische-konferenz-berlin-brandenburg"
+        title="Gehe zur Seite „Parlamentarische Konferenz Berlin-Brandenburg“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Parlamentarische Konferenz Berlin-Brandenburg
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/studienstiftung"
+        title="Gehe zur Seite „Studienstiftung“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Studienstiftung
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/europa"
+        title="Gehe zur Seite „Europa“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Europa
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/louise-schroeder-medaille"
+        title="Gehe zur Seite „Louise-Schroeder-Medaille“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Louise-Schroeder-Medaille
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-parlament/verwaltung"
+        title="Gehe zur Seite „Verwaltung“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Verwaltung
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente"
+        title="Gehe zur Seite „Dokumente“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Dokumente
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/dokumente/drucksachen"
+        title="Gehe zur Seite „Drucksachen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Drucksachen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/plenarmaterialien"
+        title="Gehe zur Seite „Plenarunterlagen (Protokolle, etc.)“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Plenarunterlagen (Protokolle, etc.)
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/parlamentsdokumentation"
+        title="Gehe zur Seite „Parlamentsdokumentation“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Parlamentsdokumentation
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/rechtsgrundlagen"
+        title="Gehe zur Seite „Rechtsgrundlagen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Rechtsgrundlagen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/parlamentarische-anfragen"
+        title="Gehe zur Seite „Parlamentarische Anfragen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Parlamentarische Anfragen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/lobbyregister"
+        title="Gehe zur Seite „Lobbyregister“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Lobbyregister
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/sitzungsuebersicht"
+        title="Gehe zur Seite „Ausschüsse: Einladungen und Protokolle“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Ausschüsse: Einladungen und Protokolle
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/vorgangsuebersicht"
+        title="Gehe zur Seite „Ausschüsse: Vorgänge“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Ausschüsse: Vorgänge
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/open-data"
+        title="Gehe zur Seite „Open Data“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Open Data
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/dokumente/archiv"
+        title="Gehe zur Seite „Archiv“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Archiv
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse"
+        title="Gehe zur Seite „Aktuelles &amp; Presse“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Aktuelles & Presse
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/pressebilder-zum-download"
+        title="Gehe zur Seite „Pressebilder zum Download“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Pressebilder zum Download
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/kontakt"
+        title="Gehe zur Seite „Kontakt“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Kontakt
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/aktuelle-meldungen"
+        title="Gehe zur Seite „Aktuelle Meldungen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Aktuelle Meldungen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/akkreditierung"
+        title="Gehe zur Seite „Akkreditierung“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Akkreditierung
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/parlamentarische-anfragen"
+        title="Gehe zur Seite „Parlamentarische Anfragen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Parlamentarische Anfragen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/landespressedienst"
+        title="Gehe zur Seite „Landespressedienst“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Landespressedienst
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/aktuelles-presse/nachrichtenarchiv"
+        title="Gehe zur Seite „Nachrichtenarchiv“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Nachrichtenarchiv
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service"
+        title="Gehe zur Seite „Service“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Service
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/service/karriere"
+        title="Gehe zur Seite „Karriere“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Karriere
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/besucherdienst"
+        title="Gehe zur Seite „Besucherdienst“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Besucherdienst
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/bibliothek"
+        title="Gehe zur Seite „Bibliothek“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Bibliothek
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/publikationen-informationsmaterial"
+        title="Gehe zur Seite „Publikationen / Informationsmaterial“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Publikationen / Informationsmaterial
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/lexikon"
+        title="Gehe zur Seite „Lexikon“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Lexikon
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/rss-feeds"
+        title="Gehe zur Seite „RSS-Feeds“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        RSS-Feeds
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/e-mail-abo"
+        title="Gehe zur Seite „E-Mail-Abo“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        E-Mail-Abo
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/weiterfuehrende-links"
+        title="Gehe zur Seite „Weiterführende Links“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Weiterführende Links
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/service/kantine"
+        title="Gehe zur Seite „Kantine“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Kantine
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/deinagh"
+        title="Gehe zur Seite „#deinAGH“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        #deinAGH
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/deinagh/willkommen"
+        title="Gehe zur Seite „Willkommen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Willkommen
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/deinagh/fuer-kinder-und-jugendliche"
+        title="Gehe zur Seite „Für Kinder und Jugendliche“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Für Kinder und Jugendliche
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/deinagh/fuer-paedagogen"
+        title="Gehe zur Seite „Für pädagogische Fachkräfte“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Für pädagogische Fachkräfte
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/deinagh/faq"
+        title="Gehe zur Seite „FAQ“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        FAQ
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/deinagh/kontakt"
+        title="Gehe zur Seite „Kontakt“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Kontakt
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus"
+        title="Gehe zur Seite „Das Haus“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Das Haus
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/das-haus/audioguide"
+        title="Gehe zur Seite „Audioguide“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Audioguide
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/360-grad-rundgang"
+        title="Gehe zur Seite „360°-Rundgang“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        360°-Rundgang
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/aghauspost"
+        title="Gehe zur Seite „#AGHauspost“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        #AGHauspost
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/standort"
+        title="Gehe zur Seite „Standort“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Standort
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/geschichte"
+        title="Gehe zur Seite „Geschichte“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Geschichte
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/berlin-und-die-mauer"
+        title="Gehe zur Seite „Berlin und die Mauer“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Berlin und die Mauer
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/architektur"
+        title="Gehe zur Seite „Architektur“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Architektur
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/dauerausstellung"
+        title="Gehe zur Seite „Dauerausstellung“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Dauerausstellung
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/ausstellungen-im-parlament"
+        title="Gehe zur Seite „Ausstellungen im Parlament“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Ausstellungen im Parlament
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/buestengalerie"
+        title="Gehe zur Seite „Büstengalerie“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Büstengalerie
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/berliner-ehrenbuerger"
+        title="Gehe zur Seite „Berliner Ehrenbürger“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Berliner Ehrenbürger
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/bienen-auf-dem-dach"
+        title="Gehe zur Seite „Bienen auf dem Dach“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Bienen auf dem Dach
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/das-haus/veranstaltungen"
+        title="Gehe zur Seite „Veranstaltungen“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Veranstaltungen
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/mediathek"
+        title="Gehe zur Seite „Mediathek“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Mediathek
+    </a>
+
+                                    <ul class="page-footer-sub-nav">
+                                                                                            
+                                <li>
+                        
+    <a
+        href="/mediathek/parlament-live"
+        title="Gehe zur Seite „Parlament live!“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Parlament live!
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/mediathek/archiv"
+        title="Gehe zur Seite „Archiv“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Archiv
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/mediathek/podcast"
+        title="Gehe zur Seite „Podcast“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Podcast
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/mediathek/bilder"
+        title="Gehe zur Seite „Bilder“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Bilder
+    </a>
+
+                            </li>
+                    
+
+                                        
+                                <li>
+                        
+    <a
+        href="/mediathek/videos"
+        title="Gehe zur Seite „Videos“"
+        class="page-footer-sub-nav-link u-reset-link"
+    >
+        Videos
+    </a>
+
+                            </li>
+                    
+
+                
+                    </ul>
+                            </li>
+                    
+
+                
+        </ul>
+    
+            </nav>
+        </div>
+    </div>
+</footer>
+                    
+        <overlay v-if="needOverlay"></overlay>
+                <link rel="stylesheet" href="/bundles/chcookieconsent/css/cookie_consent.css">
+        
+
+<div class="ch-cookie-consent ch-cookie-consent--light-theme ch-cookie-consent--bottom ">
+        <cookie-banner></cookie-banner>
+
+    
+    
+    <form name="cookie_consent" method="post" action="/cookie_consent" class="ch-cookie-consent__form">
+        <div class="ch-cookie-consent__category-group">
+                                                                                <div class="ch-cookie-consent__category" role="region">
+        <div class="ch-cookie-consent__category-togglee">
+            <switch-input id="cookie_consent_essential_cookies" aria-label="Technisch notwendig aktivieren oder deaktivieren"><input type="checkbox" id="cookie_consent_essential_cookies" name="cookie_consent[essential_cookies]" required="required" checked="checked" disabled="disabled" value="1" /></switch-input>
+        </div>
+        <div class="ch-cookie-consent__category-information">
+            <h4 class="ch-cookie-consent__category-title" id="ch_cookie_consent.essential_cookies.title">Technisch notwendig</h4>
+            <p class="ch-cookie-consent__category-description">Diese Cookies sind für das Funktionieren der Webseite unerlässlich und können in unseren Systemen nicht ausgeschaltet werden.</p>
+        </div>
+    </div>
+
+                                                                    <div class="ch-cookie-consent__category" role="region">
+        <div class="ch-cookie-consent__category-togglee">
+            <switch-input id="cookie_consent_subdomains" aria-label="Subdomains aktivieren oder deaktivieren"><input type="checkbox" id="cookie_consent_subdomains" name="cookie_consent[subdomains]" required="required" checked="checked" disabled="disabled" value="1" /></switch-input>
+        </div>
+        <div class="ch-cookie-consent__category-information">
+            <h4 class="ch-cookie-consent__category-title" id="ch_cookie_consent.subdomains.title">Subdomains</h4>
+            <p class="ch-cookie-consent__category-description">Diese Cookies sind für das Funktionieren der Subdomains unerlässlich und können in unseren Systemen nicht ausgeschaltet werden.</p>
+        </div>
+    </div>
+
+                                                                    <div class="ch-cookie-consent__category" role="region">
+        <div class="ch-cookie-consent__category-togglee">
+            <switch-input id="cookie_consent_analytics" aria-label="Analyse aktivieren oder deaktivieren"><input type="checkbox" id="cookie_consent_analytics" name="cookie_consent[analytics]" required="required"  value="1" /></switch-input>
+        </div>
+        <div class="ch-cookie-consent__category-information">
+            <h4 class="ch-cookie-consent__category-title" id="ch_cookie_consent.analytics.title">Analyse</h4>
+            <p class="ch-cookie-consent__category-description">Diese Cookies ermöglichen es uns, Besuche und Traffic-Quellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie helfen uns zu wissen, welche Seiten am meisten und am wenigsten beliebt sind und wie sich Besucher auf der Website bewegen.</p>
+        </div>
+    </div>
+
+                                                                    <div class="ch-cookie-consent__category" role="region">
+        <div class="ch-cookie-consent__category-togglee">
+            <switch-input id="cookie_consent_externalmedia" aria-label="Externe Medien und Dienste aktivieren oder deaktivieren"><input type="checkbox" id="cookie_consent_externalmedia" name="cookie_consent[externalmedia]" required="required"  value="1" /></switch-input>
+        </div>
+        <div class="ch-cookie-consent__category-information">
+            <h4 class="ch-cookie-consent__category-title" id="ch_cookie_consent.externalmedia.title">Externe Medien und Dienste</h4>
+            <p class="ch-cookie-consent__category-description">Wir binden Video- und Audioinhalte vieler Drittanbieter ein. Wenn Cookies von externen Medien akzeptiert werden, bedarf der Zugriff auf diese Inhalte keiner manuellen Einwilligung mehr.</p>
+        </div>
+    </div>
+
+                                    </div>
+
+        <div class="ch-cookie-consent__btn-group">
+                <div class="ch-cookie-consent__btn-wrapper">
+        <cookie-settings-toggle></cookie-settings-toggle>
+        <button type="button" id="cookie_consent_save" name="cookie_consent[save]" class="btn ch-cookie-consent__btn">Einstellungen Speichern</button>
+        <cookie-toggle-all-button :reject=true></cookie-toggle-all-button>
+        <cookie-toggle-all-button></cookie-toggle-all-button>
+    </div>
+    <div class="ch-cookie-consent__category-links">
+        <a href="/datenschutz" target="_blank" aria-label="Datenschutz">Datenschutz</a>
+        <span>|</span>
+        <a href="/impressum" target="_blank" aria-label="Impressum">Impressum</a>
+    </div>
+
+                    </div>
+    </form>
+</div>
+
+
+        <div class="cookie-overlay open"></div> 
+                    
+    </div>
+
+    <script>
+                !function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;
+        e.addEventListener("beforeload",function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;
+        e.preventDefault()},!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();
+    </script>
+
+    <script type="module" src="/static/generated/main.modern.js?version=1793112046"></script>
+    <script nomodule defer src="/static/generated/main.js?version=1793112071"></script>
+   
+           <script type="application/javascript" src="/bundles/chcookieconsent/js/cookie_consent.js"></script>
+        
+    </body>
+</html>

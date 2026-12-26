@@ -7,15 +7,15 @@
   "quote_hashes": 2544,
   "proof_block_hashes": 2669,
   "overlay_status_counts": {
-    "reviewed_direkt": 250,
-    "reviewed_unklar": 2478,
+    "reviewed_direkt": 587,
+    "reviewed_unklar": 2141,
     "unresolved_source_conflict": 2,
     "verified_direct": 6
   },
   "productive_unresolved_afd_zurechnung": 0,
   "productive_verified_direct": 6,
   "productive_unresolved_source_conflict": 2,
-  "productive_unklar": 2562,
+  "productive_unklar": 2225,
   "four_recovered_handakten": [
     "FIND-c78e26daeb",
     "FIND-70b5a187e2",
@@ -59,9 +59,14 @@
     "migrated_v2_rows": 2728,
     "untouched_byte_identical_rows": 1140,
     "idempotent_second_run": true,
-    "second_run_changed_rows": 0
+    "second_run_changed_rows": 0,
+    "procurement_migrated_rows": 2478,
+    "procurement_untouched_byte_identical_rows": 1390,
+    "procurement_review_history_rows": 2478,
+    "procurement_idempotent_second_run": true,
+    "procurement_second_run_changed_rows": 0
   },
-  "note": "Review v2 abgeschlossen: 2.728 zuvor technische offene Fälle sind jetzt 250 direkt und 2.478 fallbezogen unklar mit Grund und Procurement-Ziel; 0 technisches unresolved. Gesamtbestand: 1.281 direkt, 25 indirekt, 2.562 unklar. Alle 3.868 Ausgangszeilen sind roundtrip-restaurierbar; 1.140 unberührte Zeilen blieben byte-identisch, der zweite Migrationslauf änderte 0 Zeilen. source_master.jsonl blieb unverändert. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.",
+  "note": "Procurement/Nachreview 23.12.2026: Alle 2.478 bisherigen Unklar-Fälle in 82 Batches bearbeitet. 337 streng adjudicierte Accepts, 445 Candidate-Rejects; 2141 bleiben fachlich unklar, davon 498 not_procurable. Gesamtbestand: 1618 direkt, 25 indirekt, 2225 unklar; 0 technisch unresolved. Alle 3.868 Ausgangszeilen roundtrip-restaurierbar; 1390 unberührte Zeilen byte-identisch, Zweitlauf 0 Änderungen. Source_master unverändert. Keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.",
   "productive_source_inventory_records": 10864,
   "new_web_archive_files": [
     "afd_verbot_beweis_18426_melvin_schwede_20261220.html",
@@ -85,11 +90,11 @@
   },
   "overlay_entries": 2736,
   "overlay_scope_note": "2.728 abschließend reviewte v2-Fälle plus acht ältere manuelle Reviews; 41 bisher nicht im Haupt-Overlay enthaltene VG-/CG-/Gerichts-/sonstige Findings wurden aus den versionierten Fallakten ergänzt. Prior-Status bleibt je Eintrag erhalten.",
-  "updated_at": "2026-12-22T23:34:45.043Z",
+  "updated_at": "2026-12-26T04:06:08Z",
   "productive_afd_zurechnung_counts": {
-    "direkt": 1281,
+    "direkt": 1618,
     "indirekt": 25,
-    "unklar": 2562
+    "unklar": 2225
   },
   "productive_mapping_status_counts": {
     "None": 1117,
@@ -97,7 +102,7 @@
     "reviewed_alias": 23
   },
   "productive_reviewed_v2": 2728,
-  "productive_direct_code_total": 1281,
+  "productive_direct_code_total": 1618,
   "productive_manual_verified_direct": 6,
   "technical_unresolved_by_mapping_status": 0,
   "review_v2": {
@@ -147,8 +152,48 @@
         "error_details": []
       }
     ],
-    "findings_sha256": "9b2633a65d1d6ab5cccc6268c908912ec82eb0c78e0be252a991d6c566ccaba4",
+    "findings_sha256": "73cf391092322a1b9a237d31ca4f7dce428a0bec83656b7b40e4032688ef8022",
     "source_master_sha256": "d89df357b03c58099cae7c9da611b3d0afe57d876c9c7115849c17ad4e714c8c",
     "source_master_unchanged": true
+  },
+  "procurement_2026_12_23": {
+    "status": "complete_procurement_and_strict_adjudication",
+    "reviewed_at": "2026-12-26T04:03:45Z",
+    "metadata_updated_at": "2026-12-26T04:06:08Z",
+    "resolution_path": "daten/attribution_review_2026-12-20/attribution-resolutions-2026-12-23.json",
+    "evidence_package": "daten/attribution_review_2026-12-20/acquisition-2026-12-23",
+    "rows": 2478,
+    "batches": 82,
+    "verification_counts": {
+      "accept": 337,
+      "not_candidate": 1449,
+      "not_required_no_candidate": 247,
+      "reject": 445
+    },
+    "codes": {
+      "direkt": 337,
+      "unklar": 2141
+    },
+    "statuses": {
+      "candidate": 337,
+      "not_procurable": 498,
+      "still_unclear": 1643
+    },
+    "needs_procurement": 2141,
+    "technical_unresolved_remaining": 0,
+    "evidence_files": 2350,
+    "evidence_bytes": 1676434516,
+    "evidence_sha256": "d30810cfced44dc6553ddb544ac82517a586304e58c4cdb3767dc42b0d35ad17",
+    "migrated_rows": 2478,
+    "untouched_byte_identical_rows": 1390,
+    "review_history_rows": 2478,
+    "idempotent_second_run": true,
+    "second_run_changed_rows": 0,
+    "roundtrip_mismatched_rows": 0,
+    "schema_errors": 0,
+    "validation_report_path": "daten/attribution_review_2026-12-20/procurement-validation-2026-12-23.json",
+    "migration_report_path": "daten/attribution_review_2026-12-20/procurement-migration-2026-12-23.json",
+    "idempotency_report_path": "daten/attribution_review_2026-12-20/procurement-migration-idempotency-2026-12-23.json",
+    "scope_note": "Nur streng adjudicierte Accepts ohne Dossier-Datums-, Akteurs- oder inhaltliche Zitatkonflikte wurden hochgestuft. Verbleibende Unklar-/Not-procurable-Fälle sind begründet offen; keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie."
   }
 }
