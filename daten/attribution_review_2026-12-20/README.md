@@ -1,4 +1,4 @@
-# Attribution Review 20./22.12.2026 – Rekonstruktion, abgeschlossene Review v2 und historische Prüfliste
+# Attribution Review 20./23.12.2026 – Rekonstruktion, Review v2, Procurement und historische Prüfliste
 
 ## Zweck und Grenze
 
@@ -6,7 +6,22 @@ Dieses Verzeichnis dokumentiert die Aufarbeitung der zuvor als `belegtes_akteurs
 
 Wichtig: `In der Sache gegen …` nennt das Dossier-Subjekt und beweist nicht automatisch, wer ein Zitat verfasst oder eine Handlung begangen hat. Portalprofile, Namensübereinstimmungen, Quote-Duplikate und Gerichtsregister mit gleichem Namen reichen für eine automatische Zurechnung nicht aus. Rolle, Handlung, Ereignisdatum, Organisationskante und Pinpoint müssen zusammenpassen.
 
-## Aktueller Abschluss der Review v2 – 22.12.2026
+## Aktueller Procurement- und Adjudikationsstand – 23.12.2026
+
+Die **2.478 fachlich `unklar`** Fälle des Vorgängerstands wurden in **82 Batches** recherchiert, unabhängig verifiziert und für jeden ursprünglichen Kandidaten streng adjudiciert. Das bedeutet vollständig bearbeitete Prüffälle, **nicht** vollständig geklärte Zurechnungen:
+
+- **337 Accepts** mit positiver Zurechnung nach voller Primärquellenkette und ohne Dossier-Datums-, Akteurs- oder inhaltliche Zitatkonflikte.
+- **445 Candidate-Rejects**; außerdem 1.449 unabhängig bestätigte Negative und 247 Negative-only-Recherchefälle.
+- **2.141 Fälle bleiben fachlich `unklar`**, davon **498 `not_procurable`**, jeweils mit fallbezogenem Grund, fehlenden Kettenelementen und konkretem `procurement_target`.
+- Gesamtbestand der 3.868 Findings jetzt: **1.618 `direkt`, 25 `indirekt`, 2.225 `unklar`**; **0 technisch `unresolved`**.
+- Evidence-Paket: **2.350 SHA-256-deduplizierte Dateien / 1.676.434.516 Bytes** mit Inputs, Results, Suchprotokollen, Manifest und den drei verbindlichen Prüfanweisungen.
+- Migration: **2.478 historisierte Nachreviews**, **1.390 unberührte Zeilen byte-identisch**, Zweitlauf 0 Änderungen; jede vorherige v2-Bewertung bleibt in `review_history` erhalten.
+- Validierung: 82 Batches / 2.478 Fälle mit übereinstimmenden IDs, Hashes, Gates, Manifest und Resolution; **0 Schemafehler** bei 3.868 Findings und 10.864 Inventareinträgen; **3.868/3.868** Ausgangszeilen roundtrip-restaurierbar einschließlich Historien-Negativtest.
+- Resolution-SHA-256: `a200ef6b6e7d68f40c53c320cf9feaa29a4848fa586567a33314f1b6b1db0d55`. `source_master.jsonl` blieb unverändert.
+
+Maschinenlesbar: [Neue Resolution](attribution-resolutions-2026-12-23.json), [Evidence-Paket](acquisition-2026-12-23/README.md), [Procurement-Validierung](procurement-validation-2026-12-23.json), [Migration](procurement-migration-2026-12-23.json), [Idempotenz](procurement-migration-idempotency-2026-12-23.json) und [Roundtrip](roundtrip-report.json). Die strengere Regel verwirft auch zuvor vergebene Accepts bei Datums-, Akteurs- oder Wortlautkonflikten. Das ist keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.
+
+## Vorgängerabschluss der Review v2 – 22.12.2026
 
 Die **2.728 zuvor technisch offenen Fälle** sind jetzt vollständig fallbezogen reviewt und produktiv migriert:
 
@@ -118,6 +133,9 @@ Besonders zu prüfende Konfliktklassen:
 
 ## Dateien
 
+- `attribution-resolutions-2026-12-23.json`: historisierte Resolution aller 2.478 Procurement-Fälle; Vorgängerin bleibt `attribution-resolutions-2026-12-22.json`.
+- `acquisition-2026-12-23/`: 82 Input-/Result-Batches, 2.350 deduplizierte Evidence-Dateien, Manifest, Summary, Prüfanweisungen und SHA256SUMS.
+- `procurement-validation-2026-12-23.json`, `procurement-migration-2026-12-23.json`, `procurement-migration-idempotency-2026-12-23.json`: unabhängige Konsolidierungs-, Migrations- und Zweitlaufnachweise.
 - `attribution-resolutions-2026-12-22.json`: finale, repo-relative Resolution aller 2.728 v2-Fälle mit Code, Begründung, Evidenzpfaden, Kette und Procurement-Ziel.
 - `review-v2-2026-12-22/`: versionierte Fallakten, 533 BfV-OCR-Texte, zwei GFF-OCR-Texte, Indizes, Review-Anweisungen, finale Ergebniszeilen, Finalreport, README und SHA256SUMS.
 - `acquisition-status.json`: maschinenlesbarer Stand des öffentlichen Abrufs und der abgeschlossenen Review v2. Katalog/Profile/Suchen sind vollständig erfasst; der numerische Pflicht-Handaktenabruf ist mit 2.692/2.692 IDs abgeschlossen, drei HTTP-404-Lücken sind ausgewiesen. Das ist weiterhin **keine** automatische oder abgeschlossene fachliche Zurechnung.

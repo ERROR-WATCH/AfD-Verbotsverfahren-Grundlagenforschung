@@ -1,5 +1,12 @@
 # Changelog
 
+## 23.12.2026 – Procurement, strenge Adjudikation und historisierte Migration
+
+- Alle 2.478 fachlich unklaren Fälle des Vorgängerstands in 82 Batches bearbeitet: **337 streng adjudicierte Accepts**, **445 Candidate-Rejects**, 1.449 unabhängig bestätigte Negative und 247 Negative-only-Recherchefälle. **2.141 bleiben fachlich `unklar`**, davon 498 `not_procurable`; keine Datums-, Akteurs- oder inhaltlichen Zitatkonflikte wurden hochgestuft.
+- Gesamtbestand: **1.618 `direkt`, 25 `indirekt`, 2.225 `unklar`**, 0 technisch `unresolved`. Die neue Resolution `attribution-resolutions-2026-12-23.json` verweist per `supersedes` auf die unveränderte v2-Resolution; Originalwerte und vorherige Bewertungen bleiben in `review_history` erhalten.
+- Versioniertes Evidence-Paket `acquisition-2026-12-23/` mit 2.350 SHA-256-deduplizierten Dateien / 1.676.434.516 Bytes, Inputs, Results, Suchprotokollen, Manifest und den Recherche-/Verifikations-/Adjudikationsregeln.
+- Verlustfreiheit und Qualität: 2.478 historisierte Zeilen, 1.390 unberührte Zeilen byte-identisch, Zweitlauf 0 Änderungen, 3.868/3.868 Roundtrip-Zeilen einschließlich Historien-Negativtest; 0 Schemafehler bei 3.868 Findings und 10.864 Inventareinträgen. `source_master.jsonl` blieb unverändert. Keine Fehlerfreiheits- oder Gerichtsfestigkeitsgarantie.
+
 ## 22.12.2026 – Review v2 technisch abgeschlossen und öffentliche Pages mit Hell/Dunkel-Theme
 
 - Das bislang fehlende GitHub-Release `source-master-2026.12.20` wurde mit den unveränderten fünf Assets erstellt. Öffentliche Downloads von `source_master.jsonl`, Release-Manifest, SHA256SUMS, CITATION.cff und Schema-Report sind jeweils byte- und SHA-256-identisch; Beleg unter `daten/release_publication_2026_12_22.json`. Tag und Release-Paket blieben unverändert.
