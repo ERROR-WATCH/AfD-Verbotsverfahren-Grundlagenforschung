@@ -101,6 +101,14 @@ https://github.com/user-attachments/assets/f8bce688-fd95-4e6a-80c6-190332181a97
 
 ### YouTube-Videobelege
 
+**Michel Friedman – „Ich brauche Sie!“** · MONITOR
+
+<a href="https://www.youtube.com/watch?v=KnOThENB-MU" title="Auf YouTube ansehen"><img src="https://img.youtube.com/vi/KnOThENB-MU/maxresdefault.jpg" alt="Michel Friedman – „Ich brauche Sie!“" width="100%" style="max-width: 100%; height: auto;" /></a>
+
+**Eva Umlauf – „Man muss handeln. Jetzt!“** · MONITOR
+
+<a href="https://www.youtube.com/watch?v=A6_klhm9vvc" title="Auf YouTube ansehen"><img src="https://img.youtube.com/vi/A6_klhm9vvc/maxresdefault.jpg" alt="Eva Umlauf – „Man muss handeln. Jetzt!“" width="100%" style="max-width: 100%; height: auto;" /></a>
+
 <a href="https://www.youtube.com/watch?v=l68KTPK-2Gs" title="Auf YouTube ansehen"><img src="https://img.youtube.com/vi/l68KTPK-2Gs/maxresdefault.jpg" alt="Ausschnitt schlimmste Zitate AfD" width="100%" style="max-width: 100%; height: auto;" /></a>
 
 <a href="https://www.youtube.com/watch?v=eSgFEpI9ZDQ" title="Auf YouTube ansehen"><img src="https://img.youtube.com/vi/eSgFEpI9ZDQ/maxresdefault.jpg" alt="Prüf" width="100%" style="max-width: 100%; height: auto;" /></a>

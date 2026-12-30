@@ -1,5 +1,9 @@
 # Changelog
 
+## 30.12.2026 – Zwei MONITOR-Videos mit Michel Friedman und Eva Umlauf
+
+- Beide Beiträge in der README und auf der Projektseite verlinkt.
+
 ## 23.12.2026 – Procurement, strenge Adjudikation und historisierte Migration
 
 - Alle 2.478 fachlich unklaren Fälle des Vorgängerstands in 82 Batches bearbeitet: **337 streng adjudicierte Accepts**, **445 Candidate-Rejects**, 1.449 unabhängig bestätigte Negative und 247 Negative-only-Recherchefälle. **2.141 bleiben fachlich `unklar`**, davon 498 `not_procurable`; keine Datums-, Akteurs- oder inhaltlichen Zitatkonflikte wurden hochgestuft.
