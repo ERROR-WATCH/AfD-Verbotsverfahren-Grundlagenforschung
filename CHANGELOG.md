@@ -1,5 +1,9 @@
 # Changelog
 
+## 30.12.2026 – ARTE-Dokumentation „Unterschätzt – Die rechte Terrorgefahr“
+
+- Beide Teile in der README verlinkt und auf der Projektseite mit ARTE-Player und Direktlink ergänzt.
+
 ## 30.12.2026 – Zwei MONITOR-Videos mit Michel Friedman und Eva Umlauf
 
 - Beide Beiträge in der README und auf der Projektseite verlinkt.

@@ -99,6 +99,11 @@ https://github.com/user-attachments/assets/bcd9f636-3246-4d39-870b-f733dfe0945e
 
 https://github.com/user-attachments/assets/f8bce688-fd95-4e6a-80c6-190332181a97
 
+### ARTE-Dokumentation
+
+- [Unterschätzt – Die rechte Terrorgefahr (1/2)](https://www.arte.tv/de/videos/115485-000-A/unterschaetzt-die-rechte-terrorgefahr-1-2/)
+- [Unterschätzt – Die rechte Terrorgefahr (2/2)](https://www.arte.tv/de/videos/126188-000-A/unterschaetzt-die-rechte-terrorgefahr-2-2/)
+
 ### YouTube-Videobelege
 
 **Michel Friedman – „Ich brauche Sie!“** · MONITOR
